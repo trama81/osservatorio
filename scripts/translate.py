@@ -124,6 +124,10 @@ class Translator:
         if caps / len(words) < 0.6:
             return text
         keep = {k.lower() for k in KEEP}
+        # "Nome Cognome: ..." all'inizio e' chi parla: resta com'e'
+        m = re.match(r"^((?:[A-Z][\w'’.-]*\s){0,3}[A-Z][\w'’.-]*:\s)(.*)$", text)
+        if m:
+            return m.group(1) + Translator._sentence_case(m.group(2)[:1].upper() + m.group(2)[1:])
         out = []
         first = True
         for tok in re.split(r"(\s+)", text):

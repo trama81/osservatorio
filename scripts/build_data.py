@@ -406,6 +406,15 @@ def build(args):
         archive[iid] = {"id": iid, "s": x["s"], "u": x["url"], "d": ts, "to": x["title"], "so": x["desc"],
                         "lang": SRC[x["s"]]["lang"], "seen": now_ts}
         seen_titles[(x["s"], x["title"].lower())] = iid
+    # pulizia titoli/sommari (anche per voci gia' in archivio)
+    for a in archive.values():
+        name = re.escape(SRC[a["s"]]["name"].split(" (")[0]) if a["s"] in SRC else None
+        if name:
+            a["to"] = re.sub(r"\s+[-–|]\s+" + name + r"\s*$", "", a["to"], flags=re.I)
+        so = a.get("so", "")
+        norm = lambda x: re.sub(r"\W+", "", x.lower())
+        if len(so) < 25 or norm(so).startswith(norm(a["to"])[:40]):
+            a["so"] = ""
     # rimuove fuori finestra o sorgenti eliminate
     archive = {k: v for k, v in archive.items() if now_ts - v["d"] <= window and v["s"] in SRC}
 
