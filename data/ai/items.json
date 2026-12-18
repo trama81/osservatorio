@@ -289,6 +289,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"041f37ef03d0": {
+"id": "041f37ef03d0",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+"d": 1797611975,
+"to": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "044128047d39": {
 "id": "044128047d39",
 "s": "reuters",
@@ -2059,6 +2069,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"21128856efdf": {
+"id": "21128856efdf",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1gtMnFJNUhfY0poV2pqRVExTjZrSkljOXhwTS1jelVLS0ktR0V0dHJqRkhQa3UtMFg5UU1lMVhBQUczWkxpWEJ2WlY4aEdDU0s4eloxS3NKNHgtSmNDOHQ1ZkxFYkFaNG9aUG10aXA4VnpnVmdFcjNGbkNYbG5fVWRRdUZFV3BKT2Jrd0c0T0Y5Uy1VUFItcGxUVkhtOXR1X3Yw?oc=5",
+"d": 1797553719,
+"to": "IMAX or Infinity Vision? A Guide for Moviegoers Seeing ‘Avengers’ or ‘Dune’",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "211fbe8009a4": {
 "id": "211fbe8009a4",
 "s": "hfblog",
@@ -2308,6 +2328,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598538
+},
+"25bb9fc6baa0": {
+"id": "25bb9fc6baa0",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG9xWlJpaDlkX1lfUW5ZZlNsSHpQd3RuRVNicmpTSGNFQ2hxcXNKWWp6YnRvS2JvbFFTM1BCZUtCOGFuWWlkdXJnelN2MF9XbTZETlZmdG9Xd1BPY0NsLWgxaGdibkRGQWc5aEJnYTJPRDYzaXB2aHBTYmVwVTF2NC1yOGw3NC1ZdktZ?oc=5",
+"d": 1797608400,
+"to": "Carnival Sales Rise on Cruise Demand",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "26005cd2c688": {
 "id": "26005cd2c688",
@@ -4669,6 +4699,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4b4761ed180b": {
+"id": "4b4761ed180b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5",
+"d": 1797574204,
+"to": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "4b4aee085ba0": {
 "id": "4b4aee085ba0",
 "s": "artificialanalysis",
@@ -5018,6 +5058,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"52e397bbcb06": {
+"id": "52e397bbcb06",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-04172-y",
+"d": 1797552000,
+"to": "Briefing Chat: What's in store for AI in 2027?",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "5305cc29dec7": {
 "id": "5305cc29dec7",
@@ -6849,6 +6899,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6fe3017e3f24": {
+"id": "6fe3017e3f24",
+"s": "googlecloud",
+"u": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+"d": 1797613200,
+"to": "88+ top gen AI how-to guides for enterprise",
+"so": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud.",
+"lang": "en",
+"seen": 1797613342
+},
 "7084f22f46fc": {
 "id": "7084f22f46fc",
 "s": "artificialanalysis",
@@ -7248,6 +7308,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"78c36efff7ed": {
+"id": "78c36efff7ed",
+"s": "nature",
+"u": "https://www.nature.com/articles/s43588-026-01104-8",
+"d": 1797552000,
+"to": "Hit or miss: open problems in generative structure-based drug design",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "78d2deeea842": {
 "id": "78d2deeea842",
@@ -8609,6 +8679,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"94437e929462": {
+"id": "94437e929462",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQamk0cnBsdjI2UGI2cFg1bDI2RmlSdFN1N3pMZkVDUFhmem54Sk5PV0lDMFlsVlZsOS1HVXhpVURHbFkzR3hqMDhuR25VN1E1WUlWaUhDV2lMRmU0U1VZbmxSeEFlQnoxZUppTGF5aG5ScWFnUFV3YTktQmVVTWYtNUczS2pnVGJPQlhPaW55NmVORXN5?oc=5",
+"d": 1797612603,
+"to": "Mistral 5 Flash vs. Claude Sonnet 5.5 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "949f2f475846": {
 "id": "949f2f475846",
 "s": "politico",
@@ -8919,6 +8999,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"984f5f7a5916": {
+"id": "984f5f7a5916",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmgwZ3JRbFNpS0xlRW9JallGaFFVcEVrN1owcEh3N1N6MzNYVTNtd3hLOTlUbDYtbGMxU293X2staEJMXzhXTWoxOW5QQmpjVEJ3bGFOc3YzdnFwS2k1ZWFGU3VnbU5mQ0JWSnNwQnZDQkVOaG9uZ0RFb1pnZ0h5WnFn?oc=5",
+"d": 1796558576,
+"to": "MiniMax-M4 vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "988c38cf58e2": {
 "id": "988c38cf58e2",
 "s": "nyt",
@@ -8988,6 +9078,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"9a64ce96f4c5": {
+"id": "9a64ce96f4c5",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUFUYm90bVR1bldSRmRTazJfSXhsUEhrX3ZvZVg2dExHMVZtOVBEZ0pYemJDcHdyR0UwYnY3R0pzSkk5bUE0Vll1Sm1zUmZNWnVLUE1tRFhJRUx1d09UQzYyc3VsdWRNbXctM1I4X0NnS2hfLUJfcS01T3NsWWNWV0d0V09vQmFDMU45U3pwR2otN0E3V2pYLXR2Y2xROUxFOVZ2anowdVA?oc=5",
+"d": 1797422642,
+"to": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "9a746105bb81": {
 "id": "9a746105bb81",
@@ -9638,6 +9738,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"a55dbf89361b": {
+"id": "a55dbf89361b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHQtaXh2LXlZOUxRNUxRUHhaUjVpTjU4a1loWGU3dFZ3R1JOR3JCRHlUMExEM0hCRFR2VDQxeFZUYTFMVUt6Z28zcDRISkI4RjFLcGRJcmFWSTJBSVdPQWQtS0N4dmE3MjF5NXdycWdZMHpTaWl0eHE0bzdZQ1V2U0ROcFZBamZkenJZX2IyZ3Izd1F2cE1pSTVYeTBwWlFKdmRMOUYtdFZDOTdTbk9RRw?oc=5",
+"d": 1797561612,
+"to": "South Korea approves $7.6 billion for US investment project in Texas",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "a5681c7b14cb": {
 "id": "a5681c7b14cb",
@@ -12938,6 +13048,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"dc34248b403e": {
+"id": "dc34248b403e",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSUhuVjgzeDczWmQwb19sSnZIVWtFSnpJeWRYWTlyWGJvUWxWWndKblpNV3N5eG9Qa2t4NklfU3RrU2tVSGRhMzkyZUZJY1pVU2pjT250djdrdjRITTlRNUpzNzlCUExNeHNjNzNDZHVLa2RFMEtlajBUX2xybVdNVmNOYVdKNmJLNEQyOWtrMndTcFFuT09nc0Z3bTduX3d0ZGRIT0diY3c?oc=5",
+"d": 1797606000,
+"to": "Europe’s super election year is already here",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "dc45df87071e": {
 "id": "dc45df87071e",

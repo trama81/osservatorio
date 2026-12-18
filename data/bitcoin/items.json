@@ -189,6 +189,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"09e7abc960f0": {
+"id": "09e7abc960f0",
+"s": "stacker",
+"u": "https://thedailyeconomy.org/article/from-cubas-economic-ruins-to-baseballs-biggest-stage/",
+"d": 1797604820,
+"to": "From Cuba's Economic Ruins to Baseball's Biggest Stage",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "0a06241e80de": {
 "id": "0a06241e80de",
 "s": "stacker",
@@ -498,6 +508,16 @@
 "so": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications.",
 "lang": "en",
 "seen": 1797595023
+},
+"13f75e277c3b": {
+"id": "13f75e277c3b",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkZzUklhcnRoV2x0STJQSWcyQkRRTVh2WHN5S1p1bHRFdy15cnVsOHBQQzJ2T0dtMWVBV19mNWtTaW5yQWF4S2hDNlZDRmJCbGM3MzZ4QTdsYjhvUVFwSUx5NUpUNkl4am81MTY1T0tveUEzUXVSTUJYLU5nSnpmaW1kbzBCbmVTMUlobEFnSHJhMzF5?oc=5",
+"d": 1797606061,
+"to": "OPSEC Coin Hoodie",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "14465fb702c6": {
 "id": "14465fb702c6",
@@ -939,6 +959,16 @@
 "lang": "en",
 "seen": 1797598845
 },
+"21b38c3eb015": {
+"id": "21b38c3eb015",
+"s": "stacker",
+"u": "https://stacker.news/items/1633074",
+"d": 1797613036,
+"to": "Episode 308: Psionic Code, Mistral Edition",
+"so": "",
+"lang": "en",
+"seen": 1797613342
+},
 "21badddfa840": {
 "id": "21badddfa840",
 "s": "btcmag",
@@ -948,6 +978,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"22887545355e": {
+"id": "22887545355e",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+"d": 1797612835,
+"to": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "228904a5d1dd": {
 "id": "228904a5d1dd",
@@ -1908,6 +1948,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"470aa0e44381": {
+"id": "470aa0e44381",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUhkb2RJTnBxSVdBLUYzSEl3TDdPNU9zdEdwUTZjalMwRVJvRmY2Sk9Lc3pkdXRoM0JWeUpfejBKeFRjeklJN0FpSEc4VHBVWkM2T2NNdFdXODN3YVFQZ1VwckNxekFHNFdHTTQzQ2JPX1NsUWJFN2ZwTFdrLTRCdw?oc=5",
+"d": 1797612900,
+"to": "UTXO Management Calls Bitcoin’s Waystone Proposal The Best Quantum News This Month",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "475829c2ec2d": {
 "id": "475829c2ec2d",
@@ -4158,6 +4208,16 @@
 "so": "A peer could stop a node from processing blocks and transactions temporarily by repeatedly announcing an orphan transaction with many missing parents. A fix was released in Bitcoin Core versions 30.5, 31.3 and 32.1. Affected versions are 29.0 to 29.5, 30.0 to 30.4 and 31.0 to 31.2.",
 "lang": "en",
 "seen": 1797593707
+},
+"a28b7d2ef05b": {
+"id": "a28b7d2ef05b",
+"s": "stacker",
+"u": "https://stacker.news/items/1633043",
+"d": 1797609505,
+"to": "Ginger Wallet is shutting down. Should you move your UTXOs?",
+"so": "",
+"lang": "en",
+"seen": 1797613342
 },
 "a2bfbe9fae63": {
 "id": "a2bfbe9fae63",
