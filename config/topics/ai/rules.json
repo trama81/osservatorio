@@ -47,6 +47,25 @@
     {
       "rx": "ticket|biglietti|register now|iscriviti|summit 20\\d\\d",
       "why": "Evento o biglietti"
+    },
+    {
+      "rx": "\\|\\s*claude help center|help center$|^how to get support|^troubleshoot|troubleshooting$|^legal center$|^(product )?limits$|^required changes$|^contatti$|^i miei diritti$|^diritto (di|alla|all)|^newsletter del|^provvedimento del|^natale$|^newsletters?$|\\.pdf$|cli docs$",
+      "why": "Pagina di servizio o documentazione"
+    },
+    {
+      "rx": "^(use|move|connect|create|edit|compare|organize|organise|dictate|set up|configure|manage|log in|export|find|choose|enable|install|get started|slides$|limits$)\\b|^(present|automate|does claude|how does|what is|can i)\\b| - [a-z0-9-]+\\.mistral\\.ai$|status$",
+      "src": [
+        "anthropic",
+        "mistral"
+      ],
+      "why": "Pagina di servizio o documentazione"
+    },
+    {
+      "rx": "^\\S+(\\s+\\S+){0,2}$|\\| ai data centers$",
+      "src": [
+        "epoch"
+      ],
+      "why": "Scheda di archivio, non una notizia"
     }
   ],
   "categories": [
@@ -55,7 +74,7 @@
       "label": "Sicurezza",
       "icon": "i-shield",
       "color": "#c2410c",
-      "rx": "safety|sicurezza|security|alignment|allineamento|misalign|jailbreak|prompt injection|red.?team|vulnerab|exploit|\\bcve-|malware|cyber|hack(ed|er|ers)?\\b|attack|deepfake|misuse|abuso|bioweapon|catastroph|existential|x-risk|interpretab|scheming|deception|sabotage|loss of control|perdita di controllo|guardrail|harm"
+      "rx": "safety|sicurezza|security|alignment|allineamento|misalign|jailbreak|prompt injection|red.?team|vulnerab|exploit|\\bcve-|malware|cyber|hack(ed|er|ers)?\\b|attack|deepfake|misuse|abuso|bioweapon|catastroph|existential|x-risk|interpretab|scheming|deception|sabotage|loss of control|perdita di controllo|guardrail|harm|deceptive|ingann|influence (operation|campaign|people)|influenc(e|are) (le )?persone|conceal|occulta|manipulat|encryption|crittograf|facial.recognition|riconoscimento facciale|breach"
     },
     {
       "id": "policy",
@@ -69,14 +88,14 @@
       "label": "Evaluation",
       "icon": "i-chart",
       "color": "#0f766e",
-      "rx": "benchmark|\\bevals?\\b|evaluation|valutazion|leaderboard|classifica|arena|\\bswe-bench|\\bmmlu|\\barc-agi|humanity'?s last exam|frontiermath|\\bmetr\\b|\\baisi\\b|capabilit|state of the art|\\bsota\\b|scores?|outperform|artificial analysis|test(ed|ing)? (the|on)"
+      "rx": "benchmark|\\bevals?\\b|evaluation|valutazion|leaderboard|classifica|arena|\\bswe-bench|\\bmmlu|\\barc-agi|humanity'?s last exam|frontiermath|\\bmetr\\b|\\baisi\\b|capabilit|state of the art|\\bsota\\b|scores?|outperform|artificial analysis|test(ed|ing)? (the|on)|bench\\b|-bench|\\bpuzzles?\\b|\\bindex\\b|\\bindice\\b|leaderboard"
     },
     {
       "id": "modelli",
       "label": "Modelli",
       "icon": "i-code",
       "color": "#2563eb",
-      "rx": "\\bgpt-?\\d|\\bo\\d\\b|claude (opus|sonnet|haiku|\\d)|\\bopus\\b|\\bsonnet\\b|\\bhaiku\\b|gemini \\d|gemini (pro|flash|ultra)|\\bllama \\d|\\bqwen|deepseek|mistral (large|medium|small)|\\bgrok \\d|new model|nuovo modello|model release|releases? .{0,30}model|open-?weights?|open-?source model|reasoning model|frontier model|\\bllms?\\b|language model|multimodal|multimodale|context window|parameters|parametri|checkpoint|model card|system card"
+      "rx": "\\bgpt-?\\d|\\bo\\d\\b|claude (opus|sonnet|haiku|\\d)|\\bopus\\b|\\bsonnet\\b|\\bhaiku\\b|gemini \\d|gemini (pro|flash|ultra)|\\bllama \\d|\\bqwen|deepseek|mistral (large|medium|small)|\\bgrok \\d|new model|nuovo modello|model release|releases? .{0,30}model|open-?weights?|open-?source model|reasoning model|frontier model|\\bllms?\\b|language model|multimodal|multimodale|context window|parameters|parametri|checkpoint|model card|system card|\\b[a-z][\\w-]*[ -]\\d+(\\.\\d+)?\\.? (nano|mini|flash|lite|pro|ultra|max|small|medium|large)\\b|\\bgpt[ -]\\d|\\bmodel \\d"
     },
     {
       "id": "robotica",
@@ -84,6 +103,13 @@
       "icon": "i-bolt",
       "color": "#a16207",
       "rx": "robot|humanoid|umanoid|autonomous (car|vehicle|driving)|guida autonoma|self-driving|waymo|tesla optimus|figure ai|boston dynamics|drone|embodied|manipulation"
+    },
+    {
+      "id": "media",
+      "label": "Immagini, audio & video",
+      "icon": "i-dot",
+      "color": "#e11d48",
+      "rx": "\\bimages?\\b|immagin|image (model|generat)|\\bvideos?\\b|\\bsora\\b|\\bveo\\b|nano banana|imagen|midjourney|lyria|music generat|generazione musicale|\\baudio\\b|\\bvoices?\\b|\\bvoce\\b|vocal|speech|parlato|\\btts\\b|text-to-speech|transcri|trascri|dictat|dettatura|podcast|\\b3d\\b|avatar|ai-generated (images?|videos?)|deepfake video|ocr\\b|translation|traduzion|translate"
     },
     {
       "id": "bio",
@@ -97,7 +123,14 @@
       "label": "Scienza",
       "icon": "i-globe",
       "color": "#0369a1",
-      "rx": "math|matemat|theorem|teorema|proof|dimostrazion|conjecture|congettura|physics|fisica|quantum|quantistic|chemistry|chimica|material|climate|clima|weather|meteo|astronom|space|spazio|scientific discover|scoperta scientifica|nobel|fusion"
+      "rx": "physics|fisica|quantum|quantistic|chemistry|chimica|material|climate|clima|weather|meteo|astronom|space|spazio|scientific discover|scoperta scientifica|nobel|fusion|grid|rete elettrica|molecol|spectr"
+    },
+    {
+      "id": "matematica",
+      "label": "Matematica",
+      "icon": "i-chart",
+      "color": "#7c3aed",
+      "rx": "\\bmath|matemat|theorem|teorema|\\bproofs?\\b|dimostrazion|math(ematical)? conjecture|congettura matematica|\\blean\\b|erd[őo]s|olympiad|olimpiad|\\bimo\\b|frontiermath|mathematician|algebra|geometr|combinator"
     },
     {
       "id": "ricerca",
@@ -108,17 +141,24 @@
     },
     {
       "id": "strumenti",
-      "label": "Strumenti",
+      "label": "Strumenti per sviluppatori",
       "icon": "i-users",
       "color": "#15803d",
-      "rx": "\\btools?\\b|strument|\\bapi\\b|\\bsdk\\b|open source|open-source|library|libreria|framework|plugin|extension|\\bapp\\b|feature|funzionalit|update|aggiornament|launch(es|ed)?|lancia|rolls? out|available|disponibile|coding|codex|claude code|cursor|copilot|agent|agente|agenti|\\bmcp\\b|browser|assistant|assistente|developer|sviluppator|github|vscode|ide\\b|prompt"
+      "rx": "\\btools?\\b|strument|\\bapi\\b|\\bsdk\\b|\\bcli\\b|open source|open-source|library|libreria|framework|plugin|extension|coding|codex|claude code|cursor|copilot|agent|agente|agenti|\\bmcp\\b|developer|sviluppator|github|vscode|\\bide\\b|harness|vllm|inference|inferenza|\\blora\\b|deploy|workflows?|pipeline|codeql|docker|kubernetes|\\bssh\\b"
+    },
+    {
+      "id": "prodotti",
+      "label": "Prodotti & App",
+      "icon": "i-users",
+      "color": "#0891b2",
+      "rx": "\\bapps?\\b|\\bios\\b|android|desktop|feature|funzionalit|update|aggiornament|launch(es|ed)?|lancia|rolls? out|available|disponibile|subscription|abbonament|\\bplan\\b|piano|\\bmax\\b|\\bplus\\b|\\bpro\\b|users?|utenti|consumer|chatgpt|gemini app|claude (app|desktop|for)|copilot app|search|ricerca web|shopping|browser|assistant|assistente|chatbot|widget|projects?|progett|artifacts?|memory|memoria|sign in|login|account|microsoft 365|google (docs|sheets|workspace)|slides|calendar|calendario|holiday|santa|natale|live\\b|cowork|customer experience|esperienza (cliente|utente)"
     },
     {
       "id": "business",
-      "label": "Business",
+      "label": "Business & Economia",
       "icon": "i-bank",
       "color": "#57534e",
-      "rx": "funding|raises|round|valuation|valutazione|\\bipo\\b|acquir|acquisi|merger|fusione|revenue|ricavi|fatturato|profit|investment|investiment|invest|billion|miliard|million|milion|stocks?|azioni|shares|market|mercato|nvidia earnings|earnings|trimestral|deal|accordo|partnership|contract|contratto|data ?cent(er|re)|chip|gpu|compute|layoffs?|licenziament|hiring|ceo|startup|enterprise|aziend|compan"
+      "rx": "funding|raises|round|valuation|valutazione|\\bipo\\b|acquir|acquisi|merger|fusione|revenue|ricavi|fatturato|profit|investment|investiment|invest|billion|miliard|million|milion|stocks?|azioni|shares|market|mercato|nvidia earnings|earnings|trimestral|deal|accordo|partnership|contract|contratto|data ?cent(er|re)|chip|gpu|compute|layoffs?|licenziament|hiring|ceo|startup|enterprise|aziend|compan|econom|bubble|bolla|central bank|banca centrale|\\bfed\\b|\\bbce\\b|\\becb\\b|bank of england|interest rates?|tass[io] d.interesse|growth|crescita|\\bgdp\\b|\\bpil\\b|inflation|inflazion|productivity|produttivit|capex|spending|spesa|nasdaq|dow\\b|wall street|borsa|borse|rally|dollar|dollaro|credit|credito|bankrupt|fallimento|manufactur|manifattur|factor(y|ies)|fabbric|supplier|fornitor"
     },
     {
       "id": "societa",
@@ -132,12 +172,15 @@
     "sicurezza",
     "policy",
     "evaluation",
+    "matematica",
     "modelli",
     "robotica",
     "bio",
+    "media",
     "scienza",
     "ricerca",
     "strumenti",
+    "prodotti",
     "business",
     "societa"
   ],
@@ -307,7 +350,8 @@
           "evaluation",
           "sicurezza",
           "strumenti",
-          "scienza"
+          "scienza",
+          "matematica"
         ]
       }
     },
@@ -319,7 +363,8 @@
         "c": [
           "business",
           "policy",
-          "societa"
+          "societa",
+          "prodotti"
         ]
       }
     },
