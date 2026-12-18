@@ -19,6 +19,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"005b59425d02": {
+"id": "005b59425d02",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ydldTTzluRzlTeVo3R1ZHTFg0ejRQOVE1UTY2eGlaSkxxUnhUSUtOSGp0c3ZXNjdqem9rSHhzbUVrMmp4WlV1V1FnSVlFVGxMN1hBajlncnBQbHVNZHlXeFh3?oc=5",
+"d": 1797623491,
+"to": "Model similarity documentation – Overview",
+"so": "",
+"lang": "en",
+"seen": 1797628642
+},
 "0083472a3042": {
 "id": "0083472a3042",
 "s": "anthropic",
@@ -609,6 +619,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"085322b58304": {
+"id": "085322b58304",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DVnZaeE12d3hCaElhTGFOYk1WYU5GWHhsVlJLbFhRbWZXNVM3S2RkYm01TkpaUUR1ZVpvbWtCTm13eGNIeVEyYmd5RDdaWFlxaWR1NXhLTDlaenFLRTRqWmRiNnhzY0wtUlByakRFQzY4dllyV2RqQWFXUnk?oc=5",
+"d": 1796748149,
+"to": "Ingest with workflows",
+"so": "",
+"lang": "en",
+"seen": 1797628642
+},
 "085a5b8ce516": {
 "id": "085a5b8ce516",
 "s": "axios",
@@ -1078,6 +1098,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"0ff88fc4a2b2": {
+"id": "0ff88fc4a2b2",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMTgxaVRJOGUzSEZqRVRJMGZhTVhJN0Q2RFhGbkNMSUdjNHlkTXU0cmlRTURQTW02X0lKQ3FGZHhoYW1pQmZlVS0xTm5zZWRtTy1LeXgtM0o0cG5SYm9JLTM5OVlUZW94WWt0N19FaW9vd1lpV1NSVDBUeTZXRkE?oc=5",
+"d": 1797623418,
+"to": "Agents SDK v1.2",
+"so": "",
+"lang": "en",
+"seen": 1797628642
 },
 "1004a5ec0ea6": {
 "id": "1004a5ec0ea6",
@@ -3058,6 +3088,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"2f49c3b2ac1c": {
+"id": "2f49c3b2ac1c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
+"d": 1797549807,
+"to": "US House votes to approve Chinese car ban, sends to Trump",
+"so": "",
+"lang": "en",
+"seen": 1797628642
 },
 "2f6ebd13e0f3": {
 "id": "2f6ebd13e0f3",
@@ -6539,6 +6579,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"61f1787f41c8": {
+"id": "61f1787f41c8",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHRwckxMM3NzR05qcERKQkg5UGhsQm1QVzhiWkhJMnJvekdQSzlucncyTFp6Ym9rOGNLVUVjQkFobDgyYXJEY0N1dEs2eFdqTlhLVnZVTW9WbXd6ZkI4X2l3ZDFrenZ6cl9wRG9GZzExTHlCWWh0UjU5YlJrSXQ1emoyYk5jb3BKRzhpSA?oc=5",
+"d": 1797628342,
+"to": "Gemini Helium vs. DeepSeek V4 Pro 0813：リリースの知能・性能・料金の比較",
+"so": "",
+"lang": "en",
+"seen": 1797628642
+},
 "625c6e676eff": {
 "id": "625c6e676eff",
 "s": "artificialanalysis",
@@ -9749,6 +9799,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"982f315dc648": {
+"id": "982f315dc648",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+"d": 1797624240,
+"to": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+"so": "",
+"lang": "en",
+"seen": 1797628642
+},
 "983f48a26989": {
 "id": "983f48a26989",
 "s": "nyt",
@@ -10109,6 +10169,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"9d37efc33b7b": {
+"id": "9d37efc33b7b",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVZSbmEycldqcUxyck9IMEw0VWhHWnRmVVhiYTRmZFFnXzM1ZUZJMDlRZVZzU2k4b0tzMXNJQlh0TGo0cS1LNHB5dnU0cmk1Y3p5QTRhdndiWThlTng3aDY3amFfOWp6WXVwX0Q2VG5hWFF5OEpWUTZjaEY1UE4zY2pHYUdNYzU3M2JB?oc=5",
+"d": 1797626464,
+"to": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+"so": "",
+"lang": "en",
+"seen": 1797628642
+},
 "9d408c66f057": {
 "id": "9d408c66f057",
 "s": "anthropic",
@@ -10248,6 +10318,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"9f10d536cf21": {
+"id": "9f10d536cf21",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazJwM2ZNVlVJR1RMSkU4cjZuZGUxbFFVZzMwT29NQmd2WGNUZUVtaWN4cUdZRWN0U3BCYzR5NkZBMTZmOWFSNHVhUkdMV1doVEM0R1g2T0Z3Yy1YcXpaOWgzU1IwOW13MG9vQ09RVEptMEsxb0w0OXZXN0RLbjZZQVI5RVhCVExx?oc=5",
+"d": 1797617759,
+"to": "Seven security projects for defenders to start now",
+"so": "",
+"lang": "en",
+"seen": 1797628642
 },
 "9f1d14288b6f": {
 "id": "9f1d14288b6f",
@@ -11669,6 +11749,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"b57feb517008": {
+"id": "b57feb517008",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlNBTDIwSlRBaXNFX3NNQ2hUNlRXUTBNZ3JWYUwzN1Ffa0NmMWNCaVZqMmFOM3ZPOTV0Q1FGaGN0VVM3cmZhV1JkQnRNMWc1WW5JaUFxcHhZcWl3cnIwR0pjZWJXUndSYVFTZzBvOU4xdk9QdXRkazFnSHJIb3B6RVRXN2pKWk1vSVREQQ?oc=5",
+"d": 1797628432,
+"to": "Gemini Helium vs. Beam 1.0：リリースの知能・性能・料金の比較",
+"so": "",
+"lang": "en",
+"seen": 1797628642
+},
 "b5bd8a025f35": {
 "id": "b5bd8a025f35",
 "s": "hackernews",
@@ -12808,6 +12898,16 @@
 "so": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers.",
 "lang": "en",
 "seen": 1797598342
+},
+"c98b6b55f1c3": {
+"id": "c98b6b55f1c3",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWVPcnVuZXNBRV9YUVhUWi1EYWg2dWExN05vZm0yTllTWkFrTC1zbklhVWg1Y29JeC00dlpkeXE4eVRSYTNLb3phRFJaN0ZaLWZRNGZVMlh5U2l4VkswQkZ2bzQxUldwWEVQVEZxUkNNZGlReDQzNm84ZzZFc2F5UnlWdVVLOVRXU3ljdEdGREw3cGxxMzhVUWZ3VQ?oc=5",
+"d": 1797462846,
+"to": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+"so": "",
+"lang": "en",
+"seen": 1797628642
 },
 "c993ba97d8ea": {
 "id": "c993ba97d8ea",
