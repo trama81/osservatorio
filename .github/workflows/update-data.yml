@@ -2,9 +2,9 @@ name: Aggiorna notizie
 
 on:
   schedule:
-    # ogni ora (repo privato: resta nei 2000 minuti gratuiti di Actions).
-    # Quando il repo diventa pubblico si puo' passare a "*/15 * * * *".
-    - cron: "17 * * * *"
+    # ogni 15 minuti (repo pubblico: minuti di Actions gratuiti e illimitati;
+    # al massimo 4 commit/ora, sotto il limite di 10 build Pages/ora).
+    - cron: "2,17,32,47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
