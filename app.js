@@ -159,14 +159,6 @@
   function linkAttrs(u) {
     return settings.newtab ? { href: safeUrl(u), target: "_blank", rel: "noopener noreferrer" } : { href: safeUrl(u), rel: "noreferrer" };
   }
-  // logo della fonte (assets/logos/, scaricato dal workflow); senza logo, sigla grigia
-  function sourceBadge(s, small) {
-    var badge = function () { return h("span", { class: "badge" + (small ? " sm" : ""), text: s ? s.badge : "?" }); };
-    if (!s || !s.logo) return badge();
-    var img = h("img", { class: "slogo" + (small ? " sm" : ""), src: s.logo, alt: "", loading: "lazy", draggable: "false" });
-    img.addEventListener("error", function () { if (img.parentNode) img.replaceWith(badge()); });
-    return img;
-  }
   function card(it, opts) {
     opts = opts || {};
     var s = srcById[it.s], c = catById[it.c] || { label: it.c, id: "altro" }, g = genreById[it.g];
@@ -249,7 +241,7 @@
     var srcs = DATA.sources.slice().sort(function (a, b) {
       return srcSort === "n" ? (sc[b.id] || 0) - (sc[a.id] || 0) || a.name.localeCompare(b.name) : a.name.localeCompare(b.name);
     });
-    renderChecks("#f-src", "s", srcs, sc, function (s) { return sourceBadge(s, true); });
+    renderChecks("#f-src", "s", srcs, sc);
     $("#src-sort").textContent = srcSort === "n" ? "per numero" : "A-Z";
     $("#t-hot").checked = F.hot; $("#t-fav").checked = F.fav; $("#t-disc").checked = F.disc;
     $("#n-disc").textContent = "(" + disc + ")";
