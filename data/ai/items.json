@@ -2649,6 +2649,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2d762d23dd2d": {
+"id": "2d762d23dd2d",
+"s": "garante",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WNC13TGYzRGVNbXV1U2hheTZSWTZoSGtXVkptVUhkeTFhd0NHOHNubnQxNHU4bjZwdk1WTDZmeDZwSGl5QmY0dWN0YWVXQWxvaFFZMXlSM0ZVZGNCTWU1QmRUc0RaZmltUlducXNLUHhtVDZZbTd5QWthaEI3M1k?oc=5",
+"d": 1797345566,
+"to": "Natale",
+"so": "",
+"lang": "it",
+"seen": 1797609745
+},
 "2d7f8b4f8454": {
 "id": "2d7f8b4f8454",
 "s": "hfblog",
@@ -3728,6 +3738,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"3e5b829e0ee5": {
+"id": "3e5b829e0ee5",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WOC02UU5lYTRDTW5SRFpWU1VtaXBtT2tCVWdtOXZ6ZFh3QTBxQVk2TW4zTE5wa0pTV09nYkdVNVZ6aktncXpoalJPU3pSU3VnZjFyWmlZZ3R4M0RBX2M5Z191OURwRmg2NnJfWmpIMTMyM1VlN0Ftd3FncW4?oc=5",
+"d": 1797596400,
+"to": "How you can embrace \"grandma core\" in Houston",
+"so": "",
+"lang": "en",
+"seen": 1797609745
 },
 "3e67cb8cf40a": {
 "id": "3e67cb8cf40a",
@@ -7508,6 +7528,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"7ed6517aa6a2": {
+"id": "7ed6517aa6a2",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zb2pHTzM4aGJCLVFFaVN0c1c0a0VXZ0pZLWlsVHNPemFUOWpIRFIxTnVjNWNOTmF6b19ISUFwQ0c1YkhEUnhrcUpjQ0w0RExETklXR1U5VUpneFg1ZzRCdHd4QVYzSjJWc1pPaEFYb2VrclV1TzZ3?oc=5",
+"d": 1797363177,
+"to": "Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting",
+"so": "",
+"lang": "en",
+"seen": 1797609745
 },
 "7ee71dd6d91e": {
 "id": "7ee71dd6d91e",
@@ -12278,6 +12308,16 @@
 "so": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same.",
 "lang": "en",
 "seen": 1797603434
+},
+"d5a31a414001": {
+"id": "d5a31a414001",
+"s": "github",
+"u": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+"d": 1797609600,
+"to": "Adding custom CodeQL queries to Code Scanning",
+"so": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+"lang": "en",
+"seen": 1797609745
 },
 "d5cd20305160": {
 "id": "d5cd20305160",
