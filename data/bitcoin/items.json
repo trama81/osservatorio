@@ -7,7 +7,8 @@
 "to": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "010dedb3e9e0": {
 "id": "010dedb3e9e0",
@@ -59,7 +60,8 @@
 "to": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
 "so": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "027b4cb7b843": {
 "id": "027b4cb7b843",
@@ -101,7 +103,8 @@
 "to": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
 "so": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "065cff0f9e20": {
 "id": "065cff0f9e20",
@@ -133,7 +136,8 @@
 "to": "Draft BIPs: P2QOP, a gated Schnorr leaf and a hash-based one-time key in one output",
 "so": "[-- Attachment 1: Type: text/plain, Size: 13297 bytes --] Hi hunterinvariants, This is a good catch. I feel a little silly having missed it. qop.md had the correct definition, and draft 3 brings qop-wallet.md in line with it.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "072c017714a0": {
 "id": "072c017714a0",
@@ -174,7 +178,8 @@
 "to": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” In 2027",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "0849dc45a056": {
 "id": "0849dc45a056",
@@ -214,7 +219,8 @@
 "to": "Trump Media ha depositato 33 milioni di dollari in Bitcoin su Binance | possibili vendite in arrivo",
 "so": "Cinque giorni di depositi consecutivi verso exchange crypto per Trump Media: nel mirino, forse, una conversione dei Bitcoin in bilancio. L'articolo Trump Media ha depositato 33 milioni di dollari in Bitcoin su Binance | possibili vendite in arrivo proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "096ce7abb8a2": {
 "id": "096ce7abb8a2",
@@ -286,7 +292,8 @@
 "to": "Australia sold half its gold, and that makes bitcoin's future at central banks looks shakier: Crypto Daily",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "0b1dcc0c961e": {
 "id": "0b1dcc0c961e",
@@ -420,7 +427,8 @@
 "to": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "0e0e3327c2d2": {
 "id": "0e0e3327c2d2",
@@ -503,7 +511,8 @@
 "to": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
 "so": "I’ve been testing two small implementation changes after reading Blockstream’s hardware-wallet benchmarks . I’d like to see whether the results carry over from a desktop to a Jade Plus development unit.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "102c1df53d96": {
 "id": "102c1df53d96",
@@ -636,7 +645,8 @@
 "to": "Undici ETF di iShares (BlackRock) finiscono onchain su Base: saranno garantiti 1:1",
 "so": "Trading 24/7, self-custody e scambi senza whitelist preventive per gli investitori delle giurisdizioni ammesse. L'articolo Undici ETF di iShares (BlackRock) finiscono onchain su Base: saranno garantiti 1:1 proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "154effde1e5b": {
 "id": "154effde1e5b",
@@ -646,7 +656,8 @@
 "to": "Parla leader del settore AI: “Ci ricorderemo del 2027” | Ancora paura anche per Bitcoin e crypto?",
 "so": "Ancora toni allarmistici dal mondo dell'AI: il prossimo anno sembrerà 10 volte più veloce. L'articolo Parla leader del settore AI: “Ci ricorderemo del 2027” | Ancora paura anche per Bitcoin e crypto? proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": ""
 },
 "15f03ad739c7": {
 "id": "15f03ad739c7",
@@ -749,7 +760,8 @@
 "to": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "18ee8d8aeaf9": {
 "id": "18ee8d8aeaf9",
@@ -861,7 +873,8 @@
 "to": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "1cd8a463c6b1": {
 "id": "1cd8a463c6b1",
@@ -891,7 +904,8 @@
 "to": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "1d37c99d1271": {
 "id": "1d37c99d1271",
@@ -932,7 +946,8 @@
 "to": "Buongiorno Borse: lo Yen torna a fare paura, Nvidia sotto attacco e Bitcoin in pericolo | La diretta",
 "so": "Brutti i dati giapponesi riguardanti la bilancia commerciale. Lo yen rischia grosso di nuovo e con lui... certi mercati. L'articolo Buongiorno Borse: lo Yen torna a fare paura, Nvidia sotto attacco e Bitcoin in pericolo | La diretta proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "1f0af5385925": {
 "id": "1f0af5385925",
@@ -1034,7 +1049,8 @@
 "to": "Lyn Alden On Bitcoin & AI Hacking’s Threat To Markets",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "21584984ee80": {
 "id": "21584984ee80",
@@ -1150,6 +1166,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"23ee1de6a7d5": {
+"id": "23ee1de6a7d5",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
+"d": 1797633012,
+"to": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+"so": "A Cash App employee estimated that suspect unemployment payments converted to Bitcoin for withdrawal accounted for 15.4% of Block’s Q2 2020 Bitcoin profits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797633163,
+"ac": "adozione"
+},
 "24028c1b21b8": {
 "id": "24028c1b21b8",
 "s": "hashrateindex",
@@ -1209,7 +1236,8 @@
 "to": "Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "26c43d278979": {
 "id": "26c43d278979",
@@ -1249,7 +1277,8 @@
 "to": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "27335e8fca5c": {
 "id": "27335e8fca5c",
@@ -1259,7 +1288,8 @@
 "to": "French Treasury, 80 US Government Systems Hacked",
 "so": "",
 "lang": "en",
-"seen": 1797599285
+"seen": 1797599285,
+"ac": "sicurezza"
 },
 "2784afc7cd7e": {
 "id": "2784afc7cd7e",
@@ -1330,7 +1360,8 @@
 "to": "Bitcoin's obituaries are back, and that's a good thing",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": ""
 },
 "2bc230c704a8": {
 "id": "2bc230c704a8",
@@ -1340,7 +1371,8 @@
 "to": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
 "so": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "2bccd3f9a635": {
 "id": "2bccd3f9a635",
@@ -1472,7 +1504,8 @@
 "to": "Bloomberg's McGlone Says Stocks Are Next After Bitcoin Slide",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "2f93639cdd6d": {
 "id": "2f93639cdd6d",
@@ -1563,7 +1596,8 @@
 "to": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
 "so": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "33b1db43646d": {
 "id": "33b1db43646d",
@@ -2011,7 +2045,8 @@
 "to": "Bitcoin: Aumenta la pressione short sui futures | balene riducono l’esposizione al rialzo",
 "so": "I mercati futures guidano ancora la correzione di Bitcoin, mentre sullo spot i venditori prendono il sopravvento. Attenzione anche al posizionamento delle balene. L'articolo Bitcoin: Aumenta la pressione short sui futures | balene riducono l’esposizione al rialzo proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "42b8ef91d22d": {
 "id": "42b8ef91d22d",
@@ -2031,7 +2066,8 @@
 "to": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "44362936af8d": {
 "id": "44362936af8d",
@@ -2092,7 +2128,8 @@
 "to": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
 "so": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "46589a49335e": {
 "id": "46589a49335e",
@@ -2369,7 +2406,8 @@
 "to": "Is Bitcoin Close to the Bottom? | CoinDesk Videos",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "4e22105f0904": {
 "id": "4e22105f0904",
@@ -2400,7 +2438,8 @@
 "to": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "4e815cb607e9": {
 "id": "4e815cb607e9",
@@ -2543,7 +2582,8 @@
 "to": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
 "so": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds.",
 "lang": "en",
-"seen": 1797595023
+"seen": 1797595023,
+"ac": "sicurezza"
 },
 "5305620928e9": {
 "id": "5305620928e9",
@@ -2746,7 +2786,8 @@
 "to": "Agent-based tools for thinking about Bitcoin and AI",
 "so": "Bitcoin and AI are usually argued about separately. Its interesting to think about what happens to prices, credit, and inequality when automation scales under a hard money regime versus under fiat. Who captures AI returns?",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "5d893d9d84c2": {
 "id": "5d893d9d84c2",
@@ -2767,7 +2808,8 @@
 "to": "Bitcoin: Crashing Upward",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "5db72ad411cd": {
 "id": "5db72ad411cd",
@@ -2891,7 +2933,8 @@
 "to": "Bitcoin Price Falls To $43,360, Its Lowest Since Dec. 5",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "61b126d15868": {
 "id": "61b126d15868",
@@ -2911,7 +2954,8 @@
 "to": "Hashrate Index Roundup (December 14, 2026)",
 "so": "Your weekly mining metrics.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "61ed19603036": {
 "id": "61ed19603036",
@@ -2992,7 +3036,8 @@
 "to": "CU scientists discover first new land mammal from the US in 8 decades",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "altro"
 },
 "639be42d4add": {
 "id": "639be42d4add",
@@ -3002,7 +3047,8 @@
 "to": "AI’s ‘Three Mile Island’ Is Coming in 2027 | Peggy Noonan, WSJ",
 "so": "",
 "lang": "en",
-"seen": 1797599285
+"seen": 1797599285,
+"ac": "altro"
 },
 "6407fb73647a": {
 "id": "6407fb73647a",
@@ -3154,7 +3200,8 @@
 "to": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
 "so": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "6cecad700068": {
 "id": "6cecad700068",
@@ -3185,7 +3232,8 @@
 "to": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm's",
 "so": "",
 "lang": "en",
-"seen": 1797599285
+"seen": 1797599285,
+"ac": "policy"
 },
 "6d947a2d87e2": {
 "id": "6d947a2d87e2",
@@ -3246,7 +3294,8 @@
 "to": "How to Take Care of Rabbits",
 "so": "",
 "lang": "en",
-"seen": 1797598538
+"seen": 1797598538,
+"ac": "altro"
 },
 "6fa3cb180d7e": {
 "id": "6fa3cb180d7e",
@@ -3277,7 +3326,8 @@
 "to": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
 "so": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "70249fbb304e": {
 "id": "70249fbb304e",
@@ -3381,7 +3431,8 @@
 "to": "Morning Minute: Will Clavicular Save Bitcoin?",
 "so": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "adozione"
 },
 "7241a00f6fb4": {
 "id": "7241a00f6fb4",
@@ -3491,7 +3542,8 @@
 "to": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
 "so": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "7764a6f18031": {
 "id": "7764a6f18031",
@@ -3613,7 +3665,8 @@
 "to": "Bitcoin Falls Roughly 10% on the Week | CoinDesk Videos",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "7a5d9def831f": {
 "id": "7a5d9def831f",
@@ -3623,7 +3676,8 @@
 "to": "Yale Cryptographer Reveals New Method To Make Your Bitcoin Quantum-Safe",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "7ad7d1ad5b67": {
 "id": "7ad7d1ad5b67",
@@ -3704,7 +3758,8 @@
 "to": "Peter Schiff: “c’è il rischio che Bitcoin scenda a 25.000 dollari entro fine anno” | la previsione dell’economista",
 "so": "Peter Schiff crede che il bottom di Bitcoin non sia stato ancora raggiunto: target ribassisti a 25.000 dollari. L'articolo Peter Schiff: “c’è il rischio che Bitcoin scenda a 25.000 dollari entro fine anno” | la previsione dell’economista proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "7f4bcf34b385": {
 "id": "7f4bcf34b385",
@@ -3724,7 +3779,8 @@
 "to": "VanEck Gold Miners ETF price today, GDX to USD live price, marketcap and chart",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "805d53a4ae4c": {
 "id": "805d53a4ae4c",
@@ -3917,7 +3973,8 @@
 "to": "A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
 "so": "Recently so many post-quantum/post-secp proposals, specs and prototype implementations are floating around, that it’s hard to keep track of them. I’ve decided to make my link collection public, in the form of a web page (and github repo): pqbitcoin.fans PQ Bitcoin Directory Scraping and additions welcome (additions as PRs).",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "88431effcc2f": {
 "id": "88431effcc2f",
@@ -3927,7 +3984,8 @@
 "to": "Can protocol-level or Layer-2 primitives mitigate off-chain price distortion and \"paper Bitcoin\"?",
 "so": "Hi everyone, As institutional adoption grows through spot ETFs, custodial lending desks, and high-volume derivatives venues, price discovery for BTC increasingly happens off-chain rather than via on-chain settlement.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "884f570ba06b": {
 "id": "884f570ba06b",
@@ -3990,7 +4048,8 @@
 "to": "Opzioni Bitcoin in scadenza a Natale, ma prima tocca ai contratti di Wall Street",
 "so": "Venerdì scadono opzioni e future a Wall Street. A Natale, su Deribit, toccherà a opzioni Bitcoin per 9,25 miliardi di dollari. L'articolo Opzioni Bitcoin in scadenza a Natale, ma prima tocca ai contratti di Wall Street proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "89796118c1d6": {
 "id": "89796118c1d6",
@@ -4155,7 +4214,8 @@
 "to": "Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
 "so": "Having read through the original email thread and further discussions here in the forum and elsewhere regarding the idea of an in-consensus Tripwire to both incentivize adoption of a PQC path and head off confiscation debates for post-P2MR ECC-secured UTXOs, I come away unconvinced that an in-consensus Tripwire is desirable.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "902d45cf0fb4": {
 "id": "902d45cf0fb4",
@@ -4215,7 +4275,8 @@
 "to": "NSAforkwar: where do you stand on the Bitcoin ECC fork?",
 "so": "",
 "lang": "en",
-"seen": 1797607946
+"seen": 1797607946,
+"ac": "governance"
 },
 "91f1b1ab9f72": {
 "id": "91f1b1ab9f72",
@@ -4236,7 +4297,8 @@
 "to": "OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
 "so": "I’d like to propose a Bitcoin Script extension that uses consensus-enforced key rotation to protect funds associated with exposed public keys against slow quantum attacks, without introducing a new signature algorithm.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "92ef6427e75e": {
 "id": "92ef6427e75e",
@@ -4348,7 +4410,8 @@
 "to": "[BIP Draft] PSBT fields for BIP 445 FROST signing",
 "so": "BIP 445 (FROST signing) has nothing on PSBTs, so I wrote a draft BIP with the fields for it: bip-frost-psbt.mediawiki . It’s also on the mailing list . It adds a field for the signers the updater selects, and follows BIP 373 for the public nonce and the partial signature.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "95eaea2d6e4a": {
 "id": "95eaea2d6e4a",
@@ -4431,7 +4494,8 @@
 "to": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
 "so": "Hi y’all, Like many other devs, a few days ago I started to ask myself: “ok what would it actually take for us to be able to use P-521 in Bitcoin wallets the way we do for secp256k1 today?”.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "98fc5a74d7e9": {
 "id": "98fc5a74d7e9",
@@ -4441,7 +4505,8 @@
 "to": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
 "so": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "9944a21e3edd": {
 "id": "9944a21e3edd",
@@ -4524,7 +4589,8 @@
 "to": "2026 market review: AI boom and bust, bitcoin's collapse and the dollar's resurgence",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "9bc955db7da4": {
 "id": "9bc955db7da4",
@@ -4594,7 +4660,8 @@
 "to": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "9f7e388d0b48": {
 "id": "9f7e388d0b48",
@@ -4664,7 +4731,8 @@
 "to": "“Vendete Nvidia, aspettate i 100$”: l’allarme degli analisti assomiglia a certo FUD su Bitcoin",
 "so": "Il confine tra analisi finanziaria e sentiment di mercato è più sottile di quanto si pensi. L'articolo “Vendete Nvidia, aspettate i 100$”: l’allarme degli analisti assomiglia a certo FUD su Bitcoin proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "a1fdab0b1b6d": {
 "id": "a1fdab0b1b6d",
@@ -4706,7 +4774,8 @@
 "to": "Bitcoin's South Korea Discount Hits Highest Since October 2023",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "a3c5d430389f": {
 "id": "a3c5d430389f",
@@ -4747,7 +4816,8 @@
 "to": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
 "so": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "a6575c5bdac7": {
 "id": "a6575c5bdac7",
@@ -4799,7 +4869,8 @@
 "to": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
@@ -4973,7 +5044,8 @@
 "to": "A case for standardizing the Taproot annex: BitVM watchtower proofs",
 "so": "With Clementine V2 , we tried to simplify our trust-minimized bridge and make all of its transactions standard (except the backup extended-round transactions used during high withdrawal loads). For watchtower challenges, we decided to use a Winternitz script to authenticate the watchtowers’ header-chain proofs.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "af9d977c7dfc": {
 "id": "af9d977c7dfc",
@@ -5045,7 +5117,8 @@
 "to": "Licash: ecash with a unilateral exit to Bitcoin",
 "so": "Hi everyone, For the last few weeks waxwing and I have been working on Licash, an ecash design where each holder can redeem her notes on Bitcoin without the mint’s cooperation, and without a soft fork. It builds on Lichen, the bilateral BABE contracts waxwing described here in Variable payout amounts for BABE .",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "lightning"
 },
 "b13f29f03ffe": {
 "id": "b13f29f03ffe",
@@ -5169,7 +5242,8 @@
 "to": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "altro"
 },
 "b4a982594fd6": {
 "id": "b4a982594fd6",
@@ -5189,7 +5263,8 @@
 "to": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
 "so": "",
 "lang": "en",
-"seen": 1797599285
+"seen": 1797599285,
+"ac": "altro"
 },
 "b5248c7b5e9f": {
 "id": "b5248c7b5e9f",
@@ -5321,7 +5396,8 @@
 "to": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market Is Next",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "ba2f5f451199": {
 "id": "ba2f5f451199",
@@ -5392,7 +5468,8 @@
 "to": "Bitcoin ed euro in calo sul dollaro, giovedì la BCE verso il possibile terzo rialzo dei tassi del 2026",
 "so": "Il dollaro forte pesa su Bitcoin e sull'euro. Il mercato vede un altro rialzo dei tassi Fed a gennaio e attende la BCE. L'articolo Bitcoin ed euro in calo sul dollaro, giovedì la BCE verso il possibile terzo rialzo dei tassi del 2026 proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "bc653cfa9780": {
 "id": "bc653cfa9780",
@@ -5423,7 +5500,8 @@
 "to": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "bcce8936e7bf": {
 "id": "bcce8936e7bf",
@@ -5484,7 +5562,8 @@
 "to": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
 "so": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "be1d6acbb031": {
 "id": "be1d6acbb031",
@@ -5504,7 +5583,8 @@
 "to": "The Price of Money",
 "so": "The Fed is still raising rates, and the dollar is testing the top of its four-year downtrend. Stocks are already falling, from chips to banks. For Bitcoin, that makes a retest of the crash low a real risk.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "be6c85155b32": {
 "id": "be6c85155b32",
@@ -5638,7 +5718,8 @@
 "to": "US producer prices fall less than expected as Bitcoin slides to $44K",
 "so": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "c29123d43721": {
 "id": "c29123d43721",
@@ -5709,7 +5790,8 @@
 "to": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
 "so": "",
 "lang": "en",
-"seen": 1797629542
+"seen": 1797629542,
+"ac": "etf"
 },
 "c53b9be48fd8": {
 "id": "c53b9be48fd8",
@@ -5853,7 +5935,8 @@
 "to": "Bitcoin ed Ethereum faticano a reagire, Wall Street chiude in rosso con banche e Nvidia",
 "so": "Oggi Bitcoin ed Ethereum perdono slancio dopo un avvio positivo. Il PPI tiene alta l'attesa di rialzi dei tassi Fed. L'articolo Bitcoin ed Ethereum faticano a reagire, Wall Street chiude in rosso con banche e Nvidia proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "c89b1bad7255": {
 "id": "c89b1bad7255",
@@ -6005,7 +6088,8 @@
 "to": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "cba756f925bc": {
 "id": "cba756f925bc",
@@ -6158,7 +6242,8 @@
 "to": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "d15f0c86619b": {
 "id": "d15f0c86619b",
@@ -6260,7 +6345,8 @@
 "to": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
 "so": "Beyond cryptographic security As part of Vinteum’s Security & Quality Assurance Unit , we have been investigating how software testing and quality assurance can contribute to Bitcoin’s ongoing cryptographic upgrade efforts.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "d3865f3abc15": {
 "id": "d3865f3abc15",
@@ -6364,7 +6450,8 @@
 "to": "Bitcoin, riscattati 634 BTC da 29 monete e lingotti fisici Casascius fermi da anni",
 "so": "Tornano in movimento centinaia di Bitcoin che erano custoditi tramite oggetti fisici da collezione, rimasti inattivi per oltre un decennio. L'articolo Bitcoin, riscattati 634 BTC da 29 monete e lingotti fisici Casascius fermi da anni proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "d684604c9c04": {
 "id": "d684604c9c04",
@@ -6547,7 +6634,8 @@
 "to": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "dd8349f73f32": {
 "id": "dd8349f73f32",
@@ -6598,7 +6686,8 @@
 "to": "Cathie Wood punta ancora sulle crypto: ARK compra azioni Coinbase e Circle per 16,2 milioni di dollari",
 "so": "ARK Invest continua ad accumulare azioni dei big del settore crypto, nonostante il disimpegno dalla gestione dell'ETF su Bitcoin spot. L'articolo Cathie Wood punta ancora sulle crypto: ARK compra azioni Coinbase e Circle per 16,2 milioni di dollari proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "dfcac6862754": {
 "id": "dfcac6862754",
@@ -6628,7 +6717,8 @@
 "to": "Bitcoin Core 30.6rc1 release candidate is available",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 925 bytes --] Binaries for Bitcoin Core version v30.6rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-30.6/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v30.6rc1 This is a release candidate for a new minor version release.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "e0f31962dcc4": {
 "id": "e0f31962dcc4",
@@ -6659,7 +6749,8 @@
 "to": "ESMA74-1505669079-10896 ESMA warns consumers about risks of using unauthorised crypto providers -",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "e1778a3d1e8d": {
 "id": "e1778a3d1e8d",
@@ -6998,7 +7089,8 @@
 "to": "Bitcoin: le balene tornano a muovere grandi numeri | dai dati on-chain emergono 3 strategie",
 "so": "In tempo di crisi, i grandi investitori continuano a movimentare ingenti quantità di Bitcoin. L'articolo Bitcoin: le balene tornano a muovere grandi numeri | dai dati on-chain emergono 3 strategie proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "ebd8f7de158b": {
 "id": "ebd8f7de158b",
@@ -7162,7 +7254,8 @@
 "to": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "f2fd42672e3f": {
 "id": "f2fd42672e3f",
@@ -7235,7 +7328,8 @@
 "to": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
 "so": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "f585c5791cb6": {
 "id": "f585c5791cb6",
@@ -7410,7 +7504,8 @@
 "to": "[BIP Draft] Pay-to-script tree (P2ST) outputs: consensus layer",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 12927 bytes --] Not sure what you have meant, but there is a dedicated Specification section doing exactly what you said: unrolling iterations and describing the final algorithm in a brief form. Design section defines the goals of the design.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "fc5aeb88fab0": {
 "id": "fc5aeb88fab0",
@@ -7420,7 +7515,8 @@
 "to": "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "fc5f7b7fece3": {
 "id": "fc5f7b7fece3",

@@ -1,8 +1,8 @@
 {
  "bancaditalia": {
-  "err": null,
-  "n": 4,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "bdk_rel": {
   "err": null,
@@ -15,14 +15,14 @@
   "ok": true
  },
  "bleeping": {
-  "err": null,
-  "n": 12,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "btcmag": {
-  "err": null,
-  "n": 61,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "cftc": {
   "err": null,
@@ -35,9 +35,9 @@
   "ok": true
  },
  "coindesk": {
-  "err": null,
-  "n": 100,
-  "ok": true
+  "err": "HTTPError: HTTP Error 429: Too Many Requests; HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "cointelegraph": {
   "err": null,
@@ -45,9 +45,9 @@
   "ok": true
  },
  "consob": {
-  "err": null,
-  "n": 5,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "core_rel": {
   "err": null,
@@ -85,19 +85,19 @@
   "ok": true
  },
  "esma": {
-  "err": null,
-  "n": 32,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "fidelity": {
-  "err": null,
-  "n": 5,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "galaxy": {
-  "err": null,
-  "n": 20,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "glassnode": {
   "err": null,
@@ -105,9 +105,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": null,
-  "n": 20,
-  "ok": true
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "err": null,
@@ -125,9 +125,9 @@
   "ok": true
  },
  "lynalden": {
-  "err": null,
-  "n": 2,
-  "ok": true
+  "err": "ParseError: not well-formed (invalid token): line 1, column 119; HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "optech": {
   "err": null,
@@ -160,8 +160,8 @@
   "ok": true
  },
  "unchained": {
-  "err": null,
-  "n": 1,
-  "ok": true
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  }
 }
