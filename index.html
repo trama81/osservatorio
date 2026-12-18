@@ -42,13 +42,16 @@
   <div class="net-meta" id="net-meta">Fonte: mempool.space</div>
 </section>
 
-<section class="breaking" id="breaking" hidden aria-label="Breaking"></section>
-
 <div class="layout">
   <aside class="filters" id="filters" aria-label="Filtri">
     <div class="filters-head">
       <h2>Filtri</h2>
       <button type="button" class="btn ghost small only-mobile" id="btn-close-filters">Chiudi</button>
+    </div>
+
+    <div class="fgroup" id="mine-group" hidden>
+      <h3>I miei filtri</h3>
+      <div class="presets mine" id="myfilters"></div>
     </div>
 
     <div class="fgroup">
@@ -72,11 +75,6 @@
     </div>
 
     <div class="fgroup">
-      <h3>Genere <span class="fg-actions"><button type="button" data-all="g">tutti</button> · <button type="button" data-none="g">nessuno</button></span></h3>
-      <ul class="checks" id="f-genre"></ul>
-    </div>
-
-    <div class="fgroup">
       <h3>Fonte <span class="fg-actions"><button type="button" id="src-sort">per numero</button> · <button type="button" data-all="s">tutte</button> · <button type="button" data-none="s">nessuna</button></span></h3>
       <ul class="checks sources" id="f-src"></ul>
     </div>
@@ -88,8 +86,8 @@
     </div>
 
     <div class="fgroup">
-      <h3>I miei filtri</h3>
-      <div class="myfilters" id="myfilters"></div>
+      <h3>Salva un filtro</h3>
+      <p class="muted small-note">Salva la combinazione di filtri attuale: comparirà in alto, in «I miei filtri».</p>
       <input type="text" id="mf-name" class="mf-name" placeholder="Nome del filtro" maxlength="40" hidden>
       <button type="button" class="btn small" id="btn-save-filter">Salva filtri attuali</button>
     </div>
@@ -105,6 +103,7 @@
     </div>
     <p class="counters" id="counters"></p>
     <div class="daybar" id="daybar" aria-label="Giorni"></div>
+    <section class="breaking" id="breaking" hidden aria-label="Breaking"></section>
     <div class="newbar" id="newbar" hidden></div>
     <div id="feed" class="feed" aria-live="polite"></div>
     <button type="button" class="btn more" id="btn-more" hidden>Mostra altre notizie</button>
@@ -122,7 +121,6 @@
   <p>Ogni ora uno script raccoglie le notizie da oltre 30 fonti pubbliche: sviluppo del protocollo, media, analisi, regolatori e community. Le notizie in inglese vengono tradotte automaticamente in italiano; il link porta sempre all'articolo originale.</p>
   <h3>Classificazione</h3>
   <ul>
-    <li><b>Genere</b>: chi parla (Media, Sviluppo, Analisi & Ricerca, Istituzioni & Regolatori, Aziende & Annunci, Community).</li>
     <li><b>Categoria</b>: di cosa si parla, assegnata con regole a parole chiave sul titolo e sulla sintesi.</li>
     <li><b>Scartate</b>: altcoin, previsioni di prezzo, classifiche, contenuti promozionali, podcast, raccolte fondi e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
     <li><b>Da non perdere</b> (barra arancione): punteggio che premia la copertura da più fonti, le fonti primarie (Bitcoin Core, Optech, SEC, CFTC) e i termini ad alto impatto (vulnerabilità, soft fork, hack, ETF, leggi).</li>
@@ -138,6 +136,7 @@
   <ul id="changelog">
     <li><b>18 dic 2026</b>: prima versione.</li>
     <li><b>18 dic 2026</b>: aggiunte mailing list bitcoindev, PR Review Club, The Hacker News e BleepingComputer; nuova categoria Governance & Community; più peso a sicurezza, minacce AI e governance.</li>
+    <li><b>18 dic 2026</b>: rimosso il filtro Genere, Breaking dentro il feed, filtri salvati in cima.</li>
   </ul>
 </dialog>
 

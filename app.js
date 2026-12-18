@@ -82,7 +82,7 @@
   function parse(str) {
     var p = new URLSearchParams(str), f = defaults();
     if (p.has("p")) f.p = +p.get("p") || 7;
-    ["c", "g", "s"].forEach(function (k) { if (p.has(k)) f[k] = new Set(p.get(k).split(",").filter(Boolean)); });
+    ["c", "s"].forEach(function (k) { if (p.has(k)) f[k] = new Set(p.get(k).split(",").filter(Boolean)); });
     f.q = p.get("q") || "";
     ["hot", "fav", "disc"].forEach(function (k) { f[k] = p.get(k) === "1"; });
     f.v = p.get("v") || "custom";
@@ -166,7 +166,6 @@
         h("span", { class: "src", text: s ? s.name : it.s }),
         h("time", { datetime: new Date(it.d * 1000).toISOString(), title: new Date(it.d * 1000).toLocaleString("it-IT"), text: opts.long ? shortDay(it.d) + ", " + hhmm(it.d) : hhmm(it.d) }),
         h("span", { class: "chip" }, dot, c.label),
-        g ? h("span", { class: "chip", text: g.label }) : null,
         it.hot ? h("span", { class: "tag-hot", text: "Da non perdere" }) : null,
         isNew ? h("span", { class: "new-dot", text: "nuova" }) : null
       ),
@@ -221,12 +220,10 @@
     var cc = {}, gc = {}, sc = {}, disc = 0;
     DATA.items.forEach(function (it) {
       if (passBase(it, now, "c")) cc[it.c] = (cc[it.c] || 0) + 1;
-      if (passBase(it, now, "g")) gc[it.g] = (gc[it.g] || 0) + 1;
       if (passBase(it, now, "s")) sc[it.s] = (sc[it.s] || 0) + 1;
       if (it.sc && now - it.d <= F.p * 86400) disc++;
     });
     renderChecks("#f-cat", "c", DATA.categories, cc, function (c) { var d = h("span", { class: "dot" }); d.style.background = "var(--c-" + c.id + ", var(--c-altro))"; return d; });
-    renderChecks("#f-genre", "g", DATA.genres, gc);
     var srcs = DATA.sources.slice().sort(function (a, b) {
       return srcSort === "n" ? (sc[b.id] || 0) - (sc[a.id] || 0) || a.name.localeCompare(b.name) : a.name.localeCompare(b.name);
     });
@@ -240,11 +237,15 @@
 
   function renderMyFilters() {
     var box = $("#myfilters"); box.textContent = "";
-    if (!myFilters.length) { box.appendChild(h("p", { class: "muted", style: "margin:0;font-size:13px", text: "Nessun filtro salvato." })); return; }
+    $("#mine-group").hidden = !myFilters.length;
+    var cur = serialize(Object.assign({}, F, { v: "custom" }));
     myFilters.forEach(function (m, i) {
-      box.appendChild(h("div", { class: "mf" },
-        h("button", { type: "button", class: "btn small", text: m.name, onclick: function () { F = parse(m.f); F.v = "custom"; $("#q").value = F.q; shown = PAGE; render(); } }),
-        h("button", { type: "button", class: "btn small ghost", "aria-label": "Elimina " + m.name, text: "×", onclick: function () { myFilters.splice(i, 1); LS.set("myfilters", myFilters); renderMyFilters(); } })
+      var active = m.f.replace(/(^|&)v=[^&]*/, "") === cur.replace(/(^|&)v=[^&]*/, "");
+      box.appendChild(h("span", { class: "mine-chip" },
+        h("button", { type: "button", "aria-pressed": active ? "true" : "false", text: m.name,
+          onclick: function () { F = parse(m.f); F.v = "custom"; $("#q").value = F.q; shown = PAGE; render(); } }),
+        h("button", { type: "button", class: "x", "aria-label": "Elimina " + m.name, title: "Elimina", text: "×",
+          onclick: function () { myFilters.splice(i, 1); LS.set("myfilters", myFilters); renderMyFilters(); } })
       ));
     });
   }
