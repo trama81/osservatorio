@@ -1,43 +1,43 @@
 {
  "aisi": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 4,
+  "ok": true
  },
  "anthropic": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 98,
+  "ok": true
  },
  "artificialanalysis": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "axios": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "corriere": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 97,
+  "ok": true
  },
  "darioamodei": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 1,
+  "ok": true
  },
  "deepmind": {
-  "err": "ParseError: not well-formed (invalid token): line 1, column 0; HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 6,
+  "ok": true
  },
  "epoch": {
-  "err": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 51,
+  "ok": true
  },
  "filippo": {
   "err": null,
@@ -45,9 +45,9 @@
   "ok": true
  },
  "garante": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 33,
+  "ok": true
  },
  "github": {
   "err": null,
@@ -80,13 +80,13 @@
   "ok": true
  },
  "ilpost": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 23,
+  "ok": true
  },
  "importai": {
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -110,9 +110,9 @@
   "ok": true
  },
  "mistral": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 87,
+  "ok": true
  },
  "mitnews": {
   "err": null,
@@ -125,9 +125,9 @@
   "ok": true
  },
  "ncsc": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 6,
+  "ok": true
  },
  "netflix": {
   "err": null,
@@ -140,29 +140,29 @@
   "ok": true
  },
  "nyt": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "openai": {
   "err": null,
-  "n": 1479,
+  "n": 1478,
   "ok": true
  },
  "pagellapolitica": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 22,
+  "ok": true
  },
  "politico": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "reuters": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "simonw": {
   "err": null,
@@ -170,9 +170,9 @@
   "ok": true
  },
  "wsj": {
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "yt_aiexplained": {
   "err": null,
@@ -186,7 +186,7 @@
  },
  "zvi": {
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

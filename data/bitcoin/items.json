@@ -93,7 +93,8 @@
 "to": "Recovering PSBT approval state after wallet or coordinator loss",
 "so": "Hi all, A wallet can rediscover the right outputs and still be missing a decision about one of them. Suppose your wallet coordinator is lost immediately after requesting a signature. You restore from an earlier backup, the input remains unspent, and the same unsigned PSBT is presented again.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "05c266084c64": {
 "id": "05c266084c64",
@@ -355,7 +356,8 @@
 "to": "Reports of bitcoin's death have always been greatly exaggerated",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "0cf4c08eb5e0": {
 "id": "0cf4c08eb5e0",
@@ -386,7 +388,8 @@
 "to": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "0d9496c758b2": {
 "id": "0d9496c758b2",
@@ -438,7 +441,8 @@
 "to": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "0ea8565d557e": {
 "id": "0ea8565d557e",
@@ -562,7 +566,8 @@
 "to": "Can a compressed block archive reduce bandwidth during IBD?",
 "so": "Hi everyone, I’ve been looking at compression for historical block downloads. On a 519-block regtest chain, a compressed archive cut downstream traffic by about 30% . At 32 Mbit/s, it reduced median time to full validation by 13–17% compared with a direct Bitcoin Core peer.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "1286f005dacc": {
 "id": "1286f005dacc",
@@ -719,7 +724,8 @@
 "to": "AI chip debt reaches $232 billion as bitcoin falls below $47,000",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "172d3f64a1b0": {
 "id": "172d3f64a1b0",
@@ -729,7 +735,8 @@
 "to": "TradFi Perps on Glassnode",
 "so": "Perpetual futures on stocks, ETFs, gold and indices traded $1.1 trillion on crypto exchanges in November. Here is what the data shows.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "18016e293c68": {
 "id": "18016e293c68",
@@ -781,7 +788,8 @@
 "to": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
 "so": "A Sincere Question About Bitcoin’s Post-Quantum Cryptography First of all, thank you to all nine developers for your dedication and hard work in helping secure Bitcoin’s future. I truly appreciate the time and effort you are putting into this important challenge.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "1aab87282378": {
 "id": "1aab87282378",
@@ -791,7 +799,8 @@
 "to": "If bitcoin's (BTC) cryptography is at risk, so is your bank's",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "1b248f5f079b": {
 "id": "1b248f5f079b",
@@ -832,7 +841,8 @@
 "to": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
 "so": "Update, 13 December: revision 8.5 changes one rule. E3 challenges now pay into a re-escrow instead of settling at once. Details in the reply below; the repo is tagged . The current post-quantum work is rightly about adding signatures.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "1c1da06771b3": {
 "id": "1c1da06771b3",
@@ -852,7 +862,8 @@
 "to": "NOWPayments + Glassnode: The State of Crypto Payouts",
 "so": "This report looks at which networks stablecoin payouts use, how fast that is changing, and what payouts look like on-chain.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "adozione"
 },
 "1c7d9c87c7f6": {
 "id": "1c7d9c87c7f6",
@@ -926,7 +937,8 @@
 "to": "Bitcoin reclaims $50K as markets await Fed rate decision",
 "so": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "1df643e0b18c": {
 "id": "1df643e0b18c",
@@ -998,7 +1010,8 @@
 "to": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "20ae2c8cb6bc": {
 "id": "20ae2c8cb6bc",
@@ -1143,7 +1156,8 @@
 "to": "Bitcoin Optech Newsletter #435",
 "so": "This week’s newsletter summarizes a proposed design for a Bitcoin cryptography upgrade, describes a draft BIP defining a canonical form for output script descriptors, links to a draft BIP for the messages exchanged between wallets and hardware signing devices, and relays a proposal for a protocol that lets home miners mine directly…",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "23cabc10f8a9": {
 "id": "23cabc10f8a9",
@@ -1206,7 +1220,8 @@
 "to": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "25f04498522f": {
 "id": "25f04498522f",
@@ -1247,7 +1262,8 @@
 "to": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
 "so": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "26cb9179ac21": {
 "id": "26cb9179ac21",
@@ -1257,7 +1273,8 @@
 "to": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
 "so": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "26e486b32916": {
 "id": "26e486b32916",
@@ -1267,7 +1284,8 @@
 "to": "December 14, 2026",
 "so": "Latest weekly ASIC closing prices",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "26fb3cd8ff8f": {
 "id": "26fb3cd8ff8f",
@@ -1556,7 +1574,8 @@
 "to": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
 "so": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "31dfa678a4d1": {
 "id": "31dfa678a4d1",
@@ -1576,7 +1595,8 @@
 "to": "A Crisis of Faith",
 "so": "A warning about the cryptography behind Bitcoin's keys set off a capitulation with the largest dollar losses ever. The oldest coins moved rather than sold. Short term, we expect chop near the lows; long term, price below the Realized Price has been deep value.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "326c84be2462": {
 "id": "326c84be2462",
@@ -1586,7 +1606,8 @@
 "to": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
 "so": "Much of the disagreement in Antoine’s thread and the Tripwire thread comes down to one question: can a secp256k1 leaf sit in a new output type without becoming something we later have to switch off?",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "339c95f7225f": {
 "id": "339c95f7225f",
@@ -1648,7 +1669,8 @@
 "to": "The Global Issue:",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "37a80d602640": {
 "id": "37a80d602640",
@@ -1786,6 +1808,16 @@
 "lang": "it",
 "seen": 1797593960
 },
+"3aec85a10592": {
+"id": "3aec85a10592",
+"s": "stacker",
+"u": "https://stacker.news/items/1633242",
+"d": 1797633946,
+"to": "Episode 309: Psionic Code, Free Helium Edition",
+"so": "",
+"lang": "en",
+"seen": 1797634047
+},
 "3b0a398afea4": {
 "id": "3b0a398afea4",
 "s": "btcmag",
@@ -1888,7 +1920,8 @@
 "to": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
 "so": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "3e9dcee5227a": {
 "id": "3e9dcee5227a",
@@ -2035,7 +2068,8 @@
 "to": "[BIP Proposal] mr() Output Script Descriptors",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 5215 bytes --] BIP 360 0.13.0 [0] runs the leaf script of a depth-zero tree again, so the one rule I hadn't copied from tr() is gone and mr(pk(KEY)) is valid now. That makes four of BIP 360's seven positive construction vectors writable as mr(), up from three.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "42966fb5b38a": {
 "id": "42966fb5b38a",
@@ -2077,7 +2111,8 @@
 "to": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
 "so": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "4463264b4ce7": {
 "id": "4463264b4ce7",
@@ -2304,7 +2339,8 @@
 "to": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
 "so": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "4aac5b37b4ca": {
 "id": "4aac5b37b4ca",
@@ -2385,7 +2421,8 @@
 "to": "Bitaxe Gamma Bitcoin Solo Miner (602 Model)",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "4db0f7e9d762": {
 "id": "4db0f7e9d762",
@@ -2499,7 +2536,8 @@
 "to": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
 "so": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "4ff29bfe564f": {
 "id": "4ff29bfe564f",
@@ -2530,7 +2568,8 @@
 "to": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
 "so": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "517aaad79e5f": {
 "id": "517aaad79e5f",
@@ -2634,7 +2673,8 @@
 "to": "Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54)",
 "so": "I would like to introduce Golditree — a modular, non-coercive soft-fork proposal and companion wallet standards suite aimed at hardening Bitcoin’s cryptography, cleaning up Taproot’s unused complexity and validation quirks, and activating long-overdue consensus fixes in a single minimal deployment.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "5576d54b5e25": {
 "id": "5576d54b5e25",
@@ -2830,7 +2870,8 @@
 "to": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "5ecddfa8a466": {
 "id": "5ecddfa8a466",
@@ -2881,7 +2922,8 @@
 "to": "Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54)",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 17237 bytes --] Hi all, I would like to introduce **Golditree** — a modular, non-coercive soft-fork proposal and companion wallet standards suite aimed at hardening Bitcoin's cryptography, cleaning up Taproot's unused complexity and validation quirks, and activating long-overdue consensus fixes…",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "governance"
 },
 "6051391c1964": {
 "id": "6051391c1964",
@@ -2912,7 +2954,8 @@
 "to": "Hiding PQC delegation in EC private keys",
 "so": "A softer touch for the post-quantum migration period. We could easily commit, in a succinctly provable way, to a PQ-pubkey when we are generating a private key. Tripwire in the new output type instead of disabling the EC signature could simply require opening this hidden commitment (same as the taproot tweak) and also signing with .",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "616b49727b7b": {
 "id": "616b49727b7b",
@@ -2944,7 +2987,8 @@
 "to": "CISA for PQ: Scoped Authorization Delegation",
 "so": "[-- Attachment 1: Type: text/plain, Size: 3598 bytes --] Hi Jeremy, > A single one-time signature can cover a group of inputs when its > digest commits to the intended transaction. Key retirement still > applies to replacements, conflicting transactions and off-chain > signatures. Revealing the paths can link outputs with distinct roots.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "61e0cd4a5f29": {
 "id": "61e0cd4a5f29",
@@ -3088,7 +3132,8 @@
 "to": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
 "so": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "66a2409b9b6c": {
 "id": "66a2409b9b6c",
@@ -3452,7 +3497,8 @@
 "to": "Binding post-quantum keys to existing Bitcoin keys, with both signatures required on every spend (draft for review)",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 3122 bytes --] Hi all, Draft 0.4 is attached. Since the draft I posted here on 8 December: 1. The rule is tighter (drafts 0.2 and 0.3). Both signatures on a bound key must commit to the whole transaction. A bound Taproot output needs the post-quantum leg on script-path spends too.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "729ce57bd839": {
 "id": "729ce57bd839",
@@ -3532,7 +3578,8 @@
 "to": "Keeping the ECC Dream Alive w/ a Bigger Curve for Bitcoin",
 "so": "[-- Attachment 1: Type: text/plain, Size: 2123 bytes --] Hi All, There are rumors of a potential classical weakness in 256-bit ECC. These are, as of today, nothing more than unverified rumors, with no published proofs, weaker-key demonstrations, or other evidence.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "sicurezza"
 },
 "7724dc083175": {
 "id": "7724dc083175",
@@ -3604,7 +3651,8 @@
 "to": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "78fa1b5c8446": {
 "id": "78fa1b5c8446",
@@ -3624,7 +3672,8 @@
 "to": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
 "so": "",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "adozione"
 },
 "791ca838b084": {
 "id": "791ca838b084",
@@ -3644,7 +3693,8 @@
 "to": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "79ccddb28dfa": {
 "id": "79ccddb28dfa",
@@ -3707,7 +3757,8 @@
 "to": "Bitcoin extends losses as AI financing fears hit Asian stocks",
 "so": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "7b8b9265b130": {
 "id": "7b8b9265b130",
@@ -3717,7 +3768,8 @@
 "to": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "7c671f720882": {
 "id": "7c671f720882",
@@ -3901,7 +3953,8 @@
 "to": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "85e7263061ac": {
 "id": "85e7263061ac",
@@ -4038,7 +4091,8 @@
 "to": "GameStop exits its entire Bitcoin position at below purchase price",
 "so": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 307 Comments: 219",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "etf"
 },
 "89678550161d": {
 "id": "89678550161d",
@@ -4101,7 +4155,8 @@
 "to": "Flag, Don't Freeze A Market-Priced Taint for Quantum-Vulnerable Bitcoin",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 2055 bytes --] Hi all, I'd like to share a proposal for discussion on handling quantum-vulnerable outputs (P2PK, reused addresses, exposed pubkeys) after a post-quantum migration deadline. The current debate mostly offers two options: 1. Freeze or sunset unmigrated coins (e.g.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "sicurezza"
 },
 "8be48a838c80": {
 "id": "8be48a838c80",
@@ -4225,7 +4280,8 @@
 "to": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "90a1c15c5cd7": {
 "id": "90a1c15c5cd7",
@@ -4329,7 +4385,8 @@
 "to": "Intelligent Mining, Volume II — Part 5: The Playbook, and Why Flexible Load Wins",
 "so": "In this blog post, we put the layers into one playbook, price the full stack per megawatt, and close the case for flexible load.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "9411b30a5300": {
 "id": "9411b30a5300",
@@ -4557,7 +4614,8 @@
 "to": "Dario Amodei consults a horse for Anthropic decisions",
 "so": "",
 "lang": "en",
-"seen": 1797598538
+"seen": 1797598538,
+"ac": "altro"
 },
 "9b620743843a": {
 "id": "9b620743843a",
@@ -4671,7 +4729,8 @@
 "to": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "9f96dd1c669b": {
 "id": "9f96dd1c669b",
@@ -4721,7 +4780,8 @@
 "to": "When they start spreadin FUD, you know we've reached the \"then they fight\" stage",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": ""
 },
 "a168de98fd8b": {
 "id": "a168de98fd8b",
@@ -5096,7 +5156,8 @@
 "to": "David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "b1311e1efeff": {
 "id": "b1311e1efeff",
@@ -5253,7 +5314,8 @@
 "to": "Learning Bitcoin from the Command Line v3.0 Released",
 "so": "[-- Attachment 1: Type: text/plain, Size: 4445 bytes --] Hi Shannon, I ran the §18.3 MuSig2 example on a fresh Bitcoin Core 31.1 regtest. The tr(musig(...)) descriptor and both PSBT signing rounds worked, and the finalized transaction was accepted into the mempool. One detail I had to infer was the funding amount.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "b4df555d6af3": {
 "id": "b4df555d6af3",
@@ -5285,7 +5347,8 @@
 "to": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
 "so": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "b622516beb8f": {
 "id": "b622516beb8f",
@@ -5295,7 +5358,8 @@
 "to": "Post-quantum spend paths for physical bitcoins (Casascius minikeys)",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 8803 bytes --] Tad, Louise, A short update to my count of December 8, with one correction. As of block 979,705 today, 16,937 of the tracker's listed addresses have never been spent from, holding 33,839 BTC.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "sicurezza"
 },
 "b629c048c7ca": {
 "id": "b629c048c7ca",
@@ -5305,7 +5369,8 @@
 "to": "SHRINCS: subaccounts for stateful signatures after a seed restore",
 "so": "People seem reluctant about stateless signing for SHRINCS. There’s also the common suggestion of only using a single static key. I think we should fully embrace stateless signing, and there’s no need for key reuse.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "b644e99529a5": {
 "id": "b644e99529a5",
@@ -5315,7 +5380,8 @@
 "to": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "b6881dc7913a": {
 "id": "b6881dc7913a",
@@ -5531,7 +5597,8 @@
 "to": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
 "so": "[-- Attachment 1: Type: text/plain, Size: 5139 bytes --] Two cents on this: cooking a new elliptic curve is not rocket science, but it has many subtle footguns, from degenerate parameters to subtle structures that aid cryptanalysis.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "bd8747bc6405": {
 "id": "bd8747bc6405",
@@ -5541,7 +5608,8 @@
 "to": "Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "bdec6e360329": {
 "id": "bdec6e360329",
@@ -5594,7 +5662,8 @@
 "to": "December 2026 Newsletter: The Rise of State Capitalism",
 "so": "",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "macro"
 },
 "be876fdfa739": {
 "id": "be876fdfa739",
@@ -5667,7 +5736,8 @@
 "to": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
 "so": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "c04fa349d494": {
 "id": "c04fa349d494",
@@ -5687,7 +5757,8 @@
 "to": "Goldman Sachs scraps its Bitcoin ETF before launch",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "c13e3cc7aeff": {
 "id": "c13e3cc7aeff",
@@ -5780,7 +5851,8 @@
 "to": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "c495e9f0f3a5": {
 "id": "c495e9f0f3a5",
@@ -5841,7 +5913,8 @@
 "to": "Exact coin selection vs Bitcoin Core: fee-optimal loses 9 of 9 runs, waste-optimal wins 8 of 9",
 "so": "Hi all, Sorry, my mail client collapsed the spaces in the results table and wrapped the links in redirects. Here they are again. Differences against the Core wallet port (least-waste choice), negative is cheaper.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "c6ea23553a02": {
 "id": "c6ea23553a02",
@@ -5862,7 +5935,8 @@
 "to": "BTC news: Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "c73b7a2518d9": {
 "id": "c73b7a2518d9",
@@ -5872,7 +5946,8 @@
 "to": "Bitcoin Migrates Onchain as AI/Quantum Threat Looms",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "sicurezza"
 },
 "c768e9827250": {
 "id": "c768e9827250",
@@ -5914,7 +5989,8 @@
 "to": "BTC Market Pulse: Week 51",
 "so": "Bitcoin trades near $47k on Monday as the market steadies after the crash. ETF inflows return, but leverage stays thin, capital keeps leaving the network and most supply still sits at a loss.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "c7eb1572a4c7": {
 "id": "c7eb1572a4c7",
@@ -5987,7 +6063,8 @@
 "to": "Patent disclosure/license policy discussion",
 "so": "@gmaxwell raised patent troll concerns elsewhere: Hashcover: safeguard ECC break with mimimal change I have for some time refused to use this forum because the forum owner refused to do anything about posters working for patent trolls like nchain salting the forum with covertly patented proposals (e.g.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "c9fdbdc87ac5": {
 "id": "c9fdbdc87ac5",
@@ -6017,7 +6094,8 @@
 "to": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "cac3395173a8": {
 "id": "cac3395173a8",
@@ -6377,7 +6455,8 @@
 "to": "Bitcoin’s realized price fell for a month before crash to $40.8K",
 "so": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "d449ef22e383": {
 "id": "d449ef22e383",
@@ -6398,7 +6477,8 @@
 "to": "Bitcoin Core 32.2rc1 release candidate is available",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 926 bytes --] Binaries for Bitcoin Core version v32.2rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-32.2/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v32.2rc1 This is a release candidate for a new minor version release.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "d4b3cc583055": {
 "id": "d4b3cc583055",
@@ -6502,7 +6582,8 @@
 "to": "The Global Issue, #43",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "d8320cc8fcca": {
 "id": "d8320cc8fcca",
@@ -6522,7 +6603,8 @@
 "to": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
 "so": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "d8a20f331866": {
 "id": "d8a20f331866",
@@ -6624,7 +6706,8 @@
 "to": "Intelligent Mining, Volume II — Case Studies",
 "so": "In this blog post, we test the argument: eight studies on ERCOT West Zone data, from backtests to Luxor’s R&D fleet in production.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "dd33cfb92065": {
 "id": "dd33cfb92065",
@@ -6728,7 +6811,8 @@
 "to": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "altro"
 },
 "e14bd5e23e01": {
 "id": "e14bd5e23e01",
@@ -6872,7 +6956,8 @@
 "to": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
 "so": "Part 0. What this topic is for In the first topic I wrote that the mechanisms through which Bitcoin evolves must remain consistent with the properties that define it, and that this broader question would be treated in a topic of its own.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "e5b7c994bd19": {
 "id": "e5b7c994bd19",
@@ -6892,7 +6977,8 @@
 "to": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "e64acdacbea3": {
 "id": "e64acdacbea3",
@@ -7028,7 +7114,8 @@
 "to": "Ledger says Bitcoin Taproot flaw was patched in November",
 "so": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "eaf38ad04b22": {
 "id": "eaf38ad04b22",
@@ -7141,7 +7228,8 @@
 "to": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "ed0ff3d32ab0": {
 "id": "ed0ff3d32ab0",
@@ -7308,7 +7396,8 @@
 "to": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
 "so": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 87 Comments: 2",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "sicurezza"
 },
 "f4813158dc84": {
 "id": "f4813158dc84",
@@ -7318,7 +7407,8 @@
 "to": "QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
 "so": "QSAVE is an in-place upgrade to Bitcoin Core that protects Bitcoin against quantum computers (and now potentially AI) without requiring an initial migration. It buys time for an orderly migration to post-quantum addresses and resolves the Satoshi coin problem by holding those coins in trust.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "f53d04eff9d3": {
 "id": "f53d04eff9d3",
@@ -7360,7 +7450,8 @@
 "to": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "f717ee117ab4": {
 "id": "f717ee117ab4",
@@ -7370,7 +7461,8 @@
 "to": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
 "so": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "f72950c6793c": {
 "id": "f72950c6793c",
@@ -7401,7 +7493,8 @@
 "to": "Securing Digital Assets: A Look at the Industry's Response to Quantum and AI Concerns",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "f84d6f95fd3b": {
 "id": "f84d6f95fd3b",
@@ -7536,7 +7629,8 @@
 "to": "Worst December in 13 years? Three things to know in Bitcoin this week",
 "so": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "fd3e4382c66b": {
 "id": "fd3e4382c66b",
@@ -7598,7 +7692,8 @@
 "to": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "ff2bc2040374": {
 "id": "ff2bc2040374",
