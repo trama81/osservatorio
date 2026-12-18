@@ -142,6 +142,7 @@ a:hover { color: var(--accent-ink); }
 .seg { display: flex; flex-wrap: wrap; gap: 6px; }
 .switch { display: flex; gap: 8px; align-items: center; cursor: pointer; padding: 4px 0; font-size: 14px; }
 .switch em { font-style: normal; color: var(--muted); font-size: 12px; }
+.switch:has(input:disabled) { opacity: .5; cursor: default; }
 .myfilters { display: grid; gap: 4px; margin-bottom: 8px; }
 .myfilters .mf { display: flex; gap: 6px; align-items: center; }
 .myfilters .mf button:first-child { flex: 1; text-align: left; }

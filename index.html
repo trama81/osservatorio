@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -116,7 +116,7 @@
   <h2>Come funziona</h2>
   <p>L'osservatorio raccoglie, seleziona e traduce in italiano le notizie su più argomenti. Scegli l'argomento con i riquadri in alto: ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri, e un suo indirizzo (es. <code>#ai</code>) da salvare nei preferiti del browser. Puoi cambiare l'ordine dei riquadri trascinandoli (sul telefono tieni premuto un attimo, poi trascina): l'ordine resta solo in questo browser.</p>
   <h3>Da dove arrivano le notizie</h3>
-  <p>Per <b data-topic-name></b> ogni ora uno script legge <b id="how-nsrc"></b> fonti pubbliche (<span data-topic-about></span>), quasi tutte tramite feed RSS. Le notizie in inglese vengono tradotte automaticamente in italiano (Argos Translate, senza servizi esterni); il titolo porta sempre all'articolo originale. Se il sito resta aperto, le notizie nuove compaiono da sole.</p>
+  <p>Per <b data-topic-name></b> ogni ora uno script legge <b id="how-nsrc"></b> fonti pubbliche (<span data-topic-about></span>), quasi tutte tramite feed RSS. Le notizie in inglese vengono tradotte automaticamente in italiano (Argos Translate, senza servizi esterni); il titolo porta sempre all'articolo originale. Se preferisci leggerle in inglese, togli la spunta "Traduci in italiano" nelle Impostazioni: titoli e sintesi cambiano lingua subito. Se il sito resta aperto, le notizie nuove compaiono da sole.</p>
   <details class="how-src"><summary>Elenco delle fonti di <span data-topic-name></span></summary><ul id="how-sources"></ul></details>
   <h3>Come vengono scelte</h3>
   <ul>
@@ -136,7 +136,7 @@
     <li><b>Periodo, Categoria e Fonte</b>: restringono il feed; Categoria e Fonte si comprimono cliccando sul titolo, e tutto il pannello si chiude con «Comprimi».</li>
     <li><b>Cerca</b>: premi <kbd>/</kbd> e scrivi; cerca in titoli, sintesi e fonti.</li>
     <li><b>Preferiti</b> (♡), <b>Solo da non perdere</b> e <b>Mostra scartate</b> per vedere anche quello che è stato escluso, con il motivo.</li>
-    <li><b>Impostazioni</b>: tema, apertura dei link, titoli originali, segnalazione delle novità dall'ultima visita.</li>
+    <li><b>Impostazioni</b>: tema, apertura dei link, traduzione in italiano sì o no, titoli originali, segnalazione delle novità dall'ultima visita.</li>
   </ul>
   <h3>Privacy</h3>
   <p>Nessun account e nessun tracciamento: preferenze, preferiti e notizie viste restano nel tuo browser.</p>
@@ -149,6 +149,7 @@
   <label class="switch"><input type="checkbox" id="s-newtab"> <span>Apri i link in una nuova scheda</span></label>
   <label class="switch"><input type="checkbox" id="s-resume"> <span>Riparti dagli ultimi filtri usati</span></label>
   <label class="switch"><input type="checkbox" id="s-new"> <span>Segnala le novità dalla mia ultima visita</span></label>
+  <label class="switch"><input type="checkbox" id="s-translate"> <span>Traduci in italiano le notizie in inglese</span></label>
   <label class="switch"><input type="checkbox" id="s-orig"> <span>Mostra il titolo originale sotto la traduzione</span></label>
   <p><button type="button" class="btn small" id="btn-mark-seen">Segna tutte come viste</button></p>
   <p class="muted">Le impostazioni restano solo in questo browser.</p>
@@ -162,6 +163,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>
