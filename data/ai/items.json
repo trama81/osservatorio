@@ -2178,6 +2178,16 @@
 "seen": 1797627742,
 "ac": "policy"
 },
+"1e223e5f9231": {
+"id": "1e223e5f9231",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZ3ZHpxMWNzdTlXTTNtZUs1N1l0QTcyLUR5V2xpaWxOQmQzZnN2RnFuck0xRktSeTB3NDJoY3FTNnZsLUd1TE1hZTZucGZfY2lEV2xoTm5NMTNyZWFFUlFMYmJ6YUZFUlBTVnVwNUg0cTRyVkdfbTVDTjZ5SWduZ2s2STJ1SUtoQVNDRDRSU3ZJVjNDOUUyWDg5NDY5MmhzMUV1dXBqUkZmRG9yYVJpdlJlbXozOUE?oc=5",
+"d": 1797429600,
+"to": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
+"so": "",
+"lang": "en",
+"seen": 1797635855
+},
 "1e249d5a25e5": {
 "id": "1e249d5a25e5",
 "s": "reuters",
@@ -5804,6 +5814,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"5029871ab54a": {
+"id": "5029871ab54a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+"d": 1797545766,
+"to": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+"so": "",
+"lang": "en",
+"seen": 1797635855
+},
 "502f254e8575": {
 "id": "502f254e8575",
 "s": "anthropic",
@@ -5824,6 +5844,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"50fbcc7b9c4b": {
+"id": "50fbcc7b9c4b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
+"d": 1797621090,
+"to": "Los Angeles container port set to break volume record after US-China trade truce",
+"so": "",
+"lang": "en",
+"seen": 1797635855
 },
 "511354e88054": {
 "id": "511354e88054",
@@ -6897,6 +6927,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"5ded89e3f6d8": {
+"id": "5ded89e3f6d8",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnZ2bVp6OEFWZGQ5SXZFUXE5enE1cFVVYTFlQ0RZTVJROHlKYm5hcHg4WlV5VTNfRmFRZmlzMmtjcm5kcDVCVGsza0I2T0xmdHVkVEl5MFpydW40U0R5dERiRjBuS1N0RjVFYlZyRkUzS3YteXdXX0pUUmJMRU5hMlQzNzM5ZnJlYVQ4cFpYUkVVdHc4MnV4SW5CWmdEN0ROU0h3aEdEd2pUZw?oc=5",
+"d": 1797543780,
+"to": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
+"so": "",
+"lang": "en",
+"seen": 1797635855
 },
 "5e5c2394292f": {
 "id": "5e5c2394292f",
@@ -8399,6 +8439,16 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"7654c1a5d078": {
+"id": "7654c1a5d078",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+"d": 1797615039,
+"to": "ijson-pyodide 3.6.0.post1",
+"so": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.",
+"lang": "en",
+"seen": 1797635855
+},
 "766bca27216c": {
 "id": "766bca27216c",
 "s": "mistral",
@@ -9873,6 +9923,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8dbddbec8e9f": {
+"id": "8dbddbec8e9f",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUmNDdV9kU0NNQ21GZ21ORjhXeUVlemlqTERNZl90aUxSYmpPU1plc2REbFZvdEhLNzJFbHJrSWtFSmZFMXpUMWI1TVVHelBMeFBLQnJaRFBmcVEtVWNNTkFsTWl1Uk8xZm1xNGVCVFFJUzAteXlaWnBSQXpFTC1mRlR6SmxTQQ?oc=5",
+"d": 1797629587,
+"to": "Rocket Lab completes Iridium acquisition",
+"so": "",
+"lang": "en",
+"seen": 1797635855
+},
 "8dda54269fea": {
 "id": "8dda54269fea",
 "s": "wsj",
@@ -10810,6 +10870,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"9bb84b8c0c05": {
+"id": "9bb84b8c0c05",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+"d": 1797628431,
+"to": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+"so": "",
+"lang": "en",
+"seen": 1797635855,
+"ac": "sicurezza"
+},
 "9bd18c12a353": {
 "id": "9bd18c12a353",
 "s": "wsj",
@@ -10976,6 +11047,17 @@
 "so": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3923 Comments: 1091",
 "lang": "en",
 "seen": 1797598342
+},
+"9d5e26594166": {
+"id": "9d5e26594166",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UZ0o5cWNxNVNGb19EbE91alJ5VHVnLXdnUl9FTTcxZWdkMmNJZFpmRUxBYlB0cHEwUHQza0N4RlpPcm1PY2NxblhVeFJFVUxOTzVTY2U2RDZZTzBFRWhvVXRKcw?oc=5",
+"d": 1797634991,
+"to": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+"so": "",
+"lang": "en",
+"seen": 1797635855,
+"ac": "evaluation"
 },
 "9d66665f419c": {
 "id": "9d66665f419c",
@@ -17175,6 +17257,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"f5d4b28fed07": {
+"id": "f5d4b28fed07",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQm5QQkY0LWtUYlBOeUQySFlpYTZNSnFubFZ0dnl3RTBTT2pjSlktaERuUEZmbnRHREh1Q3M5NzkyVEg2LXJnVU0yRTA3aVljUHBjNGdiNjJpaF9faFFNNEFEMzBfRXpIZ2pkWjVJNU1tdXdGUzlKWHJITV9FbG9GR0d5ak5rbHVrTjRSV0hzTVhtWUc5bkFNM0xSTkE1S2xNZGFQak9zRU13Tlc1aWlodXpneHI?oc=5",
+"d": 1797408000,
+"to": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
+"so": "",
+"lang": "en",
+"seen": 1797635855
 },
 "f6a07373e18d": {
 "id": "f6a07373e18d",

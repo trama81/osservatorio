@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 32,
+  "n": 33,
   "ok": true
  },
  "fidelity": {
@@ -96,7 +96,7 @@
  },
  "galaxy": {
   "err": null,
-  "n": 20,
+  "n": 21,
   "ok": true
  },
  "glassnode": {
@@ -105,9 +105,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "err": null,
