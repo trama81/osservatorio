@@ -630,19 +630,81 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-topic-about]"), function (el) { el.textContent = TOPIC.about || ""; });
     applyAccent();
   }
+  // ordine dei riquadri: scelto trascinandoli, salvato solo in questo browser
+  function orderedTopics() {
+    var ord = LS.get("topicOrder", []);
+    var pos = function (t) { var i = ord.indexOf(t.id); return i < 0 ? 1000 + TOPICS.indexOf(t) : i; };
+    return TOPICS.slice().sort(function (a, b) { return pos(a) - pos(b); });
+  }
   function renderTopics() {
     var box = $("#topics"); box.textContent = "";
-    TOPICS.forEach(function (t) {
+    var many = TOPICS.length > 1;
+    orderedTopics().forEach(function (t) {
       var on = TOPIC && t.id === TOPIC.id;
       var sub = t.day == null ? "" : "24 ore: " + t.day + (t.day === 1 ? " notizia" : " notizie") + (t.hot ? " · " + t.hot + " da non perdere" : "");
-      var b = h("button", { type: "button", class: "topic", "aria-pressed": on ? "true" : "false", title: "Osservatorio " + t.name,
-        onclick: function () { if (!on) switchTopic(t.id); } },
-        h("img", { src: t.icon || "assets/icon.svg", alt: "", width: 28, height: 28 }),
+      var b = h("button", { type: "button", class: "topic", "data-id": t.id, "aria-pressed": on ? "true" : "false",
+        title: "Osservatorio " + t.name + (many ? " (trascina per cambiare l'ordine)" : ""),
+        onclick: function (e) { if (dragJustEnded) { e.preventDefault(); return; } if (!on) switchTopic(t.id); } },
+        h("img", { src: t.icon || "assets/icon.svg", alt: "", width: 28, height: 28, draggable: "false" }),
         h("span", { class: "topic-txt" }, h("span", { class: "topic-name", text: t.name }), h("span", { class: "topic-sub", text: sub || "\u00a0" })),
         t.br ? h("span", { class: "topic-br", text: "breaking" }) : null);
       b.style.setProperty("--t-accent", t.accent || "var(--accent)");
       box.appendChild(b);
     });
+  }
+  var drag = null, dragJustEnded = false;
+  function bindTopicDrag() {
+    var box = $("#topics");
+    function end(save) {
+      if (!drag) return;
+      clearTimeout(drag.timer);
+      var was = drag.active;
+      if (drag.el) drag.el.classList.remove("dragging");
+      box.classList.remove("sorting");
+      drag = null;
+      if (was) {
+        dragJustEnded = true; setTimeout(function () { dragJustEnded = false; }, 50);
+        if (save) LS.set("topicOrder", Array.prototype.map.call(box.children, function (el) { return el.dataset.id; }));
+        renderTopics();
+      }
+    }
+    function start() {
+      if (!drag) return;
+      drag.active = true;
+      drag.el.classList.add("dragging");
+      box.classList.add("sorting");
+      if (navigator.vibrate && drag.touch) try { navigator.vibrate(15); } catch (e) {}
+    }
+    box.addEventListener("pointerdown", function (e) {
+      var el = e.target.closest(".topic");
+      if (!el || TOPICS.length < 2 || (e.pointerType === "mouse" && e.button !== 0)) return;
+      var touch = e.pointerType !== "mouse";
+      drag = { el: el, x: e.clientX, y: e.clientY, touch: touch, active: false, id: e.pointerId };
+      // col dito si tiene premuto un attimo, cosi' lo scorrimento della pagina resta normale
+      if (touch) drag.timer = setTimeout(start, 350);
+    });
+    box.addEventListener("pointermove", function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      if (!drag.active) {
+        var far = Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 8;
+        if (!far) return;
+        if (drag.touch) { end(false); return; }   // il dito si e' mosso prima: e' uno scorrimento
+        start();
+      }
+      e.preventDefault();
+      var over = document.elementFromPoint(e.clientX, e.clientY);
+      over = over && over.closest(".topic");
+      if (!over || over === drag.el || over.parentNode !== box) return;
+      var r = over.getBoundingClientRect();
+      var cols = getComputedStyle(box).gridTemplateColumns.split(" ").length;
+      var after = cols > 1 ? e.clientX > r.left + r.width / 2 : e.clientY > r.top + r.height / 2;
+      box.insertBefore(drag.el, after ? over.nextSibling : over);
+    });
+    box.addEventListener("touchmove", function (e) { if (drag && drag.active) e.preventDefault(); }, { passive: false });
+    box.addEventListener("contextmenu", function (e) { if (drag) e.preventDefault(); });
+    box.addEventListener("pointerup", function () { end(true); });
+    box.addEventListener("pointercancel", function () { end(false); });
+    window.addEventListener("blur", function () { end(false); });
   }
   function switchTopic(id, filters) {
     var t = topicById(id) || TOPICS[0];
@@ -679,9 +741,10 @@
   if (!TOPICS.length) TOPICS = [{ id: "bitcoin", name: "Bitcoin", icon: "assets/icon.svg" }];
   saveSettings();
   bind();
+  bindTopicDrag();
   setCollapsed(settings.filtersCollapsed);
   setView(VIEW);
   var start = splitHash();
-  switchTopic(start.topic ? start.topic.id : (start.filters ? "bitcoin" : LS.get("topic", TOPICS[0].id)), start.filters);
+  switchTopic(start.topic ? start.topic.id : (start.filters ? "bitcoin" : LS.get("topic", orderedTopics()[0].id)), start.filters);
   setInterval(poll, 60000);
 })();
