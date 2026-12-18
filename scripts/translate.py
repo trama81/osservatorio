@@ -32,8 +32,11 @@ _KEEP_RX = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(KEEP, key=l
                       + r"|BIP-?\d+|CVE-\d{4}-\d+|v?\d+\.\d+(?:\.\d+)?)\b")
 
 
+PREP_VERSION = "2"  # cambia per ritradurre tutto dopo modifiche al pre-processing
+
+
 def _key(text):
-    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+    return hashlib.sha1((PREP_VERSION + text).encode("utf-8")).hexdigest()[:16]
 
 
 class Translator:
@@ -135,7 +138,7 @@ class Translator:
             if not core or tok.isspace():
                 out.append(tok)
                 continue
-            if first or core.isupper() or core.lower() in keep or re.search(r"\d", core) or re.search(r"[a-z][A-Z]", core):
+            if first or core.isupper() or core.lower() in keep or re.split(r"['’]", core.lower())[0] in keep or re.search(r"\d", core) or re.search(r"[a-z][A-Z]", core):
                 out.append(tok)
             else:
                 out.append(tok.replace(core, core[0].lower() + core[1:], 1))
