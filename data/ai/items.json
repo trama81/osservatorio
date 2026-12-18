@@ -2139,6 +2139,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"23b233cadf14": {
+"id": "23b233cadf14",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDRJS3I0aEFmU0l1bGVLcmxVUE5QTG5JMlZsZGh4RHVOLTRyekdIbjBaZ01neDNOYk9WbVAyRHJQb01nbVNDbUlrdWktWkVqOFZJelVROV82b0VfS0RGd21MNk8weFUyTVZyYjFaNEEwcUxrUGIyNmtLRUdRejV5ck5EYU9kSXZNcEw5U0N5NTdhbkR0TmpLWg?oc=5",
+"d": 1797501814,
+"to": "Video: Opinion | 3 Things A.I. Can’t Take Away From Us",
+"so": "",
+"lang": "en",
+"seen": 1797610636
+},
 "23c350467355": {
 "id": "23c350467355",
 "s": "reuters",
@@ -2258,6 +2268,16 @@
 "so": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
 "lang": "en",
 "seen": 1797598342
+},
+"257e803e4460": {
+"id": "257e803e4460",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT182Skx2bmQ4OUE0NlZYdU4tdU9wVXVVM0UzSTZ6NnhCY1lkblUydC01R0ZiWFJMQjN1YkZZSmM3aWw5X09FQVowOEpjUWl5TzhkZ216YmNYX3FLMk9FeDI4QjZ2QU04ZVlHczZmSERrYlJkSTUzSUJGSkw2RURuZ2NmTVpzMnl6UjhtaXQxMnVCVUVjdnVoN2tVM3RySG90eHVMTm9fVHRtVjJleEJNdVQtcUxIR1pUT19xXzdGUkxTalNneEc0RQ?oc=5",
+"d": 1797365543,
+"to": "G20 di Miami, Meloni: «Io avrei invitato Zelensky al vertice»",
+"so": "",
+"lang": "it",
+"seen": 1797610636
 },
 "258a917f3fb6": {
 "id": "258a917f3fb6",
@@ -3488,6 +3508,16 @@
 "so": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.",
 "lang": "en",
 "seen": 1797598342
+},
+"3aeade938fba": {
+"id": "3aeade938fba",
+"s": "openai",
+"u": "https://openai.com/index/introducing-gpt-live-1-2",
+"d": 1797580800,
+"to": "Introducing GPT-Live-1.2 with full-duplex video",
+"so": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+"lang": "en",
+"seen": 1797610636
 },
 "3aede21e449d": {
 "id": "3aede21e449d",
@@ -5048,6 +5078,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"540ecb219f2a": {
+"id": "540ecb219f2a",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nYUhiMFQtdDhKOElQZDVabzRNcTNRSXdqdDMwUktuRW4xS29GUFgxMm5LU2dqdkxTN0ZNWlFPaXhrV0FVTW1BUjJnLWZXQkthTEwyekg0X2dMNGVra0s4OERUcE1UbUVFWC1LUmtCaDV4NV9waUlhOU9URDFkUQ?oc=5",
+"d": 1797608761,
+"to": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+"so": "",
+"lang": "en",
+"seen": 1797610636
 },
 "54434198fcd8": {
 "id": "54434198fcd8",
@@ -6949,6 +6989,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"756c0436a213": {
+"id": "756c0436a213",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5",
+"d": 1797590136,
+"to": "AI boom fuels stronger Dutch economic growth, central bank says",
+"so": "",
+"lang": "en",
+"seen": 1797610636
+},
 "7585db83a86a": {
 "id": "7585db83a86a",
 "s": "wsj",
@@ -7448,6 +7498,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"7d54c04312f6": {
+"id": "7d54c04312f6",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM18tTXF2dVkxSDAyRVd5ZEhvenRXenRGbzRJWWRsX1JTTlhSYlRPMFFoeklCd003U3VTUk5uaUhWZklWRkFZN0gtT3Q3M0x5aGluYzR3S09jQi1WSWI5QWxSUXZuU2paM3gxcFNSeG9FQXA3b2Vpb1MwU2NfTS0xXzgzN3F3QnJIUndmS2duS19kYTF6bnRnVmVmSkdERC1GQUZETU51MVBfQzlueGZyeF9aQXpwRW9vbGVpdEFB?oc=5",
+"d": 1797435540,
+"to": "2 trillion reasons to bet against a Le Pen-Meloni alliance",
+"so": "",
+"lang": "en",
+"seen": 1797610636
 },
 "7d73e8485c76": {
 "id": "7d73e8485c76",
@@ -11188,6 +11248,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c17e515fbec0": {
+"id": "c17e515fbec0",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkpfQ1Nqb1AxRWxQVDZMamhqWkhTa1ZvUElldEZmbGRxam01aDRjTi1hVjlwazRPTjlETTBqYnoxemNiUjNGQzcyNUZ2T3lkeVk0ekhVUVRVZDVwZXB4cmRNbTVBX2VGLTh5UkJCaFhLbndrYXRLR0pOSmYxU0ltZ1E0LXNxanpMVXN6Mg?oc=5",
+"d": 1797508620,
+"to": "Steelmaker Raises Bet on U.S. Oil Patch",
+"so": "",
+"lang": "en",
+"seen": 1797610636
 },
 "c196fa7c0717": {
 "id": "c196fa7c0717",

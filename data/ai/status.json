@@ -31,12 +31,12 @@
  },
  "deepmind": {
   "err": null,
-  "n": 100,
+  "n": 4,
   "ok": true
  },
  "epoch": {
   "err": null,
-  "n": 49,
+  "n": 48,
   "ok": true
  },
  "filippo": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 74,
+  "n": 75,
   "ok": true
  },
  "mitnews": {
@@ -146,7 +146,7 @@
  },
  "openai": {
   "err": null,
-  "n": 1474,
+  "n": 1475,
   "ok": true
  },
  "pagellapolitica": {
