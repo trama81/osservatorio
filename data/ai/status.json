@@ -31,7 +31,7 @@
  },
  "deepmind": {
   "err": null,
-  "n": 6,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 35,
+  "n": 33,
   "ok": true
  },
  "github": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 84,
+  "n": 85,
   "ok": true
  },
  "mitnews": {
