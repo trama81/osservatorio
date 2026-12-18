@@ -36,7 +36,7 @@
  },
  "epoch": {
   "err": null,
-  "n": 49,
+  "n": 48,
   "ok": true
  },
  "filippo": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 33,
+  "n": 35,
   "ok": true
  },
  "github": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 82,
+  "n": 84,
   "ok": true
  },
  "mitnews": {

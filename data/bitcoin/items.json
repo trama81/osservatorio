@@ -1579,6 +1579,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"398eda4621ba": {
+"id": "398eda4621ba",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JbFdCTjVpME96RU94SWZqUWk3UjRabk0zUWVWckpkV05pR3BHVU5qenFEVWc1VFIxb2gxZzdLZWUyaTBRTDk5RmJLVWhmcUJQdE9wbWRMenNZMjVsQ3NmaXZkQ2tSU2swd3JTNnVZdi1qcTZuSl9mYlZyQQ?oc=5",
+"d": 1797621412,
+"to": "Finance Issue Cover Crewneck",
+"so": "",
+"lang": "en",
+"seen": 1797626841
+},
 "3992292084d6": {
 "id": "3992292084d6",
 "s": "thn",
@@ -2718,6 +2728,16 @@
 "so": "A softer touch for the post-quantum migration period. We could easily commit, in a succinctly provable way, to a PQ-pubkey when we are generating a private key. Tripwire in the new output type instead of disabling the EC signature could simply require opening this hidden commitment (same as the taproot tweak) and also signing with .",
 "lang": "en",
 "seen": 1797593707
+},
+"616b49727b7b": {
+"id": "616b49727b7b",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
+"d": 1797626417,
+"to": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
+"so": "Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key? I’d like my wallet to be able to tell me “account 7, change, child 42, unbalanced tree of depth 31” with one AES decryption.",
+"lang": "en",
+"seen": 1797626841
 },
 "617cf07176ac": {
 "id": "617cf07176ac",
@@ -6648,6 +6668,16 @@
 "so": "Hi all, A short follow-up: since posting I have seen Darky's P2MR + PQ opcode regtest prototype and Song's P2MR ML-DSA-65 proposal. Both overlap significantly with this draft, and I do not want to push a competing BIP.",
 "lang": "en",
 "seen": 1797625938
+},
+"eb475e3a3eda": {
+"id": "eb475e3a3eda",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTXhaX0VpVUFnaE5zbVpYR1FhWG5ZTHdWT2JFNVpQZVJ0eHpJYXJPSXdGRjJmSDM2bmhkREtjcV8zcjkxdXg4b0hiWjV1MFptOE9nM1hlWXUtbHFyX1hnZi1FeFRWVDRKQVJVTUVUWHptYnhwOEtsWTY2RWdhbXB5dThBR05SSXRHNW5BYWp5TVFUaUVSRFRvQmNPck5pS0FkdWpfaC1DdmtxV1M2UUh1UDBUMkFIZkRQeVhOUno1enNMUU9veHBZMHVac2g4TGZMY3JIS1E4OV80Y3A4MXcwRWtWclZyUXM2Y3pYci1EZTZteHZDWlRGX3oxS0lQVFQyalQ0?oc=5",
+"d": 1796912430,
+"to": "ESMA32-2064178921-12040 More than meets the eye: A thematic study on the accounting of intangible assets in the EEA -",
+"so": "",
+"lang": "en",
+"seen": 1797626841
 },
 "eb56dc26bee9": {
 "id": "eb56dc26bee9",
