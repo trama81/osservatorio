@@ -85,6 +85,8 @@ python3 scripts/build_data.py --topic ai --no-translate
 
 ## Pubblicazione
 
+Dopo una modifica a `app.js` o `styles.css` aumenta il numero `?v=` in `index.html`, così i browser non usano la copia vecchia (GitHub Pages la tiene in cache 10 minuti).
+
 Il workflow `update-data.yml` gira ogni ora e committa `data/` solo se cambia.
 Per pubblicare con GitHub Pages (gratuito solo per repo pubblici): Settings → Pages → Deploy from a
 branch → `main` / root. Con il repo pubblico si può portare il cron a ogni 15 minuti.
