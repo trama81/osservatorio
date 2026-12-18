@@ -879,6 +879,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"249b5f06f4cb": {
+"id": "249b5f06f4cb",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196169/jpmorgan-bitcoin-posizioni-short-etf-blackrock-massimi/",
+"d": 1797599220,
+"to": "JPMorgan: posizioni short sull’ETF Bitcoin di BlackRock ai massimi storici | regna la paura per il quantum",
+"so": "Gli analisti di JPMorgan vedono un posizionamento fortemente bearish degli investitori su IBIT, il principale ETF di Bitcoin. Ma un accordo sulle firme anti-quantum potrebbe ridurre i timori. L'articolo JPMorgan: posizioni short sull’ETF Bitcoin di BlackRock ai massimi storici | regna la paura per il quantum proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797599285
+},
 "24b6b428fabd": {
 "id": "24b6b428fabd",
 "s": "coindesk",
@@ -958,6 +968,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"27335e8fca5c": {
+"id": "27335e8fca5c",
+"s": "stacker",
+"u": "https://www.therage.co/french-treasury-80-us-government-systems-hacked/",
+"d": 1797340393,
+"to": "French Treasury, 80 US Government Systems Hacked",
+"so": "",
+"lang": "en",
+"seen": 1797599285
 },
 "27af8a1332f5": {
 "id": "27af8a1332f5",
@@ -2369,6 +2389,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"639be42d4add": {
+"id": "639be42d4add",
+"s": "stacker",
+"u": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?st=Qf5ahg&reflink=desktopwebshare_permalink",
+"d": 1797355278,
+"to": "AI’s ‘Three Mile Island’ Is Coming in 2027 | Peggy Noonan, WSJ",
+"so": "",
+"lang": "en",
+"seen": 1797599285
+},
 "6407fb73647a": {
 "id": "6407fb73647a",
 "s": "bleeping",
@@ -2508,6 +2538,16 @@
 "so": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action.",
 "lang": "en",
 "seen": 1797595023
+},
+"6d5b419c3e2b": {
+"id": "6d5b419c3e2b",
+"s": "stacker",
+"u": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+"d": 1797427400,
+"to": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm's",
+"so": "",
+"lang": "en",
+"seen": 1797599285
 },
 "6d947a2d87e2": {
 "id": "6d947a2d87e2",
@@ -4108,6 +4148,16 @@
 "so": "[-- Attachment 1: Type: text/plain, Size: 4445 bytes --] Hi Shannon, I ran the §18.3 MuSig2 example on a fresh Bitcoin Core 31.1 regtest. The tr(musig(...)) descriptor and both PSBT signing rounds worked, and the finalized transaction was accepted into the mempool. One detail I had to infer was the funding amount.",
 "lang": "en",
 "seen": 1797595112
+},
+"b4df555d6af3": {
+"id": "b4df555d6af3",
+"s": "stacker",
+"u": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?st=Kwe1Jh&reflink=desktopwebshare_permalink",
+"d": 1797434564,
+"to": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
+"so": "",
+"lang": "en",
+"seen": 1797599285
 },
 "b5248c7b5e9f": {
 "id": "b5248c7b5e9f",
