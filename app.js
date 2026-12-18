@@ -188,19 +188,17 @@
         h("time", { datetime: new Date(it.d * 1000).toISOString(), title: new Date(it.d * 1000).toLocaleString("it-IT"), text: opts.long ? shortDay(it.d) + ", " + hhmm(it.d) : hhmm(it.d) }),
         h("span", { class: "chip" }, dot, c.label),
         isNew ? h("span", { class: "new-dot", text: "nuova" }) : null,
-        isRead ? h("span", { class: "read-tag", text: "✓ già letta" }) : null
+        isRead ? h("span", { class: "read-tag", text: "✓ già letta" }) : null,
+        favBtn
       ),
       h("h3", null, h("a", linkAttrs(it.u), itemTitle(it))),
       settings.translate && it.to && settings.orig && it.to !== it.t ? h("p", { class: "orig", text: (it.nt ? "Non ancora tradotto" : "Titolo originale") + ": " + it.to }) : null,
       itemSum(it) ? h("p", { class: "sum", text: itemSum(it) }) : null,
-      h("div", { class: "foot-row" },
-        h("div", { class: "left" },
-          story && !opts.inStory ? h("button", { type: "button", class: "story-link", onclick: function () { openStory(story.id); } },
-            "La vicenda · " + story.items.length + " notizie da " + story.sources + " fonti") : null,
-          it.sc ? h("span", { class: "why", text: "Scartata: " + (it.why || "") }) : null
-        ),
-        favBtn
-      )
+      (story && !opts.inStory) || it.sc ? h("div", { class: "foot-row" },
+        story && !opts.inStory ? h("button", { type: "button", class: "story-link", onclick: function () { openStory(story.id); } },
+          "La vicenda · " + story.items.length + " notizie da " + story.sources + " fonti") : null,
+        it.sc ? h("span", { class: "why", text: "Scartata: " + (it.why || "") }) : null
+      ) : null
     );
     el.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", markRead); a.addEventListener("auxclick", markRead); });
     return el;
