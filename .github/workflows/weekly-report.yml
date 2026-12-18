@@ -58,7 +58,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Report settimanale"
-          # "Aggiorna notizie" fa commit ogni 15 minuti: in caso di corsa si riallinea e riprova
+          # "Aggiorna notizie" fa commit ogni 30 minuti: in caso di corsa si riallinea e riprova
           for i in 1 2 3 4 5; do
             git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep $((i * 10))

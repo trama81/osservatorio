@@ -2,9 +2,9 @@ name: Aggiorna notizie
 
 on:
   schedule:
-    # ogni 15 minuti (repo pubblico: minuti di Actions gratuiti e illimitati;
-    # al massimo 4 commit/ora, sotto il limite di 10 build Pages/ora).
-    - cron: "2,17,32,47 * * * *"
+    # ogni 30 minuti (repo pubblico: minuti di Actions gratuiti e illimitati;
+    # al massimo 2 commit/ora, sotto il limite di 10 build Pages/ora).
+    - cron: "2,32 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -64,7 +64,7 @@ jobs:
 
       # Ripiego per il report settimanale (il cron di GitHub qui non parte): se da lunedi' 06:00 UTC
       # manca il report della settimana e non c'e' ancora stato un tentativo, lo avvia.
-      # Un solo tentativo a settimana, cosi' a quota Gemini esaurita non riprova ogni 15 minuti.
+      # Un solo tentativo a settimana, cosi' a quota Gemini esaurita non riprova a ogni giro.
       - name: Avvia il report settimanale se manca
         if: github.ref_name == 'main'
         continue-on-error: true
@@ -79,7 +79,7 @@ jobs:
           gh workflow run weekly-report.yml --repo "$GITHUB_REPOSITORY" --ref main
 
       # GitHub non garantisce gli orari pianificati (qui non sono mai partiti): ogni giro
-      # aspetta il prossimo quarto d'ora e rilancia se stesso. Il cron sopra resta come
+      # aspetta la prossima mezz'ora e rilancia se stesso. Il cron sopra resta come
       # riserva per far ripartire la catena se si interrompe. La concurrency impedisce
       # giri paralleli: al massimo uno in corso e uno in attesa.
       - name: Rilancia il prossimo giro
@@ -88,7 +88,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           now=$(date +%s)
-          next=$(( (now / 900 + 1) * 900 + 120 ))   # prossimo quarto d'ora + 2 minuti
+          next=$(( (now / 1800 + 1) * 1800 + 120 ))   # prossima mezz'ora (:00 o :30) + 2 minuti
           wait=$(( next - now ))
           echo "Prossimo giro tra ${wait}s"
           sleep "$wait"
