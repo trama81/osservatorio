@@ -2089,6 +2089,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"490243ce9dd0": {
+"id": "490243ce9dd0",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
+"d": 1797621345,
+"to": "SHRINCS Signing Performance on Hardware Wallets",
+"so": "We previously reported that Passport Prime was able to sign an SLH-DSA signature in about 14.7s. That was with the first pass implementation with no work put into optimization. Since then I spent some time optimizing our SHA-256 implementation, the FORS and WOTS+C code and the overall signing code paths.",
+"lang": "en",
+"seen": 1797623247
+},
 "4962c1d9403c": {
 "id": "4962c1d9403c",
 "s": "stacker",
@@ -3118,6 +3128,16 @@
 "so": "This 26.06.11 point release includes fixes for vulnerabilities responsibly reported by a number of sources, alongside a set of bug fixes. It ships together with v26.12 and carries the same security fixes, so users who stay on the 26.06 line are covered without upgrading to 26.12. We strongly recommend upgrading to this release.",
 "lang": "en",
 "seen": 1797593707
+},
+"70a2b735fb42": {
+"id": "70a2b735fb42",
+"s": "decrypt",
+"u": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+"d": 1797622562,
+"to": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+"so": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+"lang": "en",
+"seen": 1797623247
 },
 "70c4e095a622": {
 "id": "70c4e095a622",
@@ -6498,6 +6518,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"e8cb62478b00": {
+"id": "e8cb62478b00",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196344/carrefour-usa-stablecoin-analisi/",
+"d": 1797622620,
+"to": "Carrefour sceglie le crypto: primo pagamento internazionale in stablecoin tra Francia e Asia",
+"so": "Il gigante francese della grande distribuzione testa USDC di Circle per trasferire denaro in Asia. L'articolo Carrefour sceglie le crypto: primo pagamento internazionale in stablecoin tra Francia e Asia proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797623247
 },
 "e8cb71ff7ed8": {
 "id": "e8cb71ff7ed8",
