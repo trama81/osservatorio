@@ -42,10 +42,15 @@ jobs:
           python3 scripts/weekly_report.py || status=$?
           echo "status=$status" >> "$GITHUB_OUTPUT"
 
+      - name: Crea le versioni scaricabili (Markdown e PDF)
+        run: |
+          pip install --quiet "reportlab>=4,<6"
+          python3 scripts/report_files.py
+
       # salva anche se solo alcuni argomenti sono riusciti
       - name: Salva i report
         run: |
-          git add data/*/reports.js 2>/dev/null || true
+          git add data/*/reports.js data/*/reports/ 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Nessun report nuovo"
             exit 0

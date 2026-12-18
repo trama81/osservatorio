@@ -527,7 +527,13 @@
       var art = h("article", { class: "rep-art" },
         h("p", { class: "rep-kicker", text: "Report settimanale · " + TOPIC.name }),
         h("h2", { text: r.title }),
-        h("p", { class: "rep-meta", text: "Settimana dal " + fmtDay(r.start) + " al " + fmtDay(r.end, true) + (r.n ? " · basato su " + r.n + " notizie" : "") }),
+        h("p", { class: "rep-meta", text: "Settimana " + (/^(8|11) /.test(fmtDay(r.start)) ? "dall'" : "dal ") + fmtDay(r.start) + " al " + fmtDay(r.end, true) + (r.n ? " · basato su " + r.n + " notizie" : "") }),
+        (function () {
+          var base = "data/" + tid + "/reports/osservatorio-" + tid + "-" + r.end;
+          return h("p", { class: "rep-dl" }, h("span", { text: "Scarica:" }),
+            h("a", { class: "btn small", href: base + ".pdf", download: "osservatorio-" + tid + "-" + r.end + ".pdf", text: "PDF" }),
+            h("a", { class: "btn small", href: base + ".md", download: "osservatorio-" + tid + "-" + r.end + ".md", text: "Markdown" }));
+        })(),
         h("div", { class: "rep-brief" }, h("h3", { text: "In breve" }),
           h("ul", null, (r.brief || []).map(function (b) { return h("li", null, withRefs(b, ns)); }))),
         (r.sections || []).map(function (s) {
