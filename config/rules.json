@@ -195,6 +195,10 @@
       {
         "rx": "halving",
         "w": 2
+      },
+      {
+        "rx": "\\brc\\d\\b|release candidate",
+        "w": -3
       }
     ],
     "primary_source_bonus": 2,
@@ -204,8 +208,8 @@
       "sicurezza": 1,
       "protocollo": 1
     },
-    "hot_threshold": 6,
-    "breaking_threshold": 9,
+    "hot_threshold": 5,
+    "breaking_threshold": 8,
     "breaking_hours": 24,
     "breaking_max": 3
   },

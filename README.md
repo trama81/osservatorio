@@ -33,8 +33,8 @@ index.html, app.js, styles.css   interfaccia (nessuna dipendenza)
 - **Scartate**: altcoin, previsioni di prezzo, classifiche, promozioni, podcast, raccolte fondi e le voci oltre
   la quota giornaliera della fonte. Restano visibili con «Mostra scartate».
 - **Vicende**: notizie di fonti diverse con titoli simili (Jaccard o almeno 2 parole rare in comune, entro 4 giorni).
-- **Da non perdere**: punteggio = termini ad alto impatto + fonte primaria + copertura da più fonti. Soglia 6.
-- **Breaking**: massimo 3 notizie con punteggio ≥ 9 nelle ultime 24 ore.
+- **Da non perdere**: punteggio = termini ad alto impatto + fonte primaria + copertura da più fonti. Soglia 5.
+- **Breaking**: massimo 3 notizie con punteggio ≥ 8 nelle ultime 24 ore.
 
 Tutte le soglie e le parole chiave sono in `config/rules.json`.
 
