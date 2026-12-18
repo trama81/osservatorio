@@ -2079,6 +2079,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"22170bb8cb4c": {
+"id": "22170bb8cb4c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5czRIdzBPVXdZeGVwUUlIaWQ1Qnl1ckZYY1J5UGhaY1Q2ZWRvU08tOE52ZV80aW9YNkd1T085OFBiN05DaHpPN3VONWlxQmRDMFVVSlR3dVE0Zm5ZQktyRTNDWVc?oc=5",
+"d": 1797548470,
+"to": "Figma plugin",
+"so": "",
+"lang": "en",
+"seen": 1797612445
+},
 "225f6641a003": {
 "id": "225f6641a003",
 "s": "garante",
@@ -6059,6 +6069,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"632eb9575a93": {
+"id": "632eb9575a93",
+"s": "mitnews",
+"u": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+"d": 1797609600,
+"to": "Concerto Biosciences is tapping into the power of microbial communities",
+"so": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+"lang": "en",
+"seen": 1797612445
+},
 "6406e4a7b862": {
 "id": "6406e4a7b862",
 "s": "reuters",
@@ -6598,6 +6618,16 @@
 "so": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
 "lang": "en",
 "seen": 1797598342
+},
+"6c928197ce1e": {
+"id": "6c928197ce1e",
+"s": "googlecloud",
+"u": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+"d": 1797611400,
+"to": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+"so": "Google Cloud and the Seattle-based Allen Institute for AI co-designed and trained the next version of Olmo from scratch on Cloud TPUs.",
+"lang": "en",
+"seen": 1797612445
 },
 "6c9cd55169aa": {
 "id": "6c9cd55169aa",
@@ -7958,6 +7988,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8521c152e2b7": {
+"id": "8521c152e2b7",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
+"d": 1797282026,
+"to": "Get started with Centralized Management | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797612445
 },
 "85eea496f09e": {
 "id": "85eea496f09e",
@@ -10869,6 +10909,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"b990a99dad12": {
+"id": "b990a99dad12",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HbW40YVZGUXExRkhIeFo3TkJqelRySnE1aW1LSHQ2bUxBN0RVU3hneFVBaG11MTB1THdtODZ0VFlpdHFWYTVZS1BBYnpwSWhVYlA2d0tvWnZleGhtQzB3Tm5La28?oc=5",
+"d": 1797535003,
+"to": "Mistral 5 Flash - Intelligence, Performance & Price Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797612445
+},
 "b998739adf02": {
 "id": "b998739adf02",
 "s": "openai",
@@ -11298,6 +11348,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c26eb4a99160": {
+"id": "c26eb4a99160",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPVGNPTHpPU3ZxcHAwWDZvNFljQUJuVTFQWHF3WjdvNGItQ2NvRUJWMjRCRXY1M09MTmkwd19zb1lYblZLYWVQekx5b1BLaXFybkN5MUZBWEFSSkQzOG1NNDd2NmI3bEZ6MXhDcGdraDYzcndOd0htYmxlYjY5MzhQblowN2xCdjZJdWZRSE1DOC1QdnBBUmEyVTQzR3o5R0JpOXhtTll4dllDVnZXYU1pZlJfMlhsMjB1b1RRa21jY3YtNWpmNHRuOEI3cDM3OWlHNWVSUUpGd2NlTDB4SzdWcTk3QjJPWTZtSjhTQUdranMzR0luN3JxZ0hkbmJHMWxveXZYdkE2SC0zeFRzaDM4YXBqbWg5MXk5NnJ6T1RESkx4WkVVbEJXQUpOSWM5OXlEU1h6Q1Nva9IBvAJBVV95cUxNTlJiSWdzV0hKbGFvcGJ2VmRyTG1tZlVxd2VNZmFkd0RtODVIeWY2NUxwdzZZRlNiVmJEelpEeExkN3pSclVSbjNyeW16eHJyQUpUN1l4eDBsM1g5NWF2OEo3VUpqNm9Ya1dRbmpmMUxoS2pHYWZ2dnV5VVJxdkZ6Y1RlN2FOYThPTFNrZXpGaFViLXAxbmU4Z3k2UlNyV0pkUGxSZjJ4SGozbHV0U3U4a1UtYjU0TFJEakREaEFXSEE0bHhxQmEtdDFYOGdwYjVQRVNpSlJ1Wk1GUm5sX254bWwxazlZdHNTbTM2ZXpzRDVTRXJad2JKWlpRZGMwUWRpcGtzWWxHYkUxQzlQeE0tQ0FNLXN6Y04xNENiVE55QjNyUmF0cTh2TXJYY2JDREdCV0tWMGx5ZE5GZnRs?oc=5",
+"d": 1797610440,
+"to": "È lecito fare del male a una persona per prevenire una catastrofe? La morale accartocciata dell'intelligenza artificiale",
+"so": "",
+"lang": "it",
+"seen": 1797612445
 },
 "c27498758e96": {
 "id": "c27498758e96",
@@ -12128,6 +12188,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d0e0c3863b68": {
+"id": "d0e0c3863b68",
+"s": "deepmind",
+"u": "https://deepmind.google/blog/introducing-gemini-helium/",
+"d": 1796739638,
+"to": "Introducing Gemini Helium",
+"so": "",
+"lang": "en",
+"seen": 1797612445
 },
 "d105611e904f": {
 "id": "d105611e904f",
@@ -12978,6 +13048,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"df75d652a9ba": {
+"id": "df75d652a9ba",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxDMHRTU3BDQUFNTzAxUEtWMDgxZGhxZFBURGdFRE1xN0tna1otaHV0eVFrcUViRHlHSmI3R2dQXzlIZFFieG5BSW1ULVl0cGIzMTlWVWs2ZENacUJmMjQwMThfSHZHX0lHOTNoNi1SSWo1RHA4RHZVOHFOREM3WkFBV2c1dmQyN3hsUDhrcERyeEVBcmdXZkRzZ0RvaF9Tdy00QjNzTk40WEw2dzZoMnZ3cw?oc=5",
+"d": 1797587111,
+"to": "Malaysia's UMNO party says it will stay in unity government",
+"so": "",
+"lang": "en",
+"seen": 1797612445
 },
 "e06b1fae95a5": {
 "id": "e06b1fae95a5",
@@ -14028,6 +14108,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f0e2ee228e52": {
+"id": "f0e2ee228e52",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1Q3RndyU1EyYlMtc1Q0SThsbTRfYlk5TDN5VTJvMGxaeUxTYkpOYVg5X19QY1pVWWkyNW5pM0puSGpiUF9SUkU0Nkk5QU56YTZjRXJkVUo1dU96M0R2dWZicS1UWW9jUEJ2LUVkVkZIT0F3TV91dVpBcXFkQ1RBMmE1alBSeDI3Wnl0WGJNdFJiem0xMGpXUkhrcnZTSTRvUWNNcEw3RUZ5UjU3eS1JS0c5SThfbGVYNHRv?oc=5",
+"d": 1797604510,
+"to": "US current account widens sharply in third quarter as AI spending boosts imports",
+"so": "",
+"lang": "en",
+"seen": 1797612445
 },
 "f0ec706a530e": {
 "id": "f0ec706a530e",

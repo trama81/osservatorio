@@ -21,7 +21,7 @@
  },
  "btcmag": {
   "err": null,
-  "n": 56,
+  "n": 57,
   "ok": true
  },
  "cftc": {
@@ -105,9 +105,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "err": null,
