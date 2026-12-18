@@ -1494,7 +1494,7 @@
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/000a57e7-eba4-446a-bfec-6e21a3c3bad6n@googlegroups.com/",
 "d": 1797119866,
-"to": "Re: [BIP Proposal] mr() Output Script Descriptors",
+"to": "[BIP Proposal] mr() Output Script Descriptors",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 5215 bytes --] BIP 360 0.13.0 [0] runs the leaf script of a depth-zero tree again, so the one rule I hadn't copied from tr() is gone and mr(pk(KEY)) is valid now. That makes four of BIP 360's seven positive construction vectors writable as mr(), up from three.",
 "lang": "en",
 "seen": 1797595112
@@ -2614,7 +2614,7 @@
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAFdBqFF9brx2PVUY6Q0Rv6xSH2BF0ApDrYh1k+616mhTfeqcZQ@mail.gmail.com/",
 "d": 1797266516,
-"to": "Re: Binding post-quantum keys to existing Bitcoin keys, with both signatures required on every spend (draft for review)",
+"to": "Binding post-quantum keys to existing Bitcoin keys, with both signatures required on every spend (draft for review)",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 3122 bytes --] Hi all, Draft 0.4 is attached. Since the draft I posted here on 8 December: 1. The rule is tighter (drafts 0.2 and 0.3). Both signatures on a bound key must commit to the whole transaction. A bound Taproot output needs the post-quantum leg on script-path spends too.",
 "lang": "en",
 "seen": 1797595112
@@ -4464,7 +4464,7 @@
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CACiBb=6MEhbUboCeOQRo1DYDCwWTrtXvX7z8qajVCBFheYgX2A@mail.gmail.com/",
 "d": 1797173298,
-"to": "Re: Exact coin selection vs Bitcoin Core: fee-optimal loses 9 of 9 runs, waste-optimal wins 8 of 9",
+"to": "Exact coin selection vs Bitcoin Core: fee-optimal loses 9 of 9 runs, waste-optimal wins 8 of 9",
 "so": "Hi all, Sorry, my mail client collapsed the spaces in the results table and wrapped the links in redirects. Here they are again. Differences against the Core wallet port (least-waste choice), negative is cheaper.",
 "lang": "en",
 "seen": 1797595112
