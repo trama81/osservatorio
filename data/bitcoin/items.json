@@ -17,7 +17,8 @@
 "to": "Chess Was the First to AI-ify. It's Not a Good Model (X, Patrick Collison)",
 "so": "",
 "lang": "en",
-"seen": 1797629542
+"seen": 1797629542,
+"ac": "altro"
 },
 "018dffd95b3e": {
 "id": "018dffd95b3e",
@@ -47,7 +48,8 @@
 "to": "Stateful signatures are the wrong tradeoff for Bitcoin",
 "so": "[-- Attachment 1: Type: text/plain, Size: 4083 bytes --] Hi all, I've wanted to write this for a while. The SHRINCS discussion is a good occasion, but this is about stateful signature schemes in general and not about any one proposal.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "02379e221ad0": {
 "id": "02379e221ad0",
@@ -67,7 +69,8 @@
 "to": "[RFC] 36- and 48-word Bitcoin wallet backups and ambiguous restores",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 2986 bytes --] Hi all, Would wallet maintainers be interested in a separate BIP for optional 36- and 48-word recovery phrases? I'd also like to let someone who has memorised a 24-word BIP39 phrase, keep those exact words as the first half of a new backup.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "03e962e87539": {
 "id": "03e962e87539",
@@ -77,7 +80,8 @@
 "to": "France scraps legal obligation for married couples to have sex",
 "so": "",
 "lang": "en",
-"seen": 1797622356
+"seen": 1797622356,
+"ac": "altro"
 },
 "04be82b6bfc9": {
 "id": "04be82b6bfc9",
@@ -107,7 +111,8 @@
 "to": "Marty Bent: The Real Endgame Behind The AI And Quantum Panic",
 "so": "",
 "lang": "en",
-"seen": 1797629542
+"seen": 1797629542,
+"ac": "sicurezza"
 },
 "067e2cb9bd16": {
 "id": "067e2cb9bd16",
@@ -117,7 +122,8 @@
 "to": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
 "so": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
 "lang": "en",
-"seen": 1797628642
+"seen": 1797628642,
+"ac": "mining"
 },
 "0717c9b2d2aa": {
 "id": "0717c9b2d2aa",
@@ -147,7 +153,8 @@
 "to": "SHRINCS SF+SL Key Review",
 "so": "I wanted to evaluate the behavioral assumption behind SHRINCS . If I give you a key which can sign either statefully or statelessly, how often are you going to do each? How many payments can we fit in a block as a function of your answer? A related question occurred to me.",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "protocollo"
 },
 "076194341ebb": {
 "id": "076194341ebb",
@@ -257,7 +264,8 @@
 "to": "From Cuba's Economic Ruins to Baseball's Biggest Stage",
 "so": "",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "adozione"
 },
 "0a06241e80de": {
 "id": "0a06241e80de",
@@ -267,7 +275,8 @@
 "to": "What is your vibe-coding setup?",
 "so": "",
 "lang": "en",
-"seen": 1797605239
+"seen": 1797605239,
+"ac": "altro"
 },
 "0a455d000dbe": {
 "id": "0a455d000dbe",
@@ -297,7 +306,8 @@
 "to": "Here’s what happened in crypto today",
 "so": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "mercato"
 },
 "0c4016648d80": {
 "id": "0c4016648d80",
@@ -327,7 +337,8 @@
 "to": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
 "so": "",
 "lang": "en",
-"seen": 1797612445
+"seen": 1797612445,
+"ac": "protocollo"
 },
 "0cea1aba462e": {
 "id": "0cea1aba462e",
@@ -357,7 +368,8 @@
 "to": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
 "so": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "0d1c5e48a83a": {
 "id": "0d1c5e48a83a",
@@ -387,7 +399,8 @@
 "to": "Bitcoin fa crescere i tulipani: in Finlandia il mining riscalda le serre, riduce i costi e genera ricavi in BTC",
 "so": "Un'azienda finlandese sfrutta il calore generato da 16 miner di Bitcoin per riscaldare le serre. L'articolo Bitcoin fa crescere i tulipani: in Finlandia il mining riscalda le serre, riduce i costi e genera ricavi in BTC proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "0dfafff68d3e": {
 "id": "0dfafff68d3e",
@@ -427,7 +440,8 @@
 "to": "Choose Your Own Adventure: Bitcoin Upgrade Thoughts\"l - Luke de Wolf",
 "so": "",
 "lang": "en",
-"seen": 1797605239
+"seen": 1797605239,
+"ac": "governance"
 },
 "0ec9c0d80d11": {
 "id": "0ec9c0d80d11",
@@ -437,7 +451,8 @@
 "to": "Bitcoin Price Drops To $43,774, Lowest Since Wednesday",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "mercato"
 },
 "0eef05ff3757": {
 "id": "0eef05ff3757",
@@ -447,7 +462,8 @@
 "to": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
 "so": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "0f235574d97e": {
 "id": "0f235574d97e",
@@ -597,7 +613,8 @@
 "to": "OPSEC Coin Hoodie",
 "so": "",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "altro"
 },
 "14465fb702c6": {
 "id": "14465fb702c6",
@@ -647,7 +664,8 @@
 "to": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "165247b0050a": {
 "id": "165247b0050a",
@@ -767,7 +785,8 @@
 "to": "Le perdite degli holder di Bitcoin toccano 17,7 miliardi di dollari al 16 dicembre",
 "so": "Le perdite degli holder di Bitcoin di lungo termine raggiungono 17,7 miliardi di dollari dall'1 al 16 dicembre 2026, più del doppio di novembre.",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "1b77dfbcfb47": {
 "id": "1b77dfbcfb47",
@@ -827,7 +846,8 @@
 "to": "Phoenix 2.9.0 released",
 "so": "",
 "lang": "en",
-"seen": 1797605239
+"seen": 1797605239,
+"ac": "lightning"
 },
 "1cd01f61ec17": {
 "id": "1cd01f61ec17",
@@ -997,7 +1017,8 @@
 "to": "Independent wallet implementations and responsible disclosure",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 1070 bytes --] What is the community's position on independent developers privately developing and validating new wallet security and transaction authorization implementations under existing Bitcoin consensus rules before publicly presenting their research?",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "sicurezza"
 },
 "2154e917d97d": {
 "id": "2154e917d97d",
@@ -1037,7 +1058,8 @@
 "to": "Five countries first to receive cash from UN loss and damage climate fund",
 "so": "",
 "lang": "en",
-"seen": 1797598845
+"seen": 1797598845,
+"ac": "altro"
 },
 "21b38c3eb015": {
 "id": "21b38c3eb015",
@@ -1077,7 +1099,8 @@
 "to": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": ""
 },
 "230dba86038a": {
 "id": "230dba86038a",
@@ -1137,7 +1160,8 @@
 "to": "JPMorgan: posizioni short sull’ETF Bitcoin di BlackRock ai massimi storici | regna la paura per il quantum",
 "so": "Gli analisti di JPMorgan vedono un posizionamento fortemente bearish degli investitori su IBIT, il principale ETF di Bitcoin. Ma un accordo sulle firme anti-quantum potrebbe ridurre i timori. L'articolo JPMorgan: posizioni short sull’ETF Bitcoin di BlackRock ai massimi storici | regna la paura per il quantum proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797599285
+"seen": 1797599285,
+"ac": "sicurezza"
 },
 "24b6b428fabd": {
 "id": "24b6b428fabd",
@@ -1237,7 +1261,8 @@
 "to": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
 "so": "BlackRock’s ETHA took in almost all of Thursday’s net Ether ETF inflow, while the firm’s Bitcoin fund posted net withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "etf"
 },
 "27af8a1332f5": {
 "id": "27af8a1332f5",
@@ -1347,7 +1372,8 @@
 "to": "Israeli Intelligence Asset Tried To Honeypot Young Trump Aide | ZeroHedge",
 "so": "",
 "lang": "en",
-"seen": 1797607946
+"seen": 1797607946,
+"ac": "altro"
 },
 "2de018516cd5": {
 "id": "2de018516cd5",
@@ -1357,7 +1383,8 @@
 "to": "Top Animal World Posts Of The Week #61",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "altro"
 },
 "2df564152885": {
 "id": "2df564152885",
@@ -1447,7 +1474,8 @@
 "to": "Ether al secondo posto: capitalizzazione a 175 miliardi, sopra USDt",
 "so": "Ether al secondo posto supera USDt con una capitalizzazione di 175 miliardi di dollari, mentre Bitcoin scende sotto i 45.000 dollari.",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "2ffd2970e024": {
 "id": "2ffd2970e024",
@@ -1567,7 +1595,8 @@
 "to": "Capitalism Book Club #9: CHAPTER 6, a Very Imperfect Perfect Storm",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "3758063fe95f": {
 "id": "3758063fe95f",
@@ -1617,7 +1646,8 @@
 "to": "Joe Consorti: Fed Risks Massive Policy Error - Bitcoin To Be The “Fastest Horse” In 2027",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "386d4743c54f": {
 "id": "386d4743c54f",
@@ -1647,7 +1677,8 @@
 "to": "Finance Issue Cover Crewneck",
 "so": "",
 "lang": "en",
-"seen": 1797626841
+"seen": 1797626841,
+"ac": "altro"
 },
 "3992292084d6": {
 "id": "3992292084d6",
@@ -1667,7 +1698,8 @@
 "to": "Is public-key confidentiality desirable, important, or even possible?",
 "so": "First of all, I would like to thank everyone for the effort being put into developing a proposal that achieves the broadest possible consensus.",
 "lang": "en",
-"seen": 1797609745
+"seen": 1797609745,
+"ac": "protocollo"
 },
 "3a62a6cb1541": {
 "id": "3a62a6cb1541",
@@ -1737,7 +1769,8 @@
 "to": "Bitcoin, i miner continuano a vendere per finanziare la corsa all’AI: CleanSpark cede 7.442 BTC",
 "so": "CleanSpark incassa 372 milioni di dollari dalla vendita di Bitcoin, mentre spinge sempre di più sui data center. L'articolo Bitcoin, i miner continuano a vendere per finanziare la corsa all’AI: CleanSpark cede 7.442 BTC proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "3ce8e2f57118": {
 "id": "3ce8e2f57118",
@@ -1777,7 +1810,8 @@
 "to": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "3e8b9ceb2c45": {
 "id": "3e8b9ceb2c45",
@@ -1797,7 +1831,8 @@
 "to": "Buongiorno Borse, 18 dicembre: Micron crolla e pesa su Bitcoin e crypto, in Giappone salgono i tassi",
 "so": "Micron non convince I mercati e colpisce anche Bitcoin e crypto. In Giappone inflazione alta e tassi aumentati di 25 punti base. L'articolo Buongiorno Borse, 18 dicembre: Micron crolla e pesa su Bitcoin e crypto, in Giappone salgono i tassi proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "3e9b8ce58744": {
 "id": "3e9b8ce58744",
@@ -1827,7 +1862,8 @@
 "to": "America’s $200 Billion Mental Health Question",
 "so": "",
 "lang": "en",
-"seen": 1797607946
+"seen": 1797607946,
+"ac": "altro"
 },
 "3eb60bbfaec1": {
 "id": "3eb60bbfaec1",
@@ -1897,7 +1933,8 @@
 "to": "Alex Thorn: “People Will Be Shocked” At Speed Of Bitcoin’s Post-Quantum Upgrade",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "41030457e890": {
 "id": "41030457e890",
@@ -1917,7 +1954,8 @@
 "to": "JoinMarket NG 0.45.0: manual maker selection TUI and security hardening",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "lightning"
 },
 "419f74f6edc4": {
 "id": "419f74f6edc4",
@@ -1927,7 +1965,8 @@
 "to": "🏈 Sunday Leaders Bounty • 2,100 sats",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "41fa0ab1d976": {
 "id": "41fa0ab1d976",
@@ -2027,7 +2066,8 @@
 "to": "Where Bitcoin’s Post-Quantum, Post-AI Upgrade Stands",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "459b6dd9cb84": {
 "id": "459b6dd9cb84",
@@ -2077,7 +2117,8 @@
 "to": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "46caf92a32f0": {
 "id": "46caf92a32f0",
@@ -2087,7 +2128,8 @@
 "to": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "470aa0e44381": {
 "id": "470aa0e44381",
@@ -2097,7 +2139,8 @@
 "to": "UTXO Management Calls Bitcoin’s Waystone Proposal The Best Quantum News This Month",
 "so": "",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "sicurezza"
 },
 "475829c2ec2d": {
 "id": "475829c2ec2d",
@@ -2177,7 +2220,8 @@
 "to": "SHRINCS Signing Performance on Hardware Wallets",
 "so": "We previously reported that Passport Prime was able to sign an SLH-DSA signature in about 14.7s. That was with the first pass implementation with no work put into optimization. Since then I spent some time optimizing our SHA-256 implementation, the FORS and WOTS+C code and the overall signing code paths.",
 "lang": "en",
-"seen": 1797623247
+"seen": 1797623247,
+"ac": "protocollo"
 },
 "4962c1d9403c": {
 "id": "4962c1d9403c",
@@ -2187,7 +2231,8 @@
 "to": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
 "so": "",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "altro"
 },
 "4a0e3bff85c2": {
 "id": "4a0e3bff85c2",
@@ -2277,7 +2322,8 @@
 "to": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
 "so": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
 "lang": "en",
-"seen": 1797594588
+"seen": 1797594588,
+"ac": "governance"
 },
 "4d3056b1f051": {
 "id": "4d3056b1f051",
@@ -2297,7 +2343,8 @@
 "to": "Market Daily, Day 4 (Dec 17): ECB hikes, BoE blinks, stocks rip",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "4e0bafc498a8": {
 "id": "4e0bafc498a8",
@@ -2407,7 +2454,8 @@
 "to": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
 "so": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "5054419e9f0d": {
 "id": "5054419e9f0d",
@@ -2447,7 +2495,8 @@
 "to": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
 "so": "",
 "lang": "en",
-"seen": 1797618775
+"seen": 1797618775,
+"ac": "macro"
 },
 "51b078bf9cfb": {
 "id": "51b078bf9cfb",
@@ -2587,7 +2636,8 @@
 "to": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
 "so": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
 "lang": "en",
-"seen": 1797616039
+"seen": 1797616039,
+"ac": "macro"
 },
 "599e4a06c8f6": {
 "id": "599e4a06c8f6",
@@ -2617,7 +2667,8 @@
 "to": "on freezing coins and qday",
 "so": "[-- Attachment 1: Type: text/plain, Size: 2304 bytes --] This community does not believe in \"not my keys, not my coins\"? Then I think Bitcoin is in great danger. Satoshi's coins are his concern, not mine. And certainly not of the concern of any community or institution. The very things Bitcoin was designed to challenge.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "sicurezza"
 },
 "5a6c9976d2b2": {
 "id": "5a6c9976d2b2",
@@ -2757,7 +2808,8 @@
 "to": "Bitcoin’s “Existential Crisis” Is A Buying Opportunity | Frank Corva",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "5ff7982fd687": {
 "id": "5ff7982fd687",
@@ -2777,7 +2829,8 @@
 "to": "Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft",
 "so": "ICODA logged earlier posts in four cases, and Bitquery traced Mercado Bitcoin transfers that continued after its first notice. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "60fcd7f64405": {
 "id": "60fcd7f64405",
@@ -2807,7 +2860,8 @@
 "to": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
 "so": "Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key? I’d like my wallet to be able to tell me “account 7, change, child 42, unbalanced tree of depth 31” with one AES decryption.",
 "lang": "en",
-"seen": 1797626841
+"seen": 1797626841,
+"ac": "protocollo"
 },
 "617cf07176ac": {
 "id": "617cf07176ac",
@@ -2877,7 +2931,8 @@
 "to": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain'",
 "so": "",
 "lang": "en",
-"seen": 1797615142
+"seen": 1797615142,
+"ac": "altro"
 },
 "62a49de440a9": {
 "id": "62a49de440a9",
@@ -3027,7 +3082,8 @@
 "to": "RFC: Supporting SHRINCS through stateless-authenticated state reservation and defense in depth",
 "so": "Hi all, Dustin, I would like to support continued development of SHRINCS and propose a complementary wallet state-management protocol. Dustin's December 8 discussion of stateless HSM fleets, replicas and rollback risks identifies a particularly important obstacle.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "69219abe9baf": {
 "id": "69219abe9baf",
@@ -3067,7 +3123,8 @@
 "to": "Crypto: primo rialzo della settimana per Ethereum e Bitcoin sulla spinta del Nasdaq, che ora tentenna",
 "so": "Bitcoin ed Ethereum hanno rimbalzato ieri con Wall Street e il Nasdaq 100 a +4,39%, mentre BCE e Bank of Japan alzano i tassi. L'articolo Crypto: primo rialzo della settimana per Ethereum e Bitcoin sulla spinta del Nasdaq, che ora tentenna proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "6bd90d4a3bc5": {
 "id": "6bd90d4a3bc5",
@@ -3157,7 +3214,8 @@
 "to": "Bitcoin Beginners Newsletter #129",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "protocollo"
 },
 "6f289c67d216": {
 "id": "6f289c67d216",
@@ -3227,7 +3285,8 @@
 "to": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
 "so": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
 "lang": "en",
-"seen": 1797623247
+"seen": 1797623247,
+"ac": "mercato"
 },
 "70c4e095a622": {
 "id": "70c4e095a622",
@@ -3257,7 +3316,8 @@
 "to": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "718a523b2271": {
 "id": "718a523b2271",
@@ -3287,7 +3347,8 @@
 "to": "Waystone: Bitcoin cryptography upgrade proposal",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "723d927bb550": {
 "id": "723d927bb550",
@@ -3417,7 +3478,8 @@
 "to": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
 "so": "",
 "lang": "en",
-"seen": 1797607946
+"seen": 1797607946,
+"ac": "altro"
 },
 "77bf5850a0be": {
 "id": "77bf5850a0be",
@@ -3517,7 +3579,8 @@
 "to": "Idea vetting: MSE-1, a migration-safety envelope for post-quantum Bitcoin migration",
 "so": "[-- Attachment 1: Type: text/plain, Size: 1836 bytes --] Hi Eslam, One case I'd like to see in the lifecycle tests. Block A confirms the migration, the wallet reaches RECONCILED, and then a reorg replaces A with block B at the same height. Block B doesn't include the transaction. Field 0x0A gives the auditor a height.",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "protocollo"
 },
 "79e9c1ea1b09": {
 "id": "79e9c1ea1b09",
@@ -3597,7 +3660,8 @@
 "to": "To AI or Not to AI, That is the Literary Question (The Atlantic, Gilad Edelman)",
 "so": "",
 "lang": "en",
-"seen": 1797615142
+"seen": 1797615142,
+"ac": "altro"
 },
 "7df030751b5e": {
 "id": "7df030751b5e",
@@ -3648,6 +3712,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"8137b0a71908": {
+"id": "8137b0a71908",
+"s": "decrypt",
+"u": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+"d": 1797629762,
+"to": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+"so": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+"lang": "en",
+"seen": 1797631342
 },
 "81545e9c95af": {
 "id": "81545e9c95af",
@@ -3717,7 +3791,8 @@
 "to": "The ages stuck with me",
 "so": "!fazakerley(https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cee/live/1a341070-facf-11f1-af39-ef6600e7d42c.jpg) Both brothers died. Michael and Owen Cassidy, 46 and 43 . Only three years apart. I keep thinking about that. They were brothers, so maybe they went out together, or maybe one was picking the other up. I don’t know.",
 "lang": "en",
-"seen": 1797608841
+"seen": 1797608841,
+"ac": "altro"
 },
 "85444850620a": {
 "id": "85444850620a",
@@ -3797,7 +3872,8 @@
 "to": "Pure-Kernel Lean 4.37.0 Verification of BIP-360 P2MR Hash-Based Signatures (WOTS+C / SLH-DSA-C) & Bitcoin Quantum Oracles",
 "so": "Hi all, In the context of ongoing BIP-360 (P2MR) and hash-based post-quantum signature discussions (including SHRINCS and ePrint 2025/2203), I would like to share two open-source, self-contained Lean 4.37.0 formal verification repositories (zero Mathlib, zero sorry/native_decide, strictly standard Lean axioms, each paired with…",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "876e6be8dfca": {
 "id": "876e6be8dfca",
@@ -3807,7 +3883,8 @@
 "to": "[BIP Proposal] Transport Feature Negotiation",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 17915 bytes --] Hi Liam, I put together a PoC to see how this fits into Bitcoin Core's existing V2Transport: https://github.com/bitcoin/bitcoin/compare/master...pseudoramdom:transport-feature-negotiation The implementation covers the negotiation mechanism, with a throwaway commit adding two…",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "protocollo"
 },
 "87f7e0864144": {
 "id": "87f7e0864144",
@@ -3847,7 +3924,8 @@
 "to": "Cash App Operator Block Charged With Violating The Bank Secrecy Act",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "88f188948268": {
 "id": "88f188948268",
@@ -3857,7 +3935,8 @@
 "to": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
 "so": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "8908a01968fb": {
 "id": "8908a01968fb",
@@ -3867,7 +3946,8 @@
 "to": "Finance Issue Cover Tee",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "8952831a2600": {
 "id": "8952831a2600",
@@ -3917,7 +3997,8 @@
 "to": "Bitcoin’s year in summary: More pain, less gain",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "mercato"
 },
 "8b44bf807e92": {
 "id": "8b44bf807e92",
@@ -3927,7 +4008,8 @@
 "to": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
 "so": "Bitcoin has fallen nearly 68% from its peak, and the Fear & Greed Index is lower than it was at the last two cycle lows. Even if Bitcoin falls to $1, I’ll still be buying as long as I can trust the network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797610636
+"seen": 1797610636,
+"ac": "mercato"
 },
 "8b5b2d427bd0": {
 "id": "8b5b2d427bd0",
@@ -3997,7 +4079,8 @@
 "to": "Survey: exposure measurement and combination scoring for post-quantum migration (BIP-360/BIP-361)",
 "so": "[-- Attachment 1: Type: text/plain, Size: 2333 bytes --] Hi all, Following the joint statement on post-quantum signature prioritization, I've published a survey that tries to put the public pieces of the migration discussion in one place, with two contributions that may be useful as input while the January drafts are prepared: 1.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "8e114fe2b69b": {
 "id": "8e114fe2b69b",
@@ -4027,7 +4110,8 @@
 "to": "Avengers: Doomsday - Review",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": ""
 },
 "8f834688ab20": {
 "id": "8f834688ab20",
@@ -4117,7 +4201,8 @@
 "to": "Monaco apre a Bitcoin e crypto, ma la vera svolta è partita soltanto adesso",
 "so": "Una nuova legge permetterà agli intermediari di offrire i primi servizi legati alle crypto. Il Parlamento però spinge per maggiori aperture. L'articolo Monaco apre a Bitcoin e crypto, ma la vera svolta è partita soltanto adesso proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797616039
+"seen": 1797616039,
+"ac": "adozione"
 },
 "92a4ba846725": {
 "id": "92a4ba846725",
@@ -4137,7 +4222,8 @@
 "to": "[RFC] Bitcoin.xp: An Architectural Alternative to Post-Quantum Consensus Deadlock",
 "so": "[-- Attachment 1: Type: text/plain, Size: 5638 bytes --] I have several ideas about 'consensus' and how to continue/improve the decision making about the Bitcoin protocol. For now, related to below e-mail, I have basically only one thing to say: one of the major pillars of Bitcoin is \"my keys, my coins\". That is a Bitcoin law.",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "9381a719dcc6": {
 "id": "9381a719dcc6",
@@ -4259,6 +4345,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"964813692243": {
+"id": "964813692243",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeFJaNkVFN1lXX3Z2S0kxQnBPRTVpNzFIaTFZZHdsWkVGMi1mZzNHM1FEYnItN05CSWVXRWo3aERycWdDWXB1TXdDNDd2blNtTGtkdFA4ZU1taTdtNXlJUDB4SmNDS3UxV0Fmc3dSTlZBNHFlS3NXMkhJSFkzU2w3TGU3R3ZJYTVxMjdqZ0UxMUVzLU5EN3pfQ1RjSjc1V296SVdfaVMwZWM2a2FBWHdmMHNDWmJKQ0s1TzZz?oc=5",
+"d": 1796990343,
+"to": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement -",
+"so": "",
+"lang": "en",
+"seen": 1797631342
+},
 "969c9a9b7f3b": {
 "id": "969c9a9b7f3b",
 "s": "stacker",
@@ -4267,7 +4363,8 @@
 "to": "Eric Voskuil & Max Hillebrand: 10h 41m on Libbitcoin v4 RC1 & Core lock-in",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "protocollo"
 },
 "97523fa24044": {
 "id": "97523fa24044",
@@ -4337,7 +4434,8 @@
 "to": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "9ae98c7a8222": {
 "id": "9ae98c7a8222",
@@ -4377,7 +4475,8 @@
 "to": "Bitcoin Magazine Beanie",
 "so": "",
 "lang": "en",
-"seen": 1797629542
+"seen": 1797629542,
+"ac": "altro"
 },
 "9ba4527d0ded": {
 "id": "9ba4527d0ded",
@@ -4387,7 +4486,8 @@
 "to": "Made in Russia, used by the KGB: how Mobile Criminalist copies phones",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "9ba5b22409e9": {
 "id": "9ba5b22409e9",
@@ -4557,7 +4657,8 @@
 "to": "Ginger Wallet is shutting down. Should you move your UTXOs?",
 "so": "",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "sicurezza"
 },
 "a2bfbe9fae63": {
 "id": "a2bfbe9fae63",
@@ -4567,7 +4668,8 @@
 "to": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "a2c5fc7c3ca2": {
 "id": "a2c5fc7c3ca2",
@@ -4747,7 +4849,8 @@
 "to": "Pile on the Pressure... And SAC THE ROOK!",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "aa4f4650b6d0": {
 "id": "aa4f4650b6d0",
@@ -4797,7 +4900,8 @@
 "to": "Zeus v13.2.6-rc1: full Tor routing, Cashu recovery fixes, and hardened auth",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "lightning"
 },
 "ad41659bcc69": {
 "id": "ad41659bcc69",
@@ -4817,7 +4921,8 @@
 "to": "L’aggiornamento quantistico di Bitcoin rende facoltativi i backup resistenti",
 "so": "L'aggiornamento quantistico di Bitcoin introduce Waystone, che elimina i backup obbligatori e le restrizioni di spesa. Proposta di Pieter Wuille.",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "af8357d81de8": {
 "id": "af8357d81de8",
@@ -4927,7 +5032,8 @@
 "to": "Waystone: Bitcoin cryptography upgrade proposal",
 "so": "Thanks to everyone who commented on our earlier proposal thread , and related discussions on the need for upgrading , leaf types , and expected disabling . Based on the feedback, we have made a number of changes to the proposal, which we now call Waystone.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "b18c5060bc18": {
 "id": "b18c5060bc18",
@@ -4987,7 +5093,8 @@
 "to": "There is only 1 best Bitcoin president: Kim is number 1 by Kraylee",
 "so": "",
 "lang": "en",
-"seen": 1797605239
+"seen": 1797605239,
+"ac": "altro"
 },
 "b3010038e9e5": {
 "id": "b3010038e9e5",
@@ -4997,7 +5104,8 @@
 "to": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
 "so": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
 "lang": "en",
-"seen": 1797614242
+"seen": 1797614242,
+"ac": "mercato"
 },
 "b38a62a3f1f7": {
 "id": "b38a62a3f1f7",
@@ -5057,7 +5165,8 @@
 "to": "Why Bitcoin's $40K Zone Is 'a Level to Watch Rather Than a Line to Defend'",
 "so": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
 "lang": "en",
-"seen": 1797598845
+"seen": 1797598845,
+"ac": "mercato"
 },
 "b6064c793f3d": {
 "id": "b6064c793f3d",
@@ -5217,7 +5326,8 @@
 "to": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "sicurezza"
 },
 "bb4330a7611c": {
 "id": "bb4330a7611c",
@@ -5327,7 +5437,8 @@
 "to": "Stratum V2 Comes to LuxOS, Luxor Pool and Commander",
 "so": "Luxor is shipping Stratum V2 across LuxOS firmware, Luxor Pool and Commander, giving Bitcoin miners an encrypted, authenticated connection from the ASIC to the pool.",
 "lang": "en",
-"seen": 1797618775
+"seen": 1797618775,
+"ac": "mining"
 },
 "be06ad90b514": {
 "id": "be06ad90b514",
@@ -5397,7 +5508,8 @@
 "to": "+366% revenue, record quarter, stock -6%. Priced for perfection?",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": ""
 },
 "bf297919e1ac": {
 "id": "bf297919e1ac",
@@ -5427,7 +5539,8 @@
 "to": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "c022932abdc0": {
 "id": "c022932abdc0",
@@ -5477,7 +5590,8 @@
 "to": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
 "so": "",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "governance"
 },
 "c23ae8e672db": {
 "id": "c23ae8e672db",
@@ -5497,7 +5611,8 @@
 "to": "[BIP Draft] rawnode() and rawleaf() Output Script Descriptors",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 1185 bytes --] Hello everyone, This BIP draft adds two expressions for the script tree of a tr() descriptor: - rawnode(HEX): a node of the tree, given by its 32-byte hash - rawleaf(HEX,VER): a leaf, given by its script and leaf version (VER defaults to c0) Today a tr() descriptor cannot…",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "protocollo"
 },
 "c2a49da9fa7c": {
 "id": "c2a49da9fa7c",
@@ -5617,7 +5732,8 @@
 "to": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "c71e764b288a": {
 "id": "c71e764b288a",
@@ -5657,7 +5773,8 @@
 "to": "Unaudited regtest prototype: P2MR + post-quantum signature opcodes (ML-DSA-44, SLH-DSA-SHA2-128s, Falcon-512)",
 "so": "Hi Darky, Thanks for the prototype and the measurements - this is the most concrete P2MR + PQ data so far, and the independent build report is helpful.",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "sicurezza"
 },
 "c7c1c57b63c3": {
 "id": "c7c1c57b63c3",
@@ -5687,7 +5804,8 @@
 "to": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
 "so": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026. It’s the sequel to our summaries from 2018 , 2019 , 2020 , 2021 , 2022 , 2023 , 2024 , and 2025 .",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "protocollo"
 },
 "c7f8c75e3c13": {
 "id": "c7f8c75e3c13",
@@ -5857,7 +5975,8 @@
 "to": "Don't trust the claims \"cryptography is broken\" - Keep secp256k1",
 "so": "",
 "lang": "en",
-"seen": 1797608841
+"seen": 1797608841,
+"ac": "sicurezza"
 },
 "cd31145c0ba0": {
 "id": "cd31145c0ba0",
@@ -5937,7 +6056,8 @@
 "to": "[BIP Proposal] Canonical Form for Output Script Descriptors",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 2049 bytes --] Hello Craig, Thank you for this draft. I wrote a small Rust slice for the annotation layer only — pairs sorted by key (the same order as pair text, since '=' sorts before lowercase letters), every pair kept, checksum recomputed, script text carried through unchanged, so it is not…",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "protocollo"
 },
 "cf3ffaadf375": {
 "id": "cf3ffaadf375",
@@ -6077,7 +6197,8 @@
 "to": "Politics And Law Top Posts Of The Week #48",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "policy"
 },
 "d360ecb40c57": {
 "id": "d360ecb40c57",
@@ -6107,7 +6228,8 @@
 "to": "JPMorgan segnala un record di posizioni short su IBIT, l’ETF Bitcoin di BlackRock",
 "so": "JPMorgan riporta un record di posizioni short su IBIT, il fondo Bitcoin di BlackRock, con indicatori di un aumento in atto.",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "d414c0081811": {
 "id": "d414c0081811",
@@ -6127,7 +6249,8 @@
 "to": "Everything Is Gambling, Jane Street Version (Bloomberg, Matt Levine)",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "d45b196e28e3": {
 "id": "d45b196e28e3",
@@ -6177,7 +6300,8 @@
 "to": "VanEck Says Bitcoin Whale Buying Was Address Migration",
 "so": "",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "mercato"
 },
 "d5d48cc251c3": {
 "id": "d5d48cc251c3",
@@ -6307,7 +6431,8 @@
 "to": "[Proposal] P2MR ML-DSA-65 Transaction Authorization",
 "so": "Hi Song, Thanks for the detailed write-up and the reproducible experiments. Two comparison points from a similar ML-DSA-44 draft: - pk_hash: you commit SHA256(public_key) in the leaf; I used a domain-separated SHA256(\"P2MR-PQ/v1/pkhash\" || pk) to avoid cross-protocol reuse. Might be worth considering.",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "sicurezza"
 },
 "dafd59d329f7": {
 "id": "dafd59d329f7",
@@ -6317,7 +6442,8 @@
 "to": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
 "so": "At Dec. 18 mining revenue, a rig rated at 15 J/TH and paying 6 cents per kilowatt-hour needs Bitcoin near $45,250 if fees and difficulty hold steady. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "mining"
 },
 "db621cffc41d": {
 "id": "db621cffc41d",
@@ -6407,7 +6533,8 @@
 "to": "[Ked's Picks] Our Favorite Books of 2026 by The Paris Review",
 "so": "",
 "lang": "en",
-"seen": 1797604340
+"seen": 1797604340,
+"ac": "altro"
 },
 "df12d1a5e2cf": {
 "id": "df12d1a5e2cf",
@@ -6487,7 +6614,8 @@
 "to": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
 "so": "",
 "lang": "en",
-"seen": 1797609745
+"seen": 1797609745,
+"ac": "policy"
 },
 "e1d8ee8439b6": {
 "id": "e1d8ee8439b6",
@@ -6537,7 +6665,8 @@
 "to": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
 "so": "Traders held 51.3 million IBIT shares short at the November 30 settlement, before Bitcoin fell roughly another quarter by December 17. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797619671
+"seen": 1797619671,
+"ac": "etf"
 },
 "e276bdb22bee": {
 "id": "e276bdb22bee",
@@ -6627,7 +6756,8 @@
 "to": "US population at lowest rate since records began,as more people leave than enter",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "macro"
 },
 "e662493a4196": {
 "id": "e662493a4196",
@@ -6637,7 +6767,8 @@
 "to": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
 "so": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "e6870311d610": {
 "id": "e6870311d610",
@@ -6657,7 +6788,8 @@
 "to": "SHRINICS Signing Performance on Hardware Wallets",
 "so": "We previously reported that Passport Prime was able to sign an SLH-DSA signature in about 14.7s. That was with the first pass implementation with no work put into optimization. Since then I spent some time optimizing our SHA-256 implementation, the FORS and WOTS+C code and the overall signing code paths.",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "protocollo"
 },
 "e783a32bf305": {
 "id": "e783a32bf305",
@@ -6707,7 +6839,8 @@
 "to": "The SN Daily Putt #220: Play, Putt, Score, ZAP!⚡️⛳️",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "e8b7ba9f3184": {
 "id": "e8b7ba9f3184",
@@ -6767,7 +6900,8 @@
 "to": "[BIP draft] Post-Quantum Signature Opcode for P2MR (v1: ML-DSA-44)",
 "so": "Hi all, A short follow-up: since posting I have seen Darky's P2MR + PQ opcode regtest prototype and Song's P2MR ML-DSA-65 proposal. Both overlap significantly with this draft, and I do not want to push a competing BIP.",
 "lang": "en",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "sicurezza"
 },
 "eb475e3a3eda": {
 "id": "eb475e3a3eda",
@@ -6897,7 +7031,8 @@
 "to": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "efc071c6f4b3": {
 "id": "efc071c6f4b3",
@@ -6937,7 +7072,8 @@
 "to": "Bitcoin e antiriciclaggio: multa da quasi 1 miliardo per Block di Jack Dorsey | Ora tre anni di sorveglianza",
 "so": "Controlli insufficienti su Cash App e profitti anteposti agli obblighi antiriciclaggio. Accordo con il Dipartimento di Giustizia. L'articolo Bitcoin e antiriciclaggio: multa da quasi 1 miliardo per Block di Jack Dorsey | Ora tre anni di sorveglianza proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "f1469dc3e23d": {
 "id": "f1469dc3e23d",
@@ -6977,7 +7113,8 @@
 "to": "[BIP Proposal] PSBT Fields for BIP 445 FROST Signing",
 "so": "[-- Attachment 1: Type: text/plain, Size: 3687 bytes --] Hi Jean, Thanks for addressing this and adding the test vectors. Agreed that BIP 370 is the right place for the rule.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "f3b1addaa9c4": {
 "id": "f3b1addaa9c4",
@@ -7007,7 +7144,8 @@
 "to": "Rough consensus is easy to attack.",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "governance"
 },
 "f477f8502d44": {
 "id": "f477f8502d44",
@@ -7187,7 +7325,8 @@
 "to": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
 "so": "A higher rate can lift refinancing costs, while a stronger yen can raise the dollar cost of repaying unhedged debt sooner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "macro"
 },
 "fae80d6339d6": {
 "id": "fae80d6339d6",
@@ -7257,7 +7396,8 @@
 "to": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
 "so": "",
 "lang": "en",
-"seen": 1797615142
+"seen": 1797615142,
+"ac": "protocollo"
 },
 "fd9266c556e3": {
 "id": "fd9266c556e3",
@@ -7267,7 +7407,8 @@
 "to": "Ancient Earth: see where your city was during the dinosaurs",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "fda2d82ea4c1": {
 "id": "fda2d82ea4c1",

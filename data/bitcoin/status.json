@@ -16,7 +16,7 @@
  },
  "bleeping": {
   "err": null,
-  "n": 11,
+  "n": 12,
   "ok": true
  },
  "btcmag": {
@@ -60,9 +60,9 @@
   "ok": true
  },
  "criptovaluta": {
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 40,
+  "ok": true
  },
  "cryptonomist": {
   "err": null,
@@ -76,7 +76,7 @@
  },
  "decrypt": {
   "err": null,
-  "n": 36,
+  "n": 37,
   "ok": true
  },
  "delving": {
@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 30,
+  "n": 33,
   "ok": true
  },
  "fidelity": {

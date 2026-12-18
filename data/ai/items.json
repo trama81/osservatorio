@@ -27,7 +27,8 @@
 "to": "Model similarity documentation – Overview",
 "so": "",
 "lang": "en",
-"seen": 1797628642
+"seen": 1797628642,
+"ac": "ricerca"
 },
 "0083472a3042": {
 "id": "0083472a3042",
@@ -387,7 +388,8 @@
 "to": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "0516801f0701": {
 "id": "0516801f0701",
@@ -527,7 +529,8 @@
 "to": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "prodotti"
 },
 "071e0f0b9f8f": {
 "id": "071e0f0b9f8f",
@@ -767,7 +770,8 @@
 "to": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
 "so": "",
 "lang": "en",
-"seen": 1797614242
+"seen": 1797614242,
+"ac": "policy"
 },
 "0a9fb65367af": {
 "id": "0a9fb65367af",
@@ -827,7 +831,8 @@
 "to": "Zuppi: «L'Intelligenza artificiale non avrebbe mai inventato il Natale. Non cerchiamo lì risposte che contano per la vita»",
 "so": "",
 "lang": "it",
-"seen": 1797616942
+"seen": 1797616942,
+"ac": "societa"
 },
 "0bcd01435b1c": {
 "id": "0bcd01435b1c",
@@ -835,16 +840,6 @@
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IR0Ixa2tDWklOVXN5UWpnanFzVFdrYjM3TnM1Y2RrZktEbGppYThSVXdtS0hGSElRRFhkOVFnU1A3TTFRQkxLWWFYLWkxTFpIemFpWEJOTkk1c29OdmlxMVp3b2NZTzZ1SU5VbXBodDE?oc=5",
 "d": 1797448774,
 "to": "MCP tunnels are now generally available on Claude Enterprise",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
-"0c3c8b23c6ca": {
-"id": "0c3c8b23c6ca",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-"d": 1795037743,
-"to": "Introducing Gemini 4 Neon",
 "so": "",
 "lang": "en",
 "seen": 1797598342
@@ -1017,7 +1012,8 @@
 "to": "How A.I. Is Threatening Encryption",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "sicurezza"
 },
 "0e69df5497b1": {
 "id": "0e69df5497b1",
@@ -1027,7 +1023,8 @@
 "to": "Netlify plugin",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "strumenti"
 },
 "0eb1dbeeb24b": {
 "id": "0eb1dbeeb24b",
@@ -1107,7 +1104,8 @@
 "to": "Agents SDK v1.2",
 "so": "",
 "lang": "en",
-"seen": 1797628642
+"seen": 1797628642,
+"ac": "strumenti"
 },
 "1004a5ec0ea6": {
 "id": "1004a5ec0ea6",
@@ -1135,16 +1133,6 @@
 "u": "https://www.nature.com/articles/s42003-026-11413-3",
 "d": 1796947200,
 "to": "Practical guidance for multi-omics machine learning modelling",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
-"10efd2d033fa": {
-"id": "10efd2d033fa",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-"d": 1795037743,
-"to": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
 "so": "",
 "lang": "en",
 "seen": 1797598342
@@ -1309,6 +1297,16 @@
 "lang": "en",
 "seen": 1797603434
 },
+"143f786bba67": {
+"id": "143f786bba67",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNME55ZV9QTTgxQ1pRb1BYNnJQX0NOaVc4WVRRaVhFQ3BiR3ZEenhqeUJyQXQ0NjhhSkplYml4OE52Qks4YzFudWZOX3pUYXNDNzVHdnhNSlpUQVEyUkgyTW1VX21ILVRYSHhqck0xLWhxQXFSeHZVZHlHd290Wjd4M1V4QWN0UHFXTkw3eGNpNDFfX0kxcnNWY2FBQV9ESHlkMW9ZYw?oc=5",
+"d": 1797472800,
+"to": "Exclusive | House Panel to Probe Biggest Donor to Trump’s Inauguration",
+"so": "",
+"lang": "en",
+"seen": 1797631342
+},
 "146d51bf6d8e": {
 "id": "146d51bf6d8e",
 "s": "reuters",
@@ -1357,7 +1355,8 @@
 "to": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "153ccf1a5da7": {
 "id": "153ccf1a5da7",
@@ -1567,7 +1566,8 @@
 "to": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
 "so": "",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "evaluation"
 },
 "176d910dd271": {
 "id": "176d910dd271",
@@ -2077,7 +2077,8 @@
 "to": "Connectors: workspace scoping rollout and Marketplace submissions",
 "so": "",
 "lang": "en",
-"seen": 1797620542
+"seen": 1797620542,
+"ac": "strumenti"
 },
 "1e966d1e2416": {
 "id": "1e966d1e2416",
@@ -2107,7 +2108,8 @@
 "to": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "1ed50155d579": {
 "id": "1ed50155d579",
@@ -2249,6 +2251,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"20cceee28e2e": {
+"id": "20cceee28e2e",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZ05mX1poV0wwNUJudHpJZXpmLWNaWmZ1anc4X2F1M3I5bWFLVklhUHd4QW5vMFA5TEFqQnJ5Y2hwN21VZUY0X0F6TWt0RHR6N284VW1RcnM0c05GTGFGaDdCMDJCTzZpSHJ5WGR3dHdhNG9lbWFPZnFqY1ZhelQ1UU5iSkJ0OHRyUVFWVmNRWUpIdFQ0cE9FeTVxLS02RUc1V1JCSmJ4ZjRmd3c5RzBYTVUzUHZZZXd3dDVjb05qZmZ5cEowWlg5U3NhM3hJRmthazFHdnM0dzdkN2tCek9YbERiWDlTcjRoV0dvUHhoSDhYdWRPbXN5cVJXMlFpcGUtall3N3VxYllmbWpCZHN2MFBBbVhCZ1dkRHlyc1ZjcGlIdlNETUhzNk5PNklULU1DTW1kVHNPWDRMSVVhcEpv0gHEAkFVX3lxTE1JNnlyWDhXWTVuVFBVQkVqLTVVUlR0MXQ0cnFpcld3b2s3UUI3RlNhWkZHNElhalZZdmZZUFVJUjZETnV1WnBxM01xdk5aWGNJazJCNWoxd0tfQk5BLWFxeXBXbzgyMzRmNDlzc0UwNG1BdjUyeTlCUFBwSVBCV3Q4djhmazcxYmhKRUVESFVOUF9lVmlXaUlYMl9BTGViaFpGa1RpZldjaUNqUERqMHBnRGpxLUR4UGZYUDZSSlU0azVYcEtRV1JvSlpOYlpsYnJWZ1RUQjZ6RWhSVzJldWpBYU5GNVlTeHFxcmoxd0kweXZQYkxfaEJzS3huTkd1ZWFsbFAtczlqZlVYdm13X2xsYlk3QmNHQ210SXh1dDBlOTdnR05TcmF3ejNfWVpIMC1VRnl0MGxRX0YxcmZZRFZuX0RnQw?oc=5",
+"d": 1797491220,
+"to": "Cosa succede se ti hackerano WhatsApp: così hanno preso il controllo del mio iPhone per chiedere soldi ai miei amici. L'esperto: «Non basta cambiare password»",
+"so": "",
+"lang": "it",
+"seen": 1797631342
+},
 "20fd84f4277c": {
 "id": "20fd84f4277c",
 "s": "axios",
@@ -2297,7 +2309,8 @@
 "to": "Figma plugin",
 "so": "",
 "lang": "en",
-"seen": 1797612445
+"seen": 1797612445,
+"ac": "strumenti"
 },
 "225f6641a003": {
 "id": "225f6641a003",
@@ -2347,7 +2360,8 @@
 "to": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
 "so": "",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "ricerca"
 },
 "233a355ddbc6": {
 "id": "233a355ddbc6",
@@ -2897,7 +2911,8 @@
 "to": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
 "so": "",
 "lang": "en",
-"seen": 1797605239
+"seen": 1797605239,
+"ac": "evaluation"
 },
 "2bce7c1a0227": {
 "id": "2bce7c1a0227",
@@ -2907,7 +2922,8 @@
 "to": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "ricerca"
 },
 "2bed29315493": {
 "id": "2bed29315493",
@@ -2929,6 +2945,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2c3f6a79abfb": {
+"id": "2c3f6a79abfb",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYcExsUU42ZV91b2YyRFRPWGZyR2d4ZkZwSVd4QnBaWHhSYldTOVpwQnpvRk41TzhURzg3dk5teWY3ZWxWQU9KUmRDcTlvSkNXdXctTGF6OEI?oc=5",
+"d": 1796911608,
+"to": "Give Work the right context",
+"so": "",
+"lang": "en",
+"seen": 1797631342
+},
 "2cb3916c7a13": {
 "id": "2cb3916c7a13",
 "s": "nyt",
@@ -2937,7 +2963,8 @@
 "to": "Senators Ask Nvidia’s Board and Others to Testify",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "2d762d23dd2d": {
 "id": "2d762d23dd2d",
@@ -3117,7 +3144,8 @@
 "to": "Exclusive: Sterling raises $30M to bring AI to portfolio management",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "business"
 },
 "2f9b1f2cfc0c": {
 "id": "2f9b1f2cfc0c",
@@ -3167,7 +3195,8 @@
 "to": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "evaluation"
 },
 "3032eb2f1af8": {
 "id": "3032eb2f1af8",
@@ -3247,7 +3276,8 @@
 "to": "Gemini Helium",
 "so": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 446 Comments: 387",
 "lang": "en",
-"seen": 1797626841
+"seen": 1797626841,
+"ac": "modelli"
 },
 "3120537bb3c8": {
 "id": "3120537bb3c8",
@@ -3297,7 +3327,8 @@
 "to": "L'AI ruberà il lavoro alle creator di OnlyFans? Sophie Rain, che in 3 anni ha guadagnato 120 milioni: «Ricavi crollati del 35%»",
 "so": "",
 "lang": "it",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "business"
 },
 "322ec32eca6f": {
 "id": "322ec32eca6f",
@@ -3337,7 +3368,8 @@
 "to": "Welcome to the machine, a new era in enhanced sampling of rare events",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "scienza"
 },
 "32a73805d662": {
 "id": "32a73805d662",
@@ -3547,7 +3579,8 @@
 "to": "This Little-Known Company Is Propping Up the A.I. Boom. What if It Collapses?",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "3579556fffe6": {
 "id": "3579556fffe6",
@@ -3707,7 +3740,8 @@
 "to": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
 "so": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "ricerca"
 },
 "37fd11438eae": {
 "id": "37fd11438eae",
@@ -3887,7 +3921,8 @@
 "to": "Introducing GPT-Live-1.2 with full-duplex video",
 "so": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
 "lang": "en",
-"seen": 1797610636
+"seen": 1797610636,
+"ac": "modelli"
 },
 "3aede21e449d": {
 "id": "3aede21e449d",
@@ -3907,7 +3942,8 @@
 "to": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "sicurezza"
 },
 "3b2169177026": {
 "id": "3b2169177026",
@@ -4157,7 +4193,8 @@
 "to": "China stocks lose their lustre as AI euphoria gives way to hard reality",
 "so": "",
 "lang": "en",
-"seen": 1797599285
+"seen": 1797599285,
+"ac": "business"
 },
 "3ea993db7e3c": {
 "id": "3ea993db7e3c",
@@ -4287,7 +4324,8 @@
 "to": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
 "so": "",
 "lang": "en",
-"seen": 1797603434
+"seen": 1797603434,
+"ac": "strumenti"
 },
 "3ffc0b6d1bd7": {
 "id": "3ffc0b6d1bd7",
@@ -4297,7 +4335,8 @@
 "to": "Clark Gable torna in scena grazie all'intelligenza artificiale: sarà il protagonista della miniserie «The King of Hollywood\"»",
 "so": "",
 "lang": "it",
-"seen": 1797617842
+"seen": 1797617842,
+"ac": "media"
 },
 "4021789b9aaa": {
 "id": "4021789b9aaa",
@@ -4307,7 +4346,8 @@
 "to": "Le carte segrete di Epstein finite nel trita documenti ricostruite da un ventenne che ha usato l'AI",
 "so": "",
 "lang": "it",
-"seen": 1797608841
+"seen": 1797608841,
+"ac": "scienza"
 },
 "40279227bc71": {
 "id": "40279227bc71",
@@ -4727,7 +4767,8 @@
 "to": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment",
 "so": "",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "business"
 },
 "47133f177696": {
 "id": "47133f177696",
@@ -4737,7 +4778,8 @@
 "to": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
 "so": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
 "lang": "en",
-"seen": 1797616942
+"seen": 1797616942,
+"ac": "business"
 },
 "471b28296eab": {
 "id": "471b28296eab",
@@ -5017,7 +5059,8 @@
 "to": "Dolomiti, come combattere l'overtourism con l'intelligenza artificiale: «L'algoritmo suggerisce mete alternative ai turisti o il giorno migliore per la gita»",
 "so": "",
 "lang": "it",
-"seen": 1797620542
+"seen": 1797620542,
+"ac": "societa"
 },
 "4a7bc1ddf4cd": {
 "id": "4a7bc1ddf4cd",
@@ -5357,7 +5400,8 @@
 "to": "To adapt an AI model to a small device, keep its training notes concise",
 "so": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "ricerca"
 },
 "4f781f45bb00": {
 "id": "4f781f45bb00",
@@ -5457,7 +5501,8 @@
 "to": "What we underestimated about the strength of AI's buildout",
 "so": "",
 "lang": "en",
-"seen": 1797614242
+"seen": 1797614242,
+"ac": "business"
 },
 "51ef01e862ea": {
 "id": "51ef01e862ea",
@@ -5517,7 +5562,8 @@
 "to": "Briefing Chat: What's in store for AI in 2027?",
 "so": "",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "societa"
 },
 "5305cc29dec7": {
 "id": "5305cc29dec7",
@@ -5587,7 +5633,8 @@
 "to": "Micron keeps cashing in on AI, but its stock falls",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "53f3f22cb609": {
 "id": "53f3f22cb609",
@@ -5607,7 +5654,8 @@
 "to": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
 "so": "",
 "lang": "en",
-"seen": 1797610636
+"seen": 1797610636,
+"ac": "policy"
 },
 "54434198fcd8": {
 "id": "54434198fcd8",
@@ -6177,7 +6225,8 @@
 "to": "Anthropic's Rattle Language",
 "so": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 406 Comments: 294",
 "lang": "en",
-"seen": 1797626841
+"seen": 1797626841,
+"ac": "strumenti"
 },
 "5a7a1f1a5c53": {
 "id": "5a7a1f1a5c53",
@@ -6307,7 +6356,8 @@
 "to": "Learning dynamics of unsupervised deep learning reveal epoch-specific genetic architectures of brain morphology",
 "so": "",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "bio"
 },
 "5c1d40599e68": {
 "id": "5c1d40599e68",
@@ -6327,7 +6377,8 @@
 "to": "L'AI che ha rivoluzionato la matematica è la scoperta dell'anno per Science. Ma la verifica spetta ancora a noi",
 "so": "",
 "lang": "it",
-"seen": 1797611542
+"seen": 1797611542,
+"ac": "matematica"
 },
 "5c663a171386": {
 "id": "5c663a171386",
@@ -6459,6 +6510,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5ed14987e24a": {
+"id": "5ed14987e24a",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+"d": 1797629460,
+"to": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+"so": "",
+"lang": "en",
+"seen": 1797631342
+},
 "5efa48dbb2a3": {
 "id": "5efa48dbb2a3",
 "s": "wsj",
@@ -6577,7 +6638,8 @@
 "to": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
 "so": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "strumenti"
 },
 "60fc9be0ee0a": {
 "id": "60fc9be0ee0a",
@@ -6667,7 +6729,8 @@
 "to": "AI is helping cyberattackers move faster than help can arrive",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "sicurezza"
 },
 "632eb9575a93": {
 "id": "632eb9575a93",
@@ -6677,7 +6740,8 @@
 "to": "Concerto Biosciences is tapping into the power of microbial communities",
 "so": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
 "lang": "en",
-"seen": 1797612445
+"seen": 1797612445,
+"ac": "bio"
 },
 "6406e4a7b862": {
 "id": "6406e4a7b862",
@@ -6927,7 +6991,8 @@
 "to": "See How Much Nvidia Stock Is Held by Members of Congress",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "66d3f7de9c34": {
 "id": "66d3f7de9c34",
@@ -7067,7 +7132,8 @@
 "to": "FERC OKs gas pipeline for major New Mexico data center without emissions review",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "691a05542590": {
 "id": "691a05542590",
@@ -7257,7 +7323,8 @@
 "to": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
 "so": "Google Cloud and the Seattle-based Allen Institute for AI co-designed and trained the next version of Olmo from scratch on Cloud TPUs.",
 "lang": "en",
-"seen": 1797612445
+"seen": 1797612445,
+"ac": "ricerca"
 },
 "6c9cd55169aa": {
 "id": "6c9cd55169aa",
@@ -7287,7 +7354,8 @@
 "to": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "6d18911115fc": {
 "id": "6d18911115fc",
@@ -7409,6 +7477,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6e9b194ae71e": {
+"id": "6e9b194ae71e",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXJZVjQtdVlFUDhQeVdHRG1Rc0lwd1pGZDN3UmVoUEd4U2JwdjEwWUhjcC1vcHhjOHlkU3RTM2VPZ3ZYSjhESGZsTFZOUWxURXExMWhmcllNSFA4U1hnR0pDMHFsMVAwY1NHN3FCLUx1M2RqMllZaVFxd0I0Y05IZ01TTGViRDhFM01kVmU5QllOdjU1Nl9CRG5QcVRfZmM?oc=5",
+"d": 1797625740,
+"to": "France passes 2027 budget, but specter of financial crisis remains",
+"so": "",
+"lang": "en",
+"seen": 1797631342
+},
 "6eba32263a1c": {
 "id": "6eba32263a1c",
 "s": "metr",
@@ -7487,7 +7565,8 @@
 "to": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
 "so": "",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "sicurezza"
 },
 "6f7bce4565f7": {
 "id": "6f7bce4565f7",
@@ -7507,7 +7586,8 @@
 "to": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
 "so": "",
 "lang": "en",
-"seen": 1797620542
+"seen": 1797620542,
+"ac": "sicurezza"
 },
 "6fd4c32fe34a": {
 "id": "6fd4c32fe34a",
@@ -7527,7 +7607,8 @@
 "to": "88+ top gen AI how-to guides for enterprise",
 "so": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud.",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "strumenti"
 },
 "7084f22f46fc": {
 "id": "7084f22f46fc",
@@ -7547,7 +7628,8 @@
 "to": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "71a8ffa87fbc": {
 "id": "71a8ffa87fbc",
@@ -7667,7 +7749,8 @@
 "to": "Market beyond your means",
 "so": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
 "lang": "en",
-"seen": 1797615142
+"seen": 1797615142,
+"ac": "prodotti"
 },
 "73f05a9d41f0": {
 "id": "73f05a9d41f0",
@@ -7757,7 +7840,8 @@
 "to": "AI boom fuels stronger Dutch economic growth, central bank says",
 "so": "",
 "lang": "en",
-"seen": 1797610636
+"seen": 1797610636,
+"ac": ""
 },
 "7585db83a86a": {
 "id": "7585db83a86a",
@@ -7837,7 +7921,8 @@
 "to": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
 "so": "",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "bio"
 },
 "76be9898fc31": {
 "id": "76be9898fc31",
@@ -7997,7 +8082,8 @@
 "to": "Hit or miss: open problems in generative structure-based drug design",
 "so": "",
 "lang": "en",
-"seen": 1797613342
+"seen": 1797613342,
+"ac": "bio"
 },
 "78d2deeea842": {
 "id": "78d2deeea842",
@@ -8047,7 +8133,8 @@
 "to": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
 "so": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
 "lang": "en",
-"seen": 1797625037
+"seen": 1797625037,
+"ac": "ricerca"
 },
 "79be02ed39f9": {
 "id": "79be02ed39f9",
@@ -8057,7 +8144,8 @@
 "to": "Are Chinese AI models distilled from American ones?",
 "so": "",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "ricerca"
 },
 "79c0fcc5e1a0": {
 "id": "79c0fcc5e1a0",
@@ -8127,7 +8215,8 @@
 "to": "IA, capo ricercatore di Google si dimette: «Se il settore non rallenta rischiamo una Chernobyl dell'intelligenza artificiale»",
 "so": "",
 "lang": "it",
-"seen": 1797626841
+"seen": 1797626841,
+"ac": "sicurezza"
 },
 "7ac2334245e6": {
 "id": "7ac2334245e6",
@@ -8187,7 +8276,8 @@
 "to": "The Tug of War Between A.I. and Interest Rates",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": ""
 },
 "7b26482e4012": {
 "id": "7b26482e4012",
@@ -8207,7 +8297,8 @@
 "to": "DataSync in Private Preview",
 "so": "",
 "lang": "en",
-"seen": 1797620542
+"seen": 1797620542,
+"ac": "strumenti"
 },
 "7b563be57f7d": {
 "id": "7b563be57f7d",
@@ -8408,6 +8499,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"7e49c0378f92": {
+"id": "7e49c0378f92",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUVGdVl6WkREWklUejJjRVNSWFBEY3IzS2tqczBtWHZCQmVnRndxaUNjMjZ4VHl5NVFheVZ6Q3EyU1FlV2dYbnlkQklQd3pyUFl5Y2w3b0E2ZzRLcm9PMTJ2Z2Ytd1VzNGdSZmpPd1ZtNnNyRDJNQ2dCdDdqc0RiU0FvdUFTazFvLTdOMzNtNkQ?oc=5",
+"d": 1797609414,
+"to": "China's Geely takes over two Volvo Cars factories, expanding European production",
+"so": "",
+"lang": "en",
+"seen": 1797631342
 },
 "7e587f52a90d": {
 "id": "7e587f52a90d",
@@ -8727,7 +8828,8 @@
 "to": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "strumenti"
 },
 "82bfc8aaeac2": {
 "id": "82bfc8aaeac2",
@@ -8767,7 +8869,8 @@
 "to": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "830bdf2dc004": {
 "id": "830bdf2dc004",
@@ -9137,7 +9240,8 @@
 "to": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
 "so": "",
 "lang": "en",
-"seen": 1797616942
+"seen": 1797616942,
+"ac": "bio"
 },
 "8c8cfc4f0ba3": {
 "id": "8c8cfc4f0ba3",
@@ -9297,7 +9401,8 @@
 "to": "Gemini Helium - Model Card",
 "so": "",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "modelli"
 },
 "8f2dd543c8fd": {
 "id": "8f2dd543c8fd",
@@ -9457,7 +9562,8 @@
 "to": "How Atlassian Is Building for Teams of Humans and Agents — Mike Cannon-Brookes",
 "so": "Would you bring an agent to a meeting or send it in your place? Atlassian co-founder and CEO Mike Cannon-Brookes (@mcannonbrookes) uses that distinction to explain the difference between pairing and delegation. If you’...",
 "lang": "en",
-"seen": 1797606164
+"seen": 1797606164,
+"ac": "strumenti"
 },
 "92bace7522b3": {
 "id": "92bace7522b3",
@@ -9547,7 +9653,8 @@
 "to": "Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians",
 "so": "",
 "lang": "en",
-"seen": 1797618775
+"seen": 1797618775,
+"ac": "robotica"
 },
 "949f2f475846": {
 "id": "949f2f475846",
@@ -9847,7 +9954,8 @@
 "to": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
 "so": "",
 "lang": "en",
-"seen": 1797628642
+"seen": 1797628642,
+"ac": "societa"
 },
 "983f48a26989": {
 "id": "983f48a26989",
@@ -9907,7 +10015,8 @@
 "to": "Vibe CLI 3.1.4 to 3.2.1",
 "so": "",
 "lang": "en",
-"seen": 1797619671
+"seen": 1797619671,
+"ac": "strumenti"
 },
 "98db66f290e5": {
 "id": "98db66f290e5",
@@ -9957,7 +10066,8 @@
 "to": "Announcing Artificial Analysis Intelligence Index v5.1",
 "so": "",
 "lang": "en",
-"seen": 1797623247
+"seen": 1797623247,
+"ac": "evaluation"
 },
 "99b93f3e1098": {
 "id": "99b93f3e1098",
@@ -10077,7 +10187,8 @@
 "to": "Data on AI model similarity",
 "so": "",
 "lang": "en",
-"seen": 1797629542
+"seen": 1797629542,
+"ac": "ricerca"
 },
 "9ba1c52ede0d": {
 "id": "9ba1c52ede0d",
@@ -10147,7 +10258,8 @@
 "to": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
 "so": "",
 "lang": "en",
-"seen": 1797617842
+"seen": 1797617842,
+"ac": "business"
 },
 "9c6cce9ed406": {
 "id": "9c6cce9ed406",
@@ -10337,7 +10449,8 @@
 "to": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "evaluation"
 },
 "9e0825daa3f6": {
 "id": "9e0825daa3f6",
@@ -10387,7 +10500,8 @@
 "to": "Seven security projects for defenders to start now",
 "so": "",
 "lang": "en",
-"seen": 1797628642
+"seen": 1797628642,
+"ac": "sicurezza"
 },
 "9f1d14288b6f": {
 "id": "9f1d14288b6f",
@@ -10637,7 +10751,8 @@
 "to": "Claude Motion is now generally available",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "prodotti"
 },
 "a38d88ad29fd": {
 "id": "a38d88ad29fd",
@@ -10807,7 +10922,18 @@
 "to": "Connectors: put Claude to work in the tools you use every day",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "strumenti"
+},
+"a6597995e5e6": {
+"id": "a6597995e5e6",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMF82akJtWnRYVlJqZHZVRWx3UjA3YmFScU1YcUZZMU1iTmxHY0VWQzVnbXBzbEE4ZDVIcnVGZlpjekNLU0J4MGJNc2V6ZjhwQ08yd1ppd2w4eGZ3NHNLNTB6TWhOWlNwQWJHQllJd0lySUtfQ25wdkUwVmhfcDJPMVNJWTEwMFlBbTVRMFRibW56TFFPbmZjT1pxMEFWQVNtc28xMUs1WkRSQXQtMDZqaUc0OUZYYUl4S1BWVlpB?oc=5",
+"d": 1797554100,
+"to": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
+"so": "",
+"lang": "en",
+"seen": 1797631342
 },
 "a66e2caba297": {
 "id": "a66e2caba297",
@@ -11187,7 +11313,8 @@
 "to": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "abdce498d411": {
 "id": "abdce498d411",
@@ -11647,7 +11774,8 @@
 "to": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
 "so": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data.",
 "lang": "en",
-"seen": 1797614242
+"seen": 1797614242,
+"ac": "prodotti"
 },
 "b3320918a593": {
 "id": "b3320918a593",
@@ -12307,7 +12435,8 @@
 "to": "Knowledge in Studio",
 "so": "",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "strumenti"
 },
 "bd769828e6bd": {
 "id": "bd769828e6bd",
@@ -12407,7 +12536,8 @@
 "to": "Arriva Revipilot, la piattaforma di intelligenza artificiale per la revisione dei bilanci aziendali",
 "so": "",
 "lang": "it",
-"seen": 1797607946
+"seen": 1797607946,
+"ac": "business"
 },
 "bf06e779a013": {
 "id": "bf06e779a013",
@@ -12427,7 +12557,8 @@
 "to": "Clutch, così l'AI cambia le assunzioni: «Oggi il curriculum ha poco valore. Le startup? Pagano più delle multinazionali»",
 "so": "",
 "lang": "it",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "bf36c99f3871": {
 "id": "bf36c99f3871",
@@ -12467,7 +12598,8 @@
 "to": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
 "so": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups .",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "c01600d41603": {
 "id": "c01600d41603",
@@ -12537,7 +12669,8 @@
 "to": "U.S. Stocks Surge as AI Optimism Rekindles",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "c14c423f51d9": {
 "id": "c14c423f51d9",
@@ -12587,7 +12720,8 @@
 "to": "È lecito fare del male a una persona per prevenire una catastrofe? La morale accartocciata dell'intelligenza artificiale",
 "so": "",
 "lang": "it",
-"seen": 1797612445
+"seen": 1797612445,
+"ac": "societa"
 },
 "c27498758e96": {
 "id": "c27498758e96",
@@ -12617,7 +12751,8 @@
 "to": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
 "so": "",
 "lang": "en",
-"seen": 1797616039
+"seen": 1797616039,
+"ac": "business"
 },
 "c2f2e4a360ab": {
 "id": "c2f2e4a360ab",
@@ -12797,7 +12932,8 @@
 "to": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "c707ea86762b": {
 "id": "c707ea86762b",
@@ -12907,7 +13043,8 @@
 "to": "Claude Whiteboards is now generally available",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "prodotti"
 },
 "c93139ec5934": {
 "id": "c93139ec5934",
@@ -13007,7 +13144,8 @@
 "to": "Mistral Crash Dynamics (Crashtral) early preview",
 "so": "",
 "lang": "en",
-"seen": 1797623247
+"seen": 1797623247,
+"ac": "modelli"
 },
 "ca5228d76293": {
 "id": "ca5228d76293",
@@ -13067,7 +13205,8 @@
 "to": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
 "so": "",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "policy"
 },
 "cadda574201a": {
 "id": "cadda574201a",
@@ -13127,7 +13266,8 @@
 "to": "Senators Skewer an Unapologetic Lutnick on Nvidia, Chips and China",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "cbe74290c92f": {
 "id": "cbe74290c92f",
@@ -13297,7 +13437,8 @@
 "to": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "sicurezza"
 },
 "ce035e99f7c4": {
 "id": "ce035e99f7c4",
@@ -13577,7 +13718,8 @@
 "to": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
 "so": "",
 "lang": "en",
-"seen": 1797623247
+"seen": 1797623247,
+"ac": "sicurezza"
 },
 "d204d130a0c2": {
 "id": "d204d130a0c2",
@@ -13687,7 +13829,8 @@
 "to": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "prodotti"
 },
 "d400d40a5d64": {
 "id": "d400d40a5d64",
@@ -13817,7 +13960,8 @@
 "to": "Adding custom CodeQL queries to Code Scanning",
 "so": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
 "lang": "en",
-"seen": 1797609745
+"seen": 1797609745,
+"ac": "strumenti"
 },
 "d5cd20305160": {
 "id": "d5cd20305160",
@@ -13847,7 +13991,8 @@
 "to": "Interference-resilient and generalizable fluorescence microscopy signal detection without interference modeling using DEPAF",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "scienza"
 },
 "d6311658d501": {
 "id": "d6311658d501",
@@ -13937,7 +14082,8 @@
 "to": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "d6ee4c6787fd": {
 "id": "d6ee4c6787fd",
@@ -14017,7 +14163,8 @@
 "to": "How we built Intelligent UI in ChatGPT",
 "so": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
 "lang": "en",
-"seen": 1797615142
+"seen": 1797615142,
+"ac": "prodotti"
 },
 "d7ed07e784d4": {
 "id": "d7ed07e784d4",
@@ -14027,7 +14174,8 @@
 "to": "Lies, Damned Lies, and AI Benchmarks",
 "so": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 399 Comments: 155",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "evaluation"
 },
 "d84cd5d77481": {
 "id": "d84cd5d77481",
@@ -14197,7 +14345,8 @@
 "to": "Il laboratorio argentino, uomini semi-forti, perché vedere «The Body», la monocultura dell'AI, la lezione di Botticelli, il derby dei blockbuster, la Playlist",
 "so": "",
 "lang": "it",
-"seen": 1797625037
+"seen": 1797625037,
+"ac": "societa"
 },
 "daa8b8778243": {
 "id": "daa8b8778243",
@@ -14257,7 +14406,8 @@
 "to": "Five AI discoveries from the world’s biggest machine-learning conference",
 "so": "",
 "lang": "en",
-"seen": 1797598538
+"seen": 1797598538,
+"ac": "ricerca"
 },
 "db9a984065a8": {
 "id": "db9a984065a8",
@@ -14437,7 +14587,8 @@
 "to": "Nvidia shares jump as Lutnick defends China chip controls",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "df185622f887": {
 "id": "df185622f887",
@@ -14727,7 +14878,8 @@
 "to": "Claude Sheets is now generally available",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "prodotti"
 },
 "e4bdd586820f": {
 "id": "e4bdd586820f",
@@ -15037,7 +15189,8 @@
 "to": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "ricerca"
 },
 "e872da9272b9": {
 "id": "e872da9272b9",
@@ -15047,7 +15200,8 @@
 "to": "La tecnologia e il lavoro. La minaccia non sarà l'AI. Che cosa imparare da Downton Abbey per affrontare la rivoluzione tecnologica. Il freno della bassa produttività (che rallenta anche la crescita del reddito).",
 "so": "",
 "lang": "it",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "societa"
 },
 "e8b5479fbecd": {
 "id": "e8b5479fbecd",
@@ -15057,7 +15211,8 @@
 "to": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "policy"
 },
 "e8e5eaca7e9f": {
 "id": "e8e5eaca7e9f",
@@ -15147,7 +15302,8 @@
 "to": "Scoop: Hassan targets Burgum over AI and data centers",
 "so": "",
 "lang": "en",
-"seen": 1797621439
+"seen": 1797621439,
+"ac": "policy"
 },
 "e9772c17f8c4": {
 "id": "e9772c17f8c4",
@@ -15507,7 +15663,8 @@
 "to": "Output marking and Content Credentials",
 "so": "",
 "lang": "en",
-"seen": 1797627742
+"seen": 1797627742,
+"ac": "strumenti"
 },
 "ee753b2a122b": {
 "id": "ee753b2a122b",
@@ -15547,7 +15704,8 @@
 "to": "Introducing the Optima CLI: build and run evals from your terminal or coding agent",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "evaluation"
 },
 "eed502c60ca6": {
 "id": "eed502c60ca6",
@@ -15637,7 +15795,8 @@
 "to": "Search Toolkit: workflow-based ingestion",
 "so": "",
 "lang": "en",
-"seen": 1797623247
+"seen": 1797623247,
+"ac": "strumenti"
 },
 "f092023f472e": {
 "id": "f092023f472e",
@@ -15677,7 +15836,8 @@
 "to": "US current account widens sharply in third quarter as AI spending boosts imports",
 "so": "",
 "lang": "en",
-"seen": 1797612445
+"seen": 1797612445,
+"ac": "business"
 },
 "f0ec706a530e": {
 "id": "f0ec706a530e",
@@ -15717,7 +15877,8 @@
 "to": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "business"
 },
 "f1a8cc311775": {
 "id": "f1a8cc311775",
@@ -15929,6 +16090,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"f4250dad6409": {
+"id": "f4250dad6409",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jbE9xaXc0aHZHa2JoSzhGN0JNaVNPNVZ5TEN5UG9mRm15bkdHZEZCN0ZaYkZETVZicFoya1hranM1Z3RkaldvaG1FR2dCUHBEYk1PcTloRVlsZWNBajhBZVZMWkdSTW5HTDBaQlNJR3ZrZE1xWkNmUlhkSEc?oc=5",
+"d": 1797602721,
+"to": "2035: decalogo per la comunicazione del futuro",
+"so": "",
+"lang": "it",
+"seen": 1797631342
+},
 "f46ad3154b1b": {
 "id": "f46ad3154b1b",
 "s": "anthropic",
@@ -15967,7 +16138,8 @@
 "to": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
 "so": "",
 "lang": "en",
-"seen": 1797608841
+"seen": 1797608841,
+"ac": "sicurezza"
 },
 "f4f045fd424b": {
 "id": "f4f045fd424b",
@@ -16049,6 +16221,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"f6a07373e18d": {
+"id": "f6a07373e18d",
+"s": "hackernews",
+"u": "https://openai.com/index/introducing-gpt-live-1-2/",
+"d": 1797609879,
+"to": "GPT-Live-1.2 with full-duplex video",
+"so": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 340 Comments: 152",
+"lang": "en",
+"seen": 1797631342,
+"ac": "modelli"
+},
 "f6a4f8ca5399": {
 "id": "f6a4f8ca5399",
 "s": "nature",
@@ -16129,6 +16312,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"f83cb996d1cc": {
+"id": "f83cb996d1cc",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3dCaWJkdVFLX1hVZzFJd1dSWE1yOGh6dWlsUVFkYjVFVlZxV0EzLThfSWpFYUk3WWtRSFlqN2RFdmRCZm1LOTQtZEt1ZVdZR2NpS0pld1hWY0hhc0ExMUZQSEJzSnFtQ3MzRWhrX2s2ZW8zYkNMV1hFLThQOFVIcHlyWnFpNjVYR3FBZzluYkYyZXV6NEE?oc=5",
+"d": 1797607071,
+"to": "Beyond Meat founder Ethan Brown steps down as CEO",
+"so": "",
+"lang": "en",
+"seen": 1797631342
+},
 "f8405211a140": {
 "id": "f8405211a140",
 "s": "politico",
@@ -16167,7 +16360,8 @@
 "to": "llm-openai-via-codex 0.1a1",
 "so": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ac": "strumenti"
 },
 "f86062a39cd2": {
 "id": "f86062a39cd2",
@@ -16247,7 +16441,8 @@
 "to": "Cosa può fare Gemini, l'AI di Google, su un televisore? La prova del Tcl 65 pollici C8L",
 "so": "",
 "lang": "it",
-"seen": 1797625938
+"seen": 1797625938,
+"ac": "prodotti"
 },
 "f9218ae1cd2a": {
 "id": "f9218ae1cd2a",
@@ -16397,7 +16592,8 @@
 "to": "Intelligenza artificiale cancellerà davvero il lavoro? L'apocalisse che (per ora) non c'è",
 "so": "",
 "lang": "it",
-"seen": 1797616039
+"seen": 1797616039,
+"ac": "business"
 },
 "fb092aaac8b3": {
 "id": "fb092aaac8b3",
@@ -16417,7 +16613,8 @@
 "to": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
 "so": "",
 "lang": "en",
-"seen": 1797617842
+"seen": 1797617842,
+"ac": "business"
 },
 "fb4a938525d5": {
 "id": "fb4a938525d5",
@@ -16617,7 +16814,8 @@
 "to": "Z.ai GLM 5.4 available on Mistral Cloud and the API",
 "so": "",
 "lang": "en",
-"seen": 1797624143
+"seen": 1797624143,
+"ac": "modelli"
 },
 "feb36082146c": {
 "id": "feb36082146c",
@@ -16667,7 +16865,8 @@
 "to": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
 "so": "",
 "lang": "en",
-"seen": 1797605239
+"seen": 1797605239,
+"ac": "modelli"
 },
 "ff2380d1c077": {
 "id": "ff2380d1c077",

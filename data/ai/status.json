@@ -15,9 +15,9 @@
   "ok": true
  },
  "axios": {
-  "err": null,
-  "n": 100,
-  "ok": true
+  "err": "HTTPError: HTTP Error 404: Not Found",
+  "n": 0,
+  "ok": false
  },
  "corriere": {
   "err": null,
@@ -31,7 +31,7 @@
  },
  "deepmind": {
   "err": null,
-  "n": 6,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -81,7 +81,7 @@
  },
  "ilpost": {
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "importai": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 85,
+  "n": 90,
   "ok": true
  },
  "mitnews": {
