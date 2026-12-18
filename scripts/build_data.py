@@ -181,6 +181,9 @@ def parse_feed(src, data, gnews=False):
                     desc = c.text or text_of(c)
                     break
         title = html.unescape(TAG_RX.sub("", title)).strip()
+        # mailing list: "Re: [bitcoindev] Titolo" -> "Titolo" (le risposte diventano duplicati del thread)
+        title = re.sub(r"^(\s*(re|r|fwd?|aw|sv)\s*:\s*)+", "", title, flags=re.I)
+        title = re.sub(r"\[(bitcoindev|bitcoin-dev|lightning-dev)\]\s*", "", title, flags=re.I).strip()
         if gnews or src.get("gnews"):
             title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
             desc = ""  # il sommario di Google News e' solo il titolo
