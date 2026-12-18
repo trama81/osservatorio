@@ -9,6 +9,16 @@
   "n": 10,
   "ok": true
  },
+ "bitcoindev": {
+  "err": "HTTPError: HTTP Error 418: I'm a teapot; HTTPError: HTTP Error 404: Not Found",
+  "n": 0,
+  "ok": false
+ },
+ "bleeping": {
+  "err": null,
+  "n": 12,
+  "ok": true
+ },
  "btcmag": {
   "err": null,
   "n": 60,
@@ -124,6 +134,11 @@
   "n": 10,
   "ok": true
  },
+ "reviewclub": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
  "sec": {
   "err": null,
   "n": 25,
@@ -137,6 +152,11 @@
  "theblock": {
   "err": null,
   "n": 20,
+  "ok": true
+ },
+ "thn": {
+  "err": null,
+  "n": 50,
   "ok": true
  },
  "unchained": {
