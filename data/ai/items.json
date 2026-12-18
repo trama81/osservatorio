@@ -7819,6 +7819,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"7937d54a3be5": {
+"id": "7937d54a3be5",
+"s": "openai",
+"u": "https://openai.com/index/human-oversight-of-ai-research",
+"d": 1797593400,
+"to": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+"so": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+"lang": "en",
+"seen": 1797625037
+},
 "79be02ed39f9": {
 "id": "79be02ed39f9",
 "s": "epoch",
@@ -7868,6 +7878,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797616039
+},
+"7a55d6570617": {
+"id": "7a55d6570617",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLWlKWVptUGNZSHBkdE5kSTNSWlN4MmhLakpXUlBzQmE5MEY5d2JsaXhSa3k2Nk9fREcyc0s5d3RFUlV2N2RVT3VEQUdfZ1Nqbi1UNHZMTVBzd2FQMXNZeVN6WU1aQzgyVFB6ZENBczhaV1doOTN3RVVmZzRnclBITWpUWGpTdXhvWC1rbWJJQVJ0aTd3WGlJX1YzNVM4b1o4R2gwSExxX0RRanJrY2luQ1lEb9IBuAFBVV95cUxNZFNxb0NtRTdlOVh4YkxneUQzRVhhajdQanlTNXA2Unk0aGpkeklLcUp3XzIwamdSMDk1SEFuektlRmZlcGlNNU5aS3dfMUpZYk1ZUlp3Nm9IUlI3VjI3bUU1amJmMFo1T0pFLVhobldTZjJPdEJ4Mng5ei1sUjVzWmU2MjcyTG9NUm1tdzl1S0hEZm5IS2piNXA5b1lkNTNnck4weGpmWGx2cENLbDdfUDU3eTJiQUlX?oc=5",
+"d": 1797573900,
+"to": "Manovra, tutte le nuove misure: dal fondo per i nuovi nati, allo sconto fusioni, fino a quota 64 per il pensionamento",
+"so": "",
+"lang": "it",
+"seen": 1797625037
 },
 "7a6462e387eb": {
 "id": "7a6462e387eb",
@@ -11549,6 +11569,16 @@
 "lang": "it",
 "seen": 1797616039
 },
+"b735cb0589ea": {
+"id": "b735cb0589ea",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3JCbUI5RE5fOTFQRUpLQ1NON0dQZUsyaG5hZEYtN2lNOVdIdEpwTEpmXzlQTDdfSkxkQll3MWl0Qm1VMVpmMGNZVE1mMTlMbHp6dzZRU29ZRllFTGlxbHRRb3FqS1JyLWhhUGFONUlCZVRtUUdGR0xHMHMwdl9BLVp4bVI2V2ltZHZ5alZZUWtrZWhEeFE?oc=5",
+"d": 1797608340,
+"to": "U.S. Consumer Mood Recovering From Tough 2026",
+"so": "",
+"lang": "en",
+"seen": 1797625037
+},
 "b76acbd1424a": {
 "id": "b76acbd1424a",
 "s": "anthropic",
@@ -13809,6 +13839,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"da7b0417f06d": {
+"id": "da7b0417f06d",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOd1hzaXVsamZESnJDM2pTQ094WkI2WDhmNWFDc2paS011ZVdvSmUtNWwtbjM0SVI4TW1TZHlLc0RlRm83eThFc1VzX3ZiSXMwZHU4QlRNMm1Xc1FpUWl3TENuenBVUWprRGpRclU2R01aR0JlaTFOQlRMT3dWYVJaLUNJN0NaSk1NaFZzenhYdGZ5clp5Y1M3Y3RsaXZQeUhCRGVKNGRmVko0ZkpxbnpEdVBhWGxJZlJWU2VQejlXb0VLT2dlcVpWR1ZWUTBpODJEellKNUZKSF9xNHhJN2Rra3dTYWFmNWdEQ0JIYlJMRk1qUmkwUFF1QmtfbHppQUNJZjUzSEJtMWVuNnJNMTZHYjVYRXFxbzRWcGVoQTg3ODZwc3hWaGhSZ2dNa3RTT3VIOHN6ekc3S0FMLTdPc3R3UnVsaXo1bVZWOHk3V0Fn?oc=5",
+"d": 1797624195,
+"to": "Il laboratorio argentino, uomini semi-forti, perché vedere «The Body», la monocultura dell'AI, la lezione di Botticelli, il derby dei blockbuster, la Playlist",
+"so": "",
+"lang": "it",
+"seen": 1797625037
+},
 "daa8b8778243": {
 "id": "daa8b8778243",
 "s": "corriere",
@@ -15119,6 +15159,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"eebfcb5c322c": {
+"id": "eebfcb5c322c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
+"d": 1797606286,
+"to": "In Lebanon, Hezbollah unrest casts shadow over festive season",
+"so": "",
+"lang": "en",
+"seen": 1797625037
+},
 "eed15f560f36": {
 "id": "eed15f560f36",
 "s": "artificialanalysis",
@@ -15418,6 +15468,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f350a2817ec2": {
+"id": "f350a2817ec2",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTW5UR3lYOUljTmROQVRoVFFxZmE2TTA1ZHV0ZnRBNEw3S0ZYZjZ6WEhEMW9xbE81aDBjMzltQmpuaHNIbXhxcnJ0MHZfWDV0d2RSR3ZvT3N4SDhLQVo2eUphLU5iX0VzU2NOU2w0UVVyal9teWY5X3lTdnoyQU1selF3?oc=5",
+"d": 1797616446,
+"to": "15 Style Trends That Stood Out in 2026",
+"so": "",
+"lang": "en",
+"seen": 1797625037
 },
 "f35f15d2fea1": {
 "id": "f35f15d2fea1",
@@ -16098,6 +16158,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fd8711090431": {
+"id": "fd8711090431",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHJoZnA0Y1NJRGFVci1kaUdjNjBKS0J1ZDdiaW8zb3hlTzBxbTRubVlxelpfRkYzLWJZanJmdWdzbU04cUtCWWg3SG1VR0dGamxwWEpZb3hjbWtTLTdPa2lyeGFnMzhHUjIyWlRMeGlXZjNONWNVbmk2TGplNC1mNg?oc=5",
+"d": 1797610602,
+"to": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
+"so": "",
+"lang": "en",
+"seen": 1797625037
 },
 "fdb4f8282d15": {
 "id": "fdb4f8282d15",
