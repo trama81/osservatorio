@@ -187,7 +187,6 @@
         h("span", { class: "src", text: s ? s.name : it.s }),
         h("time", { datetime: new Date(it.d * 1000).toISOString(), title: new Date(it.d * 1000).toLocaleString("it-IT"), text: opts.long ? shortDay(it.d) + ", " + hhmm(it.d) : hhmm(it.d) }),
         h("span", { class: "chip" }, dot, c.label),
-        it.hot ? h("span", { class: "tag-hot", text: "Da non perdere" }) : null,
         isNew ? h("span", { class: "new-dot", text: "nuova" }) : null,
         isRead ? h("span", { class: "read-tag", text: "✓ già letta" }) : null
       ),
@@ -198,8 +197,7 @@
         h("div", { class: "left" },
           story && !opts.inStory ? h("button", { type: "button", class: "story-link", onclick: function () { openStory(story.id); } },
             "La vicenda · " + story.items.length + " notizie da " + story.sources + " fonti") : null,
-          it.sc ? h("span", { class: "why", text: "Scartata: " + (it.why || "") }) : null,
-          h("a", Object.assign(linkAttrs(it.u), { class: "muted" }), "Fonte: " + (s ? s.site : ""))
+          it.sc ? h("span", { class: "why", text: "Scartata: " + (it.why || "") }) : null
         ),
         favBtn
       )
