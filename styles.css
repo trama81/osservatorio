@@ -239,6 +239,8 @@ body.filters-collapsed .filters { display: none; }
 [data-theme="dark"] #btn-theme .ico-sun { display: block; }
 [data-theme="dark"] #btn-theme .ico-moon { display: none; }
 /* Come funziona */
+.ai-warn { display: inline-block; margin-top: 4px; padding: 2px 8px; border-radius: 6px; background: #fde8e7; color: #b42318; font-weight: 600; }
+[data-theme="dark"] .ai-warn { background: #3b1513; color: #fca5a5; }
 .how-src { margin: 0 0 8px; font-size: 14px; }
 .how-src summary { cursor: pointer; color: var(--accent-ink); }
 .how-src ul { columns: 2; column-gap: 20px; padding-left: 18px; margin: 6px 0; }

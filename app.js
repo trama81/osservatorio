@@ -472,7 +472,9 @@
     var src = DATA.sources.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
     $("#how-nsrc").textContent = String(src.length);
     var ai = DATA.ai, tot = ai ? ai.gemini + ai.kw : 0;
-    $("#how-ai").textContent = !ai || ai.state === "disattivata" ? "" :
+    var how = $("#how-ai");
+    how.classList.toggle("ai-warn", !!ai && ai.state !== "disattivata" && (ai.kw > 0 || ai.state !== "attiva"));
+    how.textContent = !ai || ai.state === "disattivata" ? "" :
       "Ultime 24 ore: " + ai.gemini + " notizie su " + tot + " classificate da Gemini, le altre dalle parole chiave" +
       (ai.state === "attiva" ? "." : " (Gemini ora: " + ai.state + ").");
     src.forEach(function (s) {
