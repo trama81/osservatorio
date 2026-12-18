@@ -3419,6 +3419,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"79ccddb28dfa": {
+"id": "79ccddb28dfa",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CADdN2+SK+kEmZHLP-OyYGCn4jS8sCq1NXnua6Ds2N0GYHnfLRQ@mail.gmail.com/",
+"d": 1797610955,
+"to": "Idea vetting: MSE-1, a migration-safety envelope for post-quantum Bitcoin migration",
+"so": "[-- Attachment 1: Type: text/plain, Size: 1836 bytes --] Hi Eslam, One case I'd like to see in the lifecycle tests. Block A confirms the migration, the wallet reaches RECONCILED, and then a reorg replaces A with block B at the same height. Block B doesn't include the transaction. Field 0x0A gives the auditor a height.",
+"lang": "en",
+"seen": 1797625938
+},
 "79e9c1ea1b09": {
 "id": "79e9c1ea1b09",
 "s": "coindesk",
@@ -3698,6 +3708,16 @@
 "so": "Hi all, In the context of ongoing BIP-360 (P2MR) and hash-based post-quantum signature discussions (including SHRINCS and ePrint 2025/2203), I would like to share two open-source, self-contained Lean 4.37.0 formal verification repositories (zero Mathlib, zero sorry/native_decide, strictly standard Lean axioms, each paired with…",
 "lang": "en",
 "seen": 1797606164
+},
+"876e6be8dfca": {
+"id": "876e6be8dfca",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/9ff3224f-38df-4ba6-8654-f9ca61013ea2n@googlegroups.com/",
+"d": 1797608464,
+"to": "[BIP Proposal] Transport Feature Negotiation",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 17915 bytes --] Hi Liam, I put together a PoC to see how this fits into Bitcoin Core's existing V2Transport: https://github.com/bitcoin/bitcoin/compare/master...pseudoramdom:transport-feature-negotiation The implementation covers the negotiation mechanism, with a throwaway commit adding two…",
+"lang": "en",
+"seen": 1797625938
 },
 "87f7e0864144": {
 "id": "87f7e0864144",
@@ -5339,6 +5359,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c1e27b1560de": {
+"id": "c1e27b1560de",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTDJTT2FPempSUXNjb3d4RWJmVDVKMGVISXE1NnNDbS1MNHphMFg3dFdWVFdOUTdUZ0ZscnkxMU5pajByc1RCRm1CaXpTb0cyQTdBMUZUSklYanhKdDFibWNtMDA2dEItSUczNE9zRi1vQnd1ZXNISURObmpWc1NUU1ZrSjB6a3FzVG5Ua184cHExTmFLUjZlZlRXdGMzLXBhejNITzdLOF9ZZw?oc=5",
+"d": 1797625118,
+"to": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+"so": "",
+"lang": "en",
+"seen": 1797625938
+},
 "c23ae8e672db": {
 "id": "c23ae8e672db",
 "s": "cointelegraph",
@@ -5498,6 +5528,16 @@
 "so": "Bitcoin Core version 30.5 is now available from: https://bitcoincore.org/bin/bitcoin-core-30.5/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.5.md Do not use the links provided by GitHub.",
 "lang": "en",
 "seen": 1797593707
+},
+"c799e0e48c80": {
+"id": "c799e0e48c80",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/179756303719.46640.9168949985439773583@gmail.com/",
+"d": 1797608621,
+"to": "Unaudited regtest prototype: P2MR + post-quantum signature opcodes (ML-DSA-44, SLH-DSA-SHA2-128s, Falcon-512)",
+"so": "Hi Darky, Thanks for the prototype and the measurements - this is the most concrete P2MR + PQ data so far, and the independent build report is helpful.",
+"lang": "en",
+"seen": 1797625938
 },
 "c7c1c57b63c3": {
 "id": "c7c1c57b63c3",
@@ -5768,6 +5808,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"cf3cfa81980e": {
+"id": "cf3cfa81980e",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/d25d0b73-9f7a-4ea7-b542-7878997201c8n@googlegroups.com/",
+"d": 1797608831,
+"to": "[BIP Proposal] Canonical Form for Output Script Descriptors",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 2049 bytes --] Hello Craig, Thank you for this draft. I wrote a small Rust slice for the annotation layer only — pairs sorted by key (the same order as pair text, since '=' sorts before lowercase letters), every pair kept, checksum recomputed, script text carried through unchanged, so it is not…",
+"lang": "en",
+"seen": 1797625938
 },
 "cf3ffaadf375": {
 "id": "cf3ffaadf375",
@@ -6128,6 +6178,16 @@
 "so": "Cronos perde circa il 63% da inizio 2026 e la scheda previsionale analizza scenari di prezzo, indicatori e dati on-chain della rete. L'articolo Previsioni Cronos (CRO): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"dabfcc7a8a89": {
+"id": "dabfcc7a8a89",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/179756304011.46640.16139985104275233944@gmail.com/",
+"d": 1797608600,
+"to": "[Proposal] P2MR ML-DSA-65 Transaction Authorization",
+"so": "Hi Song, Thanks for the detailed write-up and the reproducible experiments. Two comparison points from a similar ML-DSA-44 draft: - pk_hash: you commit SHA256(public_key) in the leaf; I used a domain-separated SHA256(\"P2MR-PQ/v1/pkhash\" || pk) to avoid cross-protocol reuse. Might be worth considering.",
+"lang": "en",
+"seen": 1797625938
 },
 "dafd59d329f7": {
 "id": "dafd59d329f7",
@@ -6578,6 +6638,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797624143
+},
+"eb08f851b0bb": {
+"id": "eb08f851b0bb",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/179756312624.51900.210102842240706348@gmail.com/",
+"d": 1797608591,
+"to": "[BIP draft] Post-Quantum Signature Opcode for P2MR (v1: ML-DSA-44)",
+"so": "Hi all, A short follow-up: since posting I have seen Darky's P2MR + PQ opcode regtest prototype and Song's P2MR ML-DSA-65 proposal. Both overlap significantly with this draft, and I do not want to push a competing BIP.",
+"lang": "en",
+"seen": 1797625938
 },
 "eb56dc26bee9": {
 "id": "eb56dc26bee9",

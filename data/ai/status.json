@@ -31,12 +31,12 @@
  },
  "deepmind": {
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {
   "err": null,
-  "n": 48,
+  "n": 49,
   "ok": true
  },
  "filippo": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 35,
+  "n": 33,
   "ok": true
  },
  "github": {
@@ -70,9 +70,9 @@
   "ok": true
  },
  "hfblog": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "hfpapers": {
   "err": null,
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 81,
+  "n": 82,
   "ok": true
  },
  "mitnews": {
