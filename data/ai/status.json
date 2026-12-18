@@ -1,167 +1,182 @@
 {
- "bancaditalia": {
+ "aisi": {
   "err": null,
   "n": 4,
   "ok": true
  },
- "bdk_rel": {
+ "anthropic": {
   "err": null,
-  "n": 10,
+  "n": 99,
   "ok": true
  },
- "bitcoindev": {
-  "err": null,
-  "n": 25,
-  "ok": true
- },
- "bleeping": {
-  "err": null,
-  "n": 12,
-  "ok": true
- },
- "btcmag": {
-  "err": null,
-  "n": 60,
-  "ok": true
- },
- "cftc": {
-  "err": null,
-  "n": 10,
-  "ok": true
- },
- "cln_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
- },
- "coindesk": {
+ "artificialanalysis": {
   "err": null,
   "n": 100,
   "ok": true
  },
- "cointelegraph": {
+ "axios": {
   "err": null,
-  "n": 30,
+  "n": 100,
   "ok": true
  },
- "consob": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+ "corriere": {
+  "err": null,
+  "n": 97,
+  "ok": true
  },
- "core_rel": {
+ "darioamodei": {
+  "err": null,
+  "n": 1,
+  "ok": true
+ },
+ "deepmind": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "filippo": {
   "err": null,
   "n": 10,
   "ok": true
  },
- "corenews": {
+ "garante": {
   "err": null,
-  "n": 125,
+  "n": 34,
   "ok": true
  },
- "criptovaluta": {
-  "err": null,
-  "n": 40,
-  "ok": true
- },
- "cryptonomist": {
+ "github": {
   "err": null,
   "n": 10,
   "ok": true
  },
- "cryptoslate": {
+ "googleai": {
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
- "decrypt": {
+ "googlecloud": {
   "err": null,
-  "n": 35,
-  "ok": true
- },
- "delving": {
-  "err": null,
-  "n": 30,
-  "ok": true
- },
- "esma": {
-  "err": null,
-  "n": 30,
-  "ok": true
- },
- "fidelity": {
-  "err": null,
-  "n": 6,
-  "ok": true
- },
- "galaxy": {
-  "err": null,
-  "n": 18,
-  "ok": true
- },
- "glassnode": {
-  "err": null,
-  "n": 15,
+  "n": 20,
   "ok": true
  },
  "hackernews": {
   "err": null,
-  "n": 20,
+  "n": 30,
   "ok": true
  },
- "hashrateindex": {
+ "hfblog": {
   "err": null,
-  "n": 15,
+  "n": 944,
   "ok": true
  },
- "ldk_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
- },
- "lnd_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
- },
- "lynalden": {
-  "err": null,
-  "n": 2,
-  "ok": true
- },
- "optech": {
-  "err": null,
-  "n": 10,
-  "ok": true
- },
- "reviewclub": {
-  "err": null,
-  "n": 10,
-  "ok": true
- },
- "sec": {
-  "err": null,
-  "n": 25,
-  "ok": true
- },
- "stacker": {
-  "err": null,
-  "n": 21,
-  "ok": true
- },
- "theblock": {
-  "err": null,
-  "n": 20,
-  "ok": true
- },
- "thn": {
+ "hfpapers": {
   "err": null,
   "n": 50,
   "ok": true
  },
- "unchained": {
+ "ilpost": {
   "err": null,
-  "n": 1,
+  "n": 24,
+  "ok": true
+ },
+ "importai": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "interconnects": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "latentspace": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "microsoft": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "mistral": {
+  "err": null,
+  "n": 73,
+  "ok": true
+ },
+ "mitnews": {
+  "err": null,
+  "n": 50,
+  "ok": true
+ },
+ "nature": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "ncsc": {
+  "err": null,
+  "n": 6,
+  "ok": true
+ },
+ "netflix": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "nvidia": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "nyt": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "openai": {
+  "err": null,
+  "n": 1474,
+  "ok": true
+ },
+ "pagellapolitica": {
+  "err": null,
+  "n": 22,
+  "ok": true
+ },
+ "politico": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "reuters": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "simonw": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "wsj": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "yt_aiexplained": {
+  "err": null,
+  "n": 15,
+  "ok": true
+ },
+ "yt_karpathy": {
+  "err": null,
+  "n": 15,
+  "ok": true
+ },
+ "zvi": {
+  "err": null,
+  "n": 10,
   "ok": true
  }
 }

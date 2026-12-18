@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osservatorio Bitcoin</title>
-<meta name="claude:search" content="Osservatorio di notizie su Bitcoin in italiano: un feed giornaliero di notizie da sviluppo, media, analisi, regolatori e community, con filtri per categoria, genere e fonte, notizie da non perdere, vicende correlate e un pannello con prezzo, fee e hashrate. Simile a un aggregatore di news curato.">
-<meta name="description" content="Osservatorio indipendente su Bitcoin: notizie da sviluppo, media, analisi, regolatori e community, selezionate, classificate e tradotte in italiano.">
+<title>Osservatorio</title>
+<meta name="claude:search" content="Osservatorio di notizie in italiano su più argomenti (Bitcoin, intelligenza artificiale): per ogni argomento un feed giornaliero da fonti primarie, media, analisi, istituzioni e community, con filtri per categoria e fonte, notizie da non perdere e vicende correlate. Simile a un aggregatore di news curato.">
+<meta name="description" content="Osservatorio indipendente su Bitcoin, intelligenza artificiale e altri argomenti: notizie selezionate, classificate e tradotte in italiano.">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
@@ -20,10 +20,10 @@
 
 <header class="top">
   <div class="brand">
-    <img src="assets/icon.svg" alt="" width="36" height="36">
+    <img src="assets/icon.svg" alt="" width="36" height="36" id="brand-icon">
     <div>
-      <h1>Osservatorio Bitcoin</h1>
-      <p class="tagline">Le notizie su Bitcoin che contano, selezionate e in italiano.</p>
+      <h1 id="title">Osservatorio</h1>
+      <p class="tagline" id="tagline"></p>
     </div>
   </div>
   <nav class="top-actions" aria-label="Azioni">
@@ -33,14 +33,7 @@
   </nav>
 </header>
 
-<section class="network" id="network" aria-label="Dati di rete Bitcoin">
-  <div class="net-item"><span class="net-label">Prezzo</span><span class="net-value" id="net-price">…</span><span class="net-sub" id="net-price-eur"></span></div>
-  <div class="net-item"><span class="net-label">Blocco</span><span class="net-value" id="net-height">…</span><span class="net-sub" id="net-halving"></span></div>
-  <div class="net-item"><span class="net-label">Fee (sat/vB)</span><span class="net-value" id="net-fee">…</span><span class="net-sub">veloce · 1 ora · economica</span></div>
-  <div class="net-item"><span class="net-label">Hashrate</span><span class="net-value" id="net-hash">…</span><span class="net-sub">media 3 giorni</span></div>
-  <div class="net-item"><span class="net-label">Difficoltà</span><span class="net-value" id="net-diff">…</span><span class="net-sub" id="net-diff-sub"></span></div>
-  <div class="net-meta" id="net-meta">Fonte: mempool.space</div>
-</section>
+<nav class="topics" id="topics" aria-label="Argomenti"></nav>
 
 <div class="layout">
   <aside class="filters" id="filters" aria-label="Filtri">
@@ -115,18 +108,21 @@
 <dialog id="dlg-how" class="dlg">
   <form method="dialog"><button class="dlg-x" aria-label="Chiudi">×</button></form>
   <h2>Come funziona</h2>
-  <p>Ogni ora uno script raccoglie le notizie da oltre 30 fonti pubbliche: sviluppo del protocollo, media, analisi, regolatori e community. Le notizie in inglese vengono tradotte automaticamente in italiano; il link porta sempre all'articolo originale.</p>
+  <p>L'osservatorio segue più argomenti, scelti con i riquadri in alto. Ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri.</p>
+  <p>Per <b data-topic-name></b>, ogni ora uno script raccoglie le notizie da fonti pubbliche (<span data-topic-about></span>). Le notizie in inglese vengono tradotte automaticamente in italiano; il link porta sempre all'articolo originale.</p>
   <h3>Classificazione</h3>
   <ul>
     <li><b>Categoria</b>: di cosa si parla, assegnata con regole a parole chiave sul titolo e sulla sintesi.</li>
-    <li><b>Scartate</b>: altcoin, previsioni di prezzo, classifiche, contenuti promozionali, podcast, raccolte fondi e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
-    <li><b>Da non perdere</b> (barra arancione): punteggio che premia la copertura da più fonti, le fonti primarie (Bitcoin Core, Optech, SEC, CFTC) e i termini ad alto impatto (vulnerabilità, soft fork, hack, ETF, leggi).</li>
-    <li><b>Priorità</b>: contano di più gli spazi dove scrivono gli sviluppatori (mailing list bitcoindev, Delving Bitcoin, Optech, Bitcoin Core), la sicurezza, le minacce dell'AI e dei computer quantistici e la risposta di community e governance.</li>
+    <li data-topic="bitcoin"><b>Scartate</b>: altcoin, previsioni di prezzo, classifiche, contenuti promozionali, podcast, raccolte fondi e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
+    <li data-topic="bitcoin"><b>Da non perdere</b> (barra colorata): punteggio che premia la copertura da più fonti, le fonti primarie (Bitcoin Core, Optech, SEC, CFTC) e i termini ad alto impatto (vulnerabilità, soft fork, hack, ETF, leggi).</li>
+    <li data-topic="bitcoin"><b>Priorità</b>: contano di più gli spazi dove scrivono gli sviluppatori (mailing list bitcoindev, Delving Bitcoin, Optech, Bitcoin Core), la sicurezza, le minacce dell'AI e dei computer quantistici e la risposta di community e governance.</li>
+    <li data-topic="ai"><b>Scartate</b>: notizie fuori tema, contenuti promozionali, classifiche, previsioni di borsa, guide di base e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
+    <li data-topic="ai"><b>Da non perdere</b> (barra colorata): punteggio che premia la copertura da più fonti, le fonti primarie (OpenAI, Anthropic, Google DeepMind, AISI, Garante Privacy) e i termini ad alto impatto (nuovi modelli, leggi, acquisizioni, cause, vulnerabilità, risultati scientifici).</li>
+    <li data-topic="*"><b>Scartate</b>: notizie fuori tema, promozionali o oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
+    <li data-topic="*"><b>Da non perdere</b> (barra colorata): punteggio che premia la copertura da più fonti, le fonti primarie e i termini ad alto impatto.</li>
     <li><b>Breaking</b>: al massimo 3 notizie con punteggio molto alto nelle ultime 24 ore.</li>
     <li><b>La vicenda</b>: notizie simili di fonti diverse vengono raggruppate; la principale resta nel feed, le altre sono «correlate».</li>
   </ul>
-  <h3>Dati di rete</h3>
-  <p>Prezzo, blocco, fee, hashrate e difficoltà arrivano da mempool.space e si aggiornano ogni minuto.</p>
   <h3>Privacy</h3>
   <p>Nessun account e nessun tracciamento: preferenze, preferiti e notizie viste restano nel tuo browser.</p>
   <h3>Changelog</h3>
@@ -134,6 +130,7 @@
     <li><b>18 dic 2026</b>: prima versione.</li>
     <li><b>18 dic 2026</b>: aggiunte mailing list bitcoindev, PR Review Club, The Hacker News e BleepingComputer; nuova categoria Governance & Community; più peso a sicurezza, minacce AI e governance.</li>
     <li><b>18 dic 2026</b>: rimosso il filtro Genere, Breaking dentro il feed, viste salvate insieme alle viste predefinite.</li>
+    <li><b>18 dic 2026</b>: più argomenti. I riquadri in alto scelgono l'argomento (Bitcoin, AI); ognuno ha fonti, filtri, viste e preferiti indipendenti. Tolto il pannello mempool.space.</li>
   </ul>
 </dialog>
 
@@ -156,7 +153,7 @@
   <div id="story-body"></div>
 </dialog>
 
-<script src="data.js"></script>
+<script src="data/topics.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

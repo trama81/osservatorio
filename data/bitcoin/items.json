@@ -169,16 +169,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"0af6232493ef": {
-"id": "0af6232493ef",
-"s": "bancaditalia",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamFaaDBNcXUtOGU2MDJ0a2wyZmlDRTZVQ0lvVHhoN0doZGdzYi1ZNGVwTGpiUGlET09iay1tZ2NoZDZLU3FfMjZPSzNEZnBoRklRMlF6VEVZWUFPXzBkX21TQlA3cmdHTXk2aTUzSEZfc0RoNUlVQ2xrcnBqbDlxUV92cC13T1QwaVlCd1VhemcwODN3b1FaNkJlUnhwSWtwQzc2QXg2LWdwWEt2ZTYyaFNlMmo4Y29MemFQeUF3?oc=5",
-"d": 1797235219,
-"to": "- Banca d'Italia",
-"so": "",
-"lang": "it",
-"seen": 1797593960
-},
 "0b1dcc0c961e": {
 "id": "0b1dcc0c961e",
 "s": "optech",
@@ -269,6 +259,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"0dfafff68d3e": {
+"id": "0dfafff68d3e",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/prezzo-di-official-trump-supporto-resistenza-18-dicembre-2026/",
+"d": 1797596394,
+"to": "Il prezzo di Official Trump: supporto a 0,7523 $, resistenza a 0,7593 $",
+"so": "Il prezzo di Official Trump si muove tra supporto e resistenza oraria in un mercato di paura estrema e volatilità elevata. Analisi tecnica aggiornata.",
+"lang": "it",
+"seen": 1797598342
+},
 "0e08de0e49ff": {
 "id": "0e08de0e49ff",
 "s": "btcmag",
@@ -358,6 +358,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"12db1dfe5357": {
+"id": "12db1dfe5357",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+"d": 1797593858,
+"to": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+"so": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts.",
+"lang": "en",
+"seen": 1797598342
 },
 "138599d5818e": {
 "id": "138599d5818e",
@@ -1049,6 +1059,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2e17684e9120": {
+"id": "2e17684e9120",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/furti-di-crypto-2/",
+"d": 1797597395,
+"to": "I furti di crypto più che raddoppiati nel 2026: 10 miliardi, dice Chainalysis",
+"so": "Nel 2026, i furti di crypto hanno toccato 10 miliardi di dollari, con oltre 350 attacchi segnalati. Gli hacker nordcoreani rubano quasi 8 miliardi.",
+"lang": "it",
+"seen": 1797598342
+},
 "2e4e0e7733c5": {
 "id": "2e4e0e7733c5",
 "s": "thn",
@@ -1098,6 +1118,16 @@
 "so": "Ether al secondo posto supera USDt con una capitalizzazione di 175 miliardi di dollari, mentre Bitcoin scende sotto i 45.000 dollari.",
 "lang": "it",
 "seen": 1797593707
+},
+"2ffd2970e024": {
+"id": "2ffd2970e024",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/tool-di-hacking-artex/",
+"d": 1797597633,
+"to": "Una copia del tool di hacking Artex supera 120.000 azioni con 166 istruzioni",
+"so": "Il tool di hacking Artex, ritirato nel 2026, continua a circolare online con 120.000 azioni documentate, segnalato dal National Cyber Security Centre.",
+"lang": "it",
+"seen": 1797598342
 },
 "300bb658f26a": {
 "id": "300bb658f26a",
@@ -1299,6 +1329,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"3ae866dfddc0": {
+"id": "3ae866dfddc0",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+"d": 1797595343,
+"to": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+"so": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.",
+"lang": "en",
+"seen": 1797598342
+},
 "3aea1d876364": {
 "id": "3aea1d876364",
 "s": "bancaditalia",
@@ -1468,6 +1508,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"418b95ed82e7": {
+"id": "418b95ed82e7",
+"s": "stacker",
+"u": "https://github.com/joinmarket-ng/joinmarket-ng/releases/tag/0.45.0",
+"d": 1797590895,
+"to": "JoinMarket NG 0.45.0: manual maker selection TUI and security hardening",
+"so": "",
+"lang": "en",
+"seen": 1797598342
 },
 "419f74f6edc4": {
 "id": "419f74f6edc4",
@@ -1875,16 +1925,6 @@
 "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjRsaXRVaFpwaXBzOVREcWpTOWtuV2hEMWtGdW9JT0lDM2p5TWZ1RFItTkJIbDRtbzRBT1JUM0wwV0RTMGVsZjFoM0pmUjhNZ0owa1g2SUJjR2JEUVQ0c2xRMFVEbmoyMHVHempoWlBhMFowb1Q3UnpIbXVIdHBMQktpS01mX3ZDMnFDWTR4c25YNkFhdXVxZmM0S1ZXd1JaUUVTbUZSSmdOZVN5TWc?oc=5",
 "d": 1796976000,
 "to": "DeFi Markets Stay Resilient in Face of 'Mathpocalypse' Meltdown",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
-"50a2f2511833": {
-"id": "50a2f2511833",
-"s": "btcmag",
-"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NYVVyY24zWk5LZUhUNHhtTmJ2Q2VCZWhaVFdWd3lielpqYVRzQ2VENDhYYW1WZE04OHd5Ri1LU1lfbkE4SlgtZng5TFRnT2s?oc=5",
-"d": 1797277510,
-"to": "- Bitcoin Magazine",
 "so": "",
 "lang": "en",
 "seen": 1797593707
@@ -2309,6 +2349,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"62e74e333cd0": {
+"id": "62e74e333cd0",
+"s": "stacker",
+"u": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+"d": 1797430209,
+"to": "CU scientists discover first new land mammal from the US in 8 decades",
+"so": "",
+"lang": "en",
+"seen": 1797598342
+},
 "6407fb73647a": {
 "id": "6407fb73647a",
 "s": "bleeping",
@@ -2488,6 +2538,16 @@
 "so": "Bitcoin trades near $63k on Monday after a weekly slide of about 6%. Leverage was flushed and ETF outflows hit the heaviest since July, while short-term holders sit at a deep loss and momentum stays oversold.",
 "lang": "en",
 "seen": 1797593707
+},
+"6f289c67d216": {
+"id": "6f289c67d216",
+"s": "stacker",
+"u": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
+"d": 1797341009,
+"to": "How to Take Care of Rabbits",
+"so": "",
+"lang": "en",
+"seen": 1797598538
 },
 "6fa3cb180d7e": {
 "id": "6fa3cb180d7e",
@@ -2999,6 +3059,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"884f570ba06b": {
+"id": "884f570ba06b",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/pagamento-usdc-di-carrefour/",
+"d": 1797595192,
+"to": "Il pagamento USDC di Carrefour testa i trasferimenti di tesoreria oltre confine",
+"so": "Il pagamento USDC di Carrefour segna il primo trasferimento internazionale con stablecoin per ottimizzare le transazioni tra Francia e Asia.",
+"lang": "it",
+"seen": 1797598342
+},
 "88b8f6dcf336": {
 "id": "88b8f6dcf336",
 "s": "stacker",
@@ -3058,6 +3128,26 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"8a086d7abc34": {
+"id": "8a086d7abc34",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+"d": 1797593119,
+"to": "How to Prove Your AI Guardrails Stop Real Attacks",
+"so": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet.",
+"lang": "en",
+"seen": 1797598342
+},
+"8b11da33e620": {
+"id": "8b11da33e620",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDhJQzNEVm1jcTBwUWhfTHdVSExBcXJEcGNTaXdqMklhUUtwTUZfSi14YjJRb2s5M2lKcVhqZmRXajFKcWpnVkNBcUNLSmpLRnhpWVFhU3ZDR0RfaTJaS2FsSTNpdVBrdmEydDFRTVl0SFU3RUhPWWZ2V1pfNWttY01WVFFOSWVMTmQzWDFSTXJ2QzdNa3Aw?oc=5",
+"d": 1797596560,
+"to": "Bitcoin’s year in summary: More pain, less gain",
+"so": "",
+"lang": "en",
+"seen": 1797598342
 },
 "8b5b2d427bd0": {
 "id": "8b5b2d427bd0",
@@ -3418,6 +3508,16 @@
 "so": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.",
 "lang": "en",
 "seen": 1797595023
+},
+"9b1e0a16e20b": {
+"id": "9b1e0a16e20b",
+"s": "stacker",
+"u": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
+"d": 1797088068,
+"to": "Dario Amodei consults a horse for Anthropic decisions",
+"so": "",
+"lang": "en",
+"seen": 1797598538
 },
 "9ba4527d0ded": {
 "id": "9ba4527d0ded",
@@ -3979,6 +4079,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"b3f576e87d6e": {
+"id": "b3f576e87d6e",
+"s": "stacker",
+"u": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+"d": 1797274279,
+"to": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+"so": "",
+"lang": "en",
+"seen": 1797598342
+},
 "b4a982594fd6": {
 "id": "b4a982594fd6",
 "s": "bitcoindev",
@@ -4518,6 +4628,16 @@
 "so": "Bitcoin trades near $47k on Monday as the market steadies after the crash. ETF inflows return, but leverage stays thin, capital keeps leaving the network and most supply still sits at a loss.",
 "lang": "en",
 "seen": 1797593707
+},
+"c7eb1572a4c7": {
+"id": "c7eb1572a4c7",
+"s": "optech",
+"u": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+"d": 1797552000,
+"to": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+"so": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026. It’s the sequel to our summaries from 2018 , 2019 , 2020 , 2021 , 2022 , 2023 , 2024 , and 2025 .",
+"lang": "en",
+"seen": 1797598342
 },
 "c7f8c75e3c13": {
 "id": "c7f8c75e3c13",
@@ -5169,6 +5289,16 @@
 "lang": "en",
 "seen": 1797595112
 },
+"e0f31962dcc4": {
+"id": "e0f31962dcc4",
+"s": "stacker",
+"u": "https://www.bbc.com/news/articles/c3y0x4zqzrplo",
+"d": 1797006745,
+"to": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+"so": "",
+"lang": "en",
+"seen": 1797598342
+},
 "e14bd5e23e01": {
 "id": "e14bd5e23e01",
 "s": "coindesk",
@@ -5218,6 +5348,16 @@
 "so": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.",
 "lang": "en",
 "seen": 1797595023
+},
+"e238dd8f4aec": {
+"id": "e238dd8f4aec",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/crittografia-post-quantum-di-binance/",
+"d": 1797595828,
+"to": "Gli aggiornamenti infrastrutturali post-quantum di Binance sono all’80%",
+"so": "Crittografia post-quantum di Binance: circa l'80% degli aggiornamenti infrastrutturali è completato, il resto entro il 31 gennaio 2027.",
+"lang": "it",
+"seen": 1797598342
 },
 "e276bdb22bee": {
 "id": "e276bdb22bee",
@@ -5559,6 +5699,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"f19e8a14fbbd": {
+"id": "f19e8a14fbbd",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/prezzo-di-zcash-fear-greed-prova-rimbalzare-18-dicembre-2026/",
+"d": 1797595644,
+"to": "Fear & Greed a 10: il prezzo di Zcash prova a rimbalzare",
+"so": "Prezzo di Zcash stabile a 640,50$ con quadro tecnico debole; analisi dettagliata di supporti, resistenze e possibili scenari rialzisti e ribassisti.",
+"lang": "it",
+"seen": 1797598342
+},
 "f2e2bbfee681": {
 "id": "f2e2bbfee681",
 "s": "coindesk",
@@ -5729,6 +5879,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"f8b3200ab41f": {
+"id": "f8b3200ab41f",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/prezzo-di-hyperliquid-pivot-dollari-rimbalzo-confermare-18-dicembre-2026/",
+"d": 1797596756,
+"to": "Il prezzo di Hyperliquid: pivot a 63,96 dollari, rimbalzo da confermare",
+"so": "Il prezzo di Hyperliquid è stabile sotto il pivot a 63,96 dollari, in un mercato dominato dalla paura estrema e segnali tecnici incerti.",
+"lang": "it",
+"seen": 1797598342
+},
 "f973d0962930": {
 "id": "f973d0962930",
 "s": "fidelity",
@@ -5768,6 +5928,16 @@
 "so": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
 "lang": "en",
 "seen": 1797593707
+},
+"fa91ea7e59ac": {
+"id": "fa91ea7e59ac",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/",
+"d": 1797597046,
+"to": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
+"so": "A higher rate can lift refinancing costs, while a stronger yen can raise the dollar cost of repaying unhedged debt sooner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797598342
 },
 "fae80d6339d6": {
 "id": "fae80d6339d6",

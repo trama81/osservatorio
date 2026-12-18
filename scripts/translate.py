@@ -28,8 +28,23 @@ KEEP = [
     "Cashu", "Fedimint", "Nostr", "mempool", "hashrate", "halving", "ETF", "SEC", "CFTC",
     "MiCA", "ESMA", "Stacker News", "Glassnode", "Coinbase", "Binance", "Ledger", "Trezor",
 ]
-_KEEP_RX = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(KEEP, key=len, reverse=True))
+
+
+def _compile_keep():
+    return re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(set(KEEP), key=len, reverse=True))
                       + r"|BIP-?\d+|CVE-\d{4}-\d+|v?\d+\.\d+(?:\.\d+)?)\b")
+
+
+_KEEP_RX = _compile_keep()
+
+
+def set_keep_terms(terms):
+    """Aggiunge i termini da non tradurre degli argomenti (keep_terms in rules.json)."""
+    global _KEEP_RX
+    for t in terms:
+        if t not in KEEP:
+            KEEP.append(t)
+    _KEEP_RX = _compile_keep()
 
 
 PREP_VERSION = "2"  # cambia per ritradurre tutto dopo modifiche al pre-processing
@@ -82,7 +97,7 @@ class Translator:
         path = os.path.join(CACHE_DIR, "en_it.argosmodel")
         for url in MODEL_URLS:
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": "osservatorio-bitcoin"})
+                req = urllib.request.Request(url, headers={"User-Agent": "osservatorio"})
                 with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
                     f.write(r.read())
                 with zipfile.ZipFile(path) as z:

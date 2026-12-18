@@ -1,10 +1,11 @@
 {
-  "_note": "Regole di classificazione. Tutte le espressioni sono regex Python, case-insensitive, applicate a titolo + sommario originali (il titolo pesa di piu'). Modifica qui senza toccare il codice.",
+  "_note": "Regole di classificazione. Tutte le espressioni sono regex Python, case-insensitive, applicate a titolo + sommario originali (il titolo pesa di piu'). Modifica qui senza toccare il codice. topic_rx = parla dell'argomento (per le fonti con filter:true); broad_rx = tema piu' ampio (fonti con relevance:'broad'); offtopic_rx = fuori tema da scartare.",
   "window_days": 30,
   "title_weight": 3,
-  "bitcoin_rx": "\\bbitcoin|\\bbtc\\b|\\bsats?\\b|satoshi|lightning network|\\blightning\\b|taproot|mempool|halving|hash ?rate|\\bminers?\\b|\\bmining\\b|\\bibit\\b|microstrategy|\\bsaylor|\\bbip-?\\d+|ordinals|self-custody|cold storage",
-  "crypto_rx": "crypto|cripto|bitcoin|digital asset|blockchain|stablecoin|virtual asset|\\bmica\\b|cripto-attivit|token|\\bdefi\\b",
-  "altcoin_rx": "ethereum|\\beth\\b|solana|\\bsol\\b|\\bxrp\\b|ripple|dogecoin|\\bdoge\\b|memecoin|meme coin|cardano|\\bada\\b|\\bbnb\\b|binance coin|\\btron\\b|\\btrx\\b|shiba|\\bpepe\\b|altcoin|airdrop|\\bnfts?\\b|\\bsui\\b|avalanche|\\bavax\\b|polkadot|chainlink|\\blink\\b|toncoin|\\bton\\b|hyperliquid|pump\\.fun|litecoin|monero|polygon|arbitrum|uniswap|aave|pi network|world liberty",
+  "topic_rx": "\\bbitcoin|\\bbtc\\b|\\bsats?\\b|satoshi|lightning network|\\blightning\\b|taproot|mempool|halving|hash ?rate|\\bminers?\\b|\\bmining\\b|\\bibit\\b|microstrategy|\\bsaylor|\\bbip-?\\d+|ordinals|self-custody|cold storage",
+  "broad_rx": "crypto|cripto|bitcoin|digital asset|blockchain|stablecoin|virtual asset|\\bmica\\b|cripto-attivit|token|\\bdefi\\b",
+  "offtopic_rx": "ethereum|\\beth\\b|solana|\\bsol\\b|\\bxrp\\b|ripple|dogecoin|\\bdoge\\b|memecoin|meme coin|cardano|\\bada\\b|\\bbnb\\b|binance coin|\\btron\\b|\\btrx\\b|shiba|\\bpepe\\b|altcoin|airdrop|\\bnfts?\\b|\\bsui\\b|avalanche|\\bavax\\b|polkadot|chainlink|\\blink\\b|toncoin|\\bton\\b|hyperliquid|pump\\.fun|litecoin|monero|polygon|arbitrum|uniswap|aave|pi network|world liberty",
+  "offtopic_label": "Altcoin",
   "discard": [
     {
       "rx": "price prediction|could (reach|hit|soar|surge|crash)|will (bitcoin|btc) (reach|hit)|price analysis|analisi tecnica|technical analysis|previsioni|prevision[ei] (di )?prezzo|target price|price target",
@@ -246,5 +247,113 @@
     "jaccard_named": 0.15
   },
   "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre bitcoin btc crypto cripto market price week day today year first report reports bitcoin's btc's developers developer says amid sees hits record million billion first back above below holders holder traders trader report weekly daily price prices analysts analyst exchange crypto's market's stock stocks company firm firms",
-  "_focus": "Temi prioritari voluti da Mattia: spazi degli sviluppatori (mailing list, Delving, Optech), cybersecurity, minacce AI/quantum a Bitcoin, risposta di community e governance. Regolati con boost delle fonti, category_bonus e hot.terms."
+  "_focus": "Temi prioritari voluti da Mattia: spazi degli sviluppatori (mailing list, Delving, Optech), cybersecurity, minacce AI/quantum a Bitcoin, risposta di community e governance. Regolati con boost delle fonti, category_bonus e hot.terms.",
+  "genre_default_category": {
+    "sviluppo": "protocollo"
+  },
+  "presets": [
+    {
+      "id": "selezione",
+      "label": "La selezione",
+      "f": {
+        "p": 7
+      }
+    },
+    {
+      "id": "settimana",
+      "label": "Da non perdere della settimana",
+      "f": {
+        "p": 7,
+        "hot": true
+      }
+    },
+    {
+      "id": "dev",
+      "label": "Sviluppo, sicurezza e governance",
+      "f": {
+        "p": 7,
+        "c": [
+          "protocollo",
+          "governance",
+          "sicurezza"
+        ]
+      }
+    },
+    {
+      "id": "nerd",
+      "label": "Per nerd",
+      "f": {
+        "p": 30,
+        "c": [
+          "protocollo",
+          "governance",
+          "lightning",
+          "sicurezza",
+          "mining"
+        ]
+      }
+    },
+    {
+      "id": "mercati",
+      "label": "Mercati e regole",
+      "f": {
+        "p": 7,
+        "c": [
+          "etf",
+          "policy",
+          "mercato",
+          "macro",
+          "adozione"
+        ]
+      }
+    },
+    {
+      "id": "tutto",
+      "label": "Tutto",
+      "f": {
+        "p": 30,
+        "disc": true
+      }
+    }
+  ],
+  "keep_terms": [
+    "Bitcoin Core",
+    "Bitcoin Optech",
+    "Bitcoin Magazine",
+    "Lightning Network",
+    "Lightning",
+    "Bitcoin",
+    "BTC",
+    "Taproot",
+    "SegWit",
+    "Delving Bitcoin",
+    "Core Lightning",
+    "LND",
+    "LDK",
+    "BDK",
+    "Strategy",
+    "MicroStrategy",
+    "BlackRock",
+    "Fidelity",
+    "Grayscale",
+    "Ark",
+    "Liquid",
+    "Cashu",
+    "Fedimint",
+    "Nostr",
+    "mempool",
+    "hashrate",
+    "halving",
+    "ETF",
+    "SEC",
+    "CFTC",
+    "MiCA",
+    "ESMA",
+    "Stacker News",
+    "Glassnode",
+    "Coinbase",
+    "Binance",
+    "Ledger",
+    "Trezor"
+  ]
 }

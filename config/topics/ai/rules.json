@@ -1,0 +1,351 @@
+{
+  "_note": "Regole di classificazione. Tutte le espressioni sono regex Python, case-insensitive, applicate a titolo + sommario originali (il titolo pesa di piu'). Modifica qui senza toccare il codice. topic_rx = parla dell'argomento (per le fonti con filter:true); broad_rx = tema piu' ampio (fonti con relevance:'broad'); offtopic_rx = fuori tema da scartare.",
+  "_focus": "Argomento AI: fonti e categorie ispirate all'Osservatorio AI di Enkk (enkk.me/aio).",
+  "window_days": 30,
+  "title_weight": 3,
+  "topic_rx": "(?-i:\\bAI\\b|\\bIA\\b)|\\bai (model|agent|chip|lab|safety|act)|a\\.i\\.|artificial intelligence|intelligenza artificiale|machine learning|deep learning|neural net|reti neurali|\\bllms?\\b|language models?|modelli? linguistic|foundation models?|frontier models?|generative|generativ|chatbot|chatgpt|\\bgpt-?\\d|openai|anthropic|\\bclaude\\b|gemini|deepmind|mistral|\\bllama\\b|hugging ?face|deepseek|\\bqwen\\b|\\bgrok\\b|\\bxai\\b|copilot|perplexity|nvidia|\\bgpus?\\b|transformer|diffusion|agentic|ai agents?|\\bagi\\b|superintelligen|alignment|inference|fine-?tun|reinforcement learning|\\brlhf\\b|robot|autonomous|computer vision|speech recognition|\\bsora\\b|midjourney|stable diffusion|data ?cent(er|re)s?",
+  "broad_rx": "(?-i:\\bAI\\b|\\bIA\\b)|artificial intelligence|intelligenza artificiale|machine learning|algorithm|algoritm|tech|tecnolog|software|digital|digitale|data|dati|robot|chip|semiconductor",
+  "offtopic_rx": "",
+  "offtopic_label": "Fuori tema",
+  "discard": [
+    {
+      "rx": "^[^:]{2,60}\\bvs\\.? [^:]{2,60}(:|$)|\\bcompar(e|ison)\\b.{0,30}\\bvs\\b",
+      "why": "Pagina di confronto"
+    },
+    {
+      "rx": "sponsored|partner content|comunicato sponsorizzato|\\bpromo\\b|giveaway|\\bdeals?\\b|discount|sconto|offerta|black friday|cyber monday|coupon",
+      "why": "Contenuto promozionale"
+    },
+    {
+      "rx": "\\btop \\d+\\b|best ai (tools?|apps?|stocks?)|migliori (app|strumenti|tool)|stocks? to buy|azioni da comprare|\\bbuy (now|the dip)\\b",
+      "why": "Classifica o consiglio d'acquisto"
+    },
+    {
+      "rx": "price prediction|stock forecast|price target|previsioni? (di )?prezzo|technical analysis|analisi tecnica",
+      "why": "Previsione di borsa"
+    },
+    {
+      "rx": "how to use chatgpt|come usare chatgpt|beginner'?s guide|guida per principianti|what is (ai|artificial intelligence)\\?|cos'?\\u00e8 l'intelligenza artificiale|prompts? you (need|should)",
+      "why": "Guida di base"
+    },
+    {
+      "rx": "^(re|fwd): |^daily discussion|^weekly|^ask hn: who is hiring|who'?s hiring|^show hn: i made",
+      "why": "Thread ricorrente"
+    },
+    {
+      "rx": "\\bhoroscope|oroscopo|recipe|ricetta",
+      "why": "Fuori tema"
+    },
+    {
+      "rx": "ticket|biglietti|register now|iscriviti|summit 20\\d\\d",
+      "why": "Evento o biglietti"
+    }
+  ],
+  "categories": [
+    {
+      "id": "sicurezza",
+      "label": "Sicurezza",
+      "icon": "i-shield",
+      "color": "#c2410c",
+      "rx": "safety|sicurezza|security|alignment|allineamento|misalign|jailbreak|prompt injection|red.?team|vulnerab|exploit|\\bcve-|malware|cyber|hack(ed|er|ers)?\\b|attack|deepfake|misuse|abuso|bioweapon|catastroph|existential|x-risk|interpretab|scheming|deception|sabotage|control|guardrail|harm"
+    },
+    {
+      "id": "policy",
+      "label": "Policy",
+      "icon": "i-scale",
+      "color": "#4f46e5",
+      "rx": "regulat|regolament|\\bai act\\b|\\blaw\\b|\\blegge|\\bbill\\b|senate|senato|congress|parliament|parlamento|governo|government|white house|casa bianca|executive order|ordine esecutivo|ministr|commissione europea|european commission|\\beu\\b|\\bue\\b|garante|privacy|gdpr|copyright|diritto d'autore|lawsuit|sued|causa|court|tribunal|judge|giudice|antitrust|\\bftc\\b|\\bdoj\\b|ban(s|ned)?\\b|divieto|export control|sanction|licen[sz]|policy|governance|treaty|trattato|election|elezion"
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluation",
+      "icon": "i-chart",
+      "color": "#0f766e",
+      "rx": "benchmark|\\bevals?\\b|evaluation|valutazion|leaderboard|classifica|arena|\\bswe-bench|\\bmmlu|\\barc-agi|humanity'?s last exam|frontiermath|\\bmetr\\b|\\baisi\\b|capabilit|state of the art|\\bsota\\b|scores?|outperform|artificial analysis|test(ed|ing)? (the|on)"
+    },
+    {
+      "id": "modelli",
+      "label": "Modelli",
+      "icon": "i-code",
+      "color": "#2563eb",
+      "rx": "\\bgpt-?\\d|\\bo\\d\\b|claude (opus|sonnet|haiku|\\d)|\\bopus\\b|\\bsonnet\\b|\\bhaiku\\b|gemini \\d|gemini (pro|flash|ultra)|\\bllama \\d|\\bqwen|deepseek|mistral (large|medium|small)|\\bgrok \\d|new model|nuovo modello|model release|releases? .{0,30}model|open-?weights?|open-?source model|reasoning model|frontier model|\\bllms?\\b|language model|multimodal|multimodale|context window|parameters|parametri|checkpoint|model card|system card"
+    },
+    {
+      "id": "robotica",
+      "label": "Robotica",
+      "icon": "i-bolt",
+      "color": "#a16207",
+      "rx": "robot|humanoid|umanoid|autonomous (car|vehicle|driving)|guida autonoma|self-driving|waymo|tesla optimus|figure ai|boston dynamics|drone|embodied|manipulation"
+    },
+    {
+      "id": "bio",
+      "label": "Bio & Medicina",
+      "icon": "i-people",
+      "color": "#be185d",
+      "rx": "biolog|protein|protein|alphafold|drug|farmac|medic|medicine|medicina|health|salute|clinical|clinic|hospital|ospedal|patient|pazient|diagnos|cancer|cancro|genom|\\bdna\\b|\\brna\\b|neuro|brain|cervello|cell"
+    },
+    {
+      "id": "scienza",
+      "label": "Scienza",
+      "icon": "i-globe",
+      "color": "#0369a1",
+      "rx": "math|matemat|theorem|teorema|proof|dimostrazion|conjecture|congettura|physics|fisica|quantum|quantistic|chemistry|chimica|material|climate|clima|weather|meteo|astronom|space|spazio|scientific discover|scoperta scientifica|nobel|fusion"
+    },
+    {
+      "id": "ricerca",
+      "label": "Ricerca",
+      "icon": "i-pick",
+      "color": "#9333ea",
+      "rx": "paper|arxiv|research|ricerca|study|studio|researchers?|ricercator|preprint|architecture|architettura|training|addestrament|scaling|reinforcement learning|\\brl\\b|fine-?tun|distillation|attention|transformer|diffusion|dataset|tokeniz|mixture of experts|\\bmoe\\b|interpretability|mechanistic|neurips|icml|iclr|technical report"
+    },
+    {
+      "id": "strumenti",
+      "label": "Strumenti",
+      "icon": "i-users",
+      "color": "#15803d",
+      "rx": "\\btools?\\b|strument|\\bapi\\b|\\bsdk\\b|open source|open-source|library|libreria|framework|plugin|extension|\\bapp\\b|feature|funzionalit|update|aggiornament|launch(es|ed)?|lancia|rolls? out|available|disponibile|coding|codex|claude code|cursor|copilot|agent|agente|agenti|\\bmcp\\b|browser|assistant|assistente|developer|sviluppator|github|vscode|ide\\b|prompt"
+    },
+    {
+      "id": "business",
+      "label": "Business",
+      "icon": "i-bank",
+      "color": "#57534e",
+      "rx": "funding|raises|round|valuation|valutazione|\\bipo\\b|acquir|acquisi|merger|fusione|revenue|ricavi|fatturato|profit|investment|investiment|invest|billion|miliard|million|milion|stocks?|azioni|shares|market|mercato|nvidia earnings|earnings|trimestral|deal|accordo|partnership|contract|contratto|data ?cent(er|re)|chip|gpu|compute|layoffs?|licenziament|hiring|ceo|startup|enterprise|aziend|compan"
+    },
+    {
+      "id": "societa",
+      "label": "Società",
+      "icon": "i-dot",
+      "color": "#db2777",
+      "rx": "jobs?\\b|lavoro|lavorator|workers?|employment|occupazion|education|scuola|school|student|universit|teacher|insegnant|children|bambini|ragazzi|minori|mental health|salute mentale|loneliness|companion|relationship|culture|cultura|art\\b|arte|music|musica|film|hollywood|writer|scrittor|journalism|giornalism|misinformation|disinformazion|bias|discrimin|energy|energia|water|acqua|environment|ambiente|society|societ|public opinion|sondaggio|poll|survey|religion|chiesa|papa\\b|pope"
+    }
+  ],
+  "category_priority": [
+    "sicurezza",
+    "policy",
+    "evaluation",
+    "modelli",
+    "robotica",
+    "bio",
+    "scienza",
+    "ricerca",
+    "strumenti",
+    "business",
+    "societa"
+  ],
+  "genre_default_category": {
+    "paper": "ricerca"
+  },
+  "genres": [
+    {
+      "id": "annunci",
+      "label": "Annunci (laboratori e aziende)",
+      "icon": "g-annunci"
+    },
+    {
+      "id": "media",
+      "label": "Media",
+      "icon": "g-media"
+    },
+    {
+      "id": "analisi",
+      "label": "Commenti & analisi",
+      "icon": "g-analisi"
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "icon": "g-dev"
+    },
+    {
+      "id": "istituzioni",
+      "label": "Istituzioni & Valutatori",
+      "icon": "g-inst"
+    },
+    {
+      "id": "community",
+      "label": "Community",
+      "icon": "g-community"
+    }
+  ],
+  "genre_overrides": [
+    {
+      "from": "media",
+      "rx": "^(opinion|op-ed|analysis|analisi|editorial|commento)\\b|\\b(opinion|analysis)\\s*[:|]",
+      "to": "analisi"
+    }
+  ],
+  "hot": {
+    "terms": [
+      {
+        "rx": "(launch|release|introduc|unveil|announc|lancia|rilascia|presenta).{0,40}(gpt-?\\d|claude|gemini|llama|grok|deepseek|qwen|mistral|o\\d\\b)|(gpt-?\\d(\\.\\d)?|claude \\w+ \\d(\\.\\d)?|gemini \\d(\\.\\d)?|llama \\d|grok \\d|deepseek[- ]?(v|r)\\d)\\b",
+        "w": 3
+      },
+      {
+        "rx": "\\bai act\\b|executive order|ordine esecutivo|signs? (law|bill)|firma (la )?legge|approva (la )?legge|passes (bill|act)",
+        "w": 3
+      },
+      {
+        "rx": "\\bbillion\\b|miliard",
+        "w": 1
+      },
+      {
+        "rx": "acquires|acquisition|acquisisce|acquisizione|merger|\\bipo\\b",
+        "w": 2
+      },
+      {
+        "rx": "lawsuit|sues|sued|fa causa|ruling|sentenza|antitrust",
+        "w": 2
+      },
+      {
+        "rx": "jailbreak|prompt injection|vulnerab|exploit|data breach|leak(ed)?\\b|security incident",
+        "w": 2
+      },
+      {
+        "rx": "state of the art|\\bsota\\b|breakthrough|svolta|record|beats? (human|humans)|superhuman|\\bagi\\b|superintelligen",
+        "w": 2
+      },
+      {
+        "rx": "open-?weights?|open-?source (model|release)",
+        "w": 1
+      },
+      {
+        "rx": "system card|model card|safety (report|framework|level)|responsible scaling|preparedness",
+        "w": 2
+      },
+      {
+        "rx": "theorem|teorema|conjecture|congettura|proof|dimostrazion|nobel",
+        "w": 2
+      },
+      {
+        "rx": "layoffs|licenziament|resigns|dimissioni|steps down|fired|ousted",
+        "w": 2
+      },
+      {
+        "rx": "ban(s|ned)? (chatgpt|ai|openai|deepseek)|blocca (chatgpt|deepseek)|garante",
+        "w": 2
+      },
+      {
+        "rx": "\\bweekly\\b|newsletter|roundup|recap|#\\d+$",
+        "w": -2
+      }
+    ],
+    "primary_source_bonus": 2,
+    "per_extra_source": 2,
+    "max_coverage_bonus": 6,
+    "category_bonus": {
+      "sicurezza": 1,
+      "policy": 1,
+      "modelli": 1
+    },
+    "hot_threshold": 5,
+    "breaking_threshold": 8,
+    "breaking_hours": 24,
+    "breaking_max": 3
+  },
+  "stories": {
+    "max_gap_hours": 96,
+    "jaccard": 0.3,
+    "min_shared_rare": 2,
+    "rare_df": 4,
+    "min_items": 2,
+    "min_sources": 2,
+    "max_items": 10,
+    "rare_frac": 0.03,
+    "long_token": 7,
+    "jaccard_named": 0.15
+  },
+  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre ai artificial intelligence intelligenza artificiale model models modello modelli llm llms company companies tech week day today year first report reports says amid sees million billion back above below weekly daily analysts analyst firm firms",
+  "presets": [
+    {
+      "id": "selezione",
+      "label": "La selezione",
+      "f": {
+        "p": 7
+      }
+    },
+    {
+      "id": "settimana",
+      "label": "Da non perdere della settimana",
+      "f": {
+        "p": 7,
+        "hot": true
+      }
+    },
+    {
+      "id": "nerd",
+      "label": "Per nerd",
+      "f": {
+        "p": 7,
+        "c": [
+          "ricerca",
+          "modelli",
+          "evaluation",
+          "sicurezza",
+          "strumenti",
+          "scienza"
+        ]
+      }
+    },
+    {
+      "id": "industria",
+      "label": "Industria e regole",
+      "f": {
+        "p": 7,
+        "c": [
+          "business",
+          "policy",
+          "societa"
+        ]
+      }
+    },
+    {
+      "id": "tutto",
+      "label": "Tutto",
+      "f": {
+        "p": 30,
+        "disc": true
+      }
+    }
+  ],
+  "keep_terms": [
+    "OpenAI",
+    "Anthropic",
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "GPT",
+    "Gemini",
+    "Google DeepMind",
+    "DeepMind",
+    "Mistral",
+    "Llama",
+    "Meta",
+    "Hugging Face",
+    "NVIDIA",
+    "Nvidia",
+    "Microsoft",
+    "Copilot",
+    "Grok",
+    "xAI",
+    "DeepSeek",
+    "Qwen",
+    "LLM",
+    "LLMs",
+    "AI Act",
+    "AISI",
+    "Sora",
+    "Codex",
+    "Perplexity",
+    "Cursor",
+    "AGI",
+    "AI",
+    "Opus",
+    "Sonnet",
+    "Haiku",
+    "Waymo",
+    "AlphaFold",
+    "GitHub",
+    "Hacker News"
+  ]
+}

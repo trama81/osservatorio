@@ -1,9 +1,11 @@
-# Osservatorio Bitcoin
+# Osservatorio
 
-Osservatorio indipendente su Bitcoin, in italiano. Raccoglie notizie da sviluppo del protocollo, media,
-analisi on-chain, regolatori e community, le classifica, scarta il rumore (altcoin, previsioni di
-prezzo, contenuti promozionali) e traduce in italiano le notizie in inglese. I link restano quelli
-originali.
+Osservatorio indipendente in italiano su più argomenti: oggi **Bitcoin** e **AI**. Per ogni argomento
+raccoglie notizie da fonti primarie, media, analisi, istituzioni e community, le classifica, scarta il
+rumore e traduce in italiano le notizie in inglese. I link restano quelli originali.
+
+I riquadri in alto scelgono l'argomento; titolo, fonti, categorie, filtri, viste salvate e preferiti
+cambiano con lui e restano indipendenti. L'indirizzo segue l'argomento (`…/#bitcoin`, `…/#ai`).
 
 Ispirato all'[Osservatorio AI di Enkk](https://enkk.me/aio/) e alla sua rilettura
 [osservatorio-security](https://github.com/sverz1/osservatorio-security): stessa architettura (sito
@@ -12,18 +14,33 @@ statico + script che genera `data.js` + GitHub Action), codice riscritto da zero
 ## Come funziona
 
 ```
-config/sources.json   sorgenti (URL, genere, lingua, filtro Bitcoin, quota giornaliera)
-config/rules.json     regole di classificazione (categorie, scartate, punteggio, vicende)
-scripts/build_data.py feed -> filtro -> classificazione -> vicende -> punteggio -> traduzione -> data.js
-scripts/translate.py  traduzione EN->IT offline e gratuita (modello Argos/OPUS-MT con ctranslate2)
-data/items.json       archivio delle notizie degli ultimi 30 giorni
-data/translations.json cache delle traduzioni
-data/status.json      stato di ogni sorgente all'ultimo aggiornamento
-index.html, app.js, styles.css   interfaccia (nessuna dipendenza)
-.github/workflows/update-data.yml  aggiornamento automatico ogni ora
+config/topics.json                  elenco degli argomenti (ordine dei riquadri, nome, colori, icona)
+config/topics/<id>/sources.json     fonti dell'argomento (URL, genere, lingua, filtro, quota giornaliera)
+config/topics/<id>/rules.json       regole dell'argomento (categorie, scartate, punteggio, vicende, viste)
+scripts/build_data.py               per ogni argomento: feed -> filtro -> classificazione -> vicende -> punteggio -> traduzione
+scripts/translate.py                traduzione EN->IT offline e gratuita (modello Argos/OPUS-MT con ctranslate2)
+data/<id>/data.js                   dati mostrati dal sito per l'argomento
+data/<id>/items.json                archivio delle notizie degli ultimi 30 giorni
+data/<id>/status.json               stato di ogni sorgente all'ultimo aggiornamento
+data/topics.js                      riepilogo per i riquadri in alto
+data/translations.json              cache delle traduzioni (comune a tutti gli argomenti)
+index.html, app.js, styles.css      interfaccia (nessuna dipendenza)
+.github/workflows/update-data.yml   aggiornamento automatico ogni ora
 ```
 
-### Classificazione
+## Aggiungere un argomento
+
+1. Copia la cartella di un argomento esistente, es. `config/topics/ai/` in `config/topics/spazio/`.
+2. In `sources.json` metti le fonti; in `rules.json` adatta `topic_rx` (parole che dicono se una notizia
+   è in tema), le categorie con le loro parole chiave e colori, `genres`, `presets` (viste) e `keep_terms`
+   (nomi da non tradurre).
+3. Aggiungi una riga in `config/topics.json` con `id` uguale al nome della cartella, `name`, `tagline`,
+   `about`, `icon` e colori. Il sito mostrerà «Osservatorio <name>» e un nuovo riquadro.
+4. Salva (Commit changes): il controllo automatico verifica i file e il workflow genera i dati.
+
+Per spegnere un argomento senza cancellarlo: `"off": true` nella sua riga di `topics.json`.
+
+### Classificazione (esempio: Bitcoin)
 
 - **Priorità**: gli spazi degli sviluppatori (mailing list bitcoindev, Delving Bitcoin, Optech, Bitcoin Core,
   PR Review Club) hanno un `boost` in `sources.json`; sicurezza, minacce AI/quantum e risposta di community e
@@ -39,39 +56,36 @@ index.html, app.js, styles.css   interfaccia (nessuna dipendenza)
 - **Da non perdere**: punteggio = termini ad alto impatto + fonte primaria + copertura da più fonti. Soglia 5.
 - **Breaking**: massimo 3 notizie con punteggio ≥ 8 nelle ultime 24 ore.
 
-Tutte le soglie e le parole chiave sono in `config/rules.json`.
-
-### Dati di rete
-
-Il pannello in alto (prezzo, blocco, fee, hashrate, difficoltà, halving) legge le API pubbliche di
-[mempool.space](https://mempool.space) dal browser ogni minuto. Lo script salva anche uno snapshot di riserva.
+Tutte le soglie e le parole chiave sono nel `rules.json` dell'argomento. L'argomento AI usa le categorie
+dell'Osservatorio di Enkk (Ricerca, Modelli, Strumenti, Business, Sicurezza, Policy, Società, Evaluation,
+Robotica, Scienza, Bio & Medicina).
 
 ## Modificare le fonti
 
 Solo chi ha accesso in scrittura al repository può farlo (i visitatori del sito no).
 
-1. Apri [config/sources.json](https://github.com/trama81/osservatorio-bitcoin/edit/main/config/sources.json)
-   direttamente nell'editor di GitHub (anche da telefono).
+1. Apri il `sources.json` dell'argomento, es. [Bitcoin](https://github.com/trama81/osservatorio-bitcoin/edit/main/config/topics/bitcoin/sources.json)
+   o [AI](https://github.com/trama81/osservatorio-bitcoin/edit/main/config/topics/ai/sources.json), direttamente nell'editor di GitHub (anche da telefono).
 2. Ogni riga è una fonte. Per aggiungerne una, copia una riga simile e cambia `id`, `name`, `badge`,
    `site` e `url`; per toglierne una, cancella la riga. Il significato di ogni campo è in cima al file.
 3. Premi **Commit changes**. Il workflow parte da solo: controlla il file (se c'è un errore, ad esempio
    una virgola, lo segnala nella scheda Actions e il sito resta com'era) e rigenera le notizie in
    pochi minuti.
 
-Allo stesso modo `config/rules.json` contiene parole chiave, categorie e pesi dell'importanza.
+Allo stesso modo il `rules.json` dell'argomento contiene parole chiave, categorie e pesi dell'importanza.
 
 ## Avvio locale
 
 ```bash
 python3 scripts/serve.py            # http://localhost:4173
 pip install -r requirements.txt     # facoltativo, per la traduzione
-python3 scripts/build_data.py       # rigenera data.js
-python3 scripts/build_data.py --no-translate
+python3 scripts/build_data.py       # rigenera tutti gli argomenti
+python3 scripts/build_data.py --topic ai --no-translate
 ```
 
 ## Pubblicazione
 
-Il workflow `update-data.yml` gira ogni ora e committa `data.js` solo se cambia.
+Il workflow `update-data.yml` gira ogni ora e committa `data/` solo se cambia.
 Per pubblicare con GitHub Pages (gratuito solo per repo pubblici): Settings → Pages → Deploy from a
 branch → `main` / root. Con il repo pubblico si può portare il cron a ogni 15 minuti.
 

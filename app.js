@@ -1,28 +1,39 @@
-/* Osservatorio Bitcoin - frontend statico, nessuna dipendenza. */
+/* Osservatorio - frontend statico, nessuna dipendenza.
+   Ogni argomento (Bitcoin, AI, ...) ha dati, filtri, viste salvate e preferiti indipendenti. */
 (function () {
   "use strict";
 
-  var DATA = window.OBS_DATA || { items: [], categories: [], genres: [], sources: [], stories: [], network: {} };
+  var EMPTY = { items: [], categories: [], genres: [], sources: [], stories: [], presets: [] };
+  var TOPICS = (window.OBS_TOPICS && window.OBS_TOPICS.topics) || [];
+  window.OBS_DATA_BY = window.OBS_DATA_BY || {};
+  var TOPIC = null;   // argomento corrente (oggetto di TOPICS)
+  var DATA = EMPTY;
+  var store = function (k) { return "obtc." + k; };
   var LS = {
-    get: function (k, d) { try { var v = localStorage.getItem("obtc." + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set: function (k, v) { try { localStorage.setItem("obtc." + k, JSON.stringify(v)); } catch (e) {} }
+    get: function (k, d) { try { var v = localStorage.getItem(store(k)); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(store(k), JSON.stringify(v)); } catch (e) {} },
+    // chiavi per argomento: preferiti, viste salvate, ultimi filtri, ultima visita
+    tget: function (k, d) { return LS.get(TOPIC.id + "." + k, d); },
+    tset: function (k, v) { LS.set(TOPIC.id + "." + k, v); }
   };
+  // migrazione: prima c'era solo Bitcoin, con chiavi senza argomento
+  (function () {
+    try {
+      ["favs", "myfilters", "lastFilters", "lastVisit"].forEach(function (k) {
+        var old = localStorage.getItem(store(k));
+        if (old !== null && localStorage.getItem(store("bitcoin." + k)) === null) localStorage.setItem(store("bitcoin." + k), old);
+        if (old !== null) localStorage.removeItem(store(k));
+      });
+    } catch (e) {}
+  })();
   var settings = Object.assign({ dark: false, newtab: true, resume: true, markNew: true, orig: true }, LS.get("settings", {}));
-  var favs = new Set(LS.get("favs", []));
-  var myFilters = LS.get("myfilters", []);
-  var prevVisit = LS.get("lastVisit", 0);
+  var favs = new Set();
+  var myFilters = [];
+  var prevVisit = 0;
   var PAGE = 120;
   var shown = PAGE;
   var srcSort = "n";
-
-  var PRESETS = [
-    { id: "selezione", label: "La selezione", f: { p: 7 } },
-    { id: "settimana", label: "Da non perdere della settimana", f: { p: 7, hot: true } },
-    { id: "dev", label: "Sviluppo, sicurezza e governance", f: { p: 7, c: ["protocollo", "governance", "sicurezza"] } },
-    { id: "nerd", label: "Per nerd", f: { p: 30, c: ["protocollo", "governance", "lightning", "sicurezza", "mining"] } },
-    { id: "mercati", label: "Mercati e regole", f: { p: 7, c: ["etf", "policy", "mercato", "macro", "adozione"] } },
-    { id: "tutto", label: "Tutto", f: { p: 30, disc: true } }
-  ];
+  var PRESETS = [];
 
   var $ = function (s) { return document.querySelector(s); };
   function h(tag, attrs) {
@@ -59,7 +70,7 @@
 
   // ---------------------------------------------------------------- filtri
   function defaults() {
-    return { p: 7, c: null, g: null, s: null, q: "", hot: false, fav: false, disc: false, v: "selezione" };
+    return { p: 7, c: null, g: null, s: null, q: "", hot: false, fav: false, disc: false, v: PRESETS.length ? PRESETS[0].id : "custom" };
   }
   var F = defaults();
 
@@ -155,7 +166,7 @@
     var favBtn = h("button", { type: "button", class: "fav", "aria-pressed": favs.has(it.id) ? "true" : "false", "aria-label": "Preferito", title: "Preferito", text: favs.has(it.id) ? "♥" : "♡" });
     favBtn.addEventListener("click", function () {
       if (favs.has(it.id)) favs.delete(it.id); else favs.add(it.id);
-      LS.set("favs", Array.from(favs));
+      LS.tset("favs", Array.from(favs));
       favBtn.setAttribute("aria-pressed", favs.has(it.id) ? "true" : "false");
       favBtn.textContent = favs.has(it.id) ? "♥" : "♡";
       if (F.fav) render();
@@ -247,7 +258,7 @@
       var del = h("span", { class: "del", role: "button", tabindex: "0", "aria-label": "Elimina la vista " + m.name, title: "Elimina", text: "×" });
       var remove = function (e) {
         e.stopPropagation();
-        myFilters.splice(i, 1); LS.set("myfilters", myFilters); render();
+        myFilters.splice(i, 1); LS.tset("myfilters", myFilters); render();
       };
       del.addEventListener("click", remove);
       del.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); remove(e); } });
@@ -315,8 +326,8 @@
     $("#btn-more").hidden = items.length <= shown;
     renderBreaking();
     var hash = serialize(F);
-    history.replaceState(null, "", hash ? "#" + hash : location.pathname + location.search);
-    if (settings.resume) LS.set("lastFilters", hash);
+    history.replaceState(null, "", "#" + TOPIC.id + (hash ? "&" + hash : ""));
+    if (settings.resume) LS.tset("lastFilters", hash);
   }
 
   function ensureShown(id) {
@@ -342,53 +353,30 @@
     $("#dlg-story").showModal();
   }
 
-  // ---------------------------------------------------------------- rete
-  function setNet(n) {
-    if (!n) return;
-    if (n.usd) $("#net-price").textContent = "$" + nf(n.usd);
-    if (n.eur) $("#net-price-eur").textContent = "€" + nf(n.eur);
-    if (n.height) {
-      $("#net-height").textContent = nf(n.height);
-      var next = Math.ceil((n.height + 1) / 210000) * 210000, left = next - n.height;
-      var eta = new Date(Date.now() + left * 600000);
-      $("#net-halving").textContent = "halving tra " + nf(left) + " blocchi (~" + MESI[eta.getMonth()] + " " + eta.getFullYear() + ")";
-    }
-    if (n.fee) $("#net-fee").textContent = [n.fee.fast, n.fee.hour, n.fee.eco].map(function (x) { return x == null ? "–" : nf(x, x < 10 && x % 1 ? 1 : 0); }).join(" · ");
-    if (n.hashrate) $("#net-hash").textContent = nf(n.hashrate / 1e18, 0) + " EH/s";
-    if (n.diff && n.diff.change != null) {
-      var ch = n.diff.change, el = $("#net-diff");
-      el.textContent = (ch > 0 ? "+" : "") + nf(ch, 2) + "%";
-      el.className = "net-value " + (ch >= 0 ? "up" : "down");
-      $("#net-diff-sub").textContent = "prossimo aggiustamento tra " + nf(n.diff.remaining) + " blocchi";
-    }
-    if (n.at) $("#net-meta").textContent = "mempool.space · " + hhmm(n.at);
-  }
-  function loadNet() {
-    var base = "https://mempool.space/api";
-    function j(u) { return fetch(base + u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
-    Promise.all([
-      fetch(base + "/blocks/tip/height").then(function (r) { return r.text(); }),
-      j("/v1/prices"), j("/v1/fees/recommended"), j("/v1/difficulty-adjustment"), j("/v1/mining/hashrate/3d")
-    ]).then(function (r) {
-      setNet({ height: +r[0], usd: r[1].USD, eur: r[1].EUR, fee: { fast: r[2].fastestFee, hour: r[2].hourFee, eco: r[2].economyFee },
-        diff: { change: r[3].difficultyChange, remaining: r[3].remainingBlocks }, hashrate: r[4].currentHashrate, at: Date.now() / 1000 });
-    }).catch(function () { /* resta lo snapshot */ });
-  }
-
   // ---------------------------------------------------------------- aggiornamento live
   function poll() {
     if (!/^https?:$/.test(location.protocol)) return;
-    fetch("data.js?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (txt) {
-      var i = txt.indexOf("=");
-      var nd = JSON.parse(txt.slice(i + 1).trim().replace(/;\s*$/, ""));
-      if (nd.generatedAt === DATA.generatedAt) return;
+    var tid = TOPIC.id;
+    fetch(dataUrl(tid) + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (txt) {
+      var last = txt.trim().split("\n").pop();
+      var nd = JSON.parse(last.slice(last.indexOf("= ") + 2).replace(/;\s*$/, ""));
+      window.OBS_DATA_BY[tid] = nd;
+      if (tid !== TOPIC.id || nd.generatedAt === DATA.generatedAt) return;
       var old = new Set(DATA.items.map(function (x) { return x.id; }));
       var added = nd.items.filter(function (x) { return !old.has(x.id) && !x.sc; }).length;
-      DATA = nd; index(); render(); genInfo();
+      DATA = nd; PRESETS = DATA.presets || []; index(); applyCatColors(); render(); genInfo();
       if (added) {
         var nb = $("#newbar"); nb.hidden = false; nb.textContent = "";
         nb.appendChild(h("span", { text: added + (added === 1 ? " nuova notizia" : " nuove notizie") + " aggiunta ora." }));
         nb.appendChild(h("button", { type: "button", text: "Ok", onclick: function () { nb.hidden = true; } }));
+      }
+    }).catch(function () {});
+    fetch("data/topics.js?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (txt) {
+      var nt = JSON.parse(txt.slice(txt.indexOf("= ") + 2).trim().replace(/;\s*$/, ""));
+      if (nt && nt.topics && nt.topics.length) {
+        TOPICS = nt.topics;
+        TOPIC = TOPICS.find(function (t) { return t.id === TOPIC.id; }) || TOPIC;
+        renderTopics();
       }
     }).catch(function () {});
   }
@@ -424,7 +412,7 @@
       if (inp.hidden) { inp.hidden = false; inp.focus(); return; }
       var name = inp.value.trim();
       if (!name) { inp.focus(); return; }
-      myFilters.push({ name: name.slice(0, 40), f: serialize(F) }); LS.set("myfilters", myFilters);
+      myFilters.push({ name: name.slice(0, 40), f: serialize(F) }); LS.tset("myfilters", myFilters);
       inp.value = ""; inp.hidden = true; render();
     });
     $("#mf-name").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("#btn-save-filter").click(); } });
@@ -439,12 +427,16 @@
       var el = $(p[0]); el.checked = !!settings[p[1]];
       el.addEventListener("change", function () { settings[p[1]] = el.checked; saveSettings(); render(); });
     });
-    $("#btn-mark-seen").addEventListener("click", function () { prevVisit = Date.now() / 1000; LS.set("lastVisit", prevVisit); render(); });
+    $("#btn-mark-seen").addEventListener("click", function () { prevVisit = Date.now() / 1000; LS.tset("lastVisit", prevVisit); render(); });
     Array.prototype.forEach.call(document.querySelectorAll("dialog"), function (d) {
       d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
     });
-    window.addEventListener("hashchange", function () { F = parse(location.hash.slice(1)); $("#q").value = F.q; render(); });
-    window.addEventListener("pagehide", function () { LS.set("lastVisit", Date.now() / 1000); });
+    window.addEventListener("hashchange", function () {
+      var hh = splitHash();
+      if (!hh.topic || hh.topic.id === TOPIC.id) { F = parse(hh.filters); $("#q").value = F.q; render(); }
+      else switchTopic(hh.topic.id, hh.filters);
+    });
+    window.addEventListener("pagehide", function () { if (TOPIC) LS.tset("lastVisit", Date.now() / 1000); });
   }
   function setCollapsed(on) {
     settings.filtersCollapsed = !!on;
@@ -458,23 +450,111 @@
     document.documentElement.dataset.theme = settings.dark ? "dark" : "light";
     $("#s-dark").checked = settings.dark;
     LS.set("settings", settings);
+    if (TOPIC) applyAccent();
+  }
+
+  // ---------------------------------------------------------------- argomenti
+  function dataUrl(id) { return "data/" + id + "/data.js"; }
+  function topicById(id) { return TOPICS.find(function (t) { return t.id === id; }); }
+  function splitHash() {
+    // "#ai&p=3&c=modelli" -> argomento "ai" + filtri; "#p=3" (vecchi link) -> solo filtri
+    var raw = location.hash.slice(1), i = raw.indexOf("&"), head = i < 0 ? raw : raw.slice(0, i);
+    var t = head.indexOf("=") < 0 ? topicById(decodeURIComponent(head)) : null;
+    return { topic: t, filters: t ? (i < 0 ? "" : raw.slice(i + 1)) : raw };
+  }
+  function loadTopicData(id, cb) {
+    if (window.OBS_DATA_BY[id]) return cb(window.OBS_DATA_BY[id]);
+    var sc = document.createElement("script");
+    sc.src = dataUrl(id) + "?t=" + Math.floor(Date.now() / 60000);
+    sc.onload = function () { cb(window.OBS_DATA_BY[id] || EMPTY); };
+    sc.onerror = function () { cb(EMPTY); };
+    document.head.appendChild(sc);
+  }
+  function applyAccent() {
+    var st = document.documentElement.style;
+    if (TOPIC.accent) st.setProperty("--accent", TOPIC.accent); else st.removeProperty("--accent");
+    var ink = settings.dark ? TOPIC.accent_ink_dark : TOPIC.accent_ink;
+    if (ink) st.setProperty("--accent-ink", ink); else st.removeProperty("--accent-ink");
+    if (TOPIC.accent) st.setProperty("--hot", TOPIC.accent); else st.removeProperty("--hot");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta && TOPIC.accent) meta.setAttribute("content", TOPIC.accent);
+  }
+  var colored = [];
+  function applyCatColors() {
+    // colori delle categorie definiti in rules.json (per gli argomenti senza colori nel CSS)
+    var st = document.documentElement.style;
+    colored.forEach(function (v) { st.removeProperty(v); });
+    colored = [];
+    DATA.categories.forEach(function (c) {
+      if (c.color) { st.setProperty("--c-" + c.id, c.color); colored.push("--c-" + c.id); }
+    });
+  }
+  function applyTopicChrome() {
+    var title = "Osservatorio " + TOPIC.name;
+    document.title = title;
+    $("#title").textContent = title;
+    $("#tagline").textContent = TOPIC.tagline || "";
+    $("#brand-icon").src = TOPIC.icon || "assets/icon.svg";
+    var fav = document.querySelector('link[rel="icon"]');
+    if (fav && TOPIC.icon) fav.href = TOPIC.icon;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-topic]"), function (el) {
+      var t = el.dataset.topic;
+      el.hidden = !(t === TOPIC.id || (t === "*" && !document.querySelector('[data-topic="' + TOPIC.id + '"]')));
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-topic-name]"), function (el) { el.textContent = TOPIC.name; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-topic-about]"), function (el) { el.textContent = TOPIC.about || ""; });
+    applyAccent();
+  }
+  function renderTopics() {
+    var box = $("#topics"); box.textContent = "";
+    TOPICS.forEach(function (t) {
+      var on = TOPIC && t.id === TOPIC.id;
+      var sub = t.day == null ? "" : "24 ore: " + t.day + (t.day === 1 ? " notizia" : " notizie") + (t.hot ? " · " + t.hot + " da non perdere" : "");
+      var b = h("button", { type: "button", class: "topic", "aria-pressed": on ? "true" : "false", title: "Osservatorio " + t.name,
+        onclick: function () { if (!on) switchTopic(t.id); } },
+        h("img", { src: t.icon || "assets/icon.svg", alt: "", width: 28, height: 28 }),
+        h("span", { class: "topic-txt" }, h("span", { class: "topic-name", text: t.name }), h("span", { class: "topic-sub", text: sub || "\u00a0" })),
+        t.br ? h("span", { class: "topic-br", text: "breaking" }) : null);
+      b.style.setProperty("--t-accent", t.accent || "var(--accent)");
+      box.appendChild(b);
+    });
+  }
+  function switchTopic(id, filters) {
+    var t = topicById(id) || TOPICS[0];
+    if (!t) return;
+    if (TOPIC) LS.tset("lastVisit", Date.now() / 1000);
+    TOPIC = t;
+    LS.set("topic", t.id);
+    favs = new Set(LS.tget("favs", []));
+    myFilters = LS.tget("myfilters", []);
+    prevVisit = LS.tget("lastVisit", 0);
+    applyTopicChrome();
+    renderTopics();
+    $("#feed").textContent = "";
+    loadTopicData(t.id, function (d) {
+      if (TOPIC.id !== t.id) return;
+      DATA = d; PRESETS = DATA.presets || [];
+      index(); applyCatColors();
+      var last = LS.tget("lastFilters", "");
+      if (filters) F = parse(filters);
+      else if (settings.resume && last) F = parse(last);
+      else F = fromPreset(PRESETS.length ? PRESETS[0].id : "custom");
+      if (F.v && F.v !== "custom" && !filters && !last) F = fromPreset(F.v);
+      $("#q").value = F.q;
+      shown = PAGE;
+      $("#newbar").hidden = true;
+      render(); genInfo();
+      // la visita corrente diventa "ultima visita" dopo 10 secondi
+      setTimeout(function () { if (TOPIC.id === t.id) LS.tset("lastVisit", Date.now() / 1000); }, 10000);
+    });
   }
 
   // ---------------------------------------------------------------- avvio
-  if (location.hash.length > 1) F = parse(location.hash.slice(1));
-  else if (settings.resume && LS.get("lastFilters", "")) F = parse(LS.get("lastFilters", ""));
-  else F = fromPreset("selezione");
-  if (F.v && F.v !== "custom" && !location.hash && !LS.get("lastFilters", "")) F = fromPreset(F.v);
-  $("#q").value = F.q;
+  if (!TOPICS.length) TOPICS = [{ id: "bitcoin", name: "Bitcoin", icon: "assets/icon.svg" }];
   saveSettings();
   bind();
   setCollapsed(settings.filtersCollapsed);
-  render();
-  genInfo();
-  setNet(DATA.network);
-  loadNet();
-  setInterval(loadNet, 60000);
+  var start = splitHash();
+  switchTopic(start.topic ? start.topic.id : (start.filters ? "bitcoin" : LS.get("topic", TOPICS[0].id)), start.filters);
   setInterval(poll, 60000);
-  // la visita corrente diventa "ultima visita" dopo 10 secondi
-  setTimeout(function () { LS.set("lastVisit", Date.now() / 1000); }, 10000);
 })();

@@ -1,0 +1,167 @@
+{
+ "bancaditalia": {
+  "err": null,
+  "n": 3,
+  "ok": true
+ },
+ "bdk_rel": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "bitcoindev": {
+  "err": null,
+  "n": 25,
+  "ok": true
+ },
+ "bleeping": {
+  "err": null,
+  "n": 12,
+  "ok": true
+ },
+ "btcmag": {
+  "err": null,
+  "n": 59,
+  "ok": true
+ },
+ "cftc": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "cln_rel": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "coindesk": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "cointelegraph": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "consob": {
+  "err": null,
+  "n": 4,
+  "ok": true
+ },
+ "core_rel": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "corenews": {
+  "err": null,
+  "n": 125,
+  "ok": true
+ },
+ "criptovaluta": {
+  "err": null,
+  "n": 40,
+  "ok": true
+ },
+ "cryptonomist": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "cryptoslate": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "decrypt": {
+  "err": null,
+  "n": 35,
+  "ok": true
+ },
+ "delving": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "esma": {
+  "err": null,
+  "n": 29,
+  "ok": true
+ },
+ "fidelity": {
+  "err": null,
+  "n": 6,
+  "ok": true
+ },
+ "galaxy": {
+  "err": null,
+  "n": 18,
+  "ok": true
+ },
+ "glassnode": {
+  "err": null,
+  "n": 15,
+  "ok": true
+ },
+ "hackernews": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "hashrateindex": {
+  "err": null,
+  "n": 15,
+  "ok": true
+ },
+ "ldk_rel": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "lnd_rel": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "lynalden": {
+  "err": null,
+  "n": 2,
+  "ok": true
+ },
+ "optech": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "reviewclub": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "sec": {
+  "err": null,
+  "n": 25,
+  "ok": true
+ },
+ "stacker": {
+  "err": null,
+  "n": 21,
+  "ok": true
+ },
+ "theblock": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "thn": {
+  "err": null,
+  "n": 50,
+  "ok": true
+ },
+ "unchained": {
+  "err": null,
+  "n": 1,
+  "ok": true
+ }
+}

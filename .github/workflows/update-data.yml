@@ -42,12 +42,12 @@ jobs:
       - name: Controlla la configurazione
         run: python3 scripts/check_config.py
 
-      - name: Genera data.js
+      - name: Genera i dati di tutti gli argomenti
         run: python3 scripts/build_data.py
 
       - name: Salva se ci sono novita'
         run: |
-          git add data.js data/
+          git add data/
           if git diff --cached --quiet; then
             echo "Nessuna novita'"
             exit 0
@@ -56,4 +56,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Aggiorna notizie"
           # se nel frattempo main e' cambiato, si rinuncia: il prossimo giro rigenera tutto
-          git push || { echo "main e' cambiato durante l'esecuzione: salto, riprova il prossimo giro"; exit 0; }
+          git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "main e' cambiato durante l'esecuzione: salto, riprova il prossimo giro"; exit 0; }
