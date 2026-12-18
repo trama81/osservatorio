@@ -9,7 +9,15 @@
   "offtopic_label": "Fuori tema",
   "discard": [
     {
+      "rx": "[぀-ヿ一-鿿가-힯]|comparaci[oó]n|compara[çc][ãa]o|vergleich",
+      "why": "Pagina di confronto o in altra lingua"
+    },
+    {
       "rx": "^[^:]{2,60}\\bvs\\.? [^:]{2,60}(:|$)|\\bcompar(e|ison)\\b.{0,30}\\bvs\\b",
+      "why": "Pagina di confronto"
+    },
+    {
+      "rx": "release intelligence, performance|price comparison|performance (benchmarking )?& price analysis|intelligence, performance & price",
       "why": "Pagina di confronto"
     },
     {
@@ -47,7 +55,7 @@
       "label": "Sicurezza",
       "icon": "i-shield",
       "color": "#c2410c",
-      "rx": "safety|sicurezza|security|alignment|allineamento|misalign|jailbreak|prompt injection|red.?team|vulnerab|exploit|\\bcve-|malware|cyber|hack(ed|er|ers)?\\b|attack|deepfake|misuse|abuso|bioweapon|catastroph|existential|x-risk|interpretab|scheming|deception|sabotage|control|guardrail|harm"
+      "rx": "safety|sicurezza|security|alignment|allineamento|misalign|jailbreak|prompt injection|red.?team|vulnerab|exploit|\\bcve-|malware|cyber|hack(ed|er|ers)?\\b|attack|deepfake|misuse|abuso|bioweapon|catastroph|existential|x-risk|interpretab|scheming|deception|sabotage|loss of control|perdita di controllo|guardrail|harm"
     },
     {
       "id": "policy",
@@ -178,7 +186,7 @@
   "hot": {
     "terms": [
       {
-        "rx": "(launch|release|introduc|unveil|announc|lancia|rilascia|presenta).{0,40}(gpt-?\\d|claude|gemini|llama|grok|deepseek|qwen|mistral|o\\d\\b)|(gpt-?\\d(\\.\\d)?|claude \\w+ \\d(\\.\\d)?|gemini \\d(\\.\\d)?|llama \\d|grok \\d|deepseek[- ]?(v|r)\\d)\\b",
+        "rx": "(launch|release|introduc|unveil|announc|lancia|rilascia|presenta|meet)\\w*.{0,40}(gpt|claude|gemini|llama|grok|deepseek|qwen|mistral|genie|glm|kimi|nova|ergo|\\bo\\d\\b)|(gpt-?\\d(\\.\\d)?|claude \\w+ \\d(\\.\\d)?|gemini \\d(\\.\\d)? \\w+|gemini \\d|llama \\d|grok \\d|deepseek[- ]?(v|r)\\d|mistral (large|medium|small)? ?\\d|genie \\d|glm-?\\d|kimi k\\d|qwen ?\\d)\\b",
         "w": 3
       },
       {
@@ -228,9 +236,25 @@
       {
         "rx": "\\bweekly\\b|newsletter|roundup|recap|#\\d+$",
         "w": -2
+      },
+      {
+        "rx": "conceal|nascond|sabotag|deceiv|decept|ingann|scheming|misalign|reward hack|evaluation awareness|eval awareness|self-preserv|autoconserv|sandbagg|exfiltrat|alignment faking|covert|di nascosto|cancella prove|hide|hiding",
+        "w": 4
+      },
+      {
+        "rx": "\\blean\\b|riemann|formal(ly)? (proof|verif)|verifica formale|p ?(≠|!=|vs\\.?) ?np|vp ?≠ ?vnp|open problem|problema aperto|erd[őo]s",
+        "w": 3
+      },
+      {
+        "rx": "case study|customer story|how \\w+ (uses|used|scales|scaled|built|builds)|sees improvements|podcast|episode|now available in|reseller|partner (network|program)|webinar|summit|hiring|we're hiring|careers|congratulazioni|auguri|newsletter",
+        "w": -4
+      },
+      {
+        "rx": "price comparison|release intelligence|vs\\.? .{0,40}(performance|price|benchmark)",
+        "w": -5
       }
     ],
-    "primary_source_bonus": 2,
+    "primary_source_bonus": 1,
     "per_extra_source": 2,
     "max_coverage_bonus": 6,
     "category_bonus": {
