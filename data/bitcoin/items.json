@@ -563,7 +563,8 @@
 "to": "Strategy Daily, Day 5 (Dec 17): +8% bounce, mNAV back around 1",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "12db1dfe5357": {
 "id": "12db1dfe5357",
@@ -593,7 +594,8 @@
 "to": "TheGreyCow: UTXO lineage tracking and coin selection across KYC and non-KYC origins",
 "so": "If you move bitcoin in and out of KYC environments, one careless spend can link coins you wanted to keep apart, or undo a coinjoin. I built TheGreyCow to catch that before you sign. It is a local, read-only wallet companion.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "13cb8a387c28": {
 "id": "13cb8a387c28",
@@ -654,7 +656,8 @@
 "to": "Tutti se la prendono con Bitcoin, ma è il sistema finanziario tradizionale a essere sotto attacco",
 "so": "Banche, assicurazioni e piattaforme di investimento nel mirino degli hacker. Bitcoin però... continua a funzionare. L'articolo Tutti se la prendono con Bitcoin, ma è il sistema finanziario tradizionale a essere sotto attacco proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "164868bf65a2": {
 "id": "164868bf65a2",
@@ -725,7 +728,8 @@
 "to": "Altro che Bitcoin: Stellantis perde il 73% da inizio anno | Serve un +960% per tornare ai massimi",
 "so": "Una lezione sulla volatilità dei mercati, anche per chi guarda con sufficienza al mondo delle criptovalute. L'articolo Altro che Bitcoin: Stellantis perde il 73% da inizio anno | Serve un +960% per tornare ai massimi proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "188fe14d80fa": {
 "id": "188fe14d80fa",
@@ -897,7 +901,8 @@
 "to": "Bitcoin Custody in the Age of AI with Alex Leishman",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "1dc3fb1466c9": {
 "id": "1dc3fb1466c9",
@@ -937,7 +942,8 @@
 "to": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
 "so": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "1f668e9aff70": {
 "id": "1f668e9aff70",
@@ -1079,7 +1085,8 @@
 "to": "ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "22887545355e": {
 "id": "22887545355e",
@@ -1130,7 +1137,8 @@
 "to": "Jim Cramer punta sull’oro e limita Bitcoin al 2% del portafoglio | paura per la sicurezza",
 "so": "Jim Cramer parla di oro e Bitcoin nella sua ultima apparizione pubblica: colloca i due asset su due mondi diversi. L'articolo Jim Cramer punta sull’oro e limita Bitcoin al 2% del portafoglio | paura per la sicurezza proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "23cae1bd348c": {
 "id": "23cae1bd348c",
@@ -1636,7 +1644,8 @@
 "to": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
 "so": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "381e5c6682e6": {
 "id": "381e5c6682e6",
@@ -1657,7 +1666,8 @@
 "to": "Software wallets badly need funding for security",
 "so": "I wrote a long post about this on X over here but I’m also sharing it here to spread awareness. Over the past several days, I have been scanning for malicious Electrum servers exploiting the RBF bug and reporting them. To summarize: There are dozens of Electrum servers being used in an attempt to rob users.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "3977817e7550": {
 "id": "3977817e7550",
@@ -1667,7 +1677,8 @@
 "to": "È un super rialzo per Bitcoin, crypto e azionario tech: il dollaro aiuta l’appetito per il rischio",
 "so": "È un ottimo pomeriggio per tutti gli asset risk-on: gain così non si vedevano da tempo. A Wall Street è Nvidia a guidare. L'articolo È un super rialzo per Bitcoin, crypto e azionario tech: il dollaro aiuta l’appetito per il rischio proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "398eda4621ba": {
 "id": "398eda4621ba",
@@ -1749,7 +1760,8 @@
 "to": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "3b51c663627b": {
 "id": "3b51c663627b",
@@ -1873,7 +1885,8 @@
 "to": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "3f7cfb7c7d37": {
 "id": "3f7cfb7c7d37",
@@ -1913,7 +1926,8 @@
 "to": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "40a471cf2d73": {
 "id": "40a471cf2d73",
@@ -1923,7 +1937,8 @@
 "to": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
 "so": "I’d like cryptographic review of ark0-rescue , a VOLE-in-the-head proof of seed knowledge. Ark-0, an experimental signet that may be reset at any time, accepts it in place of an elliptic curve signature in executed P2MR leaves. This rescue lane is not a proposal for Bitcoin.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "40f78eab3809": {
 "id": "40f78eab3809",
@@ -2374,7 +2389,8 @@
 "to": "A small SHRINCS signature verification lab with fixed test vectors (regtest, offline)",
 "so": "Draft for discussion. Experimental and unaudited. Test data and fake keys only. Hi all, I build BTCGuardiansHQ ( GitHub ), an unaudited open-source inheritance prototype. It is regtest/Signet only, with mainnet locked. It adds no post-quantum signatures and makes no post-quantum claims.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "4e5c8726cfb8": {
 "id": "4e5c8726cfb8",
@@ -2485,7 +2501,8 @@
 "to": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
 "so": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "51a142904a17": {
 "id": "51a142904a17",
@@ -2556,7 +2573,8 @@
 "to": "Bitcoin ed Ethereum rimbalzano insieme al petrolio | Anche Wall Street è a caccia del recupero",
 "so": "Bitcoin ed Ethereum risalgono dopo tre giorni in rosso, Wall Street ieri ha chiuso in positivo. Ogg tocca anche alla BCE. L'articolo Bitcoin ed Ethereum rimbalzano insieme al petrolio | Anche Wall Street è a caccia del recupero proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "537ed1199f1d": {
 "id": "537ed1199f1d",
@@ -2738,7 +2756,8 @@
 "to": "Buongiorno Borse, 17 dicembre: tech in rialzo, Bitcoin cerca il recupero nel giorno della BCE | La diretta",
 "so": "I maxi accordi tra i big del tech rilanciano i mercati azionari e crypto. Oggi occhi puntati sulle decisioni di politica monetaria di BCE e Bank of England. L'articolo Buongiorno Borse, 17 dicembre: tech in rialzo, Bitcoin cerca il recupero nel giorno della BCE | La diretta proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "5d94a5e1740f": {
 "id": "5d94a5e1740f",
@@ -2758,7 +2777,8 @@
 "to": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "5e70f533d805": {
 "id": "5e70f533d805",
@@ -3144,7 +3164,8 @@
 "to": "Matt Cole: Bitcoin’s Upgrade A “Buy The News” Event",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "6d181fbae688": {
 "id": "6d181fbae688",
@@ -3245,7 +3266,8 @@
 "to": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
 "so": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "701d7697e406": {
 "id": "701d7697e406",
@@ -3265,7 +3287,8 @@
 "to": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
 "so": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "705bd8e34d98": {
 "id": "705bd8e34d98",
@@ -4069,7 +4092,8 @@
 "to": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "8df3b706ac9c": {
 "id": "8df3b706ac9c",
@@ -4263,7 +4287,8 @@
 "to": "For the first time in three years, bitcoin is falling harder than other coins",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "945176581ec8": {
 "id": "945176581ec8",
@@ -4333,7 +4358,8 @@
 "to": "Bitcoin, da luglio 2025 calo fino al 71% rispetto all’S&P 500, vicino a quello del 2021-2022",
 "so": "Bitcoin è in calo nel 2026 sia in dollari sia in euro, ma la moneta unica debole riduce le perdite nell'Eurozona. L'articolo Bitcoin, da luglio 2025 calo fino al 71% rispetto all’S&P 500, vicino a quello del 2021-2022 proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "95ef151a9b38": {
 "id": "95ef151a9b38",
@@ -4394,7 +4420,8 @@
 "to": "L’intelligenza artificiale ora minaccia anche l’inflazione (e Bitcoin): l’allarme di Austan Goolsbee",
 "so": "Arriva l'allarme da un noto falco della Federal Reserve, che dal 2027 tornerà a votare per i tassi. L'articolo L’intelligenza artificiale ora minaccia anche l’inflazione (e Bitcoin): l’allarme di Austan Goolsbee proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "98640136faee": {
 "id": "98640136faee",
@@ -4709,7 +4736,8 @@
 "to": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "a4d02b18a0b2": {
 "id": "a4d02b18a0b2",
@@ -4739,7 +4767,8 @@
 "to": "Willem Middelkoop Sees Bitcoin Bottom At $35K Before “Unbelievable Moves To The Upside”",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "a68224f27797": {
 "id": "a68224f27797",
@@ -4749,7 +4778,8 @@
 "to": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "a6b2bdbe694a": {
 "id": "a6b2bdbe694a",
@@ -4789,7 +4819,8 @@
 "to": "Più di 900.000 Bitcoin “vulnerabili” spostati in 10 giorni: sono gli exchange che migrano verso la sicurezza",
 "so": "Scendono a 6,35 milioni i Bitcoin esposti al rischio quantistico. Rimane aperto il dibattito sul destino dei BTC di Satoshi. L'articolo Più di 900.000 Bitcoin “vulnerabili” spostati in 10 giorni: sono gli exchange che migrano verso la sicurezza proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "a7f05acde71f": {
 "id": "a7f05acde71f",
@@ -4962,7 +4993,8 @@
 "to": "Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "b074633ea4e1": {
 "id": "b074633ea4e1",
@@ -5002,7 +5034,8 @@
 "to": "Biggest Channel Opened Today (4.5 BTC) + New Node Spotlight (033ebb937c60f860c…)",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "lightning"
 },
 "b134c4e1bd19": {
 "id": "b134c4e1bd19",
@@ -5073,7 +5106,8 @@
 "to": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "b2ab445db29e": {
 "id": "b2ab445db29e",
@@ -5216,7 +5250,8 @@
 "to": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
 "so": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "b75bee7d6af1": {
 "id": "b75bee7d6af1",
@@ -5377,7 +5412,8 @@
 "to": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
 "so": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "bc8521e845de": {
 "id": "bc8521e845de",
@@ -5519,7 +5555,8 @@
 "to": "Bitcoin Look Back: Notable Developments in 2026",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "bf577beb388c": {
 "id": "bf577beb388c",
@@ -5784,7 +5821,8 @@
 "to": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "c7c26a4f0da7": {
 "id": "c7c26a4f0da7",
@@ -5825,7 +5863,8 @@
 "to": "The end of Anna's Archive.",
 "so": "",
 "lang": "en",
-"seen": 1797615142
+"seen": 1797615142,
+"ac": "altro"
 },
 "c8ae27052736": {
 "id": "c8ae27052736",
@@ -5846,6 +5885,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"c95cbf15df9a": {
+"id": "c95cbf15df9a",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+"d": 1797631749,
+"to": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+"so": "",
+"lang": "en",
+"seen": 1797632238
 },
 "c9aef2424b97": {
 "id": "c9aef2424b97",
@@ -5895,7 +5944,8 @@
 "to": "Metaplanet Daily, Day 5 (Dec 17): +4.8% into tonight's shareholder vote",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "cae207d7b55f": {
 "id": "cae207d7b55f",
@@ -6016,7 +6066,8 @@
 "to": "L’AI di OpenAI ha individuato un punto debole nella crittografia di Bitcoin, ma non si potrà sfruttare",
 "so": "Una scoperta matematica di rilievo teorico, che apre nuove strade alla ricerca crittografica. L'articolo L’AI di OpenAI ha individuato un punto debole nella crittografia di Bitcoin, ma non si potrà sfruttare proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "ce89ab4e419c": {
 "id": "ce89ab4e419c",
@@ -6127,7 +6178,8 @@
 "to": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "d16d968ef248": {
 "id": "d16d968ef248",
@@ -6270,7 +6322,8 @@
 "to": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
 "so": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "d54fb34bad31": {
 "id": "d54fb34bad31",
@@ -6321,7 +6374,8 @@
 "to": "ZK-Guardian: server-less seed recovery with guardians and a DLEQ proof (design review request)",
 "so": "Hi all. I’m building ZK-Guardian, an open-source (Apache-2.0) prototype for recovering a BIP-39 wallet without a custodian or a server, and I’d value critique of the design before it goes any further. Edit (Dec 18): the passphrase-based identity and real-phone guardians are now implemented; see the update in reply 2 .",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "d790539851a5": {
 "id": "d790539851a5",
@@ -6594,7 +6648,8 @@
 "to": "Bitcoin's scariest signal is here and it has a bullish history",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "e151edb82873": {
 "id": "e151edb82873",
@@ -6809,7 +6864,8 @@
 "to": "BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
 "so": "If an attacker could forge a Bitcoin signature, could Bitcoin’s own block history still help protect a payment? BIP Q-Day explores an opt-in output that requires both a conventional signature and a payment-specific second factor authorization recorded before the corresponding secret is disclosed and such secret’s validity depending on…",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "e79eb756a4d3": {
 "id": "e79eb756a4d3",
@@ -6870,7 +6926,8 @@
 "to": "Bitcoin Core 31.4rc1 release candidate is available",
 "so": "[-- Attachment 1.1: Type: text/plain, Size: 925 bytes --] Binaries for Bitcoin Core version v31.4rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-31.4/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v31.4rc1 This is a release candidate for a new minor version release.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "e9c215e015a5": {
 "id": "e9c215e015a5",
@@ -6971,7 +7028,8 @@
 "to": "Why Bitcoin Is The Cybersecurity Highground",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "ecb86eb37ee6": {
 "id": "ecb86eb37ee6",
@@ -7042,7 +7100,8 @@
 "to": "Calendar-slotted stateful signing and role-encoded seed phrases for SHRINCS",
 "so": "[-- Attachment 1: Type: text/plain, Size: 13697 bytes --] Hello all, Apologies in advance: I am a radiologist, not a cryptographer or computer scientist, and would normally not post here.",
 "lang": "en",
-"seen": 1797595112
+"seen": 1797595112,
+"ac": "protocollo"
 },
 "f0a4309c33aa": {
 "id": "f0a4309c33aa",
@@ -7124,7 +7183,8 @@
 "to": "Latest Strikes Comeback - #43 to #50 - October to December",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "adozione"
 },
 "f3ca68c4d2a0": {
 "id": "f3ca68c4d2a0",
@@ -7185,7 +7245,8 @@
 "to": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
 "so": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it.",
 "lang": "en",
-"seen": 1797595023
+"seen": 1797595023,
+"ac": "sicurezza"
 },
 "f6c7f3062396": {
 "id": "f6c7f3062396",
@@ -7235,7 +7296,8 @@
 "to": "Issue Nº 1 Cover Tee",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "altro"
 },
 "f82d9f48ec2f": {
 "id": "f82d9f48ec2f",
@@ -7255,7 +7317,8 @@
 "to": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "f8922f5f4439": {
 "id": "f8922f5f4439",
@@ -7315,7 +7378,8 @@
 "to": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
 "so": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "fa91ea7e59ac": {
 "id": "fa91ea7e59ac",

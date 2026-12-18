@@ -15,9 +15,9 @@
   "ok": true
  },
  "axios": {
-  "err": "HTTPError: HTTP Error 404: Not Found",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "corriere": {
   "err": null,
@@ -31,12 +31,12 @@
  },
  "deepmind": {
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {
   "err": null,
-  "n": 50,
+  "n": 52,
   "ok": true
  },
  "filippo": {
