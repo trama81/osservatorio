@@ -22,7 +22,8 @@ config/topics/<id>/sources.json     fonti dell'argomento (URL, genere, lingua, f
 config/topics/<id>/rules.json       regole dell'argomento (categorie, scartate, punteggio, vicende, viste)
 scripts/build_data.py               per ogni argomento: feed -> filtro -> classificazione -> vicende -> punteggio -> traduzione
 scripts/translate.py                traduzione EN->IT offline e gratuita (modello Argos/OPUS-MT con ctranslate2)
-data/<id>/data.js                   dati mostrati dal sito per l'argomento
+data/<id>/data.js                   dati mostrati dal sito (ultimi 7 giorni)
+data/<id>/data-old.js               giorni precedenti, scaricati solo quando servono
 data/<id>/items.json                archivio delle notizie degli ultimi 30 giorni
 data/<id>/status.json               stato di ogni sorgente all'ultimo aggiornamento
 data/topics.js                      riepilogo per i riquadri in alto
