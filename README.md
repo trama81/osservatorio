@@ -76,7 +76,7 @@ Allo stesso modo il `rules.json` dell'argomento contiene parole chiave, categori
 
 ## Report settimanale
 
-Ogni lunedì alle 6:00 UTC il workflow **Report settimanale** chiede a un modello Gemini una sintesi in italiano delle notizie tenute negli ultimi 7 giorni, per ogni argomento. Il testo finisce in `data/<argomento>/reports.js` (ultime 26 settimane) e il sito lo mostra nella scheda "Report settimanale".
+Ogni lunedì alle 6:00 UTC il workflow **Report settimanale** chiede a un modello Gemini una sintesi in italiano delle notizie tenute negli ultimi 7 giorni, per ogni argomento. Il testo finisce in `data/<argomento>/reports.js` (ultime 26 settimane) e il sito lo mostra nella scheda "Report settimanale". Ogni report si può scaricare in PDF o Markdown: i file sono in `data/<argomento>/reports/`, creati da `scripts/report_files.py`.
 
 Per attivarlo, gratis:
 
