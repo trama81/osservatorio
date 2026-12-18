@@ -250,6 +250,11 @@ si uniscono togliendo i doppioni, e se la pagina resta aperta i giorni precedent
 `localStorage` del browser, separati per argomento. Dopo modifiche ad `app.js` o `styles.css` va aumentato
 `?v=` in `index.html` (cache di Pages di 10 minuti).
 
+**Anteprima del link**: i tag `og:*` e `twitter:card` in `index.html` danno titolo, descrizione e immagine
+(`assets/og-image.png`, 1200×630) quando si condivide il sito. L'immagine e `og:url` usano l'indirizzo completo:
+se il repository cambia nome, o si aggiunge un argomento, vanno aggiornati (e l'immagine rifatta). Le app di
+messaggistica tengono l'anteprima in cache per giorni.
+
 ## 8. Operazioni comuni
 
 | Voglio… | Cosa fare |
