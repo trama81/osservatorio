@@ -10,9 +10,9 @@
   "ok": true
  },
  "btcmag": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 60,
+  "ok": true
  },
  "cftc": {
   "err": null,
@@ -25,9 +25,9 @@
   "ok": true
  },
  "coindesk": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests; HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "cointelegraph": {
   "err": null,
@@ -35,9 +35,9 @@
   "ok": true
  },
  "consob": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 5,
+  "ok": true
  },
  "core_rel": {
   "err": null,
@@ -85,9 +85,9 @@
   "ok": true
  },
  "galaxy": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 18,
+  "ok": true
  },
  "glassnode": {
   "err": null,
