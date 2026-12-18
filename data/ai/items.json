@@ -719,6 +719,16 @@
 "lang": "en",
 "seen": 1797614242
 },
+"0a9fb65367af": {
+"id": "0a9fb65367af",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45VHdNdVhGeG1fRmRlbGlKTTJjX2JjQ1Z5NFBRdFMyRkVpRDFZSHVzU2JramFhdEhpc3NYYnREelRueUZTdWwyUDJGZ3Q4aWhjekZ2eGI1RGtaTWxJT0gySHctUWw?oc=5",
+"d": 1796364634,
+"to": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797619671
+},
 "0aee02e94c3a": {
 "id": "0aee02e94c3a",
 "s": "epoch",
@@ -1168,6 +1178,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"1325f7ab4ffb": {
+"id": "1325f7ab4ffb",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREtva0c2cExQM1N1aXF5MF9yTmRhYVNFY1h6MmJtTGtudThtbTJ6WUZVa1J6dnNxTWwyeFAyUlNYajNVQkVva1ZZdHJGX2FNSG1ZSjZ6THBoX21OUm5qSGNFQWVzRmhFeVJqak9JbTZ0YTV4Z2ZvdmJpWmptWE45bHZzd0pFeGV1QmJ0ZExKaGpLMjhQYnVkWTRVUnp1d2J1d1ZF?oc=5",
+"d": 1797389400,
+"to": "The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out",
+"so": "",
+"lang": "en",
+"seen": 1797619671
 },
 "135c73b2ae4e": {
 "id": "135c73b2ae4e",
@@ -3419,6 +3439,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"36d2d133365c": {
+"id": "36d2d133365c",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1VEbnlzYWVCSl9ncjlXUi1IeV9Jam9BOXBGb3FpdnE2eTJmaW42ekl4MUVRbl9DTzRHSzBFT3ZFaWRqVDJkeFJ6RDQ4OXV1UDlLenoxaEZKTWlCVXZtZkVQWFdTaHpzS2dCSUM0alJ4NmY4eW1UbWNwYWRmQ3NQTWE5MGk?oc=5",
+"d": 1797616140,
+"to": "U.S. Growth Forecast Looks Rosier, CBO Says",
+"so": "",
+"lang": "en",
+"seen": 1797619671
+},
 "370edfa77922": {
 "id": "370edfa77922",
 "s": "corriere",
@@ -3988,6 +4018,16 @@
 "so": "GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate management. Generated candidates must claim query-local visited state, and promising candidates must update an ordered frontier that controls future expansion.",
 "lang": "en",
 "seen": 1797598342
+},
+"3f747330cd5f": {
+"id": "3f747330cd5f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+"d": 1797550745,
+"to": "Micron flags pressure on chip demand from export controls, China weakness",
+"so": "",
+"lang": "en",
+"seen": 1797619671
 },
 "3f804c343f94": {
 "id": "3f804c343f94",
@@ -9308,6 +9348,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797606164
+},
+"98cab045451a": {
+"id": "98cab045451a",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1VnOHJfeTZWaXU5Rjg5bVNmeUw1UXhrbC1BNXd5Wm1WaGx4TG5TWWhfMG5ydk5vOUJRVExlcjQ3S3NQdFFScFlLYUs1TWVySmVyZGZpZFdrNG9sNTlKczRvSWV3SnVNd0pHM0VReG9VR19fOXJvdGRpeHVZTEh4eHRIVzRzeUxXeGc?oc=5",
+"d": 1797617384,
+"to": "Vibe CLI 3.1.4 to 3.2.1",
+"so": "",
+"lang": "en",
+"seen": 1797619671
 },
 "98db66f290e5": {
 "id": "98db66f290e5",
