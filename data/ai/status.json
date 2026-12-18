@@ -31,7 +31,7 @@
  },
  "deepmind": {
   "err": null,
-  "n": 5,
+  "n": 100,
   "ok": true
  },
  "filippo": {
@@ -41,7 +41,7 @@
  },
  "garante": {
   "err": null,
-  "n": 34,
+  "n": 35,
   "ok": true
  },
  "github": {
@@ -60,9 +60,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "err": null,
@@ -81,7 +81,7 @@
  },
  "importai": {
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -101,7 +101,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 74,
+  "n": 75,
   "ok": true
  },
  "mitnews": {
@@ -176,7 +176,7 @@
  },
  "zvi": {
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

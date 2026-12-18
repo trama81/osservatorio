@@ -21,7 +21,7 @@
  },
  "btcmag": {
   "err": null,
-  "n": 59,
+  "n": 58,
   "ok": true
  },
  "cftc": {
@@ -60,14 +60,14 @@
   "ok": true
  },
  "criptovaluta": {
-  "err": null,
-  "n": 40,
-  "ok": true
- },
- "cryptonomist": {
-  "err": "HTTPError: HTTP Error 415: Unsupported Media Type",
+  "err": "TimeoutError: The read operation timed out",
   "n": 0,
   "ok": false
+ },
+ "cryptonomist": {
+  "err": null,
+  "n": 10,
+  "ok": true
  },
  "cryptoslate": {
   "err": null,

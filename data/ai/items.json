@@ -679,6 +679,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0c408eb57745": {
+"id": "0c408eb57745",
+"s": "hackernews",
+"u": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+"d": 1797509521,
+"to": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+"so": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 426 Comments: 490",
+"lang": "en",
+"seen": 1797604340
+},
 "0c46899eb22a": {
 "id": "0c46899eb22a",
 "s": "anthropic",
@@ -2468,6 +2478,16 @@
 "so": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work.",
 "lang": "en",
 "seen": 1797598342
+},
+"2dd8ae7aa3d3": {
+"id": "2dd8ae7aa3d3",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzRsTGdkZXdYSnRlaVlwUWVLVVUzTnJLRTVnanBCdzRhWWZSQlJ6ekZUbWdLbVR5YV9oeklZR2EweWxnMVNZaEV0dHpLcHpZNnFXand0YlppMDR6b2RPVDRCaUJhcXEyQzgzeG5wc1lTVmJleXhjbW9xVmN0ZzM2aUlBUklEVnh4YTZySFEzWmtBXzFDa3Z6bHJRYXU3VG5NSVdtcFoyNGFtV29TTEhCWA?oc=5",
+"d": 1797597705,
+"to": "German upper house supports review that could lead to AfD ban",
+"so": "",
+"lang": "en",
+"seen": 1797604340
 },
 "2ddf4755a9c5": {
 "id": "2ddf4755a9c5",
@@ -5699,6 +5719,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6551e3edc8c4": {
+"id": "6551e3edc8c4",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1FoZVFwVnpxMkxKMWJabTVPWG4zWkZUYnYwX09zcGFMWWI5T2F1T0FUMk4xdDQ4OUozcUJBWk9qQndVSnM3a052YUtJdXZYZWVaN3ZxVXFoQXBtMFQ3X2E0RVIwWU56bU04bkFrTkNrUDhtdUQ5Ykpsb1J4RnBHNTNlS2QyV1NQWHZB?oc=5",
+"d": 1797528282,
+"to": "Congress Sends Trump a Bipartisan Public Lands Bill",
+"so": "",
+"lang": "en",
+"seen": 1797604340
+},
 "65560f1aecef": {
 "id": "65560f1aecef",
 "s": "anthropic",
@@ -8059,6 +8089,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"973ef3aef236": {
+"id": "973ef3aef236",
+"s": "hackernews",
+"u": "https://enshittification.peng.ly/",
+"d": 1797596645,
+"to": "Show HN: Everything Is Shit Now",
+"so": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 434 Comments: 203",
+"lang": "en",
+"seen": 1797604340
+},
 "977f790c846a": {
 "id": "977f790c846a",
 "s": "nature",
@@ -9608,6 +9648,16 @@
 "so": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
 "lang": "en",
 "seen": 1797598342
+},
+"b3cf6d3a3f55": {
+"id": "b3cf6d3a3f55",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSUVfYXEzSnJEYkl3ZGVOQVVwcFp2T0w4YjlRZVFkWWFyd1lXa2Q4WllreEd2b28zWHhEel9LbkdLNDF1UkJOUDA5U0M0Ui1vS0czQTFWcF82SjVMVEp1WVJOaTViVmRmMkdNMS1SUlNRVGx6dGJrYTRTYVBybHBBR1pSeXk5LUp3cTM5aUhZLWNMeUhZQ25sUkdCbmZqMlNjTGlFX0dKbmRRdDRsUWpCMzk0ZUV4NGs?oc=5",
+"d": 1797550854,
+"to": "Claude Sonnet 4.6 was removed from the model selector and model list | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797604340
 },
 "b3d207bd8518": {
 "id": "b3d207bd8518",
@@ -11489,6 +11539,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"d67386f14c99": {
+"id": "d67386f14c99",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+"d": 1797593177,
+"to": "Micron shares slide as export curbs, weak China demand cloud outlook",
+"so": "",
+"lang": "en",
+"seen": 1797604340
+},
 "d6cc3ca5b1c4": {
 "id": "d6cc3ca5b1c4",
 "s": "anthropic",
@@ -11518,6 +11578,16 @@
 "so": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back.",
 "lang": "en",
 "seen": 1797598342
+},
+"d704da09f770": {
+"id": "d704da09f770",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
+"d": 1797459120,
+"to": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market",
+"so": "",
+"lang": "en",
+"seen": 1797604340
 },
 "d775c010c7f3": {
 "id": "d775c010c7f3",
@@ -12148,6 +12218,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e4d9d3308a8b": {
+"id": "e4d9d3308a8b",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVhIaVktNFFMclpmNHp2YVhtdUF4OGdiVUgxRWQzblUyazRVd2hIWTZqSXRhcWZvS3ltTkstUGhiNTUtcHJZUnF1ZFR6MEtvdjZ6V0x0Tml0aWgxYUJHQURnbEJuQ29CalVxS0FYeTh5R3QyQW9WTEl1OXpRd1c4TlhGZlI3QVRCaGZWbThCMjNjc2p4TU9F?oc=5",
+"d": 1797545659,
+"to": "FCC Eases Local Ownership Rules for Broadcasters",
+"so": "",
+"lang": "en",
+"seen": 1797604340
 },
 "e503fa77f7d2": {
 "id": "e503fa77f7d2",
