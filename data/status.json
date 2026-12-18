@@ -45,9 +45,9 @@
   "ok": true
  },
  "consob": {
-  "err": null,
-  "n": 5,
-  "ok": true
+  "err": "HTTPError: HTTP Error 429: Too Many Requests",
+  "n": 0,
+  "ok": false
  },
  "core_rel": {
   "err": null,
@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 29,
+  "n": 30,
   "ok": true
  },
  "fidelity": {
