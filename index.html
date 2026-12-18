@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -29,7 +29,7 @@
   <nav class="top-actions" aria-label="Azioni">
     <button type="button" class="btn ghost" id="btn-how">Come funziona</button>
     <button type="button" class="btn ghost" id="btn-settings" aria-label="Impostazioni">Impostazioni</button>
-    <button type="button" class="btn icon" id="btn-theme" aria-label="Cambia tema" title="Tema chiaro/scuro">◐</button>
+    <button type="button" class="btn icon" id="btn-theme" aria-label="Passa al tema scuro" title="Passa al tema scuro"><svg class="ico-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z" fill="currentColor"/></svg><svg class="ico-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></button>
   </nav>
 </header>
 
@@ -107,30 +107,32 @@
 <dialog id="dlg-how" class="dlg">
   <form method="dialog"><button class="dlg-x" aria-label="Chiudi">×</button></form>
   <h2>Come funziona</h2>
-  <p>L'osservatorio segue più argomenti, scelti con i riquadri in alto. Ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri.</p>
-  <p>Per <b data-topic-name></b>, ogni ora uno script raccoglie le notizie da fonti pubbliche (<span data-topic-about></span>). Le notizie in inglese vengono tradotte automaticamente in italiano; il link porta sempre all'articolo originale.</p>
-  <h3>Classificazione</h3>
+  <p>L'osservatorio raccoglie, seleziona e traduce in italiano le notizie su più argomenti. Scegli l'argomento con i riquadri in alto: ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri, e un suo indirizzo (es. <code>#ai</code>) da salvare nei preferiti del browser.</p>
+  <h3>Da dove arrivano le notizie</h3>
+  <p>Per <b data-topic-name></b> ogni ora uno script legge <b id="how-nsrc"></b> fonti pubbliche (<span data-topic-about></span>), quasi tutte tramite feed RSS. Le notizie in inglese vengono tradotte automaticamente in italiano (Argos Translate, senza servizi esterni); il titolo porta sempre all'articolo originale. Se il sito resta aperto, le notizie nuove compaiono da sole.</p>
+  <details class="how-src"><summary>Elenco delle fonti di <span data-topic-name></span></summary><ul id="how-sources"></ul></details>
+  <h3>Come vengono scelte</h3>
   <ul>
-    <li><b>Categoria</b>: di cosa si parla, assegnata con regole a parole chiave sul titolo e sulla sintesi.</li>
-    <li data-topic="bitcoin"><b>Scartate</b>: altcoin, previsioni di prezzo, classifiche, contenuti promozionali, podcast, raccolte fondi e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
-    <li data-topic="bitcoin"><b>Da non perdere</b> (barra colorata): punteggio che premia la copertura da più fonti, le fonti primarie (Bitcoin Core, Optech, SEC, CFTC) e i termini ad alto impatto (vulnerabilità, soft fork, hack, ETF, leggi).</li>
-    <li data-topic="bitcoin"><b>Priorità</b>: contano di più gli spazi dove scrivono gli sviluppatori (mailing list bitcoindev, Delving Bitcoin, Optech, Bitcoin Core), la sicurezza, le minacce dell'AI e dei computer quantistici e la risposta di community e governance.</li>
-    <li data-topic="ai"><b>Scartate</b>: notizie fuori tema, contenuti promozionali, classifiche, previsioni di borsa, guide di base e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
-    <li data-topic="ai"><b>Da non perdere</b> (barra colorata): punteggio che premia la copertura da più fonti, le fonti primarie (OpenAI, Anthropic, Google DeepMind, AISI, Garante Privacy) e i termini ad alto impatto (nuovi modelli, leggi, acquisizioni, cause, vulnerabilità, risultati scientifici).</li>
-    <li data-topic="*"><b>Scartate</b>: notizie fuori tema, promozionali o oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
-    <li data-topic="*"><b>Da non perdere</b> (barra colorata): punteggio che premia la copertura da più fonti, le fonti primarie e i termini ad alto impatto.</li>
-    <li><b>Breaking</b>: al massimo 3 notizie con punteggio molto alto nelle ultime 24 ore.</li>
-    <li><b>La vicenda</b>: notizie simili di fonti diverse vengono raggruppate; la principale resta nel feed, le altre sono «correlate».</li>
+    <li><b>Categoria</b>: di cosa si parla, assegnata con parole chiave sul titolo e sulla sintesi.</li>
+    <li data-topic="bitcoin"><b>Scartate</b>: altcoin, previsioni di prezzo, classifiche, contenuti promozionali, podcast, raccolte fondi e le voci oltre la quota giornaliera di ogni fonte.</li>
+    <li data-topic="bitcoin"><b>Da non perdere</b> (barra colorata): premia la copertura da più fonti, le fonti primarie (Bitcoin Core, Optech, SEC, CFTC) e i temi ad alto impatto (vulnerabilità, soft fork, hack, ETF, leggi). Contano di più gli spazi degli sviluppatori, la sicurezza, le minacce dell'AI e dei computer quantistici e la risposta della community.</li>
+    <li data-topic="ai"><b>Scartate</b>: notizie fuori tema, contenuti promozionali, classifiche, previsioni di borsa, guide di base, pagine di confronto e le voci oltre la quota giornaliera di ogni fonte.</li>
+    <li data-topic="ai"><b>Da non perdere</b> (barra colorata): premia la copertura da più fonti, i laboratori e le istituzioni (OpenAI, Anthropic, Google DeepMind, AISI, Garante Privacy) e i temi ad alto impatto: nuovi modelli, comportamenti imprevisti dei modelli, leggi, cause, acquisizioni, risultati scientifici. Pesano meno case study, podcast e annunci di routine.</li>
+    <li data-topic="*"><b>Scartate</b>: notizie fuori tema, promozionali o oltre la quota giornaliera di ogni fonte.</li>
+    <li data-topic="*"><b>Da non perdere</b> (barra colorata): premia la copertura da più fonti, le fonti primarie e i temi ad alto impatto.</li>
+    <li><b>Breaking</b>: al massimo 3 notizie con punteggio molto alto nelle ultime 24 ore, in cima al feed.</li>
+    <li><b>La vicenda</b>: notizie simili di fonti diverse vengono raggruppate; nel feed resta la principale, le altre si aprono come «correlate».</li>
+  </ul>
+  <h3>Come usarlo</h3>
+  <ul>
+    <li><b>Vista</b>: combinazioni di filtri già pronte. Con «Salva vista» aggiungi le tue, che compaiono nello stesso riquadro.</li>
+    <li><b>Periodo, Categoria e Fonte</b>: restringono il feed; Categoria e Fonte si comprimono cliccando sul titolo, e tutto il pannello si chiude con «Comprimi».</li>
+    <li><b>Cerca</b>: premi <kbd>/</kbd> e scrivi; cerca in titoli, sintesi e fonti.</li>
+    <li><b>Preferiti</b> (♡), <b>Solo da non perdere</b> e <b>Mostra scartate</b> per vedere anche quello che è stato escluso, con il motivo.</li>
+    <li><b>Impostazioni</b>: tema, apertura dei link, titoli originali, segnalazione delle novità dall'ultima visita.</li>
   </ul>
   <h3>Privacy</h3>
   <p>Nessun account e nessun tracciamento: preferenze, preferiti e notizie viste restano nel tuo browser.</p>
-  <h3>Changelog</h3>
-  <ul id="changelog">
-    <li><b>18 dic 2026</b>: prima versione.</li>
-    <li><b>18 dic 2026</b>: aggiunte mailing list bitcoindev, PR Review Club, The Hacker News e BleepingComputer; nuova categoria Governance & Community; più peso a sicurezza, minacce AI e governance.</li>
-    <li><b>18 dic 2026</b>: rimosso il filtro Genere, Breaking dentro il feed, viste salvate insieme alle viste predefinite.</li>
-    <li><b>18 dic 2026</b>: più argomenti. I riquadri in alto scelgono l'argomento (Bitcoin, AI); ognuno ha fonti, filtri, viste e preferiti indipendenti. Tolto il pannello mempool.space.</li>
-  </ul>
 </dialog>
 
 <dialog id="dlg-settings" class="dlg">
@@ -153,6 +155,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
