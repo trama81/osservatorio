@@ -174,6 +174,7 @@ a:hover { color: var(--accent-ink); }
 .slogo { width: 18px; height: 18px; border-radius: 4px; object-fit: contain; flex: none; display: block; }
 .slogo.sm { width: 16px; height: 16px; }
 .src { font-weight: 600; color: var(--ink); }
+.meta time { font-variant-numeric: tabular-nums; }
 .chip { display: inline-flex; gap: 5px; align-items: center; background: var(--chip); border-radius: 999px; padding: 1px 8px; color: var(--ink); }
 .new-dot { background: var(--accent); color: #fff; border-radius: 999px; padding: 0 6px; font-weight: 700; font-size: 10px; text-transform: uppercase; }
 .card h3 { margin: 5px 0 3px; font-size: 17px; line-height: 1.35; font-weight: 640; }

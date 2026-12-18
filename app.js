@@ -185,9 +185,8 @@
     });
     var el = h("article", { class: "card" + (it.hot ? " hot" : "") + (it.sc ? " disc" : "") + (isRead ? " read" : "") + (isNew ? " is-new" : ""), id: "n-" + it.id },
       h("div", { class: "meta" },
-        sourceBadge(s),
-        h("span", { class: "src", text: s ? s.name : it.s }),
         h("time", { datetime: new Date(it.d * 1000).toISOString(), title: new Date(it.d * 1000).toLocaleString("it-IT"), text: opts.long ? shortDay(it.d) + ", " + hhmm(it.d) : hhmm(it.d) }),
+        h("span", { class: "src", text: s ? s.name : it.s }),
         h("span", { class: "chip" }, dot, c.label),
         isNew ? h("span", { class: "new-dot", text: "nuova" }) : null,
         isRead ? h("span", { class: "read-tag", text: "✓ già letta" }) : null,
