@@ -2199,6 +2199,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"4ef751fd4156": {
+"id": "4ef751fd4156",
+"s": "lnd_rel",
+"u": "https://github.com/lightningnetwork/lnd/releases/tag/kvdb%2Fv1.7.4",
+"d": 1797454972,
+"to": "LND: kvdb/v1.7.4",
+"so": "",
+"lang": "en",
+"seen": 1797616039
+},
 "4f89d3c9719b": {
 "id": "4f89d3c9719b",
 "s": "cln_rel",
@@ -2398,6 +2408,16 @@
 "so": "In this blog post, we cover the software and the retail provider that turn market signals into machine decisions: Commander and Luxor Energy.",
 "lang": "en",
 "seen": 1797593707
+},
+"58e860af68ae": {
+"id": "58e860af68ae",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797615644,
+"to": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+"so": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+"lang": "en",
+"seen": 1797616039
 },
 "599e4a06c8f6": {
 "id": "599e4a06c8f6",
@@ -3808,6 +3828,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797607946
+},
+"91f1b1ab9f72": {
+"id": "91f1b1ab9f72",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196312/monaco-bitcoin-crypto-apertura/",
+"d": 1797614460,
+"to": "Monaco apre a Bitcoin e crypto, ma la vera svolta è partita soltanto adesso",
+"so": "Una nuova legge permetterà agli intermediari di offrire i primi servizi legati alle crypto. Il Parlamento però spinge per maggiori aperture. L'articolo Monaco apre a Bitcoin e crypto, ma la vera svolta è partita soltanto adesso proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797616039
 },
 "92a4ba846725": {
 "id": "92a4ba846725",
@@ -5588,6 +5618,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"d15f0c86619b": {
+"id": "d15f0c86619b",
+"s": "lnd_rel",
+"u": "https://github.com/lightningnetwork/lnd/releases/tag/tlv%2Fv1.4.2",
+"d": 1797533054,
+"to": "LND: tlv/v1.4.2",
+"so": "",
+"lang": "en",
+"seen": 1797616039
 },
 "d16138edb583": {
 "id": "d16138edb583",
