@@ -239,6 +239,9 @@ def classify(T, it):
     src = T.src[it["s"]]
     if src.get("category"):
         return src["category"]
+    ac = it.get("ac")
+    if ac and (ac == "altro" or any(cid == ac for cid, _ in T.cats)):
+        return ac  # categoria proposta da Gemini (scripts/ai_classify.py), se ancora valida
     title, desc = it["to"], it.get("so", "")
     w = T.rules["title_weight"]
     best, best_score = "altro", 0
@@ -410,8 +413,8 @@ def fetch_all(topics):
     return out
 
 
-def process(T, fetched):
-    """Archivio + classificazione + vicende + punteggi di un argomento (senza traduzione)."""
+def merge(T, fetched):
+    """Unisce le notizie scaricate all'archivio dell'argomento."""
     archive = load_json(T.archive_path, {}) or {}
     window = T.rules["window_days"] * 86400
     now_ts = int(NOW.timestamp())
@@ -452,7 +455,24 @@ def process(T, fetched):
     # rimuove fuori finestra o sorgenti eliminate
     archive = {k: v for k, v in archive.items() if now_ts - v["d"] <= window and v["s"] in T.src
                and not re.match(r"^\s*[-–|]", v["to"])}
+    return archive, status
 
+
+def ai_candidates(T, archive):
+    """Notizie da proporre a Gemini: mai viste da Gemini, non scartate, fonte senza categoria fissa."""
+    out = []
+    for it in archive.values():
+        if "ac" in it or T.src[it["s"]].get("category"):
+            continue
+        if discard_reason(T, it):
+            continue
+        out.append((T.id, it))
+    return out
+
+
+def process(T, archive, status):
+    """Classificazione + vicende + punteggi di un argomento (senza traduzione)."""
+    now_ts = int(NOW.timestamp())
     items = []
     for it in archive.values():
         why = discard_reason(T, it)
@@ -541,6 +561,7 @@ def write_topic(T, res, tr_state):
         "topic": T.id,
         "generatedAt": NOW.isoformat(),
         "translation": tr_state,
+        "ai": ai_stats(T, items, res.get("ai_state", "disattivata")),
         "categories": cats + [{"id": "altro", "label": "Altro", "icon": "i-dot"}],
         "genres": T.rules["genres"],
         "presets": T.rules.get("presets", []),
@@ -556,7 +577,7 @@ def write_topic(T, res, tr_state):
     with open(os.path.join(T.dir, "data.js"), "w", encoding="utf-8") as f:
         f.write(js)
 
-    keep = ("id", "s", "u", "d", "to", "so", "lang", "seen")
+    keep = ("id", "s", "u", "d", "to", "so", "lang", "seen", "ac")
     with open(T.archive_path, "w", encoding="utf-8") as f:
         json.dump({k: {f2: v[f2] for f2 in keep if f2 in v} for k, v in sorted(res["archive"].items())}, f, ensure_ascii=False, indent=0)
     with open(T.status_path, "w", encoding="utf-8") as f:
@@ -569,6 +590,14 @@ def write_topic(T, res, tr_state):
           f"{len(stories)} vicende, {sum(1 for i in out_items if i.get('br'))} breaking", file=sys.stderr)
     return {"day": len(day), "hot": sum(1 for i in day if i.get("hot")), "br": sum(1 for i in sel if i.get("br")),
             "ok": sum(1 for s in status.values() if s["ok"]), "n_sources": len(T.sources)}
+
+
+def ai_stats(T, items, state):
+    """Quante notizie selezionate delle ultime 24 ore hanno la categoria di Gemini e quante delle parole chiave."""
+    now_ts = NOW.timestamp()
+    day = [it for it in items if not it["sc"] and now_ts - it["d"] <= 86400 and not T.src[it["s"]].get("category")]
+    gem = sum(1 for it in day if it.get("ac") and it["c"] == it["ac"])
+    return {"state": state, "gemini": gem, "kw": len(day) - gem}
 
 
 def write_index(topics, summaries):
@@ -590,7 +619,16 @@ def build(args):
     t0 = time.time()
     fetched = fetch_all(topics)
     print(f"  download: {time.time() - t0:.0f}s", file=sys.stderr)
-    results = {T.id: process(T, fetched) for T in topics}
+    merged = {T.id: merge(T, fetched) for T in topics}
+    # categoria con Gemini dove possibile; senza chiave, con errori o a quota finita restano le parole chiave
+    import ai_classify
+    cands = [c for T in topics for c in ai_candidates(T, merged[T.id][0])]
+    t2 = time.time()
+    ai_state = ai_classify.classify_new({T.id: T for T in topics}, cands, os.path.join(DATA, "gemini_usage.json"), NOW)
+    print(f"  gemini: {ai_state}, {len(cands)} da classificare ({time.time() - t2:.0f}s)", file=sys.stderr)
+    results = {T.id: process(T, *merged[T.id]) for T in topics}
+    for r in results.values():
+        r["ai_state"] = ai_state
 
     # traduzione: una sola passata (e una sola cache) per tutti gli argomenti
     tr_state = "disattivata"

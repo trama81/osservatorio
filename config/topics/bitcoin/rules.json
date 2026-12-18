@@ -40,60 +40,70 @@
     {
       "id": "sicurezza",
       "label": "Sicurezza & Custodia",
+      "ai": "hack, furti, vulnerabilità, wallet e custodia, minacce dei computer quantistici e dell'AI alle chiavi",
       "icon": "i-shield",
       "rx": "hack(ed|er|ers|s)?\\b|exploit|vulnerab|\\bcve-|\\bbug\\b|security advisory|disclosure|attack|stolen|theft|furto|rubat|scam|truffa|phishing|drain(ed|er)|wrench|kidnap|rapiment|malware|wallet|self-custody|autocustodia|custodia|seed phrase|multisig|multi-sig|hardware wallet|ledger|trezor|coldcard|bitbox|jade|passport|private key|chiavi private|backup|inheritance|eredit|security|sicurezza|\\bai\\b.{0,40}(attack|crack|break|threat|exploit|key)|llm|openai|anthropic|machine learning|quantum (attack|threat|computer)|q-day|elliptic.curve (break|attack)"
     },
     {
       "id": "governance",
       "label": "Governance & Community",
+      "ai": "dibattiti sulle regole di Bitcoin, proposte controverse, consenso e risposta della community",
       "icon": "i-people",
       "rx": "governance|rough consensus|\\bconsensus\\b|consenso|community|comunit|debate|dibattit|controvers|\\bknots\\b|core vs|op_return (debate|war|limit|fight)|bip (process|editors?)|maintainers?|manutentor|proposal|propost|soft ?fork (proposal|debate|activation)|activation|attivazion|signal(l)?ing|\\bveto\\b|pushback|push back|respond|response|risposta|reazion|open letter|lettera aperta|petition|petizion|freeze|congelare|burn (the )?coins|migration plan|users? (reject|oppose|support)|node runners|miners? (signal|oppose|support)"
     },
     {
       "id": "protocollo",
       "label": "Protocollo & Sviluppo",
+      "ai": "Bitcoin Core, BIP, mailing list e Delving, newsletter tecniche, aspetti tecnici del protocollo",
       "icon": "i-code",
       "rx": "\\bbip-?\\d*\\b|soft ?fork|hard ?fork|taproot|covenant|op_cat|op_ctv|\\bctv\\b|op_return|segwit|bitcoin core|core v?\\d+|\\bknots\\b|consensus|\\bscript\\b|schnorr|musig|\\bfrost\\b|silent payment|quantum|post-quantum|\\bp2p\\b|mempool policy|package relay|cluster mempool|utreexo|assumeutxo|signet|testnet|miniscript|\\bpsbt|descriptor|secp256k1|consensus cleanup|cryptograph|crittograf|developer|sviluppator|release|rilascio|\\bfork\\b|pull request|\\bpr\\b|optech|ark\\b|\\bvole\\b|zero-knowledge|\\bzk"
     },
     {
       "id": "lightning",
       "label": "Lightning & Layer 2",
+      "ai": "Lightning Network, Ark, sidechain e altri layer 2",
       "icon": "i-bolt",
       "rx": "lightning|\\bln\\b|layer[ -]?2|\\bl2s?\\b|sidechain|\\bliquid\\b|fedimint|cashu|ecash|\\bark\\b|statechain|channel|\\bbolt\\d*\\b|\\blnd\\b|core lightning|\\bldk\\b|eclair|phoenix|breez|\\bzeus\\b|\\brgb\\b|taproot assets|\\bstacks\\b|rootstock|bitvm|\\bspark\\b|nostr|zap"
     },
     {
       "id": "policy",
       "label": "Regolamentazione & Policy",
+      "ai": "leggi, tasse, autorità, sanzioni, antiriciclaggio",
       "icon": "i-scale",
       "rx": "\\bsec\\b|cftc|regulat|regolament|\\blaw\\b|\\blegge|\\bbill\\b|senate|senato|congress|\\bmica\\b|esma|consob|banca d'italia|\\bbce\\b|\\becb\\b|\\btax|tass[ae]|fisco|\\birs\\b|\\bban(s|ned|ning)?\\b|divieto|court|tribunal|lawsuit|sued|causa legale|judge|giudice|strategic (bitcoin )?reserve|riserva strategica|government|governo|parliament|parlamento|legislat|stablecoin act|clarity act|genius act|\\baml\\b|\\bkyc\\b|sanction|sanzion|ofac|compliance|licen[sz]|white house|casa bianca|ministr|antiriciclaggio|central bank|banca centrale|cbdc|euro digitale|digital euro"
     },
     {
       "id": "etf",
       "label": "ETF & Istituzionali",
+      "ai": "ETF, aziende quotate che detengono bitcoin (es. Strategy/MSTR), banche, fondi, tesorerie aziendali",
       "icon": "i-bank",
       "rx": "\\betfs?\\b|\\betp\\b|\\bibit\\b|blackrock|fidelity|grayscale|gbtc|ark invest|bitwise|vaneck|inflows?|outflows?|afflussi|deflussi|treasury compan|corporate treasury|tesoreria|\\bstrategy\\b|microstrategy|saylor|metaplanet|balance sheet|\\bbanks?\\b|\\bbanca\\b|wall street|institution|istituzional|jpmorgan|goldman|morgan stanley|vanguard|charles schwab|401\\(k\\)|pension|fondo pensione|\\bfunds?\\b|asset manager|sovereign wealth|fondo sovrano|ipo\\b|nasdaq|nyse"
     },
     {
       "id": "mining",
       "label": "Mining & Energia",
+      "ai": "hashrate, miner, difficoltà, energia",
       "icon": "i-pick",
       "rx": "\\bmin(ing|er|ers)\\b|minator|hash ?rate|difficulty|difficolt|\\basics?\\b|bitmain|antminer|whatsminer|mining pool|\\bpools?\\b|stratum|halving|energ(y|ia)|electricity|elettricit|megawatt|\\bmw\\b|gigawatt|block reward|hashprice|\\bmara\\b|\\briot\\b|cleanspark|core scientific|\\biren\\b|hut 8|bitdeer|cipher mining|terawulf|ocean pool|foundry|data center|\\bhpc\\b"
     },
     {
       "id": "macro",
       "label": "Macro",
+      "ai": "tassi, banche centrali, dollaro, economia globale e mercati tradizionali",
       "icon": "i-globe",
       "rx": "\\bfed\\b|federal reserve|inflation|inflazion|interest rates?|rate cut|rate hike|tassi|dollar|dollaro|\\bdxy\\b|\\bgold\\b|\\boro\\b|treasur(y|ies) yields?|bond|recession|recession|liquidity|liquidit|\\bm2\\b|\\bcpi\\b|jobs report|payroll|powell|macro|tariff|dazi|debt|debito|\\bboj\\b|yen|stocks?\\b|azionari|s&p ?500|nasdaq 100|risk assets"
     },
     {
       "id": "mercato",
       "label": "Mercato & Prezzo",
+      "ai": "prezzo, analisi tecniche, derivati, flussi, sentiment degli investitori",
       "icon": "i-chart",
       "rx": "\\bprice\\b|prezzo|rally|crash|\\bdump|\\bpump|all-time high|\\bath\\b|massimo storico|record high|\\bbull|\\bbear|liquidat|futures|options|opzioni|open interest|funding rate|volatil|trading|trader|whale|balen[ae]|support|resistance|correction|correzione|sell-?off|\\$\\d+[,.]?\\d*k\\b|on-chain|onchain|realized|mvrv|exchange (inflow|outflow|reserve)|market|mercat|demand|domanda|supply|offerta|sentiment|fear (and|&) greed|short squeeze|derivat|\\bcme\\b|basis trade|\\bhodl"
     },
     {
       "id": "adozione",
       "label": "Adozione",
+      "ai": "pagamenti, uso reale, paesi e aziende che adottano Bitcoin",
       "icon": "i-users",
       "rx": "adoption|adozione|merchant|commercianti|payments?|pagament|accept(s|ing)? bitcoin|accetta|el salvador|bhutan|country|paese|nation|remittance|rimess|users|utenti|\\bapps?\\b|integrat|partnership|rollout|onboard|launch(es|ed)?|lancia|lancio|education|educazione|conference|conferenza|community"
     }

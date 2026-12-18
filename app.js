@@ -467,6 +467,10 @@
     var ul = $("#how-sources"); ul.textContent = "";
     var src = DATA.sources.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
     $("#how-nsrc").textContent = String(src.length);
+    var ai = DATA.ai, tot = ai ? ai.gemini + ai.kw : 0;
+    $("#how-ai").textContent = !ai || ai.state === "disattivata" ? "" :
+      "Ultime 24 ore: " + ai.gemini + " notizie su " + tot + " classificate da Gemini, le altre dalle parole chiave" +
+      (ai.state === "attiva" ? "." : " (Gemini ora: " + ai.state + ").");
     src.forEach(function (s) {
       ul.appendChild(h("li", { class: s.ok ? "" : "off", title: s.ok ? "" : "Non raggiungibile all'ultimo aggiornamento" },
         s.name + " (" + s.site + ")" + (s.ok ? "" : " · non raggiungibile")));
