@@ -211,7 +211,9 @@ body.filters-collapsed .filters { display: none; }
   body.filters-collapsed .filters { display: block; }
 }
 @media (max-width: 820px) {
-  .layout { grid-template-columns: 1fr; padding: 10px 14px 30px; }
+  .layout { grid-template-columns: minmax(0, 1fr); padding: 10px 14px 30px; }
+  .main, #feed, .card { min-width: 0; max-width: 100%; }
+  .card h3, .orig, .sum, .foot-row a, .breaking-box a { overflow-wrap: anywhere; }
   .top, .topics { padding-left: 14px; padding-right: 14px; }
   .top { flex-wrap: wrap; }
   .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -279,3 +281,43 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
 .rep-dl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: -8px 0 18px; font-size: 14px; color: var(--muted); }
 .rep-dl a { text-decoration: none; }
 @media print { .top, .topics, .views, .rep-side, .rep-dl, .foot { display: none !important; } .report { display: block; padding: 0; } .rep-art { border: 0; box-shadow: none; padding: 0; } }
+
+/* telefono: tutto quello che segue vale solo sotto i 600px, il PC non cambia */
+@media (max-width: 600px) {
+  .layout { padding: 6px 12px 30px; }
+  .top { flex-wrap: nowrap; padding: 10px 12px 4px; gap: 8px; }
+  .brand { gap: 8px; min-width: 0; }
+  .brand img { width: 30px; height: 30px; }
+  .brand h1 { font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tagline { display: none; }
+  #btn-settings { font-size: 0; width: 44px; height: 44px; padding: 0; }
+  #btn-settings::before { content: "\2699"; font-size: 20px; }
+  #btn-theme { width: 44px; height: 44px; }
+  .topics { grid-template-columns: 1fr; gap: 6px; padding: 6px 12px; }
+  .topic { padding: 10px 12px; min-height: 52px; }
+  .topic img { width: 30px; height: 30px; }
+  .topic-txt { flex: 1; }
+  .topic-sub { font-size: 12.5px; }
+  .views { padding: 0 12px; }
+  .views [role=tab] { flex: 1; min-height: 44px; font-size: 15px; }
+  .main > .toolbar { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -12px; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  #btn-open-filters { min-height: 44px; padding: 0 14px; font-weight: 600; }
+  .search input { min-height: 44px; font-size: 16px; }
+  .counters { font-size: 12.5px; }
+  .daybar button { font-size: 14px; padding: 8px 12px; border-radius: 999px; }
+  .day-h { top: 61px; }
+  .breaking-box li { flex-direction: column; gap: 0; padding: 4px 0; }
+  .breaking-box a { font-size: 15.5px; line-height: 1.35; }
+  .card { padding: 12px 12px 10px 14px; }
+  .card h3 { font-size: 17.5px; }
+  .sum { font-size: 15px; line-height: 1.5; }
+  .meta { font-size: 12.5px; }
+  .fav { font-size: 24px; padding: 6px 8px; }
+  .story-link { padding: 6px 12px; }
+  .filters { padding: 14px 16px 90px; overflow-y: auto; }
+  .filters h2 { font-size: 18px; }
+  .checks label, .switch { font-size: 16px; padding: 9px 0; }
+  .checks input, .switch input { width: 20px; height: 20px; }
+  .presets button, .seg button { font-size: 15px; padding: 9px 14px; }
+  #btn-close-filters { position: fixed; left: 16px; right: 16px; bottom: 16px; min-height: 50px; font-size: 16px; font-weight: 700; background: var(--accent); color: #1f1b16; border: 0; border-radius: 12px; z-index: 21; }
+}
