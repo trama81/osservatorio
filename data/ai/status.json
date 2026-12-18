@@ -31,7 +31,7 @@
  },
  "deepmind": {
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {
@@ -81,7 +81,7 @@
  },
  "ilpost": {
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "importai": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 82,
+  "n": 85,
   "ok": true
  },
  "mitnews": {
