@@ -59,6 +59,16 @@
 "lang": "en",
 "seen": 1797606164
 },
+"03e962e87539": {
+"id": "03e962e87539",
+"s": "stacker",
+"u": "https://stacker.news/items/1633142",
+"d": 1797619420,
+"to": "France scraps legal obligation for married couples to have sex",
+"so": "",
+"lang": "en",
+"seen": 1797622356
+},
 "04be82b6bfc9": {
 "id": "04be82b6bfc9",
 "s": "delving",
@@ -138,6 +148,16 @@
 "so": "This release has been named by @nGoline . Release Candidate 4 for Core Lightning v26.12 This RC builds upon RC3 , with these changes: Highlights for Users connectd no longer stops reading from a peer after dropping an oversized gossip message. Since v26.06.10 this made nodes disconnect such peers every few minutes.",
 "lang": "en",
 "seen": 1797593707
+},
+"08792ad46255": {
+"id": "08792ad46255",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/azioni-microsoft-45059-dollari-rsi14/",
+"d": 1797621871,
+"to": "Le azioni Microsoft guadagnano il 2,59% in seduta ma restano sotto le medie giornaliere chiave",
+"so": "Le azioni Microsoft hanno un'impostazione giornaliera ribassista nonostante una seduta positiva.",
+"lang": "it",
+"seen": 1797622356
 },
 "08c178eab715": {
 "id": "08c178eab715",
@@ -2028,6 +2048,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"4847690073a8": {
+"id": "4847690073a8",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/alphabet-azioni-28262-dollari-rsi14/",
+"d": 1797621497,
+"to": "Le azioni Alphabet quotano a 282,62 dollari alle 14:10 ET, in rialzo dello 0,96%",
+"so": "",
+"lang": "it",
+"seen": 1797622356
 },
 "486480b0eaaf": {
 "id": "486480b0eaaf",
