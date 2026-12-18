@@ -1,0 +1,83 @@
+{
+  "_note": "Regole di classificazione. Tutte le espressioni sono regex Python, case-insensitive, applicate a titolo + sommario originali (il titolo pesa di piu'). Modifica qui senza toccare il codice.",
+
+  "window_days": 30,
+  "title_weight": 3,
+
+  "bitcoin_rx": "\\bbitcoin|\\bbtc\\b|\\bsats?\\b|satoshi|lightning network|\\blightning\\b|taproot|mempool|halving|hash ?rate|\\bminers?\\b|\\bmining\\b|\\bibit\\b|microstrategy|\\bsaylor|\\bbip-?\\d+|ordinals|self-custody|cold storage",
+  "crypto_rx": "crypto|cripto|bitcoin|digital asset|blockchain|stablecoin|virtual asset|\\bmica\\b|cripto-attivit|token|\\bdefi\\b",
+  "altcoin_rx": "ethereum|\\beth\\b|solana|\\bsol\\b|\\bxrp\\b|ripple|dogecoin|\\bdoge\\b|memecoin|meme coin|cardano|\\bada\\b|\\bbnb\\b|binance coin|\\btron\\b|\\btrx\\b|shiba|\\bpepe\\b|altcoin|airdrop|\\bnfts?\\b|\\bsui\\b|avalanche|\\bavax\\b|polkadot|chainlink|\\blink\\b|toncoin|\\bton\\b|hyperliquid|pump\\.fun|litecoin|monero|polygon|arbitrum|uniswap|aave|pi network|world liberty",
+
+  "discard": [
+    {"rx": "price prediction|could (reach|hit|soar|surge|crash)|will (bitcoin|btc) (reach|hit)|price analysis|analisi tecnica|technical analysis|previsioni|prevision[ei] (di )?prezzo|target price|price target", "why": "Previsione di prezzo"},
+    {"rx": "\\btop \\d+\\b|best (crypto|coins|altcoins|exchanges?)|migliori (crypto|criptovalute|exchange)|which crypto to buy|crypto to buy|da comprare", "why": "Classifica o consiglio d'acquisto"},
+    {"rx": "sponsored|partner content|press release|comunicato sponsorizzato|\\bpromo|presale|pre-sale|giveaway|bonus", "why": "Contenuto promozionale"},
+    {"rx": "webinar|recap podcast|\\bpodcast\\b|episode \\d+|livestream|\\bama\\b|newsletter recap", "why": "Podcast o evento"},
+    {"rx": "how to buy|come comprare|come acquistare|beginner'?s guide|guida per principianti|what is bitcoin\\?|cos'?\\u00e8 bitcoin", "why": "Guida di base"},
+    {"rx": "raises \\$|funding round|seed round|series [a-d]\\b|raccoglie .* milioni", "why": "Raccolta fondi"},
+    {"rx": "^(re|fwd): |^daily discussion|^mentor monday|^weekly|^moon ?day", "why": "Thread ricorrente"}
+  ],
+
+  "categories": [
+    {"id": "sicurezza", "label": "Sicurezza & Custodia", "icon": "i-shield", "rx": "hack(ed|er|ers|s)?\\b|exploit|vulnerab|\\bcve-|\\bbug\\b|security advisory|disclosure|attack|stolen|theft|furto|rubat|scam|truffa|phishing|drain(ed|er)|wrench|kidnap|rapiment|malware|wallet|self-custody|autocustodia|custodia|seed phrase|multisig|multi-sig|hardware wallet|ledger|trezor|coldcard|bitbox|jade|passport|private key|chiavi private|backup|inheritance|eredit|security|sicurezza"},
+    {"id": "protocollo", "label": "Protocollo & Sviluppo", "icon": "i-code", "rx": "\\bbip-?\\d*\\b|soft ?fork|hard ?fork|taproot|covenant|op_cat|op_ctv|\\bctv\\b|op_return|segwit|bitcoin core|core v?\\d+|\\bknots\\b|consensus|\\bscript\\b|schnorr|musig|\\bfrost\\b|silent payment|quantum|post-quantum|\\bp2p\\b|mempool policy|package relay|cluster mempool|utreexo|assumeutxo|signet|testnet|miniscript|\\bpsbt|descriptor|secp256k1|consensus cleanup|cryptograph|crittograf|developer|sviluppator|release|rilascio|\\bfork\\b|pull request|\\bpr\\b|optech|ark\\b|\\bvole\\b|zero-knowledge|\\bzk"},
+    {"id": "lightning", "label": "Lightning & Layer 2", "icon": "i-bolt", "rx": "lightning|\\bln\\b|layer[ -]?2|\\bl2s?\\b|sidechain|\\bliquid\\b|fedimint|cashu|ecash|\\bark\\b|statechain|channel|\\bbolt\\d*\\b|\\blnd\\b|core lightning|\\bldk\\b|eclair|phoenix|breez|\\bzeus\\b|\\brgb\\b|taproot assets|\\bstacks\\b|rootstock|bitvm|\\bspark\\b|nostr|zap"},
+    {"id": "policy", "label": "Regolamentazione & Policy", "icon": "i-scale", "rx": "\\bsec\\b|cftc|regulat|regolament|\\blaw\\b|\\blegge|\\bbill\\b|senate|senato|congress|\\bmica\\b|esma|consob|banca d'italia|\\bbce\\b|\\becb\\b|\\btax|tass[ae]|fisco|\\birs\\b|\\bban(s|ned|ning)?\\b|divieto|court|tribunal|lawsuit|sued|causa legale|judge|giudice|strategic (bitcoin )?reserve|riserva strategica|government|governo|parliament|parlamento|legislat|stablecoin act|clarity act|genius act|\\baml\\b|\\bkyc\\b|sanction|sanzion|ofac|compliance|licen[sz]|white house|casa bianca|ministr|antiriciclaggio|central bank|banca centrale|cbdc|euro digitale|digital euro"},
+    {"id": "etf", "label": "ETF & Istituzionali", "icon": "i-bank", "rx": "\\betfs?\\b|\\betp\\b|\\bibit\\b|blackrock|fidelity|grayscale|gbtc|ark invest|bitwise|vaneck|inflows?|outflows?|afflussi|deflussi|treasury compan|corporate treasury|tesoreria|\\bstrategy\\b|microstrategy|saylor|metaplanet|balance sheet|\\bbanks?\\b|\\bbanca\\b|wall street|institution|istituzional|jpmorgan|goldman|morgan stanley|vanguard|charles schwab|401\\(k\\)|pension|fondo pensione|\\bfunds?\\b|asset manager|sovereign wealth|fondo sovrano|ipo\\b|nasdaq|nyse"},
+    {"id": "mining", "label": "Mining & Energia", "icon": "i-pick", "rx": "\\bmin(ing|er|ers)\\b|minator|hash ?rate|difficulty|difficolt|\\basics?\\b|bitmain|antminer|whatsminer|mining pool|\\bpools?\\b|stratum|halving|energ(y|ia)|electricity|elettricit|megawatt|\\bmw\\b|gigawatt|block reward|hashprice|\\bmara\\b|\\briot\\b|cleanspark|core scientific|\\biren\\b|hut 8|bitdeer|cipher mining|terawulf|ocean pool|foundry|data center|\\bhpc\\b"},
+    {"id": "macro", "label": "Macro", "icon": "i-globe", "rx": "\\bfed\\b|federal reserve|inflation|inflazion|interest rates?|rate cut|rate hike|tassi|dollar|dollaro|\\bdxy\\b|\\bgold\\b|\\boro\\b|treasur(y|ies) yields?|bond|recession|recession|liquidity|liquidit|\\bm2\\b|\\bcpi\\b|jobs report|payroll|powell|macro|tariff|dazi|debt|debito|\\bboj\\b|yen|stocks?\\b|azionari|s&p ?500|nasdaq 100|risk assets"},
+    {"id": "mercato", "label": "Mercato & Prezzo", "icon": "i-chart", "rx": "\\bprice\\b|prezzo|rally|crash|\\bdump|\\bpump|all-time high|\\bath\\b|massimo storico|record high|\\bbull|\\bbear|liquidat|futures|options|opzioni|open interest|funding rate|volatil|trading|trader|whale|balen[ae]|support|resistance|correction|correzione|sell-?off|\\$\\d+[,.]?\\d*k\\b|on-chain|onchain|realized|mvrv|exchange (inflow|outflow|reserve)|market|mercat|demand|domanda|supply|offerta|sentiment|fear (and|&) greed|short squeeze|derivat|\\bcme\\b|basis trade|\\bhodl"},
+    {"id": "adozione", "label": "Adozione", "icon": "i-users", "rx": "adoption|adozione|merchant|commercianti|payments?|pagament|accept(s|ing)? bitcoin|accetta|el salvador|bhutan|country|paese|nation|remittance|rimess|users|utenti|\\bapps?\\b|integrat|partnership|rollout|onboard|launch(es|ed)?|lancia|lancio|education|educazione|conference|conferenza|community"}
+  ],
+  "category_priority": ["sicurezza", "protocollo", "lightning", "policy", "etf", "mining", "macro", "mercato", "adozione"],
+
+  "genres": [
+    {"id": "media", "label": "Media", "icon": "g-media"},
+    {"id": "sviluppo", "label": "Sviluppo", "icon": "g-dev"},
+    {"id": "analisi", "label": "Analisi & Ricerca", "icon": "g-analisi"},
+    {"id": "istituzioni", "label": "Istituzioni & Regolatori", "icon": "g-inst"},
+    {"id": "annunci", "label": "Aziende & Annunci", "icon": "g-annunci"},
+    {"id": "community", "label": "Community", "icon": "g-community"}
+  ],
+  "genre_overrides": [
+    {"from": "media", "rx": "^(opinion|op-ed|analysis|analisi|editorial|commento)\\b|\\b(opinion|analysis)\\s*[:|]", "to": "analisi"},
+    {"from": "media", "rx": "\\b(announces|launches|unveils|introduces|annuncia|lancia|presenta)\\b", "to": "annunci"}
+  ],
+
+  "hot": {
+    "terms": [
+      {"rx": "\\bcve-\\d+|vulnerability disclosed|critical (bug|vulnerability|flaw)|security advisory|consensus bug|inflation bug", "w": 5},
+      {"rx": "soft ?fork|activation|attivazione|\\bbip-?\\d+ (merged|assigned|activated)", "w": 3},
+      {"rx": "etf.*(approv|reject|launch)|(approv|reject).*etf", "w": 3},
+      {"rx": "hack(ed)?\\b|exploit(ed)?\\b|stolen|drained|furto", "w": 3},
+      {"rx": "\\bbillion\\b|miliard", "w": 1},
+      {"rx": "all-time high|record high|massimo storico|new ath", "w": 3},
+      {"rx": "signs? (law|bill)|firma (la )?legge|law signed|passes (bill|act)|approva (la )?legge|strategic (bitcoin )?reserve|riserva strategica", "w": 3},
+      {"rx": "bankrupt|insolven|fallimento|collapse|halts withdrawals|sospende i prelievi", "w": 4},
+      {"rx": "\\bban(s|ned)?\\b bitcoin|vieta|divieto", "w": 2},
+      {"rx": "quantum", "w": 1},
+      {"rx": "bitcoin core v?\\d+\\.0\\b|bitcoin core \\d+\\.0 released", "w": 3},
+      {"rx": "halving", "w": 2}
+    ],
+    "primary_source_bonus": 2,
+    "per_extra_source": 2,
+    "max_coverage_bonus": 6,
+    "category_bonus": {"sicurezza": 1, "protocollo": 1},
+    "hot_threshold": 6,
+    "breaking_threshold": 9,
+    "breaking_hours": 24,
+    "breaking_max": 3
+  },
+
+  "stories": {
+    "max_gap_hours": 96,
+    "jaccard": 0.34,
+    "min_shared_rare": 2,
+    "rare_df": 4,
+    "min_items": 2,
+    "min_sources": 2,
+    "max_items": 10
+  },
+
+  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perch\u00e9 non pi\u00f9 meno anche ma se sono \u00e8 era ha hanno dopo prima oltre bitcoin btc crypto cripto market price week day today year first report reports"
+}

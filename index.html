@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osservatorio Bitcoin</title>
+<meta name="description" content="Osservatorio indipendente su Bitcoin: notizie da sviluppo, media, analisi, regolatori e community, selezionate, classificate e tradotte in italiano.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f7931a">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // tema prima del render per evitare il lampo
+  try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#feed">Vai alle notizie</a>
+
+<header class="top">
+  <div class="brand">
+    <img src="assets/icon.svg" alt="" width="36" height="36">
+    <div>
+      <h1>Osservatorio Bitcoin</h1>
+      <p class="tagline">Le notizie su Bitcoin che contano, selezionate e in italiano.</p>
+    </div>
+  </div>
+  <nav class="top-actions" aria-label="Azioni">
+    <button type="button" class="btn ghost" id="btn-how">Come funziona</button>
+    <button type="button" class="btn ghost" id="btn-settings" aria-label="Impostazioni">Impostazioni</button>
+    <button type="button" class="btn icon" id="btn-theme" aria-label="Cambia tema" title="Tema chiaro/scuro">◐</button>
+  </nav>
+</header>
+
+<section class="network" id="network" aria-label="Dati di rete Bitcoin">
+  <div class="net-item"><span class="net-label">Prezzo</span><span class="net-value" id="net-price">…</span><span class="net-sub" id="net-price-eur"></span></div>
+  <div class="net-item"><span class="net-label">Blocco</span><span class="net-value" id="net-height">…</span><span class="net-sub" id="net-halving"></span></div>
+  <div class="net-item"><span class="net-label">Fee (sat/vB)</span><span class="net-value" id="net-fee">…</span><span class="net-sub">veloce · 1 ora · economica</span></div>
+  <div class="net-item"><span class="net-label">Hashrate</span><span class="net-value" id="net-hash">…</span><span class="net-sub">media 3 giorni</span></div>
+  <div class="net-item"><span class="net-label">Difficoltà</span><span class="net-value" id="net-diff">…</span><span class="net-sub" id="net-diff-sub"></span></div>
+  <div class="net-meta" id="net-meta">Fonte: mempool.space</div>
+</section>
+
+<section class="breaking" id="breaking" hidden aria-label="Breaking"></section>
+
+<div class="layout">
+  <aside class="filters" id="filters" aria-label="Filtri">
+    <div class="filters-head">
+      <h2>Filtri</h2>
+      <button type="button" class="btn ghost small only-mobile" id="btn-close-filters">Chiudi</button>
+    </div>
+
+    <div class="fgroup">
+      <h3>Vista</h3>
+      <div class="presets" id="presets"></div>
+    </div>
+
+    <div class="fgroup">
+      <h3>Periodo</h3>
+      <div class="seg" id="period">
+        <button type="button" data-p="1">24 ore</button>
+        <button type="button" data-p="3">3 giorni</button>
+        <button type="button" data-p="7">7 giorni</button>
+        <button type="button" data-p="30">30 giorni</button>
+      </div>
+    </div>
+
+    <div class="fgroup">
+      <h3>Categoria <span class="fg-actions"><button type="button" data-all="c">tutte</button> · <button type="button" data-none="c">nessuna</button></span></h3>
+      <ul class="checks" id="f-cat"></ul>
+    </div>
+
+    <div class="fgroup">
+      <h3>Genere <span class="fg-actions"><button type="button" data-all="g">tutti</button> · <button type="button" data-none="g">nessuno</button></span></h3>
+      <ul class="checks" id="f-genre"></ul>
+    </div>
+
+    <div class="fgroup">
+      <h3>Fonte <span class="fg-actions"><button type="button" id="src-sort">per numero</button> · <button type="button" data-all="s">tutte</button> · <button type="button" data-none="s">nessuna</button></span></h3>
+      <ul class="checks sources" id="f-src"></ul>
+    </div>
+
+    <div class="fgroup toggles">
+      <label class="switch"><input type="checkbox" id="t-hot"> <span>Solo da non perdere</span></label>
+      <label class="switch"><input type="checkbox" id="t-fav"> <span>Solo preferiti</span></label>
+      <label class="switch"><input type="checkbox" id="t-disc"> <span>Mostra scartate <em id="n-disc"></em></span></label>
+    </div>
+
+    <div class="fgroup">
+      <h3>I miei filtri</h3>
+      <div class="myfilters" id="myfilters"></div>
+      <button type="button" class="btn small" id="btn-save-filter">Salva filtri attuali</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="toolbar">
+      <button type="button" class="btn only-mobile" id="btn-open-filters">Filtri</button>
+      <label class="search">
+        <span class="sr">Cerca</span>
+        <input type="search" id="q" placeholder="Cerca titolo, sintesi, fonte…  ( / )" autocomplete="off">
+      </label>
+    </div>
+    <p class="counters" id="counters"></p>
+    <div class="daybar" id="daybar" aria-label="Giorni"></div>
+    <div class="newbar" id="newbar" hidden></div>
+    <div id="feed" class="feed" aria-live="polite"></div>
+    <button type="button" class="btn more" id="btn-more" hidden>Mostra altre notizie</button>
+  </main>
+</div>
+
+<footer class="foot">
+  <p>Progetto indipendente. Titoli e link appartengono alle rispettive fonti; traduzioni automatiche (Argos Translate). Ispirato all'<a href="https://enkk.me/aio/" target="_blank" rel="noopener">Osservatorio AI di Enkk</a>. Non è consulenza finanziaria.</p>
+  <p id="gen-info"></p>
+</footer>
+
+<dialog id="dlg-how" class="dlg">
+  <form method="dialog"><button class="dlg-x" aria-label="Chiudi">×</button></form>
+  <h2>Come funziona</h2>
+  <p>Ogni ora uno script raccoglie le notizie da circa 30 fonti pubbliche: sviluppo del protocollo, media, analisi, regolatori e community. Le notizie in inglese vengono tradotte automaticamente in italiano; il link porta sempre all'articolo originale.</p>
+  <h3>Classificazione</h3>
+  <ul>
+    <li><b>Genere</b>: chi parla (Media, Sviluppo, Analisi & Ricerca, Istituzioni & Regolatori, Aziende & Annunci, Community).</li>
+    <li><b>Categoria</b>: di cosa si parla, assegnata con regole a parole chiave sul titolo e sulla sintesi.</li>
+    <li><b>Scartate</b>: altcoin, previsioni di prezzo, classifiche, contenuti promozionali, podcast, raccolte fondi e le voci oltre la quota giornaliera di ogni fonte. Sono nascoste ma consultabili con «Mostra scartate».</li>
+    <li><b>Da non perdere</b> (barra arancione): punteggio che premia la copertura da più fonti, le fonti primarie (Bitcoin Core, Optech, SEC, CFTC) e i termini ad alto impatto (vulnerabilità, soft fork, hack, ETF, leggi).</li>
+    <li><b>Breaking</b>: al massimo 3 notizie con punteggio molto alto nelle ultime 24 ore.</li>
+    <li><b>La vicenda</b>: notizie simili di fonti diverse vengono raggruppate; la principale resta nel feed, le altre sono «correlate».</li>
+  </ul>
+  <h3>Dati di rete</h3>
+  <p>Prezzo, blocco, fee, hashrate e difficoltà arrivano da mempool.space e si aggiornano ogni minuto.</p>
+  <h3>Privacy</h3>
+  <p>Nessun account e nessun tracciamento: preferenze, preferiti e notizie viste restano nel tuo browser.</p>
+  <h3>Changelog</h3>
+  <ul id="changelog">
+    <li><b>18 dic 2026</b>: prima versione.</li>
+  </ul>
+</dialog>
+
+<dialog id="dlg-settings" class="dlg">
+  <form method="dialog"><button class="dlg-x" aria-label="Chiudi">×</button></form>
+  <h2>Impostazioni</h2>
+  <label class="switch"><input type="checkbox" id="s-dark"> <span>Tema scuro</span></label>
+  <label class="switch"><input type="checkbox" id="s-newtab"> <span>Apri i link in una nuova scheda</span></label>
+  <label class="switch"><input type="checkbox" id="s-resume"> <span>Riparti dagli ultimi filtri usati</span></label>
+  <label class="switch"><input type="checkbox" id="s-new"> <span>Segnala le novità dalla mia ultima visita</span></label>
+  <label class="switch"><input type="checkbox" id="s-orig"> <span>Mostra il titolo originale sotto la traduzione</span></label>
+  <p><button type="button" class="btn small" id="btn-mark-seen">Segna tutte come viste</button></p>
+  <p class="muted">Le impostazioni restano solo in questo browser.</p>
+</dialog>
+
+<dialog id="dlg-story" class="dlg wide">
+  <form method="dialog"><button class="dlg-x" aria-label="Chiudi">×</button></form>
+  <p class="eyebrow">La vicenda</p>
+  <h2 id="story-title"></h2>
+  <div id="story-body"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

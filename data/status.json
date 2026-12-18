@@ -1,0 +1,157 @@
+{
+ "bancaditalia": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "bdk_rel": {
+  "err": "HTTPError: HTTP Error 403: Forbidden",
+  "n": 0,
+  "ok": false
+ },
+ "btcmag": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "cftc": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "cln_rel": {
+  "err": "HTTPError: HTTP Error 403: Forbidden",
+  "n": 0,
+  "ok": false
+ },
+ "coindesk": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "cointelegraph": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "consob": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "core_rel": {
+  "err": "HTTPError: HTTP Error 403: Forbidden",
+  "n": 0,
+  "ok": false
+ },
+ "corenews": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "criptovaluta": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "cryptonomist": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "cryptoslate": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "decrypt": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "delving": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "esma": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "fidelity": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "galaxy": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "glassnode": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "hackernews": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "hashrateindex": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "ldk_rel": {
+  "err": "HTTPError: HTTP Error 403: Forbidden",
+  "n": 0,
+  "ok": false
+ },
+ "lnd_rel": {
+  "err": "HTTPError: HTTP Error 403: Forbidden",
+  "n": 0,
+  "ok": false
+ },
+ "lynalden": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "optech": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "reddit": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "river": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "sec": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "stacker": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "theblock": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ },
+ "unchained": {
+  "err": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "n": 0,
+  "ok": false
+ }
+}

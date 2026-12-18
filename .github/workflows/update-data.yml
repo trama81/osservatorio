@@ -1,0 +1,53 @@
+name: Aggiorna notizie
+
+on:
+  schedule:
+    # ogni ora (repo privato: resta nei 2000 minuti gratuiti di Actions).
+    # Quando il repo diventa pubblico si puo' passare a "*/15 * * * *".
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Installa il traduttore (ctranslate2 + sentencepiece)
+        run: pip install -r requirements.txt
+
+      - name: Cache del modello di traduzione
+        uses: actions/cache@v4
+        with:
+          path: .cache/argos
+          key: argos-en-it-1.0
+
+      - name: Genera data.js
+        run: python3 scripts/build_data.py
+
+      - name: Salva se ci sono novita'
+        run: |
+          git add data.js data/
+          if git diff --cached --quiet; then
+            echo "Nessuna novita'"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aggiorna notizie"
+          git pull --rebase --autostash || true
+          git push

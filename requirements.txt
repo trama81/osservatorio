@@ -1,0 +1,3 @@
+# solo per la traduzione automatica EN->IT (facoltativa)
+ctranslate2>=4.5
+sentencepiece>=0.2
