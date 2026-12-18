@@ -92,7 +92,7 @@
   }
   function parse(str) {
     var p = new URLSearchParams(str), f = defaults();
-    if (p.has("p")) f.p = +p.get("p") || 7;
+    if (p.has("p")) f.p = [1, 7, 30].indexOf(+p.get("p")) >= 0 ? +p.get("p") : 7;
     ["c", "s"].forEach(function (k) { if (p.has(k)) f[k] = new Set(p.get(k).split(",").filter(Boolean)); });
     f.q = p.get("q") || "";
     ["hot", "fav", "disc"].forEach(function (k) { f[k] = p.get(k) === "1"; });
@@ -407,6 +407,21 @@
     $("#t-fav").addEventListener("change", function (e) { F.fav = e.target.checked; custom(); render(); });
     $("#t-disc").addEventListener("change", function (e) { F.disc = e.target.checked; custom(); render(); });
     $("#btn-more").addEventListener("click", function () { shown += PAGE; render(); });
+    // Categoria e Fonte comprimibili (stato ricordato)
+    Array.prototype.forEach.call(document.querySelectorAll(".fgroup.fold"), function (g) {
+      var key = g.dataset.fold, btn = g.querySelector(".fold-btn");
+      var set = function (closed) {
+        g.classList.toggle("closed", closed);
+        btn.setAttribute("aria-expanded", closed ? "false" : "true");
+      };
+      set(!!(settings.folded || {})[key]);
+      btn.addEventListener("click", function () {
+        settings.folded = Object.assign({}, settings.folded);
+        settings.folded[key] = !settings.folded[key];
+        set(settings.folded[key]);
+        LS.set("settings", settings);
+      });
+    });
     $("#btn-save-filter").addEventListener("click", function () {
       var inp = $("#mf-name");
       if (inp.hidden) { inp.hidden = false; inp.focus(); return; }

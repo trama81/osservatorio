@@ -52,19 +52,18 @@
       <h3>Periodo</h3>
       <div class="seg" id="period">
         <button type="button" data-p="1">24 ore</button>
-        <button type="button" data-p="3">3 giorni</button>
         <button type="button" data-p="7">7 giorni</button>
         <button type="button" data-p="30">30 giorni</button>
       </div>
     </div>
 
-    <div class="fgroup">
-      <h3>Categoria <span class="fg-actions"><button type="button" data-all="c">tutte</button> · <button type="button" data-none="c">nessuna</button></span></h3>
+    <div class="fgroup fold" data-fold="c">
+      <h3><button type="button" class="fold-btn" aria-expanded="true" aria-controls="f-cat">Categoria</button> <span class="fg-actions"><button type="button" data-all="c">tutte</button> · <button type="button" data-none="c">nessuna</button></span></h3>
       <ul class="checks" id="f-cat"></ul>
     </div>
 
-    <div class="fgroup">
-      <h3>Fonte <span class="fg-actions"><button type="button" id="src-sort">per numero</button> · <button type="button" data-all="s">tutte</button> · <button type="button" data-none="s">nessuna</button></span></h3>
+    <div class="fgroup fold" data-fold="s">
+      <h3><button type="button" class="fold-btn" aria-expanded="true" aria-controls="f-src">Fonte</button> <span class="fg-actions"><button type="button" id="src-sort">per numero</button> · <button type="button" data-all="s">tutte</button> · <button type="button" data-none="s">nessuna</button></span></h3>
       <ul class="checks sources" id="f-src"></ul>
     </div>
 
