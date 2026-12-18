@@ -421,9 +421,12 @@ def merge(T, fetched):
     now_ts = int(NOW.timestamp())
 
     status, fresh = {}, []
+    prev = load_json(T.status_path, {}) or {}
     for s in T.sources:
         items, err = fetched[(T.id, s["id"])]
-        status[s["id"]] = {"ok": err is None, "n": len(items), "err": err}
+        # "down": da quando (epoch) la fonte non risponde senza interruzioni; None se ha risposto
+        down = None if err is None else ((prev.get(s["id"]) or {}).get("down") or now_ts)
+        status[s["id"]] = {"ok": err is None, "n": len(items), "err": err, "down": down}
         for x in items:
             x["s"] = s["id"]
             fresh.append(x)
@@ -570,7 +573,8 @@ def write_topic(T, res, tr_state):
         "genres": T.rules["genres"],
         "presets": T.rules.get("presets", []),
         "sources": [{"id": s["id"], "name": s["name"], "badge": s["badge"], "site": s["site"], "genre": s["genre"],
-                     "lang": s["lang"], "ok": status.get(s["id"], {}).get("ok", False), "n": counts.get(s["id"], 0)} for s in T.sources],
+                     "lang": s["lang"], "ok": status.get(s["id"], {}).get("ok", False), "down": status.get(s["id"], {}).get("down"),
+                     "n": counts.get(s["id"], 0)} for s in T.sources],
         "stories": sorted(stories, key=lambda s: -s["d"]),
         "items": [it for it in out_items if now_ts - it["d"] <= RECENT_DAYS * 86400],
     }

@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=14">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -130,6 +130,7 @@
   <p>L'osservatorio raccoglie, seleziona e traduce in italiano le notizie su più argomenti. Scegli l'argomento con i riquadri in alto: ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri, e un suo indirizzo (es. <code>#ai</code>) da salvare nei preferiti del browser. Puoi cambiare l'ordine dei riquadri trascinandoli (sul telefono tieni premuto un attimo, poi trascina): l'ordine resta solo in questo browser.</p>
   <h3>Da dove arrivano le notizie</h3>
   <p>Per <b data-topic-name></b> ogni mezz'ora uno script legge <b id="how-nsrc"></b> fonti pubbliche (<span data-topic-about></span>), quasi tutte tramite feed RSS. Le notizie in inglese vengono tradotte automaticamente in italiano (Argos Translate, senza servizi esterni); il titolo porta sempre all'articolo originale. Se preferisci leggerle in inglese, togli la spunta "Traduci in italiano" nelle Impostazioni: titoli e sintesi cambiano lingua subito. Se il sito resta aperto, le notizie nuove compaiono da sole.</p>
+  <p class="ai-warn" id="how-dead" hidden></p>
   <details class="how-src"><summary>Elenco delle fonti di <span data-topic-name></span></summary><ul id="how-sources"></ul></details>
   <h3>Come vengono scelte</h3>
   <ul>
@@ -177,6 +178,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

@@ -503,9 +503,18 @@
     how.textContent = !ai || ai.state === "disattivata" ? "" :
       "Ultime 24 ore: " + ai.gemini + " notizie su " + tot + " classificate da Gemini, le altre dalle parole chiave" +
       (ai.state === "attiva" ? "." : " (Gemini ora: " + ai.state + ").");
+    // fonti che non rispondono da almeno 24 ore: in rosso, anche fuori dall'elenco
+    var nowS = Date.now() / 1000;
+    var dur = function (ts) { var hh = Math.round((nowS - ts) / 3600); return hh < 48 ? hh + " ore" : Math.round(hh / 24) + " giorni"; };
+    var dead = function (s) { return !s.ok && s.down && nowS - s.down >= 86400; };
+    var deadList = src.filter(dead), dw = $("#how-dead");
+    dw.hidden = !deadList.length;
+    dw.textContent = deadList.length ? (deadList.length === 1 ? "Non risponde da più di 24 ore: " : "Non rispondono da più di 24 ore: ") +
+      deadList.map(function (s) { return s.name + " (da " + dur(s.down) + ")"; }).join(", ") + "." : "";
     src.forEach(function (s) {
-      ul.appendChild(h("li", { class: s.ok ? "" : "off", title: s.ok ? "" : "Non raggiungibile all'ultimo aggiornamento" },
-        s.name + " (" + s.site + ")" + (s.ok ? "" : " · non raggiungibile")));
+      var isDead = dead(s);
+      ul.appendChild(h("li", { class: s.ok ? "" : (isDead ? "dead" : "off"), title: s.ok ? "" : (isDead ? "Non risponde da più di 24 ore" : "Non raggiungibile all'ultimo aggiornamento") },
+        s.name + " (" + s.site + ")" + (s.ok ? "" : isDead ? " · non risponde da " + dur(s.down) : " · non raggiungibile")));
     });
   }
   function saveSettings() {
