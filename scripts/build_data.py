@@ -156,6 +156,7 @@ def parse_date(s):
 
 
 TAG_RX = re.compile(r"<[^>]+>")
+DASHES = str.maketrans({"\u2010": "-", "\u2011": "-", "\u2012": "-", "\u00a0": " "})
 
 
 def clean_text(s, limit=340):
@@ -215,6 +216,7 @@ def parse_feed(src, data, gnews=False):
                     desc = c.text or text_of(c)
                     break
         title = html.unescape(TAG_RX.sub("", title)).strip()
+        title = title.translate(DASHES)
         # mailing list: "Re: [bitcoindev] Titolo" -> "Titolo" (le risposte diventano duplicati del thread)
         title = re.sub(r"^(\s*(re|r|fwd?|aw|sv)\s*:\s*)+", "", title, flags=re.I)
         title = re.sub(r"\[(bitcoindev|bitcoin-dev|lightning-dev)\]\s*", "", title, flags=re.I).strip()
@@ -443,6 +445,7 @@ def process(T, fetched):
         if name:
             a["to"] = re.sub(r"\s+[-–|]\s+" + name + r"\s*$", "", a["to"], flags=re.I)
         a["to"] = re.sub(r"^(\s*(re|fwd?)\s*:\s*)+", "", a["to"], flags=re.I)
+        a["to"] = a["to"].translate(DASHES)
         so = a.get("so", "")
         if len(so) < 25 or norm(so).startswith(norm(a["to"])[:40]):
             a["so"] = ""
