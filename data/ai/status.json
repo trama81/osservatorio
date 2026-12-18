@@ -6,7 +6,7 @@
  },
  "anthropic": {
   "err": null,
-  "n": 99,
+  "n": 98,
   "ok": true
  },
  "artificialanalysis": {
@@ -31,12 +31,12 @@
  },
  "deepmind": {
   "err": null,
-  "n": 5,
+  "n": 100,
   "ok": true
  },
  "epoch": {
   "err": null,
-  "n": 47,
+  "n": 48,
   "ok": true
  },
  "filippo": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 34,
+  "n": 33,
   "ok": true
  },
  "github": {
@@ -81,12 +81,12 @@
  },
  "ilpost": {
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "importai": {
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 74,
+  "n": 75,
   "ok": true
  },
  "mitnews": {
@@ -186,7 +186,7 @@
  },
  "zvi": {
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

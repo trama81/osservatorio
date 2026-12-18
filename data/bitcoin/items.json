@@ -1879,6 +1879,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"4463264b4ce7": {
+"id": "4463264b4ce7",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/chainlink-ccip-di-usd-ai/",
+"d": 1797620390,
+"to": "Chainlink CCIP di USD.AI sostituisce LayerZero nei trasferimenti da oltre 1 mld $",
+"so": "Chainlink CCIP di USD.AI gestisce trasferimenti cross-chain di oltre 1 miliardo di dollari in asset, sostituendo LayerZero.",
+"lang": "it",
+"seen": 1797620542
+},
 "446825488431": {
 "id": "446825488431",
 "s": "coindesk",
@@ -4748,6 +4758,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"b2ab445db29e": {
+"id": "b2ab445db29e",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XN2FUREFfTkFHMHp5d01jbktwZUlMcFgwVF9PSlVCUlc2LTlIM3hhOWp4Y1RLMkI4RlF2SWdHRy0zZzV4anVWY19KTm1xZFRCQmRtWldfTU1rTHl4WDZqdUJhQTdDWWZDMUpoS3Q1dXdVVjRRSkliag?oc=5",
+"d": 1797619572,
+"to": "The privacy toggle for onchain finance",
+"so": "",
+"lang": "en",
+"seen": 1797620542
 },
 "b2e701ae85ed": {
 "id": "b2e701ae85ed",

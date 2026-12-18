@@ -65,9 +65,9 @@
   "ok": true
  },
  "cryptonomist": {
-  "err": "HTTPError: HTTP Error 415: Unsupported Media Type",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 10,
+  "ok": true
  },
  "cryptoslate": {
   "err": null,

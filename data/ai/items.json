@@ -889,6 +889,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0dbbb260c766": {
+"id": "0dbbb260c766",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43andBSVVLUmg0N3E5MHZhcUg0Y21ZNHBFTHFfcjVmZXp6SFo3bC1CLXJfeENVM08ybGlSV1R6UWwteEVIMzJORFI4aDZYaS1TVVpuSWFld3gtYUFKWkhv?oc=5",
+"d": 1796284800,
+"to": "MiniMax-M4 模型：智能、性能与价格对比",
+"so": "",
+"lang": "en",
+"seen": 1797620542
+},
 "0dbbf86dd38b": {
 "id": "0dbbf86dd38b",
 "s": "corriere",
@@ -1958,6 +1968,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1e859d8d29b0": {
+"id": "1e859d8d29b0",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3ZoQlpkZkF6a0ZsanJYVGE0N0o0R0ZWWF9TaUl5T3NQU2tPM0hqejRkMjJxc1JleXV1ZF9KTDREN1hoRDV3bC1wZDdEX25IN2xLS3YzU1Y1WHcxYXFzQW5idWd5VzBwYXZNT09QRDEyZzluOUdpa0pxU3B3UVVlWWNjTUZHTkxBVUJHdlVYcjg1RV82LVdhYUZ5X3pvY3ZXbk5ybVlzZUljdw?oc=5",
+"d": 1797617384,
+"to": "Connectors: workspace scoping rollout and Marketplace submissions",
+"so": "",
+"lang": "en",
+"seen": 1797620542
 },
 "1e966d1e2416": {
 "id": "1e966d1e2416",
@@ -4759,6 +4779,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4a748fc21fcb": {
+"id": "4a748fc21fcb",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOSlB2dWdBcERtR1RZOV9teERrVFBpREtwdlVrOVNYN2xDbngtbkNTTkJFUlVRNzkxazdUNGdZcXk5OEtuOUU5UnRIeGV4TVBNZTltcVRpYzZRTnFjZHJkWHlpUnJDUXBxclFUcDVwSUhWb2pyYk1SbHFzWHJvWlgxSHJKeDhtdDVaTmZGV0NPbGlERVFpYTVGS1o3UzNvMTNwX1VnN05hT3hxQTlKeGRaSWUwQWpVY01SeUdPV2xjeGhKWWxENHpBRjRqRkVZVkJQQ1ZXOURTWm16RmJ3NlkyOFVDM1hqT1FlQzZyZ2lCZHVmQkJkSlNHVE82WTcxNzlJY1F2aU9lMEdIZWsyZ2twWS1XUHR2bTkyMHAxYzBEUVppVkwyMzltakpCbXVfd0tIN2JuRERkRTFhQVU5NlU3Q1hQN2hMemJuUlVuc1hDdXdjeGowdjVIZUVlVnQyQdIB4wJBVV95cUxPSXVPOGcwT2VjcGh6T2RONUUxUmpOZDNPcGhvMG9qNkQxcThEaDVNWGdfSHpRMGlmZ0JtLU1pRW1IaHlTT2hLYmxBTDIzY1AyYnlxQTBOZWtMbk1EbGRnYV9femRTMC1vSV9YOGpzd253Z1ZyVHdrQzlvSG1EcVEwNHNiQ3Y5c2wxZ3ppWUJDZ3R0N2lQQkVmVG9zZzBOQ1FObUFNcTh1WGhVTnJBUjg5M1pxNE5IOXZYbXdJTG5nVGpMLVZlMEFSVFN6c3p3eS1WOHBXN1dSNnhyX3dQcUlQTDNsZ0xia19rT2J5eXlhQ1BwVjE5VWQxbzJYbUU3UXgtektTbnFqSDZpbDJsek50WXJTNEZSMVp6bVI3azVpRVk4LXRPUnFtTGhoRDAtNzBCa0ttbUFQdTc4SFFiOVBwd2E5TGNJYnIzd2lDYzNpWkZPN2JyX2VLalcxOFpiSnc3RlhJ?oc=5",
+"d": 1797595953,
+"to": "Dolomiti, come combattere l'overtourism con l'intelligenza artificiale: «L'algoritmo suggerisce mete alternative ai turisti o il giorno migliore per la gita»",
+"so": "",
+"lang": "it",
+"seen": 1797620542
+},
 "4a7bc1ddf4cd": {
 "id": "4a7bc1ddf4cd",
 "s": "anthropic",
@@ -6299,16 +6329,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"62626f8cbcfd": {
-"id": "62626f8cbcfd",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-"d": 1795028400,
-"to": "This featherweight, flying robot carries its own sensors and computers",
-"so": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
-"lang": "en",
-"seen": 1797598342
-},
 "62629c6fc0c7": {
 "id": "62629c6fc0c7",
 "s": "garante",
@@ -6869,6 +6889,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6c0aa4998731": {
+"id": "6c0aa4998731",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lTkJCVnAzUVZJV2RUSFA0bjJCV3NRNUllUThac1pDQWNCRC1rbDVMYUFLSWlKX3ZJRllRcDZGS1lyZUJPLUtWbXRxZE1Mcm5NT1NXZ0RIdHRUZ052UEhBZ0FLTVhBTzlqT1RGdTN4eFlKRjdO?oc=5",
+"d": 1797536880,
+"to": "The week in unusual pictures",
+"so": "",
+"lang": "en",
+"seen": 1797620542
+},
 "6c28e3959a3c": {
 "id": "6c28e3959a3c",
 "s": "artificialanalysis",
@@ -7119,6 +7149,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6fd3c6d20740": {
+"id": "6fd3c6d20740",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+"d": 1797613831,
+"to": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+"so": "",
+"lang": "en",
+"seen": 1797620542
+},
 "6fd4c32fe34a": {
 "id": "6fd4c32fe34a",
 "s": "hfblog",
@@ -7325,16 +7365,6 @@
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEpHa25WV1gwVFZHSDF5RzdKZ1RockhNQWNVcWNyeHN6YWE0SHFvdTI4cDJhWmd1RTVMWmVRbUExR3ZGckFlcHdRVHNBdWkyV1Nyd2hVanE3OE9MU0pqSmhCZXZTU2RxekR6S3ZBQlhkOXRRandPRjYzVTVvcFJSUkljU0tKcjdXbzUxNnpZY1FqSkUyQnFPS1liUjA2UFRucTRyZFF6dFQ4aUt6SzYtX1VrZEh4a1dXTHRhdFFaNUtvemNsbDBKc0ZR?oc=5",
 "d": 1796112000,
 "to": "A major step change in AI's offensive cyber capability demands a response",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
-"75623b38e68b": {
-"id": "75623b38e68b",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-"d": 1795028023,
-"to": "Why your fine-tuning job takes longer than the FLOPs say",
 "so": "",
 "lang": "en",
 "seen": 1797598342
@@ -7728,6 +7758,16 @@
 "so": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
 "lang": "en",
 "seen": 1797598342
+},
+"7b350c8bb6c8": {
+"id": "7b350c8bb6c8",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHMwLVJNRFlSUU1jckh2NUd4U3NXSHB2T01OcXZpRGxlQVJJc2xUa2hLa0tMd2NTSTZvTE5WTEhkTHFqVXMyd2JSeTBnY0U3MGNYbEVId3lnTi1xdGowVG5xLXU4eG45MnJiNzMtMHgxMmZTc3BzcTVwd1paSk5ZWi0tTF9GbnVQbUtuVVhVSQ?oc=5",
+"d": 1797617384,
+"to": "DataSync in Private Preview",
+"so": "",
+"lang": "en",
+"seen": 1797620542
 },
 "7b563be57f7d": {
 "id": "7b563be57f7d",
@@ -10958,6 +10998,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b20f795f2996": {
+"id": "b20f795f2996",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
+"d": 1797538996,
+"to": "Iran says no serious negotiation process with US underway",
+"so": "",
+"lang": "en",
+"seen": 1797620542
 },
 "b22ffa284726": {
 "id": "b22ffa284726",
@@ -14598,6 +14648,16 @@
 "so": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
 "lang": "en",
 "seen": 1797598342
+},
+"ed7dcdab1e53": {
+"id": "ed7dcdab1e53",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNFJ0NlNvaTVBZTQ2SHh0OHJ2M0h4S2dPR2tEYWFJUllXXzMzWHVsaDFSWjFHcWRTY1VDYVpUdXQ2dUdmeko0Y1NfWUR4cm9ZQVlVOU5ySzFIOGx5Z0hkeFZ0ZEZHRVdlRDVnUjV3Sk9DaDY5MXljVDFBeUxVdWZIZnV4QkNLckpYYkk4NzBvNjdwWDY2?oc=5",
+"d": 1797542640,
+"to": "Get started with skill and plugin scanning | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797620542
 },
 "ed86357ab265": {
 "id": "ed86357ab265",
