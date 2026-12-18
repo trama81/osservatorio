@@ -1,0 +1,68 @@
+name: Report settimanale
+
+# Ogni lunedi' alle 6:00 UTC (7:00 in Italia d'inverno, 8:00 d'estate) un modello Gemini
+# riassume la settimana di ogni argomento. Gratuito: chiave di Google AI Studio su un
+# progetto senza fatturazione, salvata nel secret GEMINI_API_KEY. Senza secret il giro
+# viene saltato; a quota esaurita fallisce senza salvare nulla e senza costi.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      topics:
+        description: "Argomenti (es. bitcoin,ai). Vuoto = tutti"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scrivi i report
+        id: gen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REPORT_TOPICS: ${{ inputs.topics }}
+        run: |
+          status=0
+          python3 scripts/weekly_report.py || status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+
+      # salva anche se solo alcuni argomenti sono riusciti
+      - name: Salva i report
+        run: |
+          git add data/*/reports.js 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nessun report nuovo"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Report settimanale"
+          # "Aggiorna notizie" fa commit ogni 15 minuti: in caso di corsa si riallinea e riprova
+          for i in 1 2 3 4 5; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          exit 1
+
+      - name: Esito
+        if: steps.gen.outputs.status != '0'
+        run: |
+          echo "::error::Almeno un report non e' stato generato (vedi il passo 'Scrivi i report')."
+          exit 1

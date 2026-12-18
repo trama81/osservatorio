@@ -451,6 +451,8 @@
       if (!hh.topic || hh.topic.id === TOPIC.id) { F = parse(hh.filters); $("#q").value = F.q; render(); }
       else switchTopic(hh.topic.id, hh.filters);
     });
+    $("#v-news").addEventListener("click", function () { setView("news"); });
+    $("#v-report").addEventListener("click", function () { setView("report"); });
     window.addEventListener("pagehide", function () { if (TOPIC) LS.tset("lastVisit", Date.now() / 1000); });
   }
   function setCollapsed(on) {
@@ -477,6 +479,97 @@
     $("#s-dark").checked = settings.dark;
     LS.set("settings", settings);
     if (TOPIC) applyAccent();
+  }
+
+  // ---------------------------------------------------------------- report settimanale
+  window.OBS_REPORTS_BY = window.OBS_REPORTS_BY || {};
+  var VIEW = LS.get("view", "news") === "report" ? "report" : "news";
+  var repSel = {};   // report scelto nell'archivio, per argomento
+  function loadReports(id, cb) {
+    if (window.OBS_REPORTS_BY[id]) return cb(window.OBS_REPORTS_BY[id]);
+    var sc = document.createElement("script");
+    sc.src = "data/" + id + "/reports.js?t=" + Math.floor(Date.now() / 600000);
+    sc.onload = function () { cb(window.OBS_REPORTS_BY[id] || { reports: [] }); };
+    sc.onerror = function () { cb({ reports: [] }); };
+    document.head.appendChild(sc);
+  }
+  function fmtDay(s, year) {
+    var d = new Date(s + "T12:00:00");
+    return d.toLocaleDateString("it-IT", year ? { day: "numeric", month: "long", year: "numeric" } : { day: "numeric", month: "long" });
+  }
+  // testo del modello -> nodi: "[3]" diventa un rimando alla fonte 3, il resto resta testo
+  function withRefs(text, n) {
+    var out = [], re = /\[(\d+)\]/g, last = 0, m;
+    while ((m = re.exec(text))) {
+      if (m.index > last) out.push(text.slice(last, m.index));
+      var k = +m[1];
+      if (k >= 1 && k <= n) out.push(h("sup", null, h("a", { href: "#", "data-ref": k, title: "Fonte " + k, text: String(k) })));
+      last = re.lastIndex;
+    }
+    if (last < text.length) out.push(text.slice(last));
+    return out;
+  }
+  function renderReport() {
+    var box = $("#report"), tid = TOPIC.id;
+    box.textContent = "";
+    loadReports(tid, function (d) {
+      if (TOPIC.id !== tid || VIEW !== "report") return;
+      box.textContent = "";
+      var reps = (d.reports || []).filter(function (r) { return r && r.title; });
+      if (!reps.length) {
+        box.appendChild(h("p", { class: "rep-empty", text: "Il primo report settimanale di " + TOPIC.name + " arriverà lunedì mattina." }));
+        return;
+      }
+      var r = reps.find(function (x) { return x.end === repSel[tid]; }) || reps[0];
+      var labels = {};
+      DATA.categories.forEach(function (c) { labels[c.id] = c.label; });
+      var ns = (r.sources || []).length;
+      var art = h("article", { class: "rep-art" },
+        h("p", { class: "rep-kicker", text: "Report settimanale · " + TOPIC.name }),
+        h("h2", { text: r.title }),
+        h("p", { class: "rep-meta", text: "Settimana dal " + fmtDay(r.start) + " al " + fmtDay(r.end, true) + (r.n ? " · basato su " + r.n + " notizie" : "") }),
+        h("div", { class: "rep-brief" }, h("h3", { text: "In breve" }),
+          h("ul", null, (r.brief || []).map(function (b) { return h("li", null, withRefs(b, ns)); }))),
+        (r.sections || []).map(function (s) {
+          var cat = h("span", { class: "rep-cat", text: labels[s.cat] || s.cat });
+          cat.style.setProperty("--c", "var(--c-" + s.cat + ", var(--c-altro))");
+          return h("section", null, h("h3", null, cat, s.h), h("p", null, withRefs(s.p, ns)));
+        }),
+        (r.watch || []).length ? h("div", { class: "rep-watch" }, h("h3", { text: "Da seguire la prossima settimana" }),
+          h("ul", null, r.watch.map(function (w) { return h("li", null, withRefs(w, ns)); }))) : null,
+        ns ? h("h3", { text: "Fonti" }) : null,
+        ns ? h("ol", { class: "rep-src" }, r.sources.map(function (s, i) {
+          return h("li", { id: "rep-s" + (i + 1) }, (s.s ? s.s + ": " : ""), h("a", linkAttrs(s.u), s.t));
+        })) : null,
+        h("p", { class: "rep-foot", text: "Sintesi scritta automaticamente da un modello AI (" + (r.model || "Gemini") + ") il " +
+          new Date(r.generatedAt).toLocaleString("it-IT", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +
+          ", a partire da titoli e sintesi delle notizie raccolte. Può contenere imprecisioni: verifica sempre sulla fonte originale." })
+      );
+      art.addEventListener("click", function (e) {
+        var a = e.target.closest("a[data-ref]");
+        if (!a) return;
+        e.preventDefault();
+        var li = document.getElementById("rep-s" + a.dataset.ref);
+        if (li) { li.scrollIntoView({ block: "center" }); li.querySelector("a").focus(); }
+      });
+      var side = h("aside", { class: "rep-side" }, h("h3", { text: "Archivio" }),
+        h("ul", null, reps.map(function (x) {
+          return h("li", null, h("button", { type: "button", "aria-current": x === r ? "true" : "false",
+            text: fmtDay(x.start) + " – " + fmtDay(x.end, true),
+            onclick: function () { repSel[tid] = x.end; renderReport(); window.scrollTo({ top: $("#report").offsetTop - 10 }); } }));
+        })));
+      box.appendChild(art);
+      box.appendChild(side);
+    });
+  }
+  function setView(v) {
+    VIEW = v === "report" ? "report" : "news";
+    LS.set("view", VIEW);
+    $("#v-news").setAttribute("aria-selected", VIEW === "news" ? "true" : "false");
+    $("#v-report").setAttribute("aria-selected", VIEW === "report" ? "true" : "false");
+    $("#layout").hidden = VIEW !== "news";
+    $("#report").hidden = VIEW !== "report";
+    if (VIEW === "report" && TOPIC) renderReport();
   }
 
   // ---------------------------------------------------------------- argomenti
@@ -570,6 +663,7 @@
       shown = PAGE;
       $("#newbar").hidden = true;
       render(); genInfo();
+      if (VIEW === "report") renderReport();
       // la visita corrente diventa "ultima visita" dopo 10 secondi
       setTimeout(function () { if (TOPIC.id === t.id) LS.tset("lastVisit", Date.now() / 1000); }, 10000);
     });
@@ -580,6 +674,7 @@
   saveSettings();
   bind();
   setCollapsed(settings.filtersCollapsed);
+  setView(VIEW);
   var start = splitHash();
   switchTopic(start.topic ? start.topic.id : (start.filters ? "bitcoin" : LS.get("topic", TOPICS[0].id)), start.filters);
   setInterval(poll, 60000);

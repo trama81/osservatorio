@@ -74,6 +74,18 @@ Solo chi ha accesso in scrittura al repository può farlo (i visitatori del sito
 
 Allo stesso modo il `rules.json` dell'argomento contiene parole chiave, categorie e pesi dell'importanza.
 
+## Report settimanale
+
+Ogni lunedì alle 6:00 UTC il workflow **Report settimanale** chiede a un modello Gemini una sintesi in italiano delle notizie tenute negli ultimi 7 giorni, per ogni argomento. Il testo finisce in `data/<argomento>/reports.js` (ultime 26 settimane) e il sito lo mostra nella scheda "Report settimanale".
+
+Per attivarlo, gratis:
+
+1. Crea una chiave su [Google AI Studio](https://aistudio.google.com/apikey) in un progetto **senza fatturazione**. Senza fatturazione Google non può addebitare nulla: a quota finita risponde con un errore e basta.
+2. Salvala nel repo in Settings → Secrets and variables → Actions → New repository secret, con nome `GEMINI_API_KEY`.
+3. Per provarlo subito: Actions → Report settimanale → Run workflow.
+
+Senza la chiave il workflow non fa nulla. Se la quota gratuita è esaurita o il modello non risponde, il giro fallisce senza salvare niente. I modelli provati, in ordine, sono in `scripts/weekly_report.py` (`DEFAULT_MODELS`).
+
 ## Avvio locale
 
 ```bash
