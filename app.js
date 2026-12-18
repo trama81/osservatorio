@@ -29,7 +29,8 @@
       });
     } catch (e) {}
   })();
-  var settings = Object.assign({ dark: false, newtab: true, resume: true, markNew: true, orig: true, translate: true }, LS.get("settings", {}));
+  var readSet = new Set();
+  var settings = Object.assign({ dark: false, newtab: true, resume: true, markNew: true, dimRead: true, orig: true, translate: true }, LS.get("settings", {}));
   var favs = new Set();
   var myFilters = [];
   var prevVisit = 0;
@@ -168,6 +169,8 @@
     opts = opts || {};
     var s = srcById[it.s], c = catById[it.c] || { label: it.c, id: "altro" }, g = genreById[it.g];
     var isNew = settings.markNew && prevVisit && it.d > prevVisit;
+    var isRead = settings.dimRead && readSet.has(it.id);
+    var markRead = function () { if (readSet.has(it.id)) return; readSet.add(it.id); LS.tset("read", Array.from(readSet).slice(-3000)); if (settings.dimRead) { el.classList.add("read"); } };
     var dot = h("span", { class: "dot" }); dot.style.background = "var(--c-" + c.id + ", var(--c-altro))";
     var story = it.st && storyById[it.st];
     var favBtn = h("button", { type: "button", class: "fav", "aria-pressed": favs.has(it.id) ? "true" : "false", "aria-label": "Preferito", title: "Preferito", text: favs.has(it.id) ? "♥" : "♡" });
@@ -178,14 +181,15 @@
       favBtn.textContent = favs.has(it.id) ? "♥" : "♡";
       if (F.fav) render();
     });
-    var el = h("article", { class: "card" + (it.hot ? " hot" : "") + (it.sc ? " disc" : ""), id: "n-" + it.id },
+    var el = h("article", { class: "card" + (it.hot ? " hot" : "") + (it.sc ? " disc" : "") + (isRead ? " read" : "") + (isNew ? " is-new" : ""), id: "n-" + it.id },
       h("div", { class: "meta" },
         sourceBadge(s),
         h("span", { class: "src", text: s ? s.name : it.s }),
         h("time", { datetime: new Date(it.d * 1000).toISOString(), title: new Date(it.d * 1000).toLocaleString("it-IT"), text: opts.long ? shortDay(it.d) + ", " + hhmm(it.d) : hhmm(it.d) }),
         h("span", { class: "chip" }, dot, c.label),
         it.hot ? h("span", { class: "tag-hot", text: "Da non perdere" }) : null,
-        isNew ? h("span", { class: "new-dot", text: "nuova" }) : null
+        isNew ? h("span", { class: "new-dot", text: "nuova" }) : null,
+        isRead ? h("span", { class: "read-tag", text: "✓ già letta" }) : null
       ),
       h("h3", null, h("a", linkAttrs(it.u), itemTitle(it))),
       settings.translate && it.to && settings.orig && it.to !== it.t ? h("p", { class: "orig", text: (it.nt ? "Non ancora tradotto" : "Titolo originale") + ": " + it.to }) : null,
@@ -200,6 +204,7 @@
         favBtn
       )
     );
+    el.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", markRead); a.addEventListener("auxclick", markRead); });
     return el;
   }
 
@@ -326,9 +331,17 @@
     if (!items.length) {
       feed.appendChild(h("p", { class: "empty", text: "Nessuna notizia con questi filtri." }));
     }
-    var count = 0, lastDay = null;
+    var nNew = settings.markNew && prevVisit ? items.filter(function (x) { return x.d > prevVisit && !x.sc; }).length : 0;
+    var sb = $("#sincebar"); sb.textContent = ""; sb.hidden = !nNew;
+    if (nNew) {
+      sb.appendChild(h("span", null, h("b", { text: nNew + (nNew === 1 ? " novità" : " novità") }), " dalla tua ultima visita (" + dayLabel(prevVisit).toLowerCase() + " alle " + hhmm(prevVisit) + ")"));
+      sb.appendChild(h("span", { class: "sb-act" },
+        h("button", { type: "button", text: "Segna tutto come visto", onclick: function () { prevVisit = Date.now() / 1000; LS.tset("lastVisit", prevVisit); render(); } })));
+    }
+    var count = 0, lastDay = null, divDone = !nNew;
     for (var i = 0; i < items.length && count < shown; i++, count++) {
       var it = items[i], k = dayKey(it.d);
+      if (!divDone && it.d <= prevVisit) { feed.appendChild(h("div", { class: "since-div", text: "Fin qui le novità · sotto, quelle che c'erano già" })); divDone = true; }
       if (k !== lastDay) { feed.appendChild(h("h2", { class: "day-h", id: "d-" + k, text: dayLabel(it.d) })); lastDay = k; }
       feed.appendChild(card(it));
     }
@@ -455,7 +468,7 @@
     $("#btn-collapse-filters").addEventListener("click", function () { setCollapsed(true); $("#btn-expand-filters").focus(); });
     $("#btn-expand-filters").addEventListener("click", function () { setCollapsed(false); $("#btn-collapse-filters").focus(); });
     $("#btn-close-filters").addEventListener("click", function () { $("#filters").classList.remove("open"); });
-    [["#s-dark", "dark"], ["#s-newtab", "newtab"], ["#s-resume", "resume"], ["#s-new", "markNew"], ["#s-orig", "orig"], ["#s-translate", "translate"]].forEach(function (p) {
+    [["#s-dark", "dark"], ["#s-newtab", "newtab"], ["#s-resume", "resume"], ["#s-new", "markNew"], ["#s-read", "dimRead"], ["#s-orig", "orig"], ["#s-translate", "translate"]].forEach(function (p) {
       var el = $(p[0]); el.checked = !!settings[p[1]];
       el.addEventListener("change", function () { settings[p[1]] = el.checked; saveSettings(); render(); });
     });
@@ -763,6 +776,7 @@
     favs = new Set(LS.tget("favs", []));
     myFilters = LS.tget("myfilters", []);
     prevVisit = LS.tget("lastVisit", 0);
+    readSet = new Set(LS.tget("read", []));
     applyTopicChrome();
     renderTopics();
     $("#feed").textContent = "";

@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=13">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -113,6 +113,7 @@
     <div class="daybar" id="daybar" aria-label="Giorni"></div>
     <section class="breaking" id="breaking" hidden aria-label="Breaking"></section>
     <div class="newbar" id="newbar" hidden></div>
+    <div class="sincebar" id="sincebar" hidden></div>
     <div id="feed" class="feed" aria-live="polite"></div>
     <button type="button" class="btn more" id="btn-more" hidden>Mostra altre notizie</button>
   </main>
@@ -148,10 +149,10 @@
     <li><b>Periodo, Categoria e Fonte</b>: restringono il feed. Per essere veloce, all'apertura il sito scarica solo gli ultimi 7 giorni: i giorni precedenti arrivano da soli quando scegli «30 giorni», i preferiti o una vicenda più vecchia. Categoria e Fonte si comprimono cliccando sul titolo, e tutto il pannello si chiude con «Comprimi».</li>
     <li><b>Cerca</b>: premi <kbd>/</kbd> e scrivi; cerca in titoli, sintesi e fonti.</li>
     <li><b>Preferiti</b> (♡), <b>Solo da non perdere</b> e <b>Mostra scartate</b> per vedere anche quello che è stato escluso, con il motivo.</li>
-    <li><b>Impostazioni</b>: tema, apertura dei link, traduzione in italiano sì o no, titoli originali, segnalazione delle novità dall'ultima visita.</li>
+    <li><b>Impostazioni</b>: tema, apertura dei link, traduzione in italiano sì o no, titoli originali, segnalazione delle novità dall'ultima visita e notizie già aperte attenuate.</li>
   </ul>
   <h3>Privacy</h3>
-  <p>Nessun account e nessun tracciamento: preferenze, preferiti e notizie viste restano nel tuo browser.</p>
+  <p>Nessun account e nessun tracciamento: preferenze, preferiti, notizie viste e notizie aperte restano nel tuo browser.</p>
 </dialog>
 
 <dialog id="dlg-settings" class="dlg">
@@ -161,6 +162,7 @@
   <label class="switch"><input type="checkbox" id="s-newtab"> <span>Apri i link in una nuova scheda</span></label>
   <label class="switch"><input type="checkbox" id="s-resume"> <span>Riparti dagli ultimi filtri usati</span></label>
   <label class="switch"><input type="checkbox" id="s-new"> <span>Segnala le novità dalla mia ultima visita</span></label>
+  <label class="switch"><input type="checkbox" id="s-read"> <span>Attenua le notizie che ho già aperto</span></label>
   <label class="switch"><input type="checkbox" id="s-translate"> <span>Traduci in italiano le notizie in inglese</span></label>
   <label class="switch"><input type="checkbox" id="s-orig"> <span>Mostra il titolo originale sotto la traduzione</span></label>
   <p><button type="button" class="btn small" id="btn-mark-seen">Segna tutte come viste</button></p>
@@ -175,6 +177,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>
