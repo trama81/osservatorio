@@ -19,6 +19,8 @@ import math
 import os
 import re
 import sys
+import threading
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -61,12 +63,21 @@ def fetch(url, timeout=25):
         return r.read()
 
 
+GNEWS_LOCK = threading.Lock()
+
+
 def fetch_source(src):
     errors = []
     for url in [src["url"]] + ([src["fallback"]] if src.get("fallback") else []):
         try:
-            data = fetch(url)
-            items = parse_feed(src, data)
+            if "news.google.com" in url:
+                # Google News limita le richieste ravvicinate: una alla volta, con pausa
+                with GNEWS_LOCK:
+                    data = fetch(url)
+                    time.sleep(2)
+            else:
+                data = fetch(url, src.get("timeout", 25))
+            items = parse_feed(src, data, gnews="news.google.com" in url)
             if items or url == (src.get("fallback") or src["url"]):
                 return items, None if items else "feed vuoto"
             errors.append("feed vuoto")
@@ -133,7 +144,7 @@ def clean_text(s, limit=340):
     return (m.group(1) if m else cut.rsplit(" ", 1)[0] + "…")
 
 
-def parse_feed(src, data):
+def parse_feed(src, data, gnews=False):
     data = data.lstrip()
     try:
         root = ET.fromstring(data)
@@ -170,7 +181,7 @@ def parse_feed(src, data):
                     desc = c.text or text_of(c)
                     break
         title = html.unescape(TAG_RX.sub("", title)).strip()
-        if src.get("gnews"):
+        if gnews or src.get("gnews"):
             title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
             desc = ""  # il sommario di Google News e' solo il titolo
         if src.get("release"):
@@ -237,43 +248,74 @@ def tokens(title):
     return out
 
 
+def proper_tokens(title):
+    """Parole con maiuscola non in prima posizione: nomi propri, sigle, progetti."""
+    words = re.findall(r"[\w$.-]+", title)
+    return {w.lower().strip(".-") for i, w in enumerate(words) if i > 0 and (w[:1].isupper() or w.isupper()) and len(w) >= 3}
+
+
 def build_stories(items):
     cfg = RULES["stories"]
     pool = [it for it in items if not it["sc"]]
     toks = {it["id"]: tokens(it["to"]) for it in pool}
+    props = {it["id"]: proper_tokens(it["to"]) for it in pool}
     df = {}
     for ts in toks.values():
         for w in ts:
             df[w] = df.get(w, 0) + 1
-    parent = {it["id"]: it["id"] for it in pool}
+    rare_cut = max(cfg["rare_df"], cfg["rare_frac"] * len(pool))
 
-    def find(x):
-        while parent[x] != x:
-            parent[x] = parent[parent[x]]
-            x = parent[x]
-        return x
+    def similar(a, b):
+        ta, tb = toks[a["id"]], toks[b["id"]]
+        inter = ta & tb
+        if not inter:
+            return False
+        jac = len(inter) / len(ta | tb)
+        if jac >= cfg["jaccard"]:
+            return True
+        rare = [w for w in inter if df.get(w, 0) <= rare_cut]
+        if len(rare) >= cfg["min_shared_rare"]:
+            return True
+        named = [w for w in rare if w in props[a["id"]] and w in props[b["id"]] and len(w) >= 4]
+        return bool(named) and jac >= cfg["jaccard_named"]
+
+    # clustering greedy senza catene: una notizia entra in una vicenda solo se
+    # somiglia alla maggioranza dei suoi membri
     pool.sort(key=lambda x: x["d"])
     gap = cfg["max_gap_hours"] * 3600
-    for i, a in enumerate(pool):
-        ta = toks[a["id"]]
-        if not ta:
-            continue
-        for b in pool[i + 1:]:
-            if b["d"] - a["d"] > gap:
-                break
-            if a["s"] == b["s"]:
-                continue
-            tb = toks[b["id"]]
-            inter = ta & tb
-            if not inter:
-                continue
-            jac = len(inter) / len(ta | tb)
-            rare = [w for w in inter if df.get(w, 0) <= cfg["rare_df"]]
-            if jac >= cfg["jaccard"] or len(rare) >= cfg["min_shared_rare"]:
-                parent[find(a["id"])] = find(b["id"])
-    groups = {}
+    clusters = []
     for it in pool:
-        groups.setdefault(find(it["id"]), []).append(it)
+        if not toks[it["id"]]:
+            continue
+        best, best_hits = None, 0
+        for cl in clusters:
+            if it["d"] - cl[-1]["d"] > gap:
+                continue
+            hits = sum(1 for m in cl if similar(it, m))
+            if hits * 2 >= len(cl) and hits > best_hits:
+                best, best_hits = cl, hits
+        if best is not None:
+            best.append(it)
+        else:
+            clusters.append([it])
+    # seconda passata: unisce vicende sorelle (meta' delle coppie simili)
+    merged = True
+    while merged:
+        merged = False
+        for i in range(len(clusters)):
+            for j in range(i + 1, len(clusters)):
+                A, B = clusters[i], clusters[j]
+                if len(A) + len(B) < 3:
+                    continue
+                pairs = sum(1 for a in A for b in B if similar(a, b))
+                if pairs * 2 >= len(A) * len(B):
+                    clusters[i] = A + B
+                    del clusters[j]
+                    merged = True
+                    break
+            if merged:
+                break
+    groups = {i: cl for i, cl in enumerate(clusters)}
     stories = []
     for members in groups.values():
         srcs = {m["s"] for m in members}

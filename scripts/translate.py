@@ -113,6 +113,33 @@ class Translator:
             return found[i] if i < len(found) else m.group(0)
         return re.sub(r"ZQX\s*(\d+)\s*Q", sub, text, flags=re.I)
 
+    @staticmethod
+    def _sentence_case(text):
+        """I titoli inglesi in Title Case si traducono male: li porta in minuscolo
+        tranne sigle, nomi protetti e la prima parola."""
+        words = re.findall(r"[A-Za-z][\w'’-]*", text)
+        if len(words) < 4:
+            return text
+        caps = sum(1 for w in words if w[0].isupper())
+        if caps / len(words) < 0.6:
+            return text
+        keep = {k.lower() for k in KEEP}
+        out = []
+        first = True
+        for tok in re.split(r"(\s+)", text):
+            core = re.sub(r"^[^\w]+|[^\w]+$", "", tok)
+            if not core or tok.isspace():
+                out.append(tok)
+                continue
+            if first or core.isupper() or core.lower() in keep or re.search(r"\d", core) or re.search(r"[a-z][A-Z]", core):
+                out.append(tok)
+            else:
+                out.append(tok.replace(core, core[0].lower() + core[1:], 1))
+            first = False if core else first
+            if re.search(r"[:.!?]$", tok):
+                first = True
+        return "".join(out)
+
     def translate_many(self, texts):
         """Restituisce {testo: traduzione}. Usa la cache e traduce solo i mancanti."""
         out = {}
@@ -131,7 +158,7 @@ class Translator:
         # spezza in frasi, traduce in batch, ricompone
         jobs = []  # (text_index, protected_sentence, found)
         for i, t in enumerate(todo):
-            for s in self._sentences(t):
+            for s in self._sentences(self._sentence_case(t)):
                 ps, found = self._protect(s)
                 jobs.append((i, ps, found))
         tokens = [self.sp.encode(ps, out_type=str) for _, ps, _ in jobs]
