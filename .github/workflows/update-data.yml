@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # per rilanciare il giro successivo
 
 concurrency:
   group: update-data
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -57,3 +58,19 @@ jobs:
           git commit -m "Aggiorna notizie"
           # se nel frattempo main e' cambiato, si rinuncia: il prossimo giro rigenera tutto
           git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "main e' cambiato durante l'esecuzione: salto, riprova il prossimo giro"; exit 0; }
+
+      # GitHub non garantisce gli orari pianificati (qui non sono mai partiti): ogni giro
+      # aspetta il prossimo quarto d'ora e rilancia se stesso. Il cron sopra resta come
+      # riserva per far ripartire la catena se si interrompe. La concurrency impedisce
+      # giri paralleli: al massimo uno in corso e uno in attesa.
+      - name: Rilancia il prossimo giro
+        if: always() && github.ref_name == 'main' && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(date +%s)
+          next=$(( (now / 900 + 1) * 900 + 120 ))   # prossimo quarto d'ora + 2 minuti
+          wait=$(( next - now ))
+          echo "Prossimo giro tra ${wait}s"
+          sleep "$wait"
+          gh workflow run update-data.yml --repo "$GITHUB_REPOSITORY" --ref main
