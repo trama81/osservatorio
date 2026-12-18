@@ -6,7 +6,7 @@
  },
  "anthropic": {
   "err": null,
-  "n": 100,
+  "n": 99,
   "ok": true
  },
  "artificialanalysis": {
@@ -21,7 +21,7 @@
  },
  "corriere": {
   "err": null,
-  "n": 100,
+  "n": 97,
   "ok": true
  },
  "darioamodei": {
@@ -76,13 +76,13 @@
  },
  "ilpost": {
   "err": null,
-  "n": 26,
+  "n": 24,
   "ok": true
  },
  "importai": {
-  "err": "HTTPError: HTTP Error 403: Forbidden",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 10,
+  "ok": true
  },
  "interconnects": {
   "err": null,

@@ -169,16 +169,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"0af6232493ef": {
-"id": "0af6232493ef",
-"s": "bancaditalia",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamFaaDBNcXUtOGU2MDJ0a2wyZmlDRTZVQ0lvVHhoN0doZGdzYi1ZNGVwTGpiUGlET09iay1tZ2NoZDZLU3FfMjZPSzNEZnBoRklRMlF6VEVZWUFPXzBkX21TQlA3cmdHTXk2aTUzSEZfc0RoNUlVQ2xrcnBqbDlxUV92cC13T1QwaVlCd1VhemcwODN3b1FaNkJlUnhwSWtwQzc2QXg2LWdwWEt2ZTYyaFNlMmo4Y29MemFQeUF3?oc=5",
-"d": 1797235219,
-"to": "- Banca d'Italia",
-"so": "",
-"lang": "it",
-"seen": 1797593960
-},
 "0b1dcc0c961e": {
 "id": "0b1dcc0c961e",
 "s": "optech",
@@ -1939,16 +1929,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"50a2f2511833": {
-"id": "50a2f2511833",
-"s": "btcmag",
-"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NYVVyY24zWk5LZUhUNHhtTmJ2Q2VCZWhaVFdWd3lielpqYVRzQ2VENDhYYW1WZE04OHd5Ri1LU1lfbkE4SlgtZng5TFRnT2s?oc=5",
-"d": 1797277510,
-"to": "- Bitcoin Magazine",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "50ee3bd300cf": {
 "id": "50ee3bd300cf",
 "s": "cointelegraph",
@@ -2558,6 +2538,16 @@
 "so": "Bitcoin trades near $63k on Monday after a weekly slide of about 6%. Leverage was flushed and ETF outflows hit the heaviest since July, while short-term holders sit at a deep loss and momentum stays oversold.",
 "lang": "en",
 "seen": 1797593707
+},
+"6f289c67d216": {
+"id": "6f289c67d216",
+"s": "stacker",
+"u": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
+"d": 1797341009,
+"to": "How to Take Care of Rabbits",
+"so": "",
+"lang": "en",
+"seen": 1797598538
 },
 "6fa3cb180d7e": {
 "id": "6fa3cb180d7e",
@@ -3518,6 +3508,16 @@
 "so": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.",
 "lang": "en",
 "seen": 1797595023
+},
+"9b1e0a16e20b": {
+"id": "9b1e0a16e20b",
+"s": "stacker",
+"u": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
+"d": 1797088068,
+"to": "Dario Amodei consults a horse for Anthropic decisions",
+"so": "",
+"lang": "en",
+"seen": 1797598538
 },
 "9ba4527d0ded": {
 "id": "9ba4527d0ded",

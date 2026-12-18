@@ -1,7 +1,7 @@
 {
  "bancaditalia": {
   "err": null,
-  "n": 4,
+  "n": 3,
   "ok": true
  },
  "bdk_rel": {
@@ -15,13 +15,13 @@
   "ok": true
  },
  "bleeping": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 12,
+  "ok": true
  },
  "btcmag": {
   "err": null,
-  "n": 60,
+  "n": 59,
   "ok": true
  },
  "cftc": {
@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 29,
+  "n": 30,
   "ok": true
  },
  "fidelity": {
@@ -105,9 +105,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "err": null,
