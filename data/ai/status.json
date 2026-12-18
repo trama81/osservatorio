@@ -21,7 +21,7 @@
  },
  "corriere": {
   "err": null,
-  "n": 97,
+  "n": 98,
   "ok": true
  },
  "darioamodei": {
@@ -36,7 +36,7 @@
  },
  "epoch": {
   "err": null,
-  "n": 49,
+  "n": 48,
   "ok": true
  },
  "filippo": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 35,
+  "n": 33,
   "ok": true
  },
  "github": {
@@ -146,7 +146,7 @@
  },
  "openai": {
   "err": null,
-  "n": 1475,
+  "n": 1477,
   "ok": true
  },
  "pagellapolitica": {

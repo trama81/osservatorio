@@ -2659,6 +2659,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"624869756dac": {
+"id": "624869756dac",
+"s": "stacker",
+"u": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
+"d": 1797536864,
+"to": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain'",
+"so": "",
+"lang": "en",
+"seen": 1797615142
+},
 "62a49de440a9": {
 "id": "62a49de440a9",
 "s": "thn",
@@ -3318,6 +3328,16 @@
 "so": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.",
 "lang": "en",
 "seen": 1797595023
+},
+"7d5ffa44af35": {
+"id": "7d5ffa44af35",
+"s": "stacker",
+"u": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+"d": 1797614372,
+"to": "To AI or Not to AI, That is the Literary Question (The Atlantic, Gilad Edelman)",
+"so": "",
+"lang": "en",
+"seen": 1797615142
 },
 "7df030751b5e": {
 "id": "7df030751b5e",
@@ -5289,6 +5309,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"c89b1bad7255": {
+"id": "c89b1bad7255",
+"s": "stacker",
+"u": "https://annas-archive.gd",
+"d": 1797517807,
+"to": "The end of Anna's Archive.",
+"so": "",
+"lang": "en",
+"seen": 1797615142
+},
 "c8ae27052736": {
 "id": "c8ae27052736",
 "s": "thn",
@@ -6729,6 +6759,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"fd3e79ee65ee": {
+"id": "fd3e79ee65ee",
+"s": "stacker",
+"u": "https://ideal.group/shielded-csv",
+"d": 1797614359,
+"to": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
+"so": "",
+"lang": "en",
+"seen": 1797615142
+},
 "fd9266c556e3": {
 "id": "fd9266c556e3",
 "s": "stacker",
@@ -6768,6 +6808,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"ff2bc2040374": {
+"id": "ff2bc2040374",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
+"d": 1797614719,
+"to": "Gemini’s thin XRP order book raises concerns over another potential price spike",
+"so": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797615142
 },
 "ffd7e91b7ff2": {
 "id": "ffd7e91b7ff2",
