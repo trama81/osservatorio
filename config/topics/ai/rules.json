@@ -72,6 +72,7 @@
     {
       "id": "sicurezza",
       "label": "Sicurezza",
+      "ai": "AI safety, allineamento, cybersicurezza, abusi dei modelli",
       "icon": "i-shield",
       "color": "#c2410c",
       "rx": "safety|sicurezza|security|alignment|allineamento|misalign|jailbreak|prompt injection|red.?team|vulnerab|exploit|\\bcve-|malware|cyber|hack(ed|er|ers)?\\b|attack|deepfake|misuse|abuso|bioweapon|catastroph|existential|x-risk|interpretab|scheming|deception|sabotage|loss of control|perdita di controllo|guardrail|harm|deceptive|ingann|influence (operation|campaign|people)|influenc(e|are) (le )?persone|conceal|occulta|manipulat|encryption|crittograf|facial.recognition|riconoscimento facciale|breach"
@@ -79,6 +80,7 @@
     {
       "id": "policy",
       "label": "Policy",
+      "ai": "leggi, governi, autorità, cause legali, geopolitica dei chip",
       "icon": "i-scale",
       "color": "#4f46e5",
       "rx": "regulat|regolament|\\bai act\\b|\\blaw\\b|\\blegge|\\bbill\\b|senate|senato|congress|parliament|parlamento|governo|government|white house|casa bianca|executive order|ordine esecutivo|ministr|commissione europea|european commission|\\beu\\b|\\bue\\b|garante|privacy|gdpr|copyright|diritto d'autore|lawsuit|sued|causa|court|tribunal|judge|giudice|antitrust|\\bftc\\b|\\bdoj\\b|ban(s|ned)?\\b|divieto|export control|sanction|licen[sz]|policy|governance|treaty|trattato|election|elezion"
@@ -86,6 +88,7 @@
     {
       "id": "evaluation",
       "label": "Evaluation",
+      "ai": "benchmark, classifiche, misure e valutazioni delle capacità dei modelli",
       "icon": "i-chart",
       "color": "#0f766e",
       "rx": "benchmark|\\bevals?\\b|evaluation|valutazion|leaderboard|classifica|arena|\\bswe-bench|\\bmmlu|\\barc-agi|humanity'?s last exam|frontiermath|\\bmetr\\b|\\baisi\\b|capabilit|state of the art|\\bsota\\b|scores?|outperform|artificial analysis|test(ed|ing)? (the|on)|bench\\b|-bench|\\bpuzzles?\\b|\\bindex\\b|\\bindice\\b|leaderboard"
@@ -93,6 +96,7 @@
     {
       "id": "modelli",
       "label": "Modelli",
+      "ai": "rilascio e caratteristiche di nuovi modelli",
       "icon": "i-code",
       "color": "#2563eb",
       "rx": "\\bgpt-?\\d|\\bo\\d\\b|claude (opus|sonnet|haiku|\\d)|\\bopus\\b|\\bsonnet\\b|\\bhaiku\\b|gemini \\d|gemini (pro|flash|ultra)|\\bllama \\d|\\bqwen|deepseek|mistral (large|medium|small)|\\bgrok \\d|new model|nuovo modello|model release|releases? .{0,30}model|open-?weights?|open-?source model|reasoning model|frontier model|\\bllms?\\b|language model|multimodal|multimodale|context window|parameters|parametri|checkpoint|model card|system card|\\b[a-z][\\w-]*[ -]\\d+(\\.\\d+)?\\.? (nano|mini|flash|lite|pro|ultra|max|small|medium|large)\\b|\\bgpt[ -]\\d|\\bmodel \\d"
@@ -100,6 +104,7 @@
     {
       "id": "robotica",
       "label": "Robotica",
+      "ai": "robot e AI fisica",
       "icon": "i-bolt",
       "color": "#a16207",
       "rx": "robot|humanoid|umanoid|autonomous (car|vehicle|driving)|guida autonoma|self-driving|waymo|tesla optimus|figure ai|boston dynamics|drone|embodied|manipulation"
@@ -107,6 +112,7 @@
     {
       "id": "media",
       "label": "Immagini, audio & video",
+      "ai": "generazione di immagini, voce, musica, video e 3D",
       "icon": "i-dot",
       "color": "#e11d48",
       "rx": "\\bimages?\\b|immagin|image (model|generat)|\\bvideos?\\b|\\bsora\\b|\\bveo\\b|nano banana|imagen|midjourney|lyria|music generat|generazione musicale|\\baudio\\b|\\bvoices?\\b|\\bvoce\\b|vocal|speech|parlato|\\btts\\b|text-to-speech|transcri|trascri|dictat|dettatura|podcast|\\b3d\\b|avatar|ai-generated (images?|videos?)|deepfake video|ocr\\b|translation|traduzion|translate"
@@ -114,6 +120,7 @@
     {
       "id": "bio",
       "label": "Bio & Medicina",
+      "ai": "biologia, medicina, salute",
       "icon": "i-people",
       "color": "#be185d",
       "rx": "biolog|protein|protein|alphafold|drug|farmac|medic|medicine|medicina|health|salute|clinical|clinic|hospital|ospedal|patient|pazient|diagnos|cancer|cancro|genom|\\bdna\\b|\\brna\\b|neuro|brain|cervello|cell"
@@ -121,6 +128,7 @@
     {
       "id": "scienza",
       "label": "Scienza",
+      "ai": "AI applicata a fisica, chimica, clima, energia e altre scienze",
       "icon": "i-globe",
       "color": "#0369a1",
       "rx": "physics|fisica|quantum|quantistic|chemistry|chimica|material|climate|clima|weather|meteo|astronom|space|spazio|scientific discover|scoperta scientifica|nobel|fusion|grid|rete elettrica|molecol|spectr"
@@ -128,6 +136,7 @@
     {
       "id": "matematica",
       "label": "Matematica",
+      "ai": "matematica e dimostrazioni",
       "icon": "i-chart",
       "color": "#7c3aed",
       "rx": "\\bmath|matemat|theorem|teorema|\\bproofs?\\b|dimostrazion|math(ematical)? conjecture|congettura matematica|\\blean\\b|erd[őo]s|olympiad|olimpiad|\\bimo\\b|frontiermath|mathematician|algebra|geometr|combinator"
@@ -135,6 +144,7 @@
     {
       "id": "ricerca",
       "label": "Ricerca",
+      "ai": "paper e tecniche di machine learning",
       "icon": "i-pick",
       "color": "#9333ea",
       "rx": "paper|arxiv|research|ricerca|study|studio|researchers?|ricercator|preprint|architecture|architettura|training|addestrament|scaling|reinforcement learning|\\brl\\b|fine-?tun|distillation|attention|transformer|diffusion|dataset|tokeniz|mixture of experts|\\bmoe\\b|interpretability|mechanistic|neurips|icml|iclr|technical report"
@@ -142,6 +152,7 @@
     {
       "id": "strumenti",
       "label": "Strumenti per sviluppatori",
+      "ai": "strumenti, API e agenti per sviluppatori",
       "icon": "i-users",
       "color": "#15803d",
       "rx": "\\btools?\\b|strument|\\bapi\\b|\\bsdk\\b|\\bcli\\b|open source|open-source|library|libreria|framework|plugin|extension|coding|codex|claude code|cursor|copilot|agent|agente|agenti|\\bmcp\\b|developer|sviluppator|github|vscode|\\bide\\b|harness|vllm|inference|inferenza|\\blora\\b|deploy|workflows?|pipeline|codeql|docker|kubernetes|\\bssh\\b"
@@ -149,6 +160,7 @@
     {
       "id": "prodotti",
       "label": "Prodotti & App",
+      "ai": "funzioni e app per utenti finali",
       "icon": "i-users",
       "color": "#0891b2",
       "rx": "\\bapps?\\b|\\bios\\b|android|desktop|feature|funzionalit|update|aggiornament|launch(es|ed)?|lancia|rolls? out|available|disponibile|subscription|abbonament|\\bplan\\b|piano|\\bmax\\b|\\bplus\\b|\\bpro\\b|users?|utenti|consumer|chatgpt|gemini app|claude (app|desktop|for)|copilot app|search|ricerca web|shopping|browser|assistant|assistente|chatbot|widget|projects?|progett|artifacts?|memory|memoria|sign in|login|account|microsoft 365|google (docs|sheets|workspace)|slides|calendar|calendario|holiday|santa|natale|live\\b|cowork|customer experience|esperienza (cliente|utente)"
@@ -156,6 +168,7 @@
     {
       "id": "business",
       "label": "Business & Economia",
+      "ai": "aziende, finanziamenti, chip, mercato, lavoro, casi d'uso aziendali",
       "icon": "i-bank",
       "color": "#57534e",
       "rx": "funding|raises|round|valuation|valutazione|\\bipo\\b|acquir|acquisi|merger|fusione|revenue|ricavi|fatturato|profit|investment|investiment|invest|billion|miliard|million|milion|stocks?|azioni|shares|market|mercato|nvidia earnings|earnings|trimestral|deal|accordo|partnership|contract|contratto|data ?cent(er|re)|chip|gpu|compute|layoffs?|licenziament|hiring|ceo|startup|enterprise|aziend|compan|econom|bubble|bolla|central bank|banca centrale|\\bfed\\b|\\bbce\\b|\\becb\\b|bank of england|interest rates?|tass[io] d.interesse|growth|crescita|\\bgdp\\b|\\bpil\\b|inflation|inflazion|productivity|produttivit|capex|spending|spesa|nasdaq|dow\\b|wall street|borsa|borse|rally|dollar|dollaro|credit|credito|bankrupt|fallimento|manufactur|manifattur|factor(y|ies)|fabbric|supplier|fornitor"
@@ -163,6 +176,7 @@
     {
       "id": "societa",
       "label": "Società",
+      "ai": "impatto sociale, cultura, opinioni e saggi",
       "icon": "i-dot",
       "color": "#db2777",
       "rx": "jobs?\\b|lavoro|lavorator|workers?|employment|occupazion|education|scuola|school|student|universit|teacher|insegnant|children|bambini|ragazzi|minori|mental health|salute mentale|loneliness|companion|relationship|culture|cultura|art\\b|arte|music|musica|film|hollywood|writer|scrittor|journalism|giornalism|misinformation|disinformazion|bias|discrimin|energy|energia|water|acqua|environment|ambiente|society|societ|public opinion|sondaggio|poll|survey|religion|chiesa|papa\\b|pope"

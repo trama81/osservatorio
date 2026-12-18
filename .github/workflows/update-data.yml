@@ -44,6 +44,9 @@ jobs:
         run: python3 scripts/check_config.py
 
       - name: Genera i dati di tutti gli argomenti
+        env:
+          # facoltativa: categorie con Gemini; senza chiave restano le parole chiave
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/build_data.py
 
       - name: Salva se ci sono novita'

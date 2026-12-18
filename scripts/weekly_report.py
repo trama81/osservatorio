@@ -25,7 +25,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
-DEFAULT_MODELS = "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite"
+DEFAULT_MODELS = "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
 MAX_ITEMS = 150      # notizie passate al modello (le piu' rilevanti)
 KEEP_REPORTS = 26    # circa sei mesi di archivio
 WEEK = 7 * 86400
@@ -225,7 +225,7 @@ def main():
                        "generatedAt": now.isoformat(timespec="seconds"), "model": model, "n": total})
         save(topic["id"], report)
         print(f"{topic['id']}: report salvato ({model}, {total} notizie, {len(report['sources'])} fonti citate)")
-        time.sleep(5)
+        time.sleep(15)  # Flash gratuito: massimo 5 richieste al minuto
     return 1 if failed else 0
 
 
