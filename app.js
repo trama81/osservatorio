@@ -18,7 +18,8 @@
   var PRESETS = [
     { id: "selezione", label: "La selezione", f: { p: 7 } },
     { id: "settimana", label: "Da non perdere della settimana", f: { p: 7, hot: true } },
-    { id: "nerd", label: "Per nerd", f: { p: 30, c: ["protocollo", "lightning", "sicurezza", "mining"] } },
+    { id: "dev", label: "Sviluppo, sicurezza e governance", f: { p: 7, c: ["protocollo", "governance", "sicurezza"] } },
+    { id: "nerd", label: "Per nerd", f: { p: 30, c: ["protocollo", "governance", "lightning", "sicurezza", "mining"] } },
     { id: "mercati", label: "Mercati e regole", f: { p: 7, c: ["etf", "policy", "mercato", "macro", "adozione"] } },
     { id: "tutto", label: "Tutto", f: { p: 30, disc: true } }
   ];

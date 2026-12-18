@@ -6,6 +6,9 @@ on:
     # Quando il repo diventa pubblico si puo' passare a "*/15 * * * *".
     - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config/**", "scripts/**"]
 
 permissions:
   contents: write
@@ -35,6 +38,9 @@ jobs:
         with:
           path: .cache/argos
           key: argos-en-it-1.0
+
+      - name: Controlla la configurazione
+        run: python3 scripts/check_config.py
 
       - name: Genera data.js
         run: python3 scripts/build_data.py

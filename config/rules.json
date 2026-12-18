@@ -40,7 +40,13 @@
       "id": "sicurezza",
       "label": "Sicurezza & Custodia",
       "icon": "i-shield",
-      "rx": "hack(ed|er|ers|s)?\\b|exploit|vulnerab|\\bcve-|\\bbug\\b|security advisory|disclosure|attack|stolen|theft|furto|rubat|scam|truffa|phishing|drain(ed|er)|wrench|kidnap|rapiment|malware|wallet|self-custody|autocustodia|custodia|seed phrase|multisig|multi-sig|hardware wallet|ledger|trezor|coldcard|bitbox|jade|passport|private key|chiavi private|backup|inheritance|eredit|security|sicurezza"
+      "rx": "hack(ed|er|ers|s)?\\b|exploit|vulnerab|\\bcve-|\\bbug\\b|security advisory|disclosure|attack|stolen|theft|furto|rubat|scam|truffa|phishing|drain(ed|er)|wrench|kidnap|rapiment|malware|wallet|self-custody|autocustodia|custodia|seed phrase|multisig|multi-sig|hardware wallet|ledger|trezor|coldcard|bitbox|jade|passport|private key|chiavi private|backup|inheritance|eredit|security|sicurezza|\\bai\\b.{0,40}(attack|crack|break|threat|exploit|key)|llm|openai|anthropic|machine learning|quantum (attack|threat|computer)|q-day|elliptic.curve (break|attack)"
+    },
+    {
+      "id": "governance",
+      "label": "Governance & Community",
+      "icon": "i-people",
+      "rx": "governance|rough consensus|\\bconsensus\\b|consenso|community|comunit|debate|dibattit|controvers|\\bknots\\b|core vs|op_return (debate|war|limit|fight)|bip (process|editors?)|maintainers?|manutentor|proposal|propost|soft ?fork (proposal|debate|activation)|activation|attivazion|signal(l)?ing|\\bveto\\b|pushback|push back|respond|response|risposta|reazion|open letter|lettera aperta|petition|petizion|freeze|congelare|burn (the )?coins|migration plan|users? (reject|oppose|support)|node runners|miners? (signal|oppose|support)"
     },
     {
       "id": "protocollo",
@@ -93,6 +99,7 @@
   ],
   "category_priority": [
     "sicurezza",
+    "governance",
     "protocollo",
     "lightning",
     "policy",
@@ -199,13 +206,26 @@
       {
         "rx": "\\brc\\d\\b|release candidate",
         "w": -3
+      },
+      {
+        "rx": "(\\bai\\b|llm|artificial intelligence|intelligenza artificiale|openai|gpt|machine learning|agent).{0,80}(attack|crack|break|threat|exploit|cryptograph|crittograf|vulnerab|private key|chiav)|(attack|crack|threat|exploit|cryptograph|crittograf).{0,80}(\\bai\\b|llm|openai|gpt)",
+        "w": 3
+      },
+      {
+        "rx": "quantum (attack|threat|computer|resistant|safe|upgrade)|post-quantum|q-day|shor",
+        "w": 2
+      },
+      {
+        "rx": "(community|developers?|sviluppatori|users|node runners|miners).{0,40}(respond|response|push ?back|reject|oppose|backlash|debate|risponde|reagisce)|pushback|backlash|open letter|lettera aperta",
+        "w": 2
       }
     ],
     "primary_source_bonus": 2,
     "per_extra_source": 2,
     "max_coverage_bonus": 6,
     "category_bonus": {
-      "sicurezza": 1,
+      "sicurezza": 2,
+      "governance": 2,
       "protocollo": 1
     },
     "hot_threshold": 5,
@@ -225,5 +245,6 @@
     "long_token": 7,
     "jaccard_named": 0.15
   },
-  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre bitcoin btc crypto cripto market price week day today year first report reports bitcoin's btc's developers developer says amid sees hits record million billion first back above below holders holder traders trader report weekly daily price prices analysts analyst exchange crypto's market's stock stocks company firm firms"
+  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre bitcoin btc crypto cripto market price week day today year first report reports bitcoin's btc's developers developer says amid sees hits record million billion first back above below holders holder traders trader report weekly daily price prices analysts analyst exchange crypto's market's stock stocks company firm firms",
+  "_focus": "Temi prioritari voluti da Mattia: spazi degli sviluppatori (mailing list, Delving, Optech), cybersecurity, minacce AI/quantum a Bitcoin, risposta di community e governance. Regolati con boost delle fonti, category_bonus e hot.terms."
 }

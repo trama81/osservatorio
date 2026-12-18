@@ -25,9 +25,12 @@ index.html, app.js, styles.css   interfaccia (nessuna dipendenza)
 
 ### Classificazione
 
+- **Priorità**: gli spazi degli sviluppatori (mailing list bitcoindev, Delving Bitcoin, Optech, Bitcoin Core,
+  PR Review Club) hanno un `boost` in `sources.json`; sicurezza, minacce AI/quantum e risposta di community e
+  governance hanno bonus in `rules.json` (`category_bonus` e `hot.terms`).
 - **Genere** (chi parla): Media, Sviluppo, Analisi & Ricerca, Istituzioni & Regolatori, Aziende & Annunci, Community.
   Deriva dalla fonte, con piccole correzioni sul titolo.
-- **Categoria** (di cosa parla): Sicurezza & Custodia, Protocollo & Sviluppo, Lightning & Layer 2,
+- **Categoria** (di cosa parla): Sicurezza & Custodia, Governance & Community, Protocollo & Sviluppo, Lightning & Layer 2,
   Regolamentazione & Policy, ETF & Istituzionali, Mining & Energia, Macro, Mercato & Prezzo, Adozione, Altro.
   Ogni categoria ha un'espressione a parole chiave; vince quella con più corrispondenze (il titolo pesa 3 volte la sintesi).
 - **Scartate**: altcoin, previsioni di prezzo, classifiche, promozioni, podcast, raccolte fondi e le voci oltre
@@ -42,6 +45,20 @@ Tutte le soglie e le parole chiave sono in `config/rules.json`.
 
 Il pannello in alto (prezzo, blocco, fee, hashrate, difficoltà, halving) legge le API pubbliche di
 [mempool.space](https://mempool.space) dal browser ogni minuto. Lo script salva anche uno snapshot di riserva.
+
+## Modificare le fonti
+
+Solo chi ha accesso in scrittura al repository può farlo (i visitatori del sito no).
+
+1. Apri [config/sources.json](https://github.com/trama81/osservatorio-bitcoin/edit/main/config/sources.json)
+   direttamente nell'editor di GitHub (anche da telefono).
+2. Ogni riga è una fonte. Per aggiungerne una, copia una riga simile e cambia `id`, `name`, `badge`,
+   `site` e `url`; per toglierne una, cancella la riga. Il significato di ogni campo è in cima al file.
+3. Premi **Commit changes**. Il workflow parte da solo: controlla il file (se c'è un errore, ad esempio
+   una virgola, lo segnala nella scheda Actions e il sito resta com'era) e rigenera le notizie in
+   pochi minuti.
+
+Allo stesso modo `config/rules.json` contiene parole chiave, categorie e pesi dell'importanza.
 
 ## Avvio locale
 

@@ -342,6 +342,7 @@ def base_score(it):
             s += w
     if SRC[it["s"]].get("primary"):
         s += HOT["primary_source_bonus"]
+    s += SRC[it["s"]].get("boost", 0)
     s += HOT["category_bonus"].get(it["c"], 0)
     return s
 
