@@ -99,6 +99,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"073fffae758d": {
+"id": "073fffae758d",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
+"d": 1797621290,
+"to": "SHRINCS SF+SL Key Review",
+"so": "I wanted to evaluate the behavioral assumption behind SHRINCS . If I give you a key which can sign either statefully or statelessly, how often are you going to do each? How many payments can we fit in a block as a function of your answer? A related question occurred to me.",
+"lang": "en",
+"seen": 1797621439
+},
 "076194341ebb": {
 "id": "076194341ebb",
 "s": "decrypt",
@@ -2498,6 +2508,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"5b4a40f87106": {
+"id": "5b4a40f87106",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/broadcom-azioni-broadcom-390/",
+"d": 1797621145,
+"to": "Azioni Broadcom in rialzo dello 0,25% a 390,03 dollari, ma i segnali in seduta sono contrastanti",
+"so": "Le azioni Broadcom sono a 390,03 dollari alle 14:05 ET, con RSI14 a 67,26 e MACD a 7,82 a supporto dello slancio rialzista.",
+"lang": "it",
+"seen": 1797621439
 },
 "5b81129cd3d7": {
 "id": "5b81129cd3d7",
@@ -5949,6 +5969,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"d794e254ba31": {
+"id": "d794e254ba31",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFQ1SnM2cnQ1WVlxNkVPSTJRS3BrZm5GQmZxUzhQU05kRTc3QThoVkxiNWtzdGtVNDNZRTZtZ0VMeFFmYkhSdHV4aFZRbEdyM3Z0M0FsbTlLeGFNSGZ2UFBuWTVKQXpOV1JubEVkUkVDX1luSHBsZ0dKdjhrNEZPUWVpQlR6MGRLeGVHUEFDbVgxNTltTzNXWmpMcVk0MnhES1VxeUxyX1lEWHN2X1NkNE4tN0FZOEhLSDRTMk9OdGNocEYxcFg5a1pQV19raklJ?oc=5",
+"d": 1797620557,
+"to": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "d7ab0029cc21": {
 "id": "d7ab0029cc21",
 "s": "sec",
@@ -6368,6 +6398,16 @@
 "so": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.",
 "lang": "en",
 "seen": 1797595023
+},
+"e71b96948e4e": {
+"id": "e71b96948e4e",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/shrinics-signing-performance-on-hardware-wallets/3809",
+"d": 1797621345,
+"to": "SHRINICS Signing Performance on Hardware Wallets",
+"so": "We previously reported that Passport Prime was able to sign an SLH-DSA signature in about 14.7s. That was with the first pass implementation with no work put into optimization. Since then I spent some time optimizing our SHA-256 implementation, the FORS and WOTS+C code and the overall signing code paths.",
+"lang": "en",
+"seen": 1797621439
 },
 "e783a32bf305": {
 "id": "e783a32bf305",

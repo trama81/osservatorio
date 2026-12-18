@@ -2039,6 +2039,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"1fb0bc5ef2ef": {
+"id": "1fb0bc5ef2ef",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwVldCMzB0NnhTWGlqYVFVcEg3bXZEQVhrdnV0R3ZXS3RIZVFqRzNmZTdvcnNHLUc0VVFkbGZKNFJaVFB5RTFteXZxbXk4UmRobFQ0X2g1ZHExVmJUeUNjMFIxTW9KVFJkWTVOUzc0UHBYVDdDM0pjQTIxTkxEcTQ?oc=5",
+"d": 1797617789,
+"to": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "1fca07efa889": {
 "id": "1fca07efa889",
 "s": "anthropic",
@@ -3138,6 +3148,16 @@
 "so": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
 "lang": "en",
 "seen": 1797598342
+},
+"326257cf8f11": {
+"id": "326257cf8f11",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5",
+"d": 1797606396,
+"to": "Libya faces import-financing squeeze after US suspends central bank transfers",
+"so": "",
+"lang": "en",
+"seen": 1797621439
 },
 "32840cc4b5ae": {
 "id": "32840cc4b5ae",
@@ -4988,6 +5008,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"4d17ec1eefe4": {
+"id": "4d17ec1eefe4",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWUFucUJvUjlfUFFyOUtqRkM2Zi1uMFA0U1l4MW1EWnRZdWctYXNHQ0tQRlNEb01VNEEzYTFBNl9uWC13SjY1cmpwOFdzWng3UWZTSm02VXlydDRUSjFsSVNFVU5iQUtGVm1hUkx0R011bWgxR0g1eXlBQW44WVB2MFN1NGVGcWU4dmdBVGN4TS1pOEZ2alJ6NHczMUxKS3VFUlMw?oc=5",
+"d": 1797494400,
+"to": "Mistral 5 Nano and Mistral 5 Flash in Public Preview",
+"so": "",
+"lang": "en",
+"seen": 1797621439
 },
 "4db8a496e63e": {
 "id": "4db8a496e63e",
@@ -7249,6 +7279,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"730d6ba89e5a": {
+"id": "730d6ba89e5a",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEFNQ191Ulg3UVl2NG5kV25CN0V5dFlFTm8wOXRHSWhJYkJYZTFILW95akM5UXo3ZXI4MEtab0pmZXFmLTJQQm4zUkhCc0R1by1oTkR2NHR0ZVZYNUc3ZV9EV0FnV3EzV2xsaG9zVkloMld2bHpMYWhndkdrcHhQOWdUTU5hUlB2LVVJMS03T1J6YmpHOHl0di16MA?oc=5",
+"d": 1797408000,
+"to": "Triggers: signal running workflows and pause or resume triggers",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "73470957e4b2": {
 "id": "73470957e4b2",
 "s": "hfpapers",
@@ -7268,6 +7308,16 @@
 "so": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
 "lang": "en",
 "seen": 1797598342
+},
+"73a641c45f11": {
+"id": "73a641c45f11",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQT0o4UFNjb1F6c1RWVkhqMUROTkVMemtjV3RRdGEzWlZGN2M5UVFaRFE1aEZRdlM2VU5HQndYU09ZRGtQVzBTemhmaHh4Ry1qNGYydDlUVG54a0xVdF9HNUNfdjQwRXJMZlcybE1BY3RSNVJMVnY2b2VSS3JfYUZWdHZOWVQtRVRjYnNyZ0VMTHoxTmVOenRCN3puRlNrcE81cUhuRXZabmpNTWk2VUJHSndGWk9NakI3ZlQwVlRzSEh1VVZiRGkwcHdmTXhYOXlCbnJnZWh0ZUR6UWRHSWhwWVpCSENBTXlhNmZSeE5WRndnb2diMkhVbEFOQ0pMYzN4bjRiN3VRSTJHNFlyNVZBUGVMSWRxTWhmZ3FmUzloaXpzUEthWldGMVUtdUl5MXJIeThrU1N1T0JjXzlGM0hhekRoOFlQOVhDb2JZ0gHQAkFVX3lxTE5UeC1tamRJQ0o2UGF3WFpSRnEtR1ZxbHlDdDQ1V1A1SDN4S2lXRlhvTXpSXzZ6QVVjTFBBcEdyeU1mYzN2SnowTlpGazJpNGR2alZrNlBma3BacTgxbkNOcHVwMms0WmZvMUxEdm8zT3RTaW5TNWRqZFBUeXdvN2J3dWJmNmY3QnJ5RXFHRVBfWlJkRmpySFk3SURDRXVaM3BnbGtRY05VWWxwZ0xXVjlFazR6RE1uXzlzVXJLdHZXLWQ1Vk9XYmIyTFFxalAyLURGN1lTVzRDWkxfZElNbWhlY3FvYmV4ejI2cExNbU85YUtEWjNNc196LXpPZmFmUVZOMnM3Z0h1dUZsd0ZfdDA2S1ZJZ2ViRC11WWNjaGZyNVczakVqU25EejlxeHdYeVY5b0JNREdsRnlmbUJieVpmY3NoQVNkRDZ4dHRFQ29CZA?oc=5",
+"d": 1797574920,
+"to": "Stellantis, la ricetta di Marchionne e la profezia di Tavares: il gruppo resisterà alle spinte centrifughe della deglobalizzazione dell'auto?",
+"so": "",
+"lang": "it",
+"seen": 1797621439
 },
 "73d138c7e0a2": {
 "id": "73d138c7e0a2",
@@ -7448,6 +7498,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"769e6a5e87da": {
+"id": "769e6a5e87da",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41467-026-81144-w",
+"d": 1797552000,
+"to": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+"so": "",
+"lang": "en",
+"seen": 1797621439
 },
 "76be9898fc31": {
 "id": "76be9898fc31",
@@ -8589,6 +8649,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8a4310cb0942": {
+"id": "8a4310cb0942",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXUybFJfSF9xNkFGcFlLNHFGMHpXR0p2V3ZlRW5KSklZaDdtenhnbmNwUEdEcG52UmNZUHg0ZmV6RENpV1JGQ290b3hCeXprYnFqRjdaOFpTOVBkSHZZN1JSeC1fVkZCUS12b2N5aEw1cmxZREhqZDRma3U1V2NRS0JfbGJVVmd6Z3d5UVQ4YTZHSzVWVS13STE1cXBkZnNrdF9JR2t5V3RFaDZT?oc=5",
+"d": 1797595080,
+"to": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "8a4c2c3e6052": {
 "id": "8a4c2c3e6052",
 "s": "latentspace",
@@ -8828,6 +8898,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8f1c063435b1": {
+"id": "8f1c063435b1",
+"s": "deepmind",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZlFTSEJZZzJBTGR0U1R5YzJlamR1emNBdkhyTXZseGo5ZDNNUmRTUTh0Zk50bWY4TDBNUDhwMWUtdmVoOVBFME1VR2R1d3g1dDF6NW9RZ2ZlYjE1LUdFUTBUclJ5cmt1?oc=5",
+"d": 1797616754,
+"to": "Gemini Helium - Model Card",
+"so": "",
+"lang": "en",
+"seen": 1797621439
 },
 "8f2dd543c8fd": {
 "id": "8f2dd543c8fd",
@@ -11689,6 +11769,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"bcfaa5908b23": {
+"id": "bcfaa5908b23",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmVsVk14RHBlekY3SllUNVEyM18wSXBZejNZdDRHRWJPa1FxUUgzMHZuSWEwUTdrZDJZLTByVFBjNi1xZHZWNEpHN2lxUTlRSjMzVGJPMS1ZalZjNVdhX213U01xSWFKeDhyWnpJS0tzVDNOZm02MExNY1VlMHQ0NTBLc1Vvc0dTdVNUWTBjY2JaLTFBSWE2WGlCNmE?oc=5",
+"d": 1797617384,
+"to": "Knowledge in Studio",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "bd769828e6bd": {
 "id": "bd769828e6bd",
 "s": "anthropic",
@@ -12398,6 +12488,16 @@
 "so": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes. This was a platform from which …",
 "lang": "en",
 "seen": 1797598342
+},
+"cacea1bbdef7": {
+"id": "cacea1bbdef7",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
+"d": 1797616556,
+"to": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+"so": "",
+"lang": "en",
+"seen": 1797621439
 },
 "cadda574201a": {
 "id": "cadda574201a",
@@ -13339,6 +13439,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d8ce9d2f9890": {
+"id": "d8ce9d2f9890",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FNlVEb3NNMXpQX3d0NDl1ZURacllheTItOUlERXVDZDlKMnR0RGx5d3lydFVpVG1UWDFaVDlIS0d5dzl5YzlzU3NtV0w2YkZxdl9CX2xSNXVFQQ?oc=5",
+"d": 1795539542,
+"to": "Magistral Small",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "d8d6777ecf09": {
 "id": "d8d6777ecf09",
 "s": "hfblog",
@@ -13929,6 +14039,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e2e2c938517a": {
+"id": "e2e2c938517a",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd29WdUpkTDhTSkhQX3NDOVpQRlZCR09xblFhbzdCLWg4NzQxZmdVaGlPX1VTazlGbUVwc0Q1NGhQbU9NZ1ktUTB1cklZNlQzdGZtNjhLZG9sWkZubkZGYk5uYklsX2JaT3VHRTczUzVyQzcwc1N3aTJRVWg3UDJjQXlNXzFmemR3V0kw?oc=5",
+"d": 1797408000,
+"to": "Evaluation SDK updates (0.11.3 to 0.12.0)",
+"so": "",
+"lang": "en",
+"seen": 1797621439
+},
 "e3583bb0345f": {
 "id": "e3583bb0345f",
 "s": "googleai",
@@ -14289,6 +14409,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e872da9272b9": {
+"id": "e872da9272b9",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVFVlMEphUXFpNjFFZUFGYVRmUHhlclNLdDRqM29pZEVWamNwRURUU2h2cjBCeS1XSE1LcGlHX1J6UVVBdTRsUlJPN3BLdDB1UmdtVHFkVGVSdzRMQ1NGSl9lRVQ0cFZ4UWJEMVBiNVNPY2h4TEwwUzh6VmpQd29OUVB0Yk5ZY2JmdEdIY3IzMmt6WldYQ2djMmpoal9QRXZZQ2w4b1lFYW5vNEZFTGNLbFozck50alk5b2c0b3pOWHNBUFFMOTNhRWRkZTZGU3I3c1dGQ05DNGtrcmZUTkhsX3Z4b0hETlZNSHYwVGp6S3p6aHdlU3NmZWxjOVZGcUpnWkU3ZnFPRnhhSFBERVhzOVF6QlZiQ3JxdmtlOG0tNWFWZHJVdFg2VGtuYTl6WUtyWmVVVUtyR0E1TmJEVHgtWUNIVmRfN1l3NXV6V3NR?oc=5",
+"d": 1797621194,
+"to": "La tecnologia e il lavoro. La minaccia non sarà l'AI. Che cosa imparare da Downton Abbey per affrontare la rivoluzione tecnologica. Il freno della bassa produttività (che rallenta anche la crescita del reddito).",
+"so": "",
+"lang": "it",
+"seen": 1797621439
+},
 "e8b5479fbecd": {
 "id": "e8b5479fbecd",
 "s": "nyt",
@@ -14378,6 +14508,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e968b26852f7": {
+"id": "e968b26852f7",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoWVhQVEtkVTRLWEpRaVMzMnFTZmhQdXN5NXEyc2pQNFowM1duUUtkb1pYQkdjdWZFdG02bHRtbWtYWFA4Y0lIak5PRVVVcWJJTW4xOV9DY3dtZmhxR1lwSEFRLUVJTnIwdGJ4Ym9feGxoaVB4ZENGQk9vOA?oc=5",
+"d": 1797620391,
+"to": "Scoop: Hassan targets Burgum over AI and data centers",
+"so": "",
+"lang": "en",
+"seen": 1797621439
 },
 "e9772c17f8c4": {
 "id": "e9772c17f8c4",
