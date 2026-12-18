@@ -192,7 +192,9 @@
       box.appendChild(h("button", { type: "button", "aria-pressed": F.v === p.id ? "true" : "false", text: p.label,
         onclick: function () { F = fromPreset(p.id); $("#q").value = ""; shown = PAGE; render(); } }));
     });
-    box.appendChild(h("button", { type: "button", "aria-pressed": F.v === "custom" ? "true" : "false", text: "Personalizzato", disabled: F.v !== "custom" }));
+    var strip = function (x) { return x.replace(/(^|&)v=[^&]*/, ""); };
+    var isSaved = F.v === "custom" && myFilters.some(function (m) { return strip(m.f) === strip(serialize(F)); });
+    box.appendChild(h("button", { type: "button", "aria-pressed": F.v === "custom" && !isSaved ? "true" : "false", text: "Personalizzato", disabled: F.v !== "custom" || isSaved }));
     Array.prototype.forEach.call(document.querySelectorAll("#period button"), function (b) {
       b.setAttribute("aria-pressed", +b.dataset.p === F.p ? "true" : "false");
     });
@@ -236,17 +238,21 @@
   }
 
   function renderMyFilters() {
-    var box = $("#myfilters"); box.textContent = "";
-    $("#mine-group").hidden = !myFilters.length;
-    var cur = serialize(Object.assign({}, F, { v: "custom" }));
+    // le viste salvate stanno nel riquadro "Vista", prima di "Personalizzato"
+    var box = $("#presets"), anchor = box.lastElementChild;
+    var strip = function (x) { return x.replace(/(^|&)v=[^&]*/, ""); };
+    var cur = strip(serialize(Object.assign({}, F, { v: "custom" })));
     myFilters.forEach(function (m, i) {
-      var active = m.f.replace(/(^|&)v=[^&]*/, "") === cur.replace(/(^|&)v=[^&]*/, "");
-      box.appendChild(h("span", { class: "mine-chip" },
-        h("button", { type: "button", "aria-pressed": active ? "true" : "false", text: m.name,
-          onclick: function () { F = parse(m.f); F.v = "custom"; $("#q").value = F.q; shown = PAGE; render(); } }),
-        h("button", { type: "button", class: "x", "aria-label": "Elimina " + m.name, title: "Elimina", text: "×",
-          onclick: function () { myFilters.splice(i, 1); LS.set("myfilters", myFilters); renderMyFilters(); } })
-      ));
+      var active = F.v === "custom" && strip(m.f) === cur;
+      var del = h("span", { class: "del", role: "button", tabindex: "0", "aria-label": "Elimina la vista " + m.name, title: "Elimina", text: "×" });
+      var remove = function (e) {
+        e.stopPropagation();
+        myFilters.splice(i, 1); LS.set("myfilters", myFilters); render();
+      };
+      del.addEventListener("click", remove);
+      del.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); remove(e); } });
+      box.insertBefore(h("button", { type: "button", class: "saved", "aria-pressed": active ? "true" : "false",
+        onclick: function () { F = parse(m.f); F.v = "custom"; $("#q").value = F.q; shown = PAGE; render(); } }, m.name, del), anchor);
     });
   }
 
@@ -419,7 +425,7 @@
       var name = inp.value.trim();
       if (!name) { inp.focus(); return; }
       myFilters.push({ name: name.slice(0, 40), f: serialize(F) }); LS.set("myfilters", myFilters);
-      inp.value = ""; inp.hidden = true; renderMyFilters();
+      inp.value = ""; inp.hidden = true; render();
     });
     $("#mf-name").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("#btn-save-filter").click(); } });
     $("#btn-how").addEventListener("click", function () { $("#dlg-how").showModal(); });
