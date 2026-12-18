@@ -56,9 +56,11 @@ Per spegnere un argomento senza cancellarlo: `"off": true` nella sua riga di `to
 - **Da non perdere**: punteggio = termini ad alto impatto + fonte primaria + copertura da più fonti. Soglia 5.
 - **Breaking**: massimo 3 notizie con punteggio ≥ 8 nelle ultime 24 ore.
 
-Tutte le soglie e le parole chiave sono nel `rules.json` dell'argomento. L'argomento AI usa le categorie
-dell'Osservatorio di Enkk (Ricerca, Modelli, Strumenti, Business, Sicurezza, Policy, Società, Evaluation,
-Robotica, Scienza, Bio & Medicina).
+Tutte le soglie e le parole chiave sono nel `rules.json` dell'argomento. L'argomento AI parte dalle categorie
+dell'Osservatorio di Enkk e ne aggiunge alcune: Sicurezza, Policy, Evaluation, Matematica, Modelli, Robotica,
+Bio & Medicina, Immagini audio & video, Scienza, Ricerca, Strumenti per sviluppatori, Prodotti & App,
+Business & Economia, Società. Una regola di scarto può valere solo per alcune fonti con `"src": ["id", ...]`
+(es. le pagine di assistenza di Anthropic e Mistral).
 
 ## Modificare le fonti
 

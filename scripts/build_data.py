@@ -60,7 +60,7 @@ class Topic:
         self.broad_rx = opt("broad_rx")
         self.offtopic_rx = opt("offtopic_rx")
         self.offtopic_label = R.get("offtopic_label", "Fuori tema")
-        self.discard = [(RX(d["rx"]), d["why"]) for d in R.get("discard", [])]
+        self.discard = [(RX(d["rx"]), d["why"], set(d.get("src", []))) for d in R.get("discard", [])]
         self.cats = [(c["id"], RX(c["rx"])) for c in R["categories"]]
         self.cat_prio = {c: i for i, c in enumerate(R.get("category_priority", []))}
         self.genre_cat = R.get("genre_default_category", {})
@@ -272,8 +272,8 @@ def discard_reason(T, it):
         return "Fuori tema" if T.offtopic_rx is NEVER else T.offtopic_label + " o fuori tema"
     if T.offtopic_rx.search(it["to"]) and not T.topic_rx.search(it["to"]):
         return T.offtopic_label
-    for rx, why in T.discard:
-        if rx.search(it["to"]):
+    for rx, why, only in T.discard:
+        if (not only or it["s"] in only) and rx.search(it["to"]):
             return why
     return None
 

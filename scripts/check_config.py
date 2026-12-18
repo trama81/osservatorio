@@ -64,6 +64,12 @@ for t in topics:
                         errs.append(f"{base}/rules.json: la vista '{p.get('label')}' usa la categoria inesistente '{c}'")
         except (KeyError, TypeError) as e:
             errs.append(f"{base}/rules.json: manca la chiave {e}")
+    if srcf and rules:
+        sids = {s.get("id") for s in srcf.get("sources", [])}
+        for d in rules.get("discard", []):
+            for x in d.get("src", []):
+                if x not in sids:
+                    errs.append(f"{base}/rules.json: uno scarto usa la fonte inesistente '{x}'")
     if srcf:
         seen = set()
         src = srcf.get("sources", [])
