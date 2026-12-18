@@ -2299,6 +2299,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"51a142904a17": {
+"id": "51a142904a17",
+"s": "stacker",
+"u": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
+"d": 1797618176,
+"to": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
+"so": "",
+"lang": "en",
+"seen": 1797618775
+},
 "51b078bf9cfb": {
 "id": "51b078bf9cfb",
 "s": "theblock",
@@ -5058,6 +5068,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"bdec6e360329": {
+"id": "bdec6e360329",
+"s": "hashrateindex",
+"u": "https://hashrateindex.com/blog/stratum-v2-luxos-luxor-pool-commander/",
+"d": 1797618600,
+"to": "Stratum V2 Comes to LuxOS, Luxor Pool and Commander",
+"so": "Luxor is shipping Stratum V2 across LuxOS firmware, Luxor Pool and Commander, giving Bitcoin miners an encrypted, authenticated connection from the ASIC to the pool.",
+"lang": "en",
+"seen": 1797618775
 },
 "be06ad90b514": {
 "id": "be06ad90b514",
