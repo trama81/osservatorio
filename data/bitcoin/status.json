@@ -5,9 +5,9 @@
   "ok": true
  },
  "bdk_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
+  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
+  "n": 0,
+  "ok": false
  },
  "bitcoindev": {
   "err": null,
@@ -30,9 +30,9 @@
   "ok": true
  },
  "cln_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
+  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
+  "n": 0,
+  "ok": false
  },
  "coindesk": {
   "err": null,
@@ -50,9 +50,9 @@
   "ok": true
  },
  "core_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
+  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
+  "n": 0,
+  "ok": false
  },
  "corenews": {
   "err": null,
@@ -115,14 +115,14 @@
   "ok": true
  },
  "ldk_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
+  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
+  "n": 0,
+  "ok": false
  },
  "lnd_rel": {
-  "err": null,
-  "n": 10,
-  "ok": true
+  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
+  "n": 0,
+  "ok": false
  },
  "lynalden": {
   "err": null,
