@@ -10,9 +10,9 @@
   "ok": true
  },
  "bitcoindev": {
-  "err": "HTTPError: HTTP Error 418: I'm a teapot; HTTPError: HTTP Error 404: Not Found",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 25,
+  "ok": true
  },
  "bleeping": {
   "err": null,
@@ -46,7 +46,7 @@
  },
  "consob": {
   "err": null,
-  "n": 4,
+  "n": 5,
   "ok": true
  },
  "core_rel": {
@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 29,
+  "n": 30,
   "ok": true
  },
  "fidelity": {

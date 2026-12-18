@@ -59,6 +59,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"0717c9b2d2aa": {
+"id": "0717c9b2d2aa",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAOuFX62aUQOYAk6FgQ-KkKqxterDMXVGNB-D43feToprdp2PhA@mail.gmail.com/",
+"d": 1797387748,
+"to": "Draft BIPs: P2QOP, a gated Schnorr leaf and a hash-based one-time key in one output",
+"so": "[-- Attachment 1: Type: text/plain, Size: 13297 bytes --] Hi hunterinvariants, This is a good catch. I feel a little silly having missed it. qop.md had the correct definition, and draft 3 brings qop-wallet.md in line with it.",
+"lang": "en",
+"seen": 1797595112
+},
 "072c017714a0": {
 "id": "072c017714a0",
 "s": "bleeping",
@@ -1099,6 +1109,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"314dc65fdfc9": {
+"id": "314dc65fdfc9",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XQTFXcWc2YmxZUzAxMjh1MDVfZ3FYNzVpQUJlRXV6dWxyS2dDS3o4Vm0xUUF0VWszVHVmd0ZwNnd2d0JtNk93U0RWRWFFUVNvUWlqZzl0bDJVZw?oc=5",
+"d": 1797321600,
+"to": "CoinDesk Daily | Video Playlist",
+"so": "",
+"lang": "en",
+"seen": 1797595112
+},
 "31b0b2745be0": {
 "id": "31b0b2745be0",
 "s": "cointelegraph",
@@ -1468,6 +1488,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"42629f96d5a3": {
+"id": "42629f96d5a3",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/000a57e7-eba4-446a-bfec-6e21a3c3bad6n@googlegroups.com/",
+"d": 1797119866,
+"to": "Re: [BIP Proposal] mr() Output Script Descriptors",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 5215 bytes --] BIP 360 0.13.0 [0] runs the leaf script of a depth-zero tree again, so the one rule I hadn't copied from tr() is gone and mr(pk(KEY)) is valid now. That makes four of BIP 360's seven positive construction vectors writable as mr(), up from three.",
+"lang": "en",
+"seen": 1797595112
 },
 "42966fb5b38a": {
 "id": "42966fb5b38a",
@@ -2149,6 +2179,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5ff7982fd687": {
+"id": "5ff7982fd687",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/42973529-dda2-4f6f-bb10-a7e1006369dbn@googlegroups.com/",
+"d": 1797241029,
+"to": "Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54)",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 17237 bytes --] Hi all, I would like to introduce **Golditree** — a modular, non-coercive soft-fork proposal and companion wallet standards suite aimed at hardening Bitcoin's cryptography, cleaning up Taproot's unused complexity and validation quirks, and activating long-overdue consensus fixes…",
+"lang": "en",
+"seen": 1797595112
+},
 "6051391c1964": {
 "id": "6051391c1964",
 "s": "cryptoslate",
@@ -2188,6 +2228,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"61b126d15868": {
+"id": "61b126d15868",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAHR1cdXMENdNZxMeb6+rtHEt60yZ-t3+_V91ZYzc8nB1f-So6g@mail.gmail.com/",
+"d": 1797173150,
+"to": "CISA for PQ: Scoped Authorization Delegation",
+"so": "[-- Attachment 1: Type: text/plain, Size: 3598 bytes --] Hi Jeremy, > A single one-time signature can cover a group of inputs when its > digest commits to the intended transaction. Key retirement still > applies to replacements, conflicting transactions and off-chain > signatures. Revealing the paths can link outputs with distinct roots.",
+"lang": "en",
+"seen": 1797595112
 },
 "61e0cd4a5f29": {
 "id": "61e0cd4a5f29",
@@ -2559,6 +2609,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"725062bb54c0": {
+"id": "725062bb54c0",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAFdBqFF9brx2PVUY6Q0Rv6xSH2BF0ApDrYh1k+616mhTfeqcZQ@mail.gmail.com/",
+"d": 1797266516,
+"to": "Re: Binding post-quantum keys to existing Bitcoin keys, with both signatures required on every spend (draft for review)",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 3122 bytes --] Hi all, Draft 0.4 is attached. Since the draft I posted here on 8 December: 1. The rule is tighter (drafts 0.2 and 0.3). Both signatures on a bound key must commit to the whole transaction. A bound Taproot output needs the post-quantum leg on script-path spends too.",
+"lang": "en",
+"seen": 1797595112
+},
 "73b3b35b5d00": {
 "id": "73b3b35b5d00",
 "s": "cln_rel",
@@ -2608,6 +2668,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"76b9caec13ee": {
+"id": "76b9caec13ee",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAJowKgKAsqMBX4_VnPXQ=9mhhkzUtTQfK7g-seEJhxj4pD_n3g@mail.gmail.com/",
+"d": 1797210624,
+"to": "Keeping the ECC Dream Alive w/ a Bigger Curve for Bitcoin",
+"so": "[-- Attachment 1: Type: text/plain, Size: 2123 bytes --] Hi All, There are rumors of a potential classical weakness in 256-bit ECC. These are, as of today, nothing more than unverified rumors, with no published proofs, weaker-key demonstrations, or other evidence.",
+"lang": "en",
+"seen": 1797595112
 },
 "7724dc083175": {
 "id": "7724dc083175",
@@ -2988,6 +3058,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"8b5b2d427bd0": {
+"id": "8b5b2d427bd0",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/fce255da-6738-49b0-9a83-b1890bd7dbafn@googlegroups.com/",
+"d": 1797217061,
+"to": "Flag, Don't Freeze A Market-Priced Taint for Quantum-Vulnerable Bitcoin",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 2055 bytes --] Hi all, I'd like to share a proposal for discussion on handling quantum-vulnerable outputs (P2PK, reused addresses, exposed pubkeys) after a post-quantum migration deadline. The current debate mostly offers two options: 1. Freeze or sunset unmigrated coins (e.g.",
+"lang": "en",
+"seen": 1797595112
 },
 "8be48a838c80": {
 "id": "8be48a838c80",
@@ -3899,6 +3979,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"b4a982594fd6": {
+"id": "b4a982594fd6",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CADdN2+QDbc=YY_o=S2kJRd=NJevCD7bdjhneARu1MYoWA5P0QQ@mail.gmail.com/",
+"d": 1797119897,
+"to": "Learning Bitcoin from the Command Line v3.0 Released",
+"so": "[-- Attachment 1: Type: text/plain, Size: 4445 bytes --] Hi Shannon, I ran the §18.3 MuSig2 example on a fresh Bitcoin Core 31.1 regtest. The tr(musig(...)) descriptor and both PSBT signing rounds worked, and the finalized transaction was accepted into the mempool. One detail I had to infer was the funding amount.",
+"lang": "en",
+"seen": 1797595112
+},
 "b6064c793f3d": {
 "id": "b6064c793f3d",
 "s": "cointelegraph",
@@ -3908,6 +3998,16 @@
 "so": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
 "lang": "en",
 "seen": 1797593707
+},
+"b622516beb8f": {
+"id": "b622516beb8f",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/aa45cfa2-1a4a-4eea-afc2-51b572dfe52en@googlegroups.com/",
+"d": 1797120027,
+"to": "Post-quantum spend paths for physical bitcoins (Casascius minikeys)",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 8803 bytes --] Tad, Louise, A short update to my count of December 8, with one correction. As of block 979,705 today, 16,937 of the tracker's listed addresses have never been spent from, holding 33,839 BTC.",
+"lang": "en",
+"seen": 1797595112
 },
 "b629c048c7ca": {
 "id": "b629c048c7ca",
@@ -4098,6 +4198,16 @@
 "so": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any…",
 "lang": "en",
 "seen": 1797595023
+},
+"bd59d9c4b4b3": {
+"id": "bd59d9c4b4b3",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CANJiN3+DEwd3jD+h5x92wOGDwLGdG0G=5AYGjt=NpfafKC=Urg@mail.gmail.com/",
+"d": 1797210641,
+"to": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
+"so": "[-- Attachment 1: Type: text/plain, Size: 5139 bytes --] Two cents on this: cooking a new elliptic curve is not rocket science, but it has many subtle footguns, from degenerate parameters to subtle structures that aid cryptanalysis.",
+"lang": "en",
+"seen": 1797595112
 },
 "bd8747bc6405": {
 "id": "bd8747bc6405",
@@ -4348,6 +4458,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"c67452b5d4fc": {
+"id": "c67452b5d4fc",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CACiBb=6MEhbUboCeOQRo1DYDCwWTrtXvX7z8qajVCBFheYgX2A@mail.gmail.com/",
+"d": 1797173298,
+"to": "Re: Exact coin selection vs Bitcoin Core: fee-optimal loses 9 of 9 runs, waste-optimal wins 8 of 9",
+"so": "Hi all, Sorry, my mail client collapsed the spaces in the results table and wrapped the links in redirects. Here they are again. Differences against the Core wallet port (least-waste choice), negative is cheaper.",
+"lang": "en",
+"seen": 1797595112
 },
 "c6ea23553a02": {
 "id": "c6ea23553a02",
@@ -4779,6 +4899,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"d45b196e28e3": {
+"id": "d45b196e28e3",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/8e25530c-78c4-4b8a-9b21-9b313d773fa0n@googlegroups.com/",
+"d": 1797243941,
+"to": "Bitcoin Core 32.2rc1 release candidate is available",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 926 bytes --] Binaries for Bitcoin Core version v32.2rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-32.2/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v32.2rc1 This is a release candidate for a new minor version release.",
+"lang": "en",
+"seen": 1797595112
+},
 "d4b3cc583055": {
 "id": "d4b3cc583055",
 "s": "decrypt",
@@ -5029,6 +5159,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"e00997f6d728": {
+"id": "e00997f6d728",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/d83c5507-6908-4f73-b97f-9c95f384ce78n@googlegroups.com/",
+"d": 1797334839,
+"to": "Bitcoin Core 30.6rc1 release candidate is available",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 925 bytes --] Binaries for Bitcoin Core version v30.6rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-30.6/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v30.6rc1 This is a release candidate for a new minor version release.",
+"lang": "en",
+"seen": 1797595112
+},
 "e14bd5e23e01": {
 "id": "e14bd5e23e01",
 "s": "coindesk",
@@ -5219,6 +5359,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"e8cb71ff7ed8": {
+"id": "e8cb71ff7ed8",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/92dc79c9-61cd-4895-a2bc-42264bc0e521n@googlegroups.com/",
+"d": 1797438244,
+"to": "Bitcoin Core 31.4rc1 release candidate is available",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 925 bytes --] Binaries for Bitcoin Core version v31.4rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-31.4/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v31.4rc1 This is a release candidate for a new minor version release.",
+"lang": "en",
+"seen": 1797595112
+},
 "e9c215e015a5": {
 "id": "e9c215e015a5",
 "s": "cointelegraph",
@@ -5359,6 +5509,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"efc071c6f4b3": {
+"id": "efc071c6f4b3",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAMFE_MqQz2A0Y8WXmPqoP17s_pt-nH8rygz13uRggsjc=niFvA@mail.gmail.com/",
+"d": 1797477309,
+"to": "Calendar-slotted stateful signing and role-encoded seed phrases for SHRINCS",
+"so": "[-- Attachment 1: Type: text/plain, Size: 13697 bytes --] Hello all, Apologies in advance: I am a radiologist, not a cryptographer or computer scientist, and would normally not post here.",
+"lang": "en",
+"seen": 1797595112
+},
 "f0a4309c33aa": {
 "id": "f0a4309c33aa",
 "s": "esma",
@@ -5408,6 +5568,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"f2fd42672e3f": {
+"id": "f2fd42672e3f",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CADdN2+ST-KS2wXQH_Rh2nWhKffe2zMYrrwRuZG+3oEKY3qdW4A@mail.gmail.com/",
+"d": 1797535853,
+"to": "[BIP Proposal] PSBT Fields for BIP 445 FROST Signing",
+"so": "[-- Attachment 1: Type: text/plain, Size: 3687 bytes --] Hi Jean, Thanks for addressing this and adding the test vectors. Agreed that BIP 370 is the right place for the rule.",
+"lang": "en",
+"seen": 1797595112
 },
 "f3b1addaa9c4": {
 "id": "f3b1addaa9c4",
@@ -5608,6 +5778,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797594588
+},
+"fc2735344a2f": {
+"id": "fc2735344a2f",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/e98d6df9-3870-4f14-a413-d0104332d5c3n@googlegroups.com/",
+"d": 1797334834,
+"to": "[BIP Draft] Pay-to-script tree (P2ST) outputs: consensus layer",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 12927 bytes --] Not sure what you have meant, but there is a dedicated Specification section doing exactly what you said: unrolling iterations and describing the final algorithm in a brief form. Design section defines the goals of the design.",
+"lang": "en",
+"seen": 1797595112
 },
 "fc5aeb88fab0": {
 "id": "fc5aeb88fab0",
