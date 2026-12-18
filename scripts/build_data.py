@@ -21,6 +21,7 @@ import re
 import sys
 import threading
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -97,10 +98,17 @@ def fetch_source(src):
     for url in [src["url"]] + ([src["fallback"]] if src.get("fallback") else []):
         try:
             if "news.google.com" in url:
-                # Google News limita le richieste ravvicinate: una alla volta, con pausa
+                # Google News limita le richieste ravvicinate: una alla volta, con una pausa breve;
+                # se risponde 429 (troppe richieste) riprova una volta dopo un'attesa piu' lunga
                 with GNEWS_LOCK:
-                    data = fetch(url)
-                    time.sleep(2)
+                    try:
+                        data = fetch(url)
+                    except urllib.error.HTTPError as e:
+                        if e.code != 429:
+                            raise
+                        time.sleep(6)
+                        data = fetch(url)
+                    time.sleep(1)
             else:
                 data = fetch(url, src.get("timeout", 25))
             items = parse_feed(src, data, gnews="news.google.com" in url)
