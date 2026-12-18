@@ -1619,6 +1619,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"3b51c663627b": {
+"id": "3b51c663627b",
+"s": "lnd_rel",
+"u": "https://github.com/lightningnetwork/lnd/releases/tag/v0.22.0-beta",
+"d": 1797616554,
+"to": "lnd v0.22.0-beta",
+"so": "Database Migrations Native SQL nodes add the and tables on upgrade, even when BOLT 12 receiving is disabled. If you use or , create both tables before starting the node. Automatic migration between a legacy KVDB wallet and a native SQL wallet is unsupported. Review Database and Breaking Changes before upgrading or downgrading.",
+"lang": "en",
+"seen": 1797616942
+},
 "3cc5959b7519": {
 "id": "3cc5959b7519",
 "s": "criptovaluta",
@@ -1718,6 +1728,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"3f7cfb7c7d37": {
+"id": "3f7cfb7c7d37",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+"d": 1797615931,
+"to": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+"so": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.",
+"lang": "en",
+"seen": 1797616942
 },
 "3fe43532393c": {
 "id": "3fe43532393c",
@@ -3159,6 +3179,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"76687b0fff96": {
+"id": "76687b0fff96",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+"d": 1797615875,
+"to": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+"so": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.",
+"lang": "en",
+"seen": 1797616942
+},
 "76b9caec13ee": {
 "id": "76b9caec13ee",
 "s": "bitcoindev",
@@ -3408,6 +3438,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"81545e9c95af": {
+"id": "81545e9c95af",
+"s": "decrypt",
+"u": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+"d": 1797616323,
+"to": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+"so": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+"lang": "en",
+"seen": 1797616942
 },
 "81b06376f747": {
 "id": "81b06376f747",

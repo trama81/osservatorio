@@ -91,7 +91,7 @@
  },
  "fidelity": {
   "err": null,
-  "n": 6,
+  "n": 5,
   "ok": true
  },
  "galaxy": {
@@ -105,9 +105,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "err": null,

@@ -759,6 +759,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"0bc37da86768": {
+"id": "0bc37da86768",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNZk10cjI3Y2h2dFpiNld5MERXeXc0M1V0QnNVU1V4ckd4QTlFUWw3Vld0Y2RoLTcxX2l1WTVzTDI0Skl0OTd5bjRYajVaRG1RWHR3dF9wcUM4c3NmWF83cGp1eTIycWpfRTZ1Y1BHczZETnlUNXJKNEt5VE1TZ3dqaFpidm5SS2VQT1VjYzdKZ0lSMWphaWwxODZJNzhSZDQxeko3bnB3WGRLSk53Nl9aajVRNnZHdkhmZ2Q5aFRBNTVxUVEwTmJMVnM1aVBCaFVKRUZndW9UYnlKMGpONlNLb0djTE5qSkJ6WG5vWk1iUlFvdmNHeloxcHBqaEJMdk9fWmhITGhnSVFIeU5UdVJBSnd5QWFzTUcyd3A3QmhfTHlrLXB0eWFiTFNyUElxem9wZ3FkVG9pbkpGWnNFWVNKMklnUFB2cHhVdVBrNXpZMNIB1AJBVV95cUxPR3oyTWhEc0QxaFJlNXhCN3JUTmx1RUpkV3JpWWdrNG9idTRVMWRXMWF0czFHa0dKYTVOMFM3ampxNlpmUlp5RlJKQVMtUmNPVWhUbFF1bGxVNldBTmJvaHNaOEpEY01MMFlIWDhYQ0RTaDlvNE9MWUZ1U2ZUZ1dqY2VqOXB1WWZsVkdNaUVlOGl0YlVvMGZ5SkswZzdBeFlkRzk4cWJxN1QzRWhrckZvaVdGRExQdnNBUUU5ZVhQYVp6aElKLU1LWW5rYWM2OUlmT3UtX3BCV0pfNmxhOTRWNTF0MUY3clBjY2xyNVY2RzdONm0xV2NJUlpmYzZSNlVpZFdvTW1MdDhZa2tON0JtR1g1YTJfTG55RUNsUzRpelpVMnZKcTltWkp6ZmVNeFhIT2l5eVBDcnlobndLWEdfeGtac1QzZ2o3OHk1QkZpVmowbzZa?oc=5",
+"d": 1797615823,
+"to": "Zuppi: «L'Intelligenza artificiale non avrebbe mai inventato il Natale. Non cerchiamo lì risposte che contano per la vita»",
+"so": "",
+"lang": "it",
+"seen": 1797616942
+},
 "0bcd01435b1c": {
 "id": "0bcd01435b1c",
 "s": "anthropic",
@@ -1608,6 +1618,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"19e7f1c48a3a": {
+"id": "19e7f1c48a3a",
+"s": "hackernews",
+"u": "https://support.google.com/mail/answer/17101213?hl=en",
+"d": 1797489756,
+"to": "Gmail \"Send as\" for third-party accounts is staying",
+"so": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 444 Comments: 172",
+"lang": "en",
+"seen": 1797616942
 },
 "1a65e2d4b37b": {
 "id": "1a65e2d4b37b",
@@ -3129,6 +3149,16 @@
 "lang": "it",
 "seen": 1797616039
 },
+"335ce785430d": {
+"id": "335ce785430d",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibHk4RUxFUmlZVEFsd0VUcG1TeXlfZjdNa0FsYU9UM2F2RzhialBtUWJsdnEyM2tuU3RRSk5vSlZHY3NHVmowZzg1UTM1OWJiMXlqRWd4NjVnSlR2ZDBTZ09vNXBlbkxKRVZ6cXZXWVBSa251SVZaOGlqSzRwOU0?oc=5",
+"d": 1797573992,
+"to": "Morning Bid: When 87% margins aren't merry enough for Santa",
+"so": "",
+"lang": "en",
+"seen": 1797616942
+},
 "3362af64c316": {
 "id": "3362af64c316",
 "s": "mitnews",
@@ -4389,6 +4419,16 @@
 "lang": "en",
 "seen": 1797599285
 },
+"47133f177696": {
+"id": "47133f177696",
+"s": "latentspace",
+"u": "https://latent.space/p/databricks-unity-ontology/",
+"d": 1797616740,
+"to": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+"so": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+"lang": "en",
+"seen": 1797616942
+},
 "471b28296eab": {
 "id": "471b28296eab",
 "s": "wsj",
@@ -5389,6 +5429,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"56d0d0add524": {
+"id": "56d0d0add524",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdEp6ZHVwRVU0MU91RmhCVUFwVzN5ZXdYSGdaY3BqbjhqYlZPUEN2NnE2M2NBQXBZeHBwSVdYN2VuSnpuTXMwMWFaT0F5QU1DeXZMWDZ3OXFkbHdweHUwdTNtY05IZUU?oc=5",
+"d": 1795815748,
+"to": "d1.3-ultra: Release, Decision Index Score, Performance & Price",
+"so": "",
+"lang": "en",
+"seen": 1797616942
+},
 "56ed04547c65": {
 "id": "56ed04547c65",
 "s": "openai",
@@ -5748,6 +5798,16 @@
 "so": "Who decides about the moon?",
 "lang": "en",
 "seen": 1797603434
+},
+"5a54d539aa49": {
+"id": "5a54d539aa49",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+"d": 1797579604,
+"to": "US says China inaccurately quoted Trump on Taiwan",
+"so": "",
+"lang": "en",
+"seen": 1797616942
 },
 "5a7a1f1a5c53": {
 "id": "5a7a1f1a5c53",
@@ -6618,6 +6678,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"69369c779e5e": {
+"id": "69369c779e5e",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
+"d": 1797584956,
+"to": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
+"so": "",
+"lang": "en",
+"seen": 1797616942
 },
 "6aabe7cba899": {
 "id": "6aabe7cba899",
@@ -7899,6 +7969,16 @@
 "lang": "en",
 "seen": 1797598643
 },
+"7fd9437523b2": {
+"id": "7fd9437523b2",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbVpRZWo2UFRibkJhNldaNVZKY01WMVMxbm8zZDE0S3hNdENLclJ6RnZGVFNKa09yRFZBODFRMWFOT01QMGF6OU5rU3NwOVh1WlRQYUhuSzdMOUFCWDFoSFMydGFnYWpoNG1DOEVxRW9TWXlrS2xzd2Q2aHQwUzFBTm9FMEFkd2lmZzRlZmxFdFh6MmZjdHh5ZXc0TFNLbC01RG9mLVpuLUY4SmRqSms5T1VfUFdKZHlWc1NQbXkzSkF0NFZNdnhkUUY4QmhZdi11UE5YcDJ6QktHR0drV2htemNqMDhybnF1U2hz0gHwAUFVX3lxTE1wLTJ0SS04bU4yWXYwTUNITW85ZE1YbHM5ZVZlcTlKbk9scHUySWFtalgtbHhpOU0xWTNxMWN6bmlBTWpvaG4weXh5aVpEamhYR0dyRHJKTmZtVW9ybGFQRG1MSVNZZ2RoUF83QzRBTC1TdE80OFYtUEh1WS1mQkdpT3l4eHFYdzFEOVB3TldEOFdoQVZrdkRhbEo0dDJleE5uQnJfS01xQmMzQUhWTGF6dlBZZFRQOWJDRHdMaXQwdGRGVkZkVkRWeWNfbFFsYy1CaUJ4cmxvTmVfNnZFX0ZDMGhNcmRoU1F1RkdOYjEzVw?oc=5",
+"d": 1797515220,
+"to": "Il lago Titicaca e quel fuoco che distrugge tutto nel Perù del Papa",
+"so": "",
+"lang": "it",
+"seen": 1797616942
+},
 "807ae4a5bca5": {
 "id": "807ae4a5bca5",
 "s": "artificialanalysis",
@@ -8479,6 +8559,26 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8c82b5f45b21": {
+"id": "8c82b5f45b21",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUJtUGF6ZDJyN3F6Qk8wTnZOWUFzU01zR2pvOFYyQzhDRDdfcVItMzBIQUlVR3NPNWlRdE85ZllmSDRGR3RmVUg5RVp4dm9GTG5vNEFvN0lTVTc5MEhxXzZBM2cwWV9FdXZsUDN2Y2FueE1XbUxXWkd1YTcwdmZ5enZhQ0RVWnBhNjlwSGk4WEEzTFZqSWIxcFhIXzhqbjlpZWFDU0JLYw?oc=5",
+"d": 1797599820,
+"to": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
+"so": "",
+"lang": "en",
+"seen": 1797616942
+},
+"8c8cfc4f0ba3": {
+"id": "8c8cfc4f0ba3",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGg2Mzd6ZDljTFAwWThnTWtHTy1rSDVJTjZuRl9VZGZMSjltdDM2cVNwaTVmOFhfcUNKTkhjcGJlMkxCZmRoRi1abGhSTExMUmQ2dTV3Z196d1h6aEhTWUE4TWZ3bHE2ODJzN2lnYXVqYVA2OWNJM2pNV28tUndGb0tVV2VhZVZmNE9wOVVuTQ?oc=5",
+"d": 1797523215,
+"to": "DeepSeek V4.1 Flash 1214 vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797616942
+},
 "8cbed6d42207": {
 "id": "8cbed6d42207",
 "s": "mistral",
@@ -8658,6 +8758,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8ff68cc7e1f5": {
+"id": "8ff68cc7e1f5",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2WG9sNms4WlBpeEhpV3dHX0FVUU1pUVU2U0t0b3g3QUhKS0VuQjdSVjhDU2l1OUJ4T3ZiZnN1YmVrajlTUzU5Q2R3OE02V25XcGJpeFNoaDRrclZtR2VPVjh6Rzh0ZThqb2c?oc=5",
+"d": 1797510700,
+"to": "Suddenly, everybody loves the dollar again",
+"so": "",
+"lang": "en",
+"seen": 1797616942
 },
 "903f6fba45c5": {
 "id": "903f6fba45c5",
@@ -10679,6 +10789,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b196776a7967": {
+"id": "b196776a7967",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5",
+"d": 1797551102,
+"to": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
+"so": "",
+"lang": "en",
+"seen": 1797616942
+},
 "b1dc9309221e": {
 "id": "b1dc9309221e",
 "s": "artificialanalysis",
@@ -11318,6 +11438,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"bb8f8140bc1b": {
+"id": "bb8f8140bc1b",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zU0VaOXZVS0MxaDZ3WmtGVFBZSDdCT09DM2F6M2hRUUNjQ0hhOFo5MExhclFydEVKb1FlTGozeS1wU0pYa2xCWTdCYlAzdm4yVUV0Mnk2a3FYWDRZM2JNNnM3NnFRcXVIMWNZ?oc=5",
+"d": 1797235200,
+"to": "DeepSeek V4.1 Flash 1214-Modelle – Vergleich von Intelligenz, Leistung und Preis",
+"so": "",
+"lang": "en",
+"seen": 1797616942
 },
 "bbf41e89f437": {
 "id": "bbf41e89f437",
@@ -12899,6 +13029,16 @@
 "lang": "en",
 "seen": 1797604340
 },
+"d6aaf2dea70b": {
+"id": "d6aaf2dea70b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
+"d": 1797584384,
+"to": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says",
+"so": "",
+"lang": "en",
+"seen": 1797616942
+},
 "d6cc3ca5b1c4": {
 "id": "d6cc3ca5b1c4",
 "s": "anthropic",
@@ -13428,6 +13568,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e07e6364180a": {
+"id": "e07e6364180a",
+"s": "metr",
+"u": "https://metr.org/blog/2026-12-17-hawk/",
+"d": 1797494400,
+"to": "Open-Source Agent Evaluation Platform",
+"so": "METR maintains Hawk , an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task.",
+"lang": "en",
+"seen": 1797616942
 },
 "e0875a6280e3": {
 "id": "e0875a6280e3",
@@ -15108,6 +15258,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f9f095e2d39b": {
+"id": "f9f095e2d39b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
+"d": 1797605084,
+"to": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+"so": "",
+"lang": "en",
+"seen": 1797616942
 },
 "f9f78bf75028": {
 "id": "f9f78bf75028",
