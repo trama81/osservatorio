@@ -184,6 +184,7 @@ def parse_feed(src, data, gnews=False):
         # mailing list: "Re: [bitcoindev] Titolo" -> "Titolo" (le risposte diventano duplicati del thread)
         title = re.sub(r"^(\s*(re|r|fwd?|aw|sv)\s*:\s*)+", "", title, flags=re.I)
         title = re.sub(r"\[(bitcoindev|bitcoin-dev|lightning-dev)\]\s*", "", title, flags=re.I).strip()
+        title = re.sub(r"^(\s*(re|r|fwd?|aw|sv)\s*:\s*)+", "", title, flags=re.I)
         if gnews or src.get("gnews"):
             title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
             desc = ""  # il sommario di Google News e' solo il titolo
@@ -415,6 +416,7 @@ def build(args):
         name = re.escape(SRC[a["s"]]["name"].split(" (")[0]) if a["s"] in SRC else None
         if name:
             a["to"] = re.sub(r"\s+[-–|]\s+" + name + r"\s*$", "", a["to"], flags=re.I)
+        a["to"] = re.sub(r"^(\s*(re|fwd?)\s*:\s*)+", "", a["to"], flags=re.I)
         so = a.get("so", "")
         norm = lambda x: re.sub(r"\W+", "", x.lower())
         if len(so) < 25 or norm(so).startswith(norm(a["to"])[:40]):

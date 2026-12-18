@@ -204,7 +204,7 @@
         "w": 2
       },
       {
-        "rx": "\\brc\\d\\b|release candidate",
+        "rx": "rc\\d\\b|release candidate|candidato di rilascio",
         "w": -3
       },
       {
