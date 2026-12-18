@@ -102,7 +102,7 @@ def call_gemini(key, model, prompt):
                                  headers={"Content-Type": "application/json", "x-goog-api-key": key})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=150) as r:
                 out = json.load(r)
             text = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
             return json.loads(text)
@@ -118,6 +118,12 @@ def call_gemini(key, model, prompt):
                 time.sleep(20 * (attempt + 1))
                 continue
             raise RuntimeError(f"{model}: HTTP {e.code}. {msg}")
+        except (TimeoutError, urllib.error.URLError, OSError) as e:
+            # rete lenta o modello sovraccarico: un altro tentativo, poi si passa al modello successivo
+            if attempt < 1:
+                time.sleep(15)
+                continue
+            raise RuntimeError(f"{model}: nessuna risposta ({e})")
         except (KeyError, IndexError, json.JSONDecodeError) as e:
             if attempt < 2:
                 continue
