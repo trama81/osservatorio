@@ -4629,6 +4629,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"b3010038e9e5": {
+"id": "b3010038e9e5",
+"s": "decrypt",
+"u": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+"d": 1797613724,
+"to": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+"so": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+"lang": "en",
+"seen": 1797614242
+},
 "b38a62a3f1f7": {
 "id": "b38a62a3f1f7",
 "s": "cftc",
@@ -6246,16 +6256,6 @@
 "d": 1796989928,
 "to": "Ledger says Bitcoin Taproot flaw was patched in November",
 "so": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-"lang": "en",
-"seen": 1797593707
-},
-"eb15d4b9a8f1": {
-"id": "eb15d4b9a8f1",
-"s": "hashrateindex",
-"u": "https://hashrateindex.com/blog/first-otc-option-gpu-rental-prices-b200-put/",
-"d": 1795022046,
-"to": "A $5M Put Option on B200 Rental Prices: Inside the First OTC Compute Option",
-"so": "Hyperbolic bought a price floor on a year of B200 rental revenue. Here is what was traded, how the put option payoff works, and why it is familiar to anyone who has hedged hashprice.",
 "lang": "en",
 "seen": 1797593707
 },

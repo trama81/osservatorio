@@ -36,7 +36,7 @@
  },
  "epoch": {
   "err": null,
-  "n": 47,
+  "n": 49,
   "ok": true
  },
  "filippo": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 34,
+  "n": 35,
   "ok": true
  },
  "github": {
@@ -111,7 +111,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 74,
+  "n": 73,
   "ok": true
  },
  "mitnews": {
@@ -151,7 +151,7 @@
  },
  "pagellapolitica": {
   "err": null,
-  "n": 21,
+  "n": 22,
   "ok": true
  },
  "politico": {
