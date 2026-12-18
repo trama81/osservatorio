@@ -49,5 +49,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Aggiorna notizie"
-          git pull --rebase --autostash || true
-          git push
+          # se nel frattempo main e' cambiato, si rinuncia: il prossimo giro rigenera tutto
+          git push || { echo "main e' cambiato durante l'esecuzione: salto, riprova il prossimo giro"; exit 0; }
