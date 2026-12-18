@@ -13,6 +13,8 @@ statico + script che genera `data.js` + GitHub Action), codice riscritto da zero
 
 ## Come funziona
 
+Per i dettagli sulle logiche del backend vedi la [guida al backend](docs/GUIDA_BACKEND.md).
+
 ```
 config/topics.json                  elenco degli argomenti (ordine dei riquadri, nome, colori, icona)
 config/topics/<id>/sources.json     fonti dell'argomento (URL, genere, lingua, filtro, quota giornaliera)
