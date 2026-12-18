@@ -59,6 +59,22 @@ jobs:
           # se nel frattempo main e' cambiato, si rinuncia: il prossimo giro rigenera tutto
           git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "main e' cambiato durante l'esecuzione: salto, riprova il prossimo giro"; exit 0; }
 
+      # Ripiego per il report settimanale (il cron di GitHub qui non parte): se da lunedi' 06:00 UTC
+      # manca il report della settimana e non c'e' ancora stato un tentativo, lo avvia.
+      # Un solo tentativo a settimana, cosi' a quota Gemini esaurita non riprova ogni 15 minuti.
+      - name: Avvia il report settimanale se manca
+        if: github.ref_name == 'main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(python3 scripts/report_due.py)
+          [ -z "$since" ] && { echo "Report della settimana gia' presente"; exit 0; }
+          tried=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/weekly-report.yml/runs?created=>=$since&per_page=1" --jq '.total_count')
+          if [ "${tried:-0}" != "0" ]; then echo "Report gia' tentato da $since"; exit 0; fi
+          echo "Avvio il report settimanale (manca da $since)"
+          gh workflow run weekly-report.yml --repo "$GITHUB_REPOSITORY" --ref main
+
       # GitHub non garantisce gli orari pianificati (qui non sono mai partiti): ogni giro
       # aspetta il prossimo quarto d'ora e rilancia se stesso. Il cron sopra resta come
       # riserva per far ripartire la catena se si interrompe. La concurrency impedisce
