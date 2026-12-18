@@ -1,0 +1,182 @@
+{
+ "aisi": {
+  "err": null,
+  "n": 4,
+  "ok": true
+ },
+ "anthropic": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "artificialanalysis": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "axios": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "corriere": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "darioamodei": {
+  "err": null,
+  "n": 1,
+  "ok": true
+ },
+ "deepmind": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "filippo": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "garante": {
+  "err": null,
+  "n": 34,
+  "ok": true
+ },
+ "github": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "googleai": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "googlecloud": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "hackernews": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "hfblog": {
+  "err": null,
+  "n": 944,
+  "ok": true
+ },
+ "hfpapers": {
+  "err": null,
+  "n": 50,
+  "ok": true
+ },
+ "ilpost": {
+  "err": null,
+  "n": 26,
+  "ok": true
+ },
+ "importai": {
+  "err": "HTTPError: HTTP Error 403: Forbidden",
+  "n": 0,
+  "ok": false
+ },
+ "interconnects": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "latentspace": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "microsoft": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "mistral": {
+  "err": null,
+  "n": 72,
+  "ok": true
+ },
+ "mitnews": {
+  "err": null,
+  "n": 50,
+  "ok": true
+ },
+ "nature": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "ncsc": {
+  "err": null,
+  "n": 6,
+  "ok": true
+ },
+ "netflix": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ },
+ "nvidia": {
+  "err": null,
+  "n": 20,
+  "ok": true
+ },
+ "nyt": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "openai": {
+  "err": null,
+  "n": 1474,
+  "ok": true
+ },
+ "pagellapolitica": {
+  "err": null,
+  "n": 22,
+  "ok": true
+ },
+ "politico": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "reuters": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "simonw": {
+  "err": null,
+  "n": 30,
+  "ok": true
+ },
+ "wsj": {
+  "err": null,
+  "n": 100,
+  "ok": true
+ },
+ "yt_aiexplained": {
+  "err": null,
+  "n": 15,
+  "ok": true
+ },
+ "yt_karpathy": {
+  "err": null,
+  "n": 15,
+  "ok": true
+ },
+ "zvi": {
+  "err": null,
+  "n": 10,
+  "ok": true
+ }
+}

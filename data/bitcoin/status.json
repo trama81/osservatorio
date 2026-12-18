@@ -15,9 +15,9 @@
   "ok": true
  },
  "bleeping": {
-  "err": null,
-  "n": 12,
-  "ok": true
+  "err": "HTTPError: HTTP Error 429: Too Many Requests",
+  "n": 0,
+  "ok": false
  },
  "btcmag": {
   "err": null,
@@ -45,9 +45,9 @@
   "ok": true
  },
  "consob": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 4,
+  "ok": true
  },
  "core_rel": {
   "err": null,
@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 30,
+  "n": 29,
   "ok": true
  },
  "fidelity": {
@@ -105,9 +105,9 @@
   "ok": true
  },
  "hackernews": {
-  "err": null,
-  "n": 20,
-  "ok": true
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "err": null,
