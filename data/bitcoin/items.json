@@ -29,6 +29,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"01d0e2ca7662": {
+"id": "01d0e2ca7662",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/b4bb636b-819b-4039-a7ee-c45886181477n@googlegroups.com/",
+"d": 1797594556,
+"to": "Stateful signatures are the wrong tradeoff for Bitcoin",
+"so": "[-- Attachment 1: Type: text/plain, Size: 4083 bytes --] Hi all, I've wanted to write this for a while. The SHRINCS discussion is a good occasion, but this is about stateful signature schemes in general and not about any one proposal.",
+"lang": "en",
+"seen": 1797606164
+},
 "02379e221ad0": {
 "id": "02379e221ad0",
 "s": "cointelegraph",
@@ -38,6 +48,16 @@
 "so": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
 "lang": "en",
 "seen": 1797593707
+},
+"027b4cb7b843": {
+"id": "027b4cb7b843",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/4927d6bd-fedd-4b1c-9f74-bd087d4dbc77n@googlegroups.com/",
+"d": 1797592394,
+"to": "[RFC] 36- and 48-word Bitcoin wallet backups and ambiguous restores",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 2986 bytes --] Hi all, Would wallet maintainers be interested in a separate BIP for optional 36- and 48-word recovery phrases? I'd also like to let someone who has memorised a 24-word BIP39 phrase, keep those exact words as the first half of a new backup.",
+"lang": "en",
+"seen": 1797606164
 },
 "04be82b6bfc9": {
 "id": "04be82b6bfc9",
@@ -198,6 +218,16 @@
 "so": "Mark “Murch” Erhardt, Gustavo Flores Echaiz, and Mike Schmidt are joined by Nishant Bansal to discuss Newsletter 433 . The Bitcoin Optech Podcast and transcription content is licensed Creative Commons CC BY-SA 2.0 Download audio News ● Disclosure of a medium-severity vulnerability in Bitcoin Core ( 16:58 16:58 ) ● Disclosure of a DoS…",
 "lang": "en",
 "seen": 1797593707
+},
+"0b2fabe8ed89": {
+"id": "0b2fabe8ed89",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797605036,
+"to": "Here’s what happened in crypto today",
+"so": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+"lang": "en",
+"seen": 1797606164
 },
 "0c4016648d80": {
 "id": "0c4016648d80",
@@ -839,6 +869,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2150f7e4df53": {
+"id": "2150f7e4df53",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/06f69b67-b79e-4684-aa8d-da2228d5dd00n@googlegroups.com/",
+"d": 1797592773,
+"to": "Independent wallet implementations and responsible disclosure",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 1070 bytes --] What is the community's position on independent developers privately developing and validating new wallet security and transaction authorization implementations under existing Bitcoin consensus rules before publicly presenting their research?",
+"lang": "en",
+"seen": 1797606164
+},
 "2154e917d97d": {
 "id": "2154e917d97d",
 "s": "btcmag",
@@ -1098,6 +1138,16 @@
 "so": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
 "lang": "en",
 "seen": 1797593707
+},
+"2a34c54eb604": {
+"id": "2a34c54eb604",
+"s": "galaxy",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VEFsVThfYVBERk1vVlFoUE9tZHVJeklwMlVyUkVremJfN2VmN3g5Y3pfdkdwQk1KWm1aWmlQZkNzMlJrYXF0YmJ1Njd5WUp6T2ktVDVOcVEzRTVQRHZTZ2xJQWx6Sng5QU9oSWhlbmFWUGF2LXc?oc=5",
+"d": 1797023691,
+"to": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
+"so": "",
+"lang": "en",
+"seen": 1797606164
 },
 "2baf7a3d7c80": {
 "id": "2baf7a3d7c80",
@@ -1839,6 +1889,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"4962c1d9403c": {
+"id": "4962c1d9403c",
+"s": "stacker",
+"u": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because?utm_source=substack&utm_medium=email",
+"d": 1797605956,
+"to": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+"so": "",
+"lang": "en",
+"seen": 1797606164
+},
 "4a0e3bff85c2": {
 "id": "4a0e3bff85c2",
 "s": "theblock",
@@ -2229,6 +2289,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5a13fd0c5f62": {
+"id": "5a13fd0c5f62",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/e8cb6bee-cbc1-41d6-82c5-f223e85e279a@activediscovery.net/",
+"d": 1797594705,
+"to": "on freezing coins and qday",
+"so": "[-- Attachment 1: Type: text/plain, Size: 2304 bytes --] This community does not believe in \"not my keys, not my coins\"? Then I think Bitcoin is in great danger. Satoshi's coins are his concern, not mine. And certainly not of the concern of any community or institution. The very things Bitcoin was designed to challenge.",
+"lang": "en",
+"seen": 1797606164
+},
 "5a6c9976d2b2": {
 "id": "5a6c9976d2b2",
 "s": "galaxy",
@@ -2328,6 +2398,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797594588
+},
+"5ef4cfe05722": {
+"id": "5ef4cfe05722",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/winnebago-azioni-22-16-dollari-rsi-ipervenduto/",
+"d": 1797605458,
+"to": "Le azioni Winnebago quotano a 22,16 dollari alle 09:42 ET, in calo del 3,61%",
+"so": "Le azioni Winnebago hanno un orientamento ribassista sul grafico giornaliero.",
+"lang": "it",
+"seen": 1797606164
 },
 "5fa540d5fd63": {
 "id": "5fa540d5fd63",
@@ -2559,6 +2639,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"68528779bab4": {
+"id": "68528779bab4",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196269/bittensor-accelera-minaccia-quantum/",
+"d": 1797605414,
+"to": "Anche Bittensor accelera sul post-quantum: arriva l’interruttore per “spegnere” in caso di necessità",
+"so": "Firme post-quantum per i validator e un meccanismo di emergenza per bloccare i trasferimenti a rischio. L'articolo Anche Bittensor accelera sul post-quantum: arriva l’interruttore per “spegnere” in caso di necessità proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797606164
+},
 "68ff4429cb28": {
 "id": "68ff4429cb28",
 "s": "decrypt",
@@ -2568,6 +2658,16 @@
 "so": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
 "lang": "en",
 "seen": 1797593707
+},
+"690503fdfeb8": {
+"id": "690503fdfeb8",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CABBAQRscbD=OB=Qhr+=gmcimQWVu-dzOJj9iEt3=sGEhmR0Cgg@mail.gmail.com/",
+"d": 1797594658,
+"to": "RFC: Supporting SHRINCS through stateless-authenticated state reservation and defense in depth",
+"so": "Hi all, Dustin, I would like to support continued development of SHRINCS and propose a complementary wallet state-management protocol. Dustin's December 8 discussion of stateless HSM fleets, replicas and rollback risks identifies a particularly important obstacle.",
+"lang": "en",
+"seen": 1797606164
 },
 "6956d1f016d6": {
 "id": "6956d1f016d6",
@@ -3219,6 +3319,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"876e265c5dd1": {
+"id": "876e265c5dd1",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAJFMNdqgnhJCvK1t3xrj-Q9Ej7_YEAbB0kj1x9C=-nXPMiV3RA@mail.gmail.com/",
+"d": 1797592216,
+"to": "Pure-Kernel Lean 4.37.0 Verification of BIP-360 P2MR Hash-Based Signatures (WOTS+C / SLH-DSA-C) & Bitcoin Quantum Oracles",
+"so": "Hi all, In the context of ongoing BIP-360 (P2MR) and hash-based post-quantum signature discussions (including SHRINCS and ePrint 2025/2203), I would like to share two open-source, self-contained Lean 4.37.0 formal verification repositories (zero Mathlib, zero sorry/native_decide, strictly standard Lean axioms, each paired with…",
+"lang": "en",
+"seen": 1797606164
+},
 "87f7e0864144": {
 "id": "87f7e0864144",
 "s": "delving",
@@ -3389,6 +3499,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"8df3b706ac9c": {
+"id": "8df3b706ac9c",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CABiOu2+Du9whpJqSbV592JU8jUA5nmMT7oDSwUCDmG2zi8oSdw@mail.gmail.com/",
+"d": 1797592659,
+"to": "Survey: exposure measurement and combination scoring for post-quantum migration (BIP-360/BIP-361)",
+"so": "[-- Attachment 1: Type: text/plain, Size: 2333 bytes --] Hi all, Following the joint statement on post-quantum signature prioritization, I've published a survey that tries to put the public pieces of the migration discussion in one place, with two contributions that may be useful as input while the January drafts are prepared: 1.",
+"lang": "en",
+"seen": 1797606164
+},
 "8e114fe2b69b": {
 "id": "8e114fe2b69b",
 "s": "hashrateindex",
@@ -3498,6 +3618,16 @@
 "so": "I’d like to propose a Bitcoin Script extension that uses consensus-enforced key rotation to protect funds associated with exposed public keys against slow quantum attacks, without introducing a new signature algorithm.",
 "lang": "en",
 "seen": 1797593707
+},
+"92ef6427e75e": {
+"id": "92ef6427e75e",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/5d157c91-9f9e-448e-b0fa-11d9103aa67b@activediscovery.net/",
+"d": 1797594686,
+"to": "[RFC] Bitcoin.xp: An Architectural Alternative to Post-Quantum Consensus Deadlock",
+"so": "[-- Attachment 1: Type: text/plain, Size: 5638 bytes --] I have several ideas about 'consensus' and how to continue/improve the decision making about the Bitcoin protocol. For now, related to below e-mail, I have basically only one thing to say: one of the major pillars of Bitcoin is \"my keys, my coins\". That is a Bitcoin law.",
+"lang": "en",
+"seen": 1797606164
 },
 "9381a719dcc6": {
 "id": "9381a719dcc6",
@@ -4739,6 +4869,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c29123d43721": {
+"id": "c29123d43721",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/729101fc-84c4-42e2-90a6-1262192b4d5cn@googlegroups.com/",
+"d": 1797592146,
+"to": "[BIP Draft] rawnode() and rawleaf() Output Script Descriptors",
+"so": "[-- Attachment 1.1: Type: text/plain, Size: 1185 bytes --] Hello everyone, This BIP draft adds two expressions for the script tree of a tr() descriptor: - rawnode(HEX): a node of the tree, given by its 32-byte hash - rawleaf(HEX,VER): a leaf, given by its script and leaf version (VER defaults to c0) Today a tr() descriptor cannot…",
+"lang": "en",
+"seen": 1797606164
+},
 "c2a49da9fa7c": {
 "id": "c2a49da9fa7c",
 "s": "decrypt",
@@ -5028,6 +5168,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"cb6196488771": {
+"id": "cb6196488771",
+"s": "galaxy",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbVE4NTRaYXV2U2NpamZjcXROaFMxcWQ0c3Q3a2YwRVI0NjlBQjB6UXVWYTJvT2Q3ZUh4RjJ6ZDRnQXpMOUlpdWpMa3VBM21DMEU0V19VbDJmT0ZyV25MTUI2N2dEMURWUHRkaWxvN2RnTXZ2V056dkNYWFdWcFozdlFjcmlHY1VsbEl1b2RKV0s4SXlycTlGbTV2X2VCZTQ0ajNwWmpzTkNtamo1UXpCX3FNdw?oc=5",
+"d": 1797494400,
+"to": "Where Hyperliquid’s Post-Quantum, Post-AI Upgrade Stands",
+"so": "",
+"lang": "en",
+"seen": 1797606164
 },
 "cb9dbf64d622": {
 "id": "cb9dbf64d622",
@@ -5339,6 +5489,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"d59b92205ff5": {
+"id": "d59b92205ff5",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05RDhIUml1aWNYZWlWNFNDbjVvbFdOQjdYNHY5eFhjSzlQaVJYN2xFN0ZpYkcxNDAzTGN1dHdMNzEyWUtmaHNtSmZpWGxyaHNwNk1GTFN1YXpwNFBRem5mWmNkMEJ2dEpzUzA2QWkwTFp6X1E?oc=5",
+"d": 1797605361,
+"to": "VanEck Says Bitcoin Whale Buying Was Address Migration",
+"so": "",
+"lang": "en",
+"seen": 1797606164
+},
 "d5d48cc251c3": {
 "id": "d5d48cc251c3",
 "s": "criptovaluta",
@@ -5448,6 +5608,16 @@
 "so": "Cronos perde circa il 63% da inizio 2026 e la scheda previsionale analizza scenari di prezzo, indicatori e dati on-chain della rete. L'articolo Previsioni Cronos (CRO): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"dafd59d329f7": {
+"id": "dafd59d329f7",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
+"d": 1797606002,
+"to": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
+"so": "At Dec. 18 mining revenue, a rig rated at 15 J/TH and paying 6 cents per kilowatt-hour needs Bitcoin near $45,250 if fees and difficulty hold steady. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797606164
 },
 "db621cffc41d": {
 "id": "db621cffc41d",
@@ -5668,6 +5838,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"e32ee038871b": {
+"id": "e32ee038871b",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/micron-azioni-micron-tecnico-misto/",
+"d": 1797605994,
+"to": "Le azioni Micron quotano 782,66 dollari, in calo dell’8,97%, con slancio orario ribassista",
+"so": "Le azioni Micron sono a 782,66 dollari con RSI14 a 52,55 e volatilità centrale. Prezzo sotto EMA50 giornaliera a 789,61 dollari.",
+"lang": "it",
+"seen": 1797606164
 },
 "e3d831ad5ee2": {
 "id": "e3d831ad5ee2",

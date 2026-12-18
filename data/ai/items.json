@@ -1639,6 +1639,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"1b781dab3d09": {
+"id": "1b781dab3d09",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGN4QjV3dDdiUUlyYUhmMG5ZNlJkWDZlRlVyY243eXNsV1ZERzZBRUxJbDJiNk5ucjItejFscU92anVqcXAzQXZWOUxtX1hENkNzNWE0QVEyRm0xbU94Mjlfekp2N2xRRXBremFJQkRjQnZHYlg4dnFYMGw3cFVudkstYXZUNTRpYzh6aUpoS255Qy0zZ3kxZFhjVlJRelpRYndUNUdKR3k?oc=5",
+"d": 1797408000,
+"to": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+"so": "",
+"lang": "en",
+"seen": 1797606164
+},
 "1b8600e7cd0f": {
 "id": "1b8600e7cd0f",
 "s": "corriere",
@@ -5599,6 +5609,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5bf0b94f07a6": {
+"id": "5bf0b94f07a6",
+"s": "nature",
+"u": "https://www.nature.com/articles/s42003-026-11629-3",
+"d": 1797552000,
+"to": "Learning dynamics of unsupervised deep learning reveal epoch-specific genetic architectures of brain morphology",
+"so": "",
+"lang": "en",
+"seen": 1797606164
+},
 "5c1d40599e68": {
 "id": "5c1d40599e68",
 "s": "hfpapers",
@@ -8319,6 +8339,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"929df29e527f": {
+"id": "929df29e527f",
+"s": "latentspace",
+"u": "https://latent.space/p/atlassian/",
+"d": 1797606000,
+"to": "How Atlassian Is Building for Teams of Humans and Agents — Mike Cannon-Brookes",
+"so": "Would you bring an agent to a meeting or send it in your place? Atlassian co-founder and CEO Mike Cannon-Brookes (@mcannonbrookes) uses that distinction to explain the difference between pairing and delegation. If you’...",
+"lang": "en",
+"seen": 1797606164
+},
 "92d34dc68072": {
 "id": "92d34dc68072",
 "s": "nyt",
@@ -8669,6 +8699,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"988c38cf58e2": {
+"id": "988c38cf58e2",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUpMS1BMc1lIVUZib2ZwTTBEVHZFYjBpMWMxYXdRTTdHRUhRR0VtejRFa1RxdTVhczh4Tndmczg3ZkcwaEI1VEJuN3NiM0xObXNXWV9vUFA0WmFoOGFUOFFmUl95OE5URHRiU0h6RGF1QXhnWk1NN1hlUWFLVEZEZkM4V3hVcWZ0eXIzeUdKd2ZZcTdH?oc=5",
+"d": 1797545903,
+"to": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
+"so": "",
+"lang": "en",
+"seen": 1797606164
+},
 "98db66f290e5": {
 "id": "98db66f290e5",
 "s": "nyt",
@@ -8748,6 +8788,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"9a8ff50a6b78": {
+"id": "9a8ff50a6b78",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORktwX0xDWmUtVmtFSGFPaDB1LXYtSEg5endDY0JURUE3RlRoNjlfUWp6dEFvTlh1aVFjUWExcmhvb0dZU1BhV1BFak9RaWJXZTZ4SVd0Rlk0Z0NRS1Z0aWYxZnUwUmx4ajBsaEQwYzF3ZkFNNVhkREh0WlYyY1RlUEFycVgtT3dTOEFzVzVRS1haQnVvTEdDRVBvWFZ0M0tjcXhDVlFQRVh6b2hRRXlETw?oc=5",
+"d": 1797557984,
+"to": "'Dunesday' draws crowds to cinemas for epic box office battle",
+"so": "",
+"lang": "en",
+"seen": 1797606164
 },
 "9a9fce870c09": {
 "id": "9a9fce870c09",
@@ -10418,6 +10468,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b783017ea231": {
+"id": "b783017ea231",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+"d": 1797592970,
+"to": "Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+"so": "",
+"lang": "en",
+"seen": 1797606164
 },
 "b79f84f19de8": {
 "id": "b79f84f19de8",
@@ -13968,6 +14028,16 @@
 "so": "Deep graph clustering aims to partition attributed graphs into semantically meaningful clusters without supervision. Real-world graphs contain many hard nodes whose cluster assignments are ambiguous near cluster boundaries within a single view or unstable across views.",
 "lang": "en",
 "seen": 1797598342
+},
+"f5c3bd1a1876": {
+"id": "f5c3bd1a1876",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVg1UmVidUpBNjdRRm54NzdzVktuUEJtcE1uUFN1YUpDRS1XV0tjMzFyNGVzN3lLMlpURTNXSGJZTnZDRFloa2FpaEppME8teDZ4WUtjT0xPaHdmTVptOTdUNkhmS3dDWlFGcUlqbVVEVjUtY1lfUHFPUEpobF9UMXp4YzVobmhZd002cHlJRXEwQXJFMzRMajJDNV9ORGU1dVRQLVl5d0Z1QWRDWi1BQlJ2UjRXclQtTnIxOHc5eGdHdjg?oc=5",
+"d": 1797583577,
+"to": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
+"so": "",
+"lang": "en",
+"seen": 1797606164
 },
 "f5d30859d0b7": {
 "id": "f5d30859d0b7",

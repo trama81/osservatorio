@@ -31,7 +31,7 @@
  },
  "deepmind": {
   "err": null,
-  "n": 5,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -46,7 +46,7 @@
  },
  "garante": {
   "err": null,
-  "n": 35,
+  "n": 34,
   "ok": true
  },
  "github": {
@@ -81,12 +81,12 @@
  },
  "ilpost": {
   "err": null,
-  "n": 24,
+  "n": 23,
   "ok": true
  },
  "importai": {
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -186,7 +186,7 @@
  },
  "zvi": {
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
