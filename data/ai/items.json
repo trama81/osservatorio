@@ -41,6 +41,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"00b893b3f92c": {
+"id": "00b893b3f92c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+"d": 1797625573,
+"to": "Bitcoin likely to remain subdued next year after a painful 2026",
+"so": "",
+"lang": "en",
+"seen": 1797636740
+},
 "00d2492f8a0a": {
 "id": "00d2492f8a0a",
 "s": "axios",
@@ -4077,6 +4087,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797623247
+},
+"3a137a220323": {
+"id": "3a137a220323",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakhBdDkwbW9Qd0xmTk5UdHRLY3F4NnhBUzc2RUtDeXptWHNDcjhJTVBUSGwtVm1rSDhfY1VmU1p1RVRtbHFRcGV5NFZvc0lxRDBJYjREVDhKbllvY0ViMklfZk5ORl9keDZfSDFuNllnenozNkFtUERqTVEwS1hsdVFCVW81OTQ?oc=5",
+"d": 1797635886,
+"to": "Gemini Helium vs. Gemma 4 E2B: comparação de inteligência, desempenho e preço dos lançamentos",
+"so": "",
+"lang": "en",
+"seen": 1797636740
 },
 "3a1c82e8bc45": {
 "id": "3a1c82e8bc45",
@@ -10703,6 +10723,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"996ab372469b": {
+"id": "996ab372469b",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10OUlXWUxDS0pWczBBQzhGd3lRWEVCZmdoVXlfNWFhczljNjhYNHFJOThVcE40VHZqam40dGtMRHUzUXUwNW1ZRS1tdnF2WVRwY1c0bExzOENlcnhRelkyX2NzeTNMZ1BrTkRN?oc=5",
+"d": 1797635880,
+"to": "TinkerBench-AA Benchmark",
+"so": "",
+"lang": "en",
+"seen": 1797636740,
+"ac": "evaluation"
+},
 "997c73f8383d": {
 "id": "997c73f8383d",
 "s": "reuters",
@@ -12128,16 +12159,6 @@
 "seen": 1797598342,
 "ac": "business"
 },
-"ace68da0e5ea": {
-"id": "ace68da0e5ea",
-"s": "artificialanalysis",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjlXTGRqcGd1M1lKcjZ0emZVa2ZGQ1lTdEs1dFhJRUgzVnViTU0yTW9rcFZWRzRITHItbGtrZmdLbV80cnNEMXRjRDlJcm41M25LTE1aRVhMZ0pNdVZvNGwxeDdtdl9DRkp6WTFyalJXRzFrb3RhaHp4elpkMVRUSg?oc=5",
-"d": 1795044169,
-"to": "GPT-6.2 Sol vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
 "ad1b06850586": {
 "id": "ad1b06850586",
 "s": "hfpapers",
@@ -12158,6 +12179,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797623247
+},
+"ae2278f8d3c9": {
+"id": "ae2278f8d3c9",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+"d": 1797633896,
+"to": "US soldier convicted at trial over Polymarket bets on Maduro's ouster",
+"so": "",
+"lang": "en",
+"seen": 1797636740
 },
 "ae2a53b36e5c": {
 "id": "ae2a53b36e5c",
@@ -12826,6 +12857,16 @@
 "lang": "en",
 "seen": 1797625037
 },
+"b7681fbc6e99": {
+"id": "b7681fbc6e99",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnJzRkp0eWthM2FYSVRqX1AyQ2xLd3h1M2lIODl6WlFCZ25SN05HbWdqdUxrb0U0NUpqMTJWYVBnMkNUWUR4U2wyRDRiTXpkVkVwTjZMOUZpUmFtWml0VERqcTJkSkh2XzNUU19tVldpMHJqSEFuTDYxdUozdmZqUUJB?oc=5",
+"d": 1797445184,
+"to": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
+"so": "",
+"lang": "en",
+"seen": 1797636740
+},
 "b76acbd1424a": {
 "id": "b76acbd1424a",
 "s": "anthropic",
@@ -13485,6 +13526,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"c10bfd6ccde4": {
+"id": "c10bfd6ccde4",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+"d": 1797628698,
+"to": "France passes 2027 budget, Macron's last, ahead of presidential vote",
+"so": "",
+"lang": "en",
+"seen": 1797636740
 },
 "c14c423f51d9": {
 "id": "c14c423f51d9",
@@ -15542,6 +15593,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"df503fdbfb19": {
+"id": "df503fdbfb19",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+"d": 1797608017,
+"to": "datasette-unsafe-root-for-all 0.1a0",
+"so": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: Tags: datasette , uv",
+"lang": "en",
+"seen": 1797636740
+},
 "df5c5423a690": {
 "id": "df5c5423a690",
 "s": "artificialanalysis",
@@ -16782,6 +16843,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"ef96f1c1a141": {
+"id": "ef96f1c1a141",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Gd1lsdEVrR1RXQXJ5REE5aU05MXJYdXpIcFZ4NmRUSVFkUTNqZDg5czRvUkxHMGlEcWswaG4yWGhsRkJvMWo2UHN6OVdYUUVJM01JQkNtbFZjQVFVQ3JoWm1KdTE?oc=5",
+"d": 1797494227,
+"to": "Create OpenTelemetry destination",
+"so": "",
+"lang": "en",
+"seen": 1797636740
 },
 "efab475aeda0": {
 "id": "efab475aeda0",
