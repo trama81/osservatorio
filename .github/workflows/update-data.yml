@@ -43,6 +43,10 @@ jobs:
       - name: Controlla la configurazione
         run: python3 scripts/check_config.py
 
+      - name: Scarica i loghi delle fonti che mancano
+        continue-on-error: true
+        run: python3 scripts/fetch_logos.py
+
       - name: Genera i dati di tutti gli argomenti
         env:
           # facoltativa: categorie con Gemini; senza chiave restano le parole chiave
@@ -51,7 +55,7 @@ jobs:
 
       - name: Salva se ci sono novita'
         run: |
-          git add data/
+          git add data/ assets/logos/
           if git diff --cached --quiet; then
             echo "Nessuna novita'"
             exit 0

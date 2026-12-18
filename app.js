@@ -153,17 +153,19 @@
     if (s < 86400) return Math.round(s / 3600) + " h fa";
     return Math.round(s / 86400) + " g fa";
   }
-  function hue(str) { var x = 0; for (var i = 0; i < str.length; i++) x = (x * 31 + str.charCodeAt(i)) % 360; return x; }
   function nf(n, d) { return Number(n).toLocaleString("it-IT", { maximumFractionDigits: d || 0, minimumFractionDigits: d || 0 }); }
 
   // ---------------------------------------------------------------- render: card
   function linkAttrs(u) {
     return settings.newtab ? { href: safeUrl(u), target: "_blank", rel: "noopener noreferrer" } : { href: safeUrl(u), rel: "noreferrer" };
   }
-  function sourceBadge(s) {
-    var b = h("span", { class: "badge", text: s ? s.badge : "?" });
-    b.style.background = "hsl(" + hue(s ? s.id : "x") + " 45% 42%)";
-    return b;
+  // logo della fonte (assets/logos/, scaricato dal workflow); senza logo, sigla grigia
+  function sourceBadge(s, small) {
+    var badge = function () { return h("span", { class: "badge" + (small ? " sm" : ""), text: s ? s.badge : "?" }); };
+    if (!s || !s.logo) return badge();
+    var img = h("img", { class: "slogo" + (small ? " sm" : ""), src: s.logo, alt: "", loading: "lazy", draggable: "false" });
+    img.addEventListener("error", function () { if (img.parentNode) img.replaceWith(badge()); });
+    return img;
   }
   function card(it, opts) {
     opts = opts || {};
@@ -248,7 +250,7 @@
     var srcs = DATA.sources.slice().sort(function (a, b) {
       return srcSort === "n" ? (sc[b.id] || 0) - (sc[a.id] || 0) || a.name.localeCompare(b.name) : a.name.localeCompare(b.name);
     });
-    renderChecks("#f-src", "s", srcs, sc, function (s) { var b = sourceBadge(s); b.style.minWidth = "34px"; b.style.height = "16px"; b.style.fontSize = "9px"; return b; });
+    renderChecks("#f-src", "s", srcs, sc, function (s) { return sourceBadge(s, true); });
     $("#src-sort").textContent = srcSort === "n" ? "per numero" : "A-Z";
     $("#t-hot").checked = F.hot; $("#t-fav").checked = F.fav; $("#t-disc").checked = F.disc;
     $("#n-disc").textContent = "(" + disc + ")";

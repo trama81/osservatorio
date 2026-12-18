@@ -31,7 +31,15 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 NOW = dt.datetime.now(dt.timezone.utc)
 CONFIG = os.path.join(ROOT, "config")
 DATA = os.path.join(ROOT, "data")
+import fetch_logos  # noqa: E402
+
 RECENT_DAYS = 7  # notizie in data.js (apertura del sito); le altre in data-old.js
+
+
+def logo_url(s):
+    """Percorso del logo scaricato da fetch_logos.py, se c'e'."""
+    p = fetch_logos.logo_path(s)
+    return os.path.relpath(p, ROOT).replace(os.sep, "/") if p and os.path.exists(p) else None
 
 
 def load_json(path, default=None):
@@ -574,7 +582,7 @@ def write_topic(T, res, tr_state):
         "presets": T.rules.get("presets", []),
         "sources": [{"id": s["id"], "name": s["name"], "badge": s["badge"], "site": s["site"], "genre": s["genre"],
                      "lang": s["lang"], "ok": status.get(s["id"], {}).get("ok", False), "down": status.get(s["id"], {}).get("down"),
-                     "n": counts.get(s["id"], 0)} for s in T.sources],
+                     "n": counts.get(s["id"], 0), "logo": logo_url(s)} for s in T.sources],
         "stories": sorted(stories, key=lambda s: -s["d"]),
         "items": [it for it in out_items if now_ts - it["d"] <= RECENT_DAYS * 86400],
     }
