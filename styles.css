@@ -197,3 +197,4 @@ a:hover { color: var(--accent-ink); }
   #btn-how { display: none; }
 }
 @media (max-width: 480px) { .filters { inset: 0; } }
+.mf-name { width: 100%; font: inherit; font-size: 14px; padding: 6px 8px; margin-bottom: 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }

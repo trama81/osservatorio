@@ -412,10 +412,14 @@
     $("#t-disc").addEventListener("change", function (e) { F.disc = e.target.checked; custom(); render(); });
     $("#btn-more").addEventListener("click", function () { shown += PAGE; render(); });
     $("#btn-save-filter").addEventListener("click", function () {
-      var name = (prompt("Nome del filtro:") || "").trim();
-      if (!name) return;
-      myFilters.push({ name: name.slice(0, 40), f: serialize(F) }); LS.set("myfilters", myFilters); renderMyFilters();
+      var inp = $("#mf-name");
+      if (inp.hidden) { inp.hidden = false; inp.focus(); return; }
+      var name = inp.value.trim();
+      if (!name) { inp.focus(); return; }
+      myFilters.push({ name: name.slice(0, 40), f: serialize(F) }); LS.set("myfilters", myFilters);
+      inp.value = ""; inp.hidden = true; renderMyFilters();
     });
+    $("#mf-name").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("#btn-save-filter").click(); } });
     $("#btn-how").addEventListener("click", function () { $("#dlg-how").showModal(); });
     $("#btn-settings").addEventListener("click", function () { $("#dlg-settings").showModal(); });
     $("#btn-theme").addEventListener("click", function () { settings.dark = !settings.dark; saveSettings(); });
