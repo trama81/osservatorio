@@ -2,7 +2,8 @@
 
 Osservatorio indipendente in italiano su più argomenti: oggi **Bitcoin** e **AI**. Per ogni argomento
 raccoglie notizie da fonti primarie, media, analisi, istituzioni e community, le classifica, scarta il
-rumore e traduce in italiano le notizie in inglese. I link restano quelli originali.
+rumore e traduce in italiano le notizie in inglese (dalle Impostazioni si può tornare all'originale
+inglese al volo). I link restano quelli originali.
 
 I riquadri in alto scelgono l'argomento; titolo, fonti, categorie, filtri, viste salvate e preferiti
 cambiano con lui e restano indipendenti. L'indirizzo segue l'argomento (`…/#bitcoin`, `…/#ai`).

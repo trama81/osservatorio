@@ -26,7 +26,7 @@
       });
     } catch (e) {}
   })();
-  var settings = Object.assign({ dark: false, newtab: true, resume: true, markNew: true, orig: true }, LS.get("settings", {}));
+  var settings = Object.assign({ dark: false, newtab: true, resume: true, markNew: true, orig: true, translate: true }, LS.get("settings", {}));
   var favs = new Set();
   var myFilters = [];
   var prevVisit = 0;
@@ -101,10 +101,14 @@
   }
   function custom() { F.v = "custom"; }
 
+  // titolo e sintesi nella lingua scelta (interruttore "Traduci in italiano")
+  function itemTitle(it) { return settings.translate ? it.t : (it.to || it.t); }
+  function itemSum(it) { return settings.translate ? it.sum : (it.so || it.sum); }
+
   function haystack(it) {
     if (it._q === null) {
       var s = srcById[it.s], c = catById[it.c];
-      it._q = [it.t, it.to, it.sum, s && s.name, c && c.label].join(" ").toLowerCase();
+      it._q = [it.t, it.to, it.sum, it.so, s && s.name, c && c.label].join(" ").toLowerCase();
     }
     return it._q;
   }
@@ -180,9 +184,9 @@
         it.hot ? h("span", { class: "tag-hot", text: "Da non perdere" }) : null,
         isNew ? h("span", { class: "new-dot", text: "nuova" }) : null
       ),
-      h("h3", null, h("a", linkAttrs(it.u), it.t)),
-      it.to && settings.orig && it.to !== it.t ? h("p", { class: "orig", text: (it.nt ? "Non ancora tradotto" : "Titolo originale") + ": " + it.to }) : null,
-      it.sum ? h("p", { class: "sum", text: it.sum }) : null,
+      h("h3", null, h("a", linkAttrs(it.u), itemTitle(it))),
+      settings.translate && it.to && settings.orig && it.to !== it.t ? h("p", { class: "orig", text: (it.nt ? "Non ancora tradotto" : "Titolo originale") + ": " + it.to }) : null,
+      itemSum(it) ? h("p", { class: "sum", text: itemSum(it) }) : null,
       h("div", { class: "foot-row" },
         h("div", { class: "left" },
           story && !opts.inStory ? h("button", { type: "button", class: "story-link", onclick: function () { openStory(story.id); } },
@@ -288,7 +292,7 @@
     box.appendChild(h("div", { class: "breaking-box" },
       h("h2", { text: "Breaking" }),
       h("ul", null, br.map(function (it) {
-        return h("li", null, h("span", { class: "ago", text: ago(it.d) }), h("a", linkAttrs(it.u), it.t),
+        return h("li", null, h("span", { class: "ago", text: ago(it.d) }), h("a", linkAttrs(it.u), itemTitle(it)),
           h("span", { class: "ago", text: (srcById[it.s] || {}).name || "" }));
       }))
     ));
@@ -339,7 +343,7 @@
   // ---------------------------------------------------------------- vicenda
   function openStory(id) {
     var st = storyById[id]; if (!st) return;
-    $("#story-title").textContent = st.label;
+    $("#story-title").textContent = itemById[st.main] ? itemTitle(itemById[st.main]) : st.label;
     var body = $("#story-body"); body.textContent = "";
     var list = h("ul", { class: "story-list" });
     var ids = [st.main].concat(st.items.filter(function (x) { return x !== st.main; }));
@@ -438,7 +442,7 @@
     $("#btn-collapse-filters").addEventListener("click", function () { setCollapsed(true); $("#btn-expand-filters").focus(); });
     $("#btn-expand-filters").addEventListener("click", function () { setCollapsed(false); $("#btn-collapse-filters").focus(); });
     $("#btn-close-filters").addEventListener("click", function () { $("#filters").classList.remove("open"); });
-    [["#s-dark", "dark"], ["#s-newtab", "newtab"], ["#s-resume", "resume"], ["#s-new", "markNew"], ["#s-orig", "orig"]].forEach(function (p) {
+    [["#s-dark", "dark"], ["#s-newtab", "newtab"], ["#s-resume", "resume"], ["#s-new", "markNew"], ["#s-orig", "orig"], ["#s-translate", "translate"]].forEach(function (p) {
       var el = $(p[0]); el.checked = !!settings[p[1]];
       el.addEventListener("change", function () { settings[p[1]] = el.checked; saveSettings(); render(); });
     });
@@ -481,6 +485,7 @@
     var tb = $("#btn-theme"), lab = settings.dark ? "Passa al tema chiaro" : "Passa al tema scuro";
     tb.setAttribute("aria-label", lab); tb.title = lab;
     $("#s-dark").checked = settings.dark;
+    $("#s-orig").disabled = !settings.translate;  // il titolo originale ha senso solo con la traduzione
     LS.set("settings", settings);
     if (TOPIC) applyAccent();
   }

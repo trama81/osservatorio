@@ -184,6 +184,10 @@ I valori tra parentesi sono quelli di Bitcoin: ogni argomento li fissa nel propr
   volta sola. A fine giro si tengono solo le voci ancora usate. Cambiare `PREP_VERSION` ritraduce tutto.
 - Se librerie o modello mancano, lo stato diventa "non disponibile" e i titoli restano in inglese
   (marcati `nt`).
+- **Originale sempre conservato**: l'archivio tiene titolo (`to`) e sintesi (`so`) originali, e `data.js`
+  li pubblica accanto alla traduzione. Così l'interruttore "Traduci in italiano" delle Impostazioni
+  passa da una lingua all'altra nel browser, subito, senza rigenerare nulla (vale anche per le
+  notizie già in archivio).
 
 ### 4.12 Scrittura dei file (`write_topic`, `write_index`)
 `data/<id>/data.js` assegna `window.OBS_DATA_BY["<id>"]` con:
@@ -196,8 +200,9 @@ Campi compatti di ogni notizia:
 |---|---|
 | `id`, `s`, `u`, `d` | id, fonte, link originale, data (epoch) |
 | `c`, `g` | categoria, genere |
-| `t`, `to` | titolo mostrato (tradotto se possibile), titolo originale inglese |
+| `t`, `to` | titolo tradotto (se possibile), titolo originale inglese |
 | `sum` | sintesi (tradotta per le inglesi) |
+| `so` | sintesi originale inglese (solo se diversa da `sum`) |
 | `nt` | inglese non tradotta |
 | `sc`, `why` | scartata e motivo |
 | `hot`, `br` | da non perdere, breaking |

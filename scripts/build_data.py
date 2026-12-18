@@ -535,6 +535,8 @@ def write_topic(T, res, tr_state):
              "t": it.get("t") or it["to"], "sum": it.get("sum") if it["lang"] == "en" else it.get("so", "")}
         if it["lang"] == "en":
             o["to"] = it["to"]
+            if it.get("so") and it.get("sum") and it["so"] != it["sum"]:
+                o["so"] = it["so"]  # sintesi originale, per l'interruttore "Traduci in italiano"
             if not it.get("t"):
                 o["nt"] = 1  # non tradotta
         if it["sc"]:
