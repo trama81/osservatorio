@@ -1199,6 +1199,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2d4643e743a6": {
+"id": "2d4643e743a6",
+"s": "stacker",
+"u": "https://www.zerohedge.com/geopolitical/1010-smokeshow-israeli-intelligence-asset-tried-honeypot-young-trump-white-house-aide",
+"d": 1797605827,
+"to": "Israeli Intelligence Asset Tried To Honeypot Young Trump Aide | ZeroHedge",
+"so": "",
+"lang": "en",
+"seen": 1797607946
+},
 "2de018516cd5": {
 "id": "2de018516cd5",
 "s": "stacker",
@@ -1619,6 +1629,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"3e9e9386f6b5": {
+"id": "3e9e9386f6b5",
+"s": "stacker",
+"u": "https://www.cato.org/blog/americas-200-billion-mental-health-question",
+"d": 1797605835,
+"to": "America’s $200 Billion Mental Health Question",
+"so": "",
+"lang": "en",
+"seen": 1797607946
+},
 "3eb60bbfaec1": {
 "id": "3eb60bbfaec1",
 "s": "theblock",
@@ -1878,6 +1898,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"486480b0eaaf": {
+"id": "486480b0eaaf",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/18/nvidia-azioni-nvidia-13551-dollari/",
+"d": 1797607010,
+"to": "Azioni NVIDIA in calo dell’1,64%: la forza oraria contrasta con la configurazione ribassista giornaliera",
+"so": "Le azioni NVIDIA quotano a 135,51 dollari in calo dell'1,64%, con RSI14 a 42,68 e pivot giornaliero a 135,53 dollari il 18 dicembre 2026.",
+"lang": "it",
+"seen": 1797607946
 },
 "486c920c9d57": {
 "id": "486c920c9d57",
@@ -2729,16 +2759,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"6bdb71d18682": {
-"id": "6bdb71d18682",
-"s": "cln_rel",
-"u": "https://github.com/ElementsProject/lightning/releases/tag/v26.12rc1",
-"d": 1795015610,
-"to": "Core Lightning: v26.12 Release Candidate 1",
-"so": "As you might have noticed, there was no v26.09. An unusually high number of vulnerability reports came in this year, and we spent that release slot fixing them and shipping the fixes in the v26.06.x point releases.",
-"lang": "en",
-"seen": 1797593707
-},
 "6cecad700068": {
 "id": "6cecad700068",
 "s": "btcmag",
@@ -3038,6 +3058,16 @@
 "so": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
 "lang": "en",
 "seen": 1797593707
+},
+"7764a6f18031": {
+"id": "7764a6f18031",
+"s": "stacker",
+"u": "https://archive.is/UutlI",
+"d": 1797607044,
+"to": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
+"so": "",
+"lang": "en",
+"seen": 1797607946
 },
 "77bf5850a0be": {
 "id": "77bf5850a0be",
@@ -3638,6 +3668,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"91aee55cb74c": {
+"id": "91aee55cb74c",
+"s": "stacker",
+"u": "https://nsaforkwar.com/#",
+"d": 1797271760,
+"to": "NSAforkwar: where do you stand on the Bitcoin ECC fork?",
+"so": "",
+"lang": "en",
+"seen": 1797607946
 },
 "92a4ba846725": {
 "id": "92a4ba846725",

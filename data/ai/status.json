@@ -150,9 +150,9 @@
   "ok": true
  },
  "pagellapolitica": {
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "err": null,
+  "n": 22,
+  "ok": true
  },
  "politico": {
   "err": null,
