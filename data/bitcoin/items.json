@@ -289,6 +289,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"0ec9c0d80d11": {
+"id": "0ec9c0d80d11",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmhocmFwRnh4ejk4V3dGLTgyV2EyVkUwOTF4QjkzaDRkYXZFa1drTTg0N2JIWTY0ZTNVbmQxRUhCSFBUX29BOGlyRGs0Nm1udGV6SzNfNThVYkUzVEtZRXoyR29ncV9SOTlWZ1FSNGprSDlncm5zVFJ0WndJLXY3Vy1FRQ?oc=5",
+"d": 1797602637,
+"to": "Bitcoin Price Drops To $43,774, Lowest Since Wednesday",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "0eef05ff3757": {
 "id": "0eef05ff3757",
 "s": "decrypt",
@@ -298,6 +308,16 @@
 "so": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
 "lang": "en",
 "seen": 1797593707
+},
+"0fe753c7b820": {
+"id": "0fe753c7b820",
+"s": "decrypt",
+"u": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+"d": 1797599916,
+"to": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+"so": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+"lang": "en",
+"seen": 1797603434
 },
 "0ff71f281adb": {
 "id": "0ff71f281adb",
@@ -979,6 +999,16 @@
 "lang": "en",
 "seen": 1797599285
 },
+"2784afc7cd7e": {
+"id": "2784afc7cd7e",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+"d": 1797601826,
+"to": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+"so": "BlackRock’s ETHA took in almost all of Thursday’s net Ether ETF inflow, while the firm’s Bitcoin fund posted net withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797603434
+},
 "27af8a1332f5": {
 "id": "27af8a1332f5",
 "s": "esma",
@@ -1068,6 +1098,16 @@
 "so": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
 "lang": "en",
 "seen": 1797593707
+},
+"2de018516cd5": {
+"id": "2de018516cd5",
+"s": "stacker",
+"u": "https://stacker.news/items/1632920",
+"d": 1797598275,
+"to": "Top Animal World Posts Of The Week #61",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "2df564152885": {
 "id": "2df564152885",
@@ -1748,6 +1788,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"4a0e3bff85c2": {
+"id": "4a0e3bff85c2",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+"d": 1797602400,
+"to": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "4a88e6958c62": {
 "id": "4a88e6958c62",
@@ -2589,6 +2639,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"6eea3324faef": {
+"id": "6eea3324faef",
+"s": "stacker",
+"u": "https://stacker.news/items/1632931",
+"d": 1797599746,
+"to": "Bitcoin Beginners Newsletter #129",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "6f289c67d216": {
 "id": "6f289c67d216",
 "s": "stacker",
@@ -2688,6 +2748,16 @@
 "so": "Changpeng Zhao ha venduto 2 miliardi di dollari in stablecoin USD1 prima del crollo del token, passando da 5,4 miliardi a 2 miliardi in mercato.",
 "lang": "it",
 "seen": 1797593707
+},
+"719e087891e2": {
+"id": "719e087891e2",
+"s": "decrypt",
+"u": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+"d": 1797599263,
+"to": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+"so": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+"lang": "en",
+"seen": 1797603434
 },
 "7207618849fd": {
 "id": "7207618849fd",
@@ -2918,6 +2988,16 @@
 "so": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.",
 "lang": "en",
 "seen": 1797595023
+},
+"7afde620551d": {
+"id": "7afde620551d",
+"s": "theblock",
+"u": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+"d": 1797602400,
+"to": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "7b6dd58f2fba": {
 "id": "7b6dd58f2fba",
@@ -3279,6 +3359,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"8f1f7963708c": {
+"id": "8f1f7963708c",
+"s": "stacker",
+"u": "https://stacker.news/items/1632801",
+"d": 1797578886,
+"to": "Avengers: Doomsday - Review",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "8f834688ab20": {
 "id": "8f834688ab20",
 "s": "coindesk",
@@ -3468,6 +3558,16 @@
 "so": "This 26.06.12 point release fixes a bug that could make use a huge amount of memory and CPU and stop responding after a restart, plus a channel that could stay stuck waiting for lockin. It ships together with v26.12.1, which carries the same fixes.",
 "lang": "en",
 "seen": 1797593707
+},
+"969c9a9b7f3b": {
+"id": "969c9a9b7f3b",
+"s": "stacker",
+"u": "https://bitcoin-takeover.com/episodes/s17-e58-eric-voskuil-max-hillebrand-libbitcoin/",
+"d": 1797598446,
+"to": "Eric Voskuil & Max Hillebrand: 10h 41m on Libbitcoin v4 RC1 & Core lock-in",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "97523fa24044": {
 "id": "97523fa24044",
@@ -3709,6 +3809,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"a1437af7dc72": {
+"id": "a1437af7dc72",
+"s": "stacker",
+"u": "https://stacker.news/items/1630555",
+"d": 1797235581,
+"to": "When they start spreadin FUD, you know we've reached the \"then they fight\" stage",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "a168de98fd8b": {
 "id": "a168de98fd8b",
 "s": "criptovaluta",
@@ -3938,6 +4048,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"ac953ceb90a4": {
+"id": "ac953ceb90a4",
+"s": "stacker",
+"u": "https://github.com/ZeusLN/zeus/releases/tag/v13.2.6-rc1",
+"d": 1797582723,
+"to": "Zeus v13.2.6-rc1: full Tor routing, Cashu recovery fixes, and hardened auth",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "ad41659bcc69": {
 "id": "ad41659bcc69",
@@ -4298,6 +4418,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"bb1143e5689e": {
+"id": "bb1143e5689e",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZEtZZ1VjaEJVTWpVLUhOa0kyblJ5REZqQk1ObzhwWEVJNC1PNjZxY2hiTVVkNlVtaDJMVWtDT3BnWWRhemJXUVdtUGV6WERQb2Z1WWFtZW1TZGo5UnllTkNyd3lORk9YcUJ4cHUwLUJINFhKZTJIMXhEakdoRjg?oc=5",
+"d": 1797602269,
+"to": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "bb4330a7611c": {
 "id": "bb4330a7611c",
@@ -4669,6 +4799,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c73b7a2518d9": {
+"id": "c73b7a2518d9",
+"s": "galaxy",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3pOX3g1OGw4TDlobUl3SktGMVBicURZR2ZrbzhZMlhVUm5DckhDUlo1T0g0cVhmQ2xmTGx0Wk85UGJQUXdJd2hDR2gyV2ZGRVozT21QWDhPYkxOUWl2SmU4ZWRkQ1pfUkE0ZEJtQlAxN0FSSkNiUVhPZHlyVTBxT251ZmRuZw?oc=5",
+"d": 1797019315,
+"to": "Bitcoin Migrates Onchain as AI/Quantum Threat Looms",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "c768e9827250": {
 "id": "c768e9827250",
 "s": "core_rel",
@@ -5038,6 +5178,16 @@
 "so": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
 "lang": "en",
 "seen": 1797593707
+},
+"d31087cb47f4": {
+"id": "d31087cb47f4",
+"s": "stacker",
+"u": "https://stacker.news/items/1632925",
+"d": 1797599062,
+"to": "Politics And Law Top Posts Of The Week #48",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "d360ecb40c57": {
 "id": "d360ecb40c57",
@@ -5498,6 +5648,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"e64acdacbea3": {
+"id": "e64acdacbea3",
+"s": "stacker",
+"u": "https://stacker.news/items/1632959",
+"d": 1797602974,
+"to": "US population at lowest rate since records began,as more people leave than enter",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "e662493a4196": {
 "id": "e662493a4196",

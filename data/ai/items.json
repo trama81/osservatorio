@@ -359,6 +359,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0579a732d0de": {
+"id": "0579a732d0de",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+"d": 1796575995,
+"to": "Congress Roasts Jensen Huang",
+"so": "Jensen Huang was never going to have a good time testifying before Congress.",
+"lang": "en",
+"seen": 1797603434
+},
 "05a559f0c813": {
 "id": "05a559f0c813",
 "s": "corriere",
@@ -1049,6 +1059,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"13fff7672570": {
+"id": "13fff7672570",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+"d": 1796045524,
+"to": "OpenAI Shares Perplexity As Measure of Intelligence",
+"so": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
+"lang": "en",
+"seen": 1797603434
+},
 "146d51bf6d8e": {
 "id": "146d51bf6d8e",
 "s": "reuters",
@@ -1149,6 +1169,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"1648bc87b2cc": {
+"id": "1648bc87b2cc",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+"d": 1796242688,
+"to": "On Dario’s Second Pacing the Frontier Essay",
+"so": "What does it mean to pace the frontier? What concrete steps must be taken?",
+"lang": "en",
+"seen": 1797603434
+},
 "169bcc44c620": {
 "id": "169bcc44c620",
 "s": "wsj",
@@ -1238,6 +1268,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"16dd644addda": {
+"id": "16dd644addda",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/being-against-handoverism",
+"d": 1796391666,
+"to": "Being Against Handoverism",
+"so": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to ‘our AIs take over the world, except, you know, for the right reasons, and it’s good’?",
+"lang": "en",
+"seen": 1797603434
 },
 "170c13f7447a": {
 "id": "170c13f7447a",
@@ -2119,6 +2159,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"271345798174": {
+"id": "271345798174",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONU8yQTV1VnlvSHhVSl9aOGF0TUFCVDUwMzQ4LW5MYVJEdDJOckMwV2lmYWxsT0RGeWFrX3gtRGhucDd3Z1Fkd0p2X1lxaFN6NlBfX0YyQjNlVDU1WXFiVU1nWGUyTF9PRWp1U0FEQXF3VjZERDd6Sk02TnZsQkFhUjlsZmhJYzRjZVNaaXFCOGZCdw?oc=5",
+"d": 1797599093,
+"to": "The Costs of Lutnick’s Blame-Game Defense",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "272a03920b3f": {
 "id": "272a03920b3f",
 "s": "politico",
@@ -2349,6 +2399,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2bce7c1a0227": {
+"id": "2bce7c1a0227",
+"s": "hfblog",
+"u": "https://huggingface.co/blog/qwen4-harness-adapters",
+"d": 1797552000,
+"to": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "2bed29315493": {
 "id": "2bed29315493",
 "s": "reuters",
@@ -2509,6 +2569,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2f6ebd13e0f3": {
+"id": "2f6ebd13e0f3",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjA4RXF6d0FjTFpqd09QbUJBU3FBUXFodGRKclgyUEUtcEhTVVVST3BCZnJHM2E1TXVqajBfTFdTSDVNYzRkb2phci01OGF6MU5zQk9zS0ptcWFtUWl4TjdSMGZJcHMtTXNJbmZyaWRUS1UxNUhDZzFQYzVFTlVwcnV3?oc=5",
+"d": 1797602399,
+"to": "Exclusive: Sterling raises $30M to bring AI to portfolio management",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "2f9b1f2cfc0c": {
 "id": "2f9b1f2cfc0c",
 "s": "artificialanalysis",
@@ -2619,6 +2689,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3120537bb3c8": {
+"id": "3120537bb3c8",
+"s": "importai",
+"u": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+"d": 1795443077,
+"to": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+"so": "Could the scientific method be emergent?",
+"lang": "en",
+"seen": 1797603434
+},
 "313abc6b9995": {
 "id": "313abc6b9995",
 "s": "latentspace",
@@ -2648,6 +2728,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"316ce8933fd1": {
+"id": "316ce8933fd1",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPRUNNUGZPaWhhOXNyWVN0ZWpSbzVQRUJONUJnbjZZV2JHT3J1UEVuVHBtQnlDTEozMWlvOXdqRkR2R2JtWFZWNUZTdWYxSnZWOFlvOUVXc01KZ054eW5ZSUJfYjlybmxSSlVVV2FmSUlBclNTZ0ZsTDN5d2VKVW1lenpNUkRQM2J4OW12MGFoWEhOMHlRZFNvRnU3VEVaOERpUFc0LUJuN3VVZEEwWDlQWnE4LXNQTnAwOWVYUzdVUjJMUUNPUW82U1ZGalJ1N0NEazl3Qnk2bkNITm5QSW0tZ0w0dFVHVFU4Vl9kTEpNajNUanRkVnFwanlLbjdUdXVwVlNLcXIza19lZE8tZ3NhVWYzRzJ2WUFIQU1peTRYVGhQbTh1Q19KQ0pGemhKTUR3N1lISU1IMDdGUdIBvwJBVV95cUxQekp1UVZYUkthSzEzeGM1bGdhTjBxUTYwdUk0MzVXVnBUeVVfdnQ4S0FfSnJlV3BJbU05eVZ5ZUtUdDVuUXhEZ2txenFVdU44Sk5aOUJSREVZcUNEb1ppdFIzOHZSTzVwQ3lMdmc2c1RYTFpOMFU3S0FCRGhrRWlvbWVJdGV4T2N0SUNjWUF5dEtyMEVLZHdLZWpneHNSRy0xUjlMQUY2Rjh2amhwM3MxSWh3MG1MT1FOOFJUdDU5XzNsYVdBT1M4MFZBWmYwNkMzTDd4YUoyUXpzX01BdjBDN1hwLUlZMTAtLUdHakJNVzZlcTQ4SzFySWw1d1phNTBQaXl5UkVONDVldmVXUXN0M0ZDcUtTbkRRTURkX3NKcjBSMHRrWk10R1hKZmRWUVNSemlDOEFnYzZPSTRMZU1Z?oc=5",
+"d": 1797601495,
+"to": "L'AI ruberà il lavoro alle creator di OnlyFans? Sophie Rain, che in 3 anni ha guadagnato 120 milioni: «Ricavi crollati del 35%»",
+"so": "",
+"lang": "it",
+"seen": 1797603434
 },
 "322ec32eca6f": {
 "id": "322ec32eca6f",
@@ -3489,6 +3579,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3fb914e011ed": {
+"id": "3fb914e011ed",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5",
+"d": 1797602479,
+"to": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "40778a568335": {
 "id": "40778a568335",
 "s": "politico",
@@ -3608,6 +3708,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"4284815026ba": {
+"id": "4284815026ba",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlFoMER3TTBCVVB4V2t6cmR6R1hxVmF6OTQtTTFpd2EtaFRwaU9YdzlpcDNzOXZoaC1wRFdaeUNfTm5VZmdCNnd4R3MxNUlydkg5NTZvU0NUNXFyZEpQSUFZNE92U29idGVVMTVxUmlaOUNjc2FoeEd5eTU2VVhHdVNCOU1MajZq?oc=5",
+"d": 1796407618,
+"to": "Qwen4 35B A3B vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "4285ac0b5a2b": {
 "id": "4285ac0b5a2b",
@@ -4339,6 +4449,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4eebb9283d71": {
+"id": "4eebb9283d71",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+"d": 1796681000,
+"to": "AI Research Into Cryptography Is Paused",
+"so": "We have decided to pause AI research, but only into cryptography.",
+"lang": "en",
+"seen": 1797603434
+},
 "4f334eb85d3d": {
 "id": "4f334eb85d3d",
 "s": "anthropic",
@@ -4378,6 +4498,16 @@
 "so": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
 "lang": "en",
 "seen": 1797598342
+},
+"4fc23d4bba70": {
+"id": "4fc23d4bba70",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONjJvVThMa3ZIUE41eUdfUHg3LTFVX3ZZSXF3eTd6RVJjZXhhRHhnQVVDandBR2dsTHhWTk9XMFFzNVV5N3Vmbmp5cm9tbzB1NVd0R0tBMjVZYk5tNVNaM1pMWmJKWERFUjI1emJqZ0V4cVpNZWRxZGptTHNQZGN3bVJlQ1VuVGRxVVpxMw?oc=5",
+"d": 1797598919,
+"to": "Warby Parker’s Next Big Bet: Smart Glasses",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "4fd2cc89ad01": {
 "id": "4fd2cc89ad01",
@@ -4548,6 +4678,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"54434198fcd8": {
+"id": "54434198fcd8",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaNm1wYXY1cTBCLXR6LWJTUUdaSktudTNKREVHRUhEQ0hmdTRtXzVkeHBjeFZTUWRsWWlPa1JwY2RKZ0lFc0dWTXdTc2RnOEFIM1lpN01LOTVabld1X3Q4TA?oc=5",
+"d": 1797425821,
+"to": "Book Review - Page 5",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "544537185f95": {
 "id": "544537185f95",
@@ -5009,6 +5149,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"5a3da60e4983": {
+"id": "5a3da60e4983",
+"s": "importai",
+"u": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+"d": 1796652165,
+"to": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+"so": "Who decides about the moon?",
+"lang": "en",
+"seen": 1797603434
+},
 "5a7a1f1a5c53": {
 "id": "5a7a1f1a5c53",
 "s": "hfpapers",
@@ -5118,6 +5268,16 @@
 "so": "Bilge-9B-Base is an open-weight Turkish base model that T\"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card.",
 "lang": "en",
 "seen": 1797598342
+},
+"5cc76b6f6547": {
+"id": "5cc76b6f6547",
+"s": "importai",
+"u": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+"d": 1796045496,
+"to": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+"so": "What else reaches back in time besides AI?",
+"lang": "en",
+"seen": 1797603434
 },
 "5cc8f3864939": {
 "id": "5cc8f3864939",
@@ -5689,6 +5849,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6791ff6a1b2e": {
+"id": "6791ff6a1b2e",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMmlTSDZMdDN5YXZTVXJuNzNDZEx3cjdEcFpiTjZSOXRJNHVmdVhwUUtkczBONWxxZTR6THZsUVcwMEc1bWJGUm5jZV9vdl9mcWREWmo0QmJ4SUpmellrWnNPLUpYV08wc0pBQVltcXREOUZXZjRjZUlnWktYNWRKUm5BRTRrcGRqbU15MGV3QmIzbWJv?oc=5",
+"d": 1795825945,
+"to": "Qwen-Audio-3.1-TTS-Plus - Quality Elo, Speed & Price Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "67d20ad70772": {
 "id": "67d20ad70772",
 "s": "politico",
@@ -5809,6 +5979,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6acf497702f5": {
+"id": "6acf497702f5",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQkRIeDJhWFBhNFpvckdwRXotU0xlLXlDMWZIdWpvdGsteC1MUjFyWWZyU0RrcmVpNVhwX0JIMk1XLW0zREpUS1pzUjdvQzBPclg2R0U5a0wwYmx1YUVmZVhZVXY5cWFNWnVxNldwc0ZFdEg0ZndrM05XREdBSUZBSGYwY29WZnlSNnJpWjhrVm1zaWFMY1ByV085eEpVN0F4SkxYUG4xYzNDS3REdi11VlhkSjB1ZnM4TGJvSEoyZEtERVZ2QUR4U1gwQVE1X3VWcU5NSUdLSmVmVlBuUkk3ZDhremhRTXV0cmxYZGIzUHhyXzVKbHk4bXVxbHZReTFldWFjZEo1ZTNfbGpNdzZRYnBlQUozTVFPZktkeDhtU1BVOFpkM2VpV1hiOUNXME1XdmZYb2ZHOVlqVDNzQWN6dHlMQdIByAJBVV95cUxPS1JLY2Q4ZEc3LW5KX1ZrUkZQWUQ1YVZtZDRlRzVDMEJCMW5kVHdJOXpHQjBuMDRvTk9VbUViaThqam5Kbk52VFJWNzVKeElsdFBSclpseUt4bW1RT29ZNTViVEZNM0Q3dlZQTEd0a0p4T09MMHV5VnRwM1dNWFpvTmxjUzNtUVloSnVtVlV6ZkFaaUVhekl1RGV4d1R4YjNKOTh1TmoxSmlqZ2dDeXdsbzRzZGlBODB2Ym9sVU9QWEsxSWdFcjE4UkxhNGt3a29yWXBfbmtYWFFxV05sOURXVGFWQ1dZc1ducnNja2xTUTRTQlMxamdlTktzaTBUZWx2dUxXNEFWVTZqQlZjdFVET1ZPOHhyTVZTaTVXSUdDOHZPdEVRb2VmenFwdmtiemtSQjdtTkpwclRzNkdnbkVHbUw5b25zUGpU?oc=5",
+"d": 1797603186,
+"to": "Gli Emirati vogliono la frutta italiana, ma la crisi di Hormuz fa lievitare i trasporti: il caso delle mele dalla Val di Non",
+"so": "",
+"lang": "it",
+"seen": 1797603434
+},
 "6ad23335a6a3": {
 "id": "6ad23335a6a3",
 "s": "axios",
@@ -5898,6 +6078,16 @@
 "so": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
 "lang": "en",
 "seen": 1797598342
+},
+"6c9cd55169aa": {
+"id": "6c9cd55169aa",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+"d": 1796137692,
+"to": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
+"so": "In honor of Giving Tuesday, I’m going to hand this blog over to Balsa Research and my colleague Jennifer Chen for our 2026 update and fundraising letter, which I will reproduce in full here.",
+"lang": "en",
+"seen": 1797603434
 },
 "6cb25ebc65c5": {
 "id": "6cb25ebc65c5",
@@ -6389,6 +6579,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"77f67a113dc2": {
+"id": "77f67a113dc2",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0VSaHlqUGxjMkFCblo4R2xRaUhYSkJrTVdIQWg3ZWdGMjA2a3ZtNnRMOVQza2lNUzI4TEExcElQNmRTZFJieDNHT2U1cDBMbl9kLVlFcGJqbmJISFVlaUxBNl9nYmtwcGJadVhlRng2UnNkWXdxbVRqcVVpMXJvTTAwTVlULUM0R1hFeGp4VzBWLXREbGNkQU5R?oc=5",
+"d": 1797374100,
+"to": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "78365faf02e2": {
 "id": "78365faf02e2",
 "s": "reuters",
@@ -6408,6 +6608,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"78486b74ac64": {
+"id": "78486b74ac64",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM212RW1PQ1FPYU05YmU1YlowTlNmTHJBU3cwd29oQjcyTGJKTFVTMHA1bmthTnFzdFdwYVZGSkV3aHFLWDBURHJOcDd0YWRUME0xcXNpX0w1YXJ4UWFhdzJPT21KVkN2WUZzNmRDT0REWjU4Yy14N0d0eFlhak1OenVLNktSMjRPdU55YVZ5cHR0OExVRjhPbmRSaHpkU2hSeGRHZHYzZVJaRUlkMVcwYWZIcHZTWEE0NFRlekI3aUJtMFU?oc=5",
+"d": 1797526149,
+"to": "AT&T to Pay $59 Million to Settle Allegations It Failed to Protect Customer Data",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "785262c56543": {
 "id": "785262c56543",
@@ -6569,6 +6779,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"7b563be57f7d": {
+"id": "7b563be57f7d",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnhhelk5eER4Z0FrV1huWVJpUmg3bUhnLW9IUmdLWEFaOTFTSm9nYUpySm5NOTBrNFZZdzR6aHZKOUQ4LVFZblYzVGI0aEdVWm02SUFUZkVYVUx1dHpzaGR4Si1XWG5WY1MtOEJSbDM0cXR1bml4VzA3dVRaTTBDcHRmWUhlYVFFSkJlcnMybWNXbFo3NENhc3JIZ19vQWNrRHZIVlZZMFZ0S2gweEZr?oc=5",
+"d": 1797548806,
+"to": "Oil Futures Rebound Amid Gulf Shipping Threats",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "7b83453e119b": {
 "id": "7b83453e119b",
 "s": "anthropic",
@@ -6588,6 +6808,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"7bdeac52a3e6": {
+"id": "7bdeac52a3e6",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0RwQzFkVEtBQVFKeFRuUnBMRjdqWExKUnlzd1BERDVWbk5ud3d6R0RVVDhrWm1RcjZGdVZ5QW8zYXpZMGh6R0hLV0lpQ3d0UGRTTkMtb19NeGdTQkpDazR6YTZ5cDAzLUFHc1lGTFpndVNEQl9Fb3NGaGpnaDZSbnJUVHFkeFlHT2RmeC1NVzlrMzN3UE9qQ05mSmZwNGs?oc=5",
+"d": 1797419678,
+"to": "Trillion Dollar Companies Will Be Mediocre Investments",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "7bfc4981d70f": {
 "id": "7bfc4981d70f",
@@ -7039,6 +7269,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8416f010bac1": {
+"id": "8416f010bac1",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmgxMkdkT0Nfa0tKX2pnaHFpamN3eXBEaElVMzVCamkyQjZsRXVpeEc2RHpWcFhWeW1BY2tYU3VubXdEcmxGbXJBaGNpVi1mMVpFVFBjdlZXRllqWFBrMnIwbXBxMHliMlZtUng1X0R1bXhRSUpQT20yZnNWRWg2bm9uOEFiclVzaUJacFdtMXdjWF82UTAxRWRZaFRSX3doU0UxbkhOZjYyNWJkNWh1SW82eVpMT2hOQ0ln?oc=5",
+"d": 1797458220,
+"to": "Canada Says Shooting on U.S. Consulate Bears ‘Hallmarks of Iranian Tradecraft’",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "84c3bcd563bc": {
 "id": "84c3bcd563bc",
 "s": "ilpost",
@@ -7288,6 +7528,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8be0ef39fb6c": {
+"id": "8be0ef39fb6c",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySW9iblNJdVp6TXNCVlF1cmhoUkxmVXhpNGg0MHNMX1hnYjU1VVpWbEZmTjdVdGZPUnhEWVg1cmRjZmZYalRsdUJqeFV6TEk?oc=5",
+"d": 1797602254,
+"to": "Sovereign AI Summit - sovereignai-summit.mistral.ai",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "8be442cafb7c": {
 "id": "8be442cafb7c",
@@ -7628,6 +7878,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"94cfe9843022": {
+"id": "94cfe9843022",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUGRYMVVySVoyM1BQODRTbjAxdFRHVk1fMUxUMFRuRjdDeWNuTTlaVEo5UVMyZnJkS2Z3elQxNnIzNFV3WTJrQkNFc2Y1Y01GMl9odGU4ay1CWkhzLXlIUkc1MXgxN3kzcV9RNjgzWi00ZmhDc0gwRG1odmtFd2xDREJZVURBU1ZuZkFkVnNQNlNoOVJmcHRjQjlHa0MxQ3hnUEZZRUdhVWhVclRDWnkzbXVUR0I?oc=5",
+"d": 1797595614,
+"to": "Exclusive | Vance, in Interview, Warns of ‘Revolution’ if GOP Doesn’t Embrace Populism",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "94d9324fd8ad": {
 "id": "94d9324fd8ad",
@@ -8789,6 +9049,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"a9f9c3fc7472": {
+"id": "a9f9c3fc7472",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3gzQnoyMVdZbzhyckJoSllCRzNEWGNGdDM4STU4ZUhMZF9FbDZ2YXhUWThUaVNqakdIM1pUd0tyR1R5bWl0ei16LUVPWHBEQ2tZM1htYVY1bGdoVVRMT2ZXQlN2UUpIM3B6Y0xQWGduWFlFTVJ6N1hHRjNfVUVJc2FXanBqUjZ4ZW1nNktILTZFbDNjaEktTGFoalg3MHp3cTJFY1JuQXhwbHRxakdtOXVWcExwZXFjUEo0OThpRkNwaGw2VWdaSTJ6VkI?oc=5",
+"d": 1797449973,
+"to": "US appeals court rejects union lawsuits over Trump order curbing federal worker bargaining",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "aa1a2d588239": {
 "id": "aa1a2d588239",
 "s": "nyt",
@@ -9129,6 +9399,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b02aeb23856f": {
+"id": "b02aeb23856f",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaXRjSm53c2FfS3pocXg4bDVJRXB3TmNIb09JaG9udkQ2bk0wanNnTFE1ZnQ3ODB1T0hJaHVzZXR1UU5zSUFIdXNxSUl0NFNqenMtV0QzOTdZMFlnWXpxaHFmMFZ4Mk1Nc2YyS1RTTjBvZ1JsbElIcExRVjREVjl2aGZfX0NhbENleXBZNEkyNWtZdXBaQnVNcU9LUk1nSmJHUTZqWTJvTUVCMW02cTlBeVJzUzRmaTRjZ2EyTnY2Z1YyYkxHU0daMWRySU5uTTFyY0hoc0ppcjhPTFR0WHdQOU0tazFCYkNXQ3ZaZlJRMFdXQ2dnSHFLdTl5a3BkU3lFdlVZUlp4aTNWOTZlX1kxdU1scU51M2_SAZwCQVVfeXFMUDQtdGt5N29oYzFJNnhCeTNpek4tOU52eVhkT0ZvNTB3dm55YzM3TE5sWjRDbVFaNW5hZXBVU3VtNXV3MnNObGdZMG5IQjhBQ2x3ZWhCUUF6NW1mZVk4LS1MalBGbzJROXlEc25lZFo2VmVYcFJHOEw0NHIzQTdOeWJEME5GVEJVaF9GMlRGa2x5My1YRDdLVmVtT0lWS1JqdEZFMjl4VWdPeDdJNHVXaGNta2xmbklZd0VMclNaYVJKMFdZUEJiODg5V21xTkJPUWtRRmYzTlI1aFU5X1lDOTRGNnY0cFZ4a3lQM2FvbTZxMlRpMHpuRi1jTHhWc3FRaFVjOGVJTVRwNEg0T1d2anppc1VTZXVYXzBObEk?oc=5",
+"d": 1797599280,
+"to": "Borse, il rimbalzo di Big Tech non ferma la paura: perché i titoli dell'Ai restano volatili",
+"so": "",
+"lang": "it",
+"seen": 1797603434
+},
 "b02cdacd99e3": {
 "id": "b02cdacd99e3",
 "s": "anthropic",
@@ -9248,6 +9528,16 @@
 "so": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
 "lang": "en",
 "seen": 1797598342
+},
+"b1dc9309221e": {
+"id": "b1dc9309221e",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLVhmX2VwUWNxRFBXQUl5TlJDbGg3cS1qWTQ2QlluUTdzVzRQYjhwYWQyY0RROTZqSkxFVnRQdW9KTW5WN2I4aXVSVUdYMVlDbWVmVllEc0EzRGhaMXctdmVKeGpLbjlMRUVrT2RLZDJ6dklJV0tvMkJPdWloYVlTTklXQUdZRGxwSVFz?oc=5",
+"d": 1797050605,
+"to": "GPT-6.3 Astra vs Claude Sonnet 5.5 - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "b1dd41095852": {
 "id": "b1dd41095852",
@@ -9589,6 +9879,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b8d1f6e8c902": {
+"id": "b8d1f6e8c902",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPcUl1NVFobnZ4d0QzcDZRb25iWWJnRENQV1RoQVhNSnFrNzN4QmN6dzZ4cGpGc3Q1TUZQLWhGVzk2NkstU2NmTGMzdEQ4TTB3Q1UwRjNkLUo5N1BTNVc4LVpNaWUwS2ltSlFUNnBkVWp5b1NrTkMw?oc=5",
+"d": 1797457666,
+"to": "Use live translation",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "b8d5b1487601": {
 "id": "b8d5b1487601",
 "s": "politico",
@@ -9868,6 +10168,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"bdd4d59a6959": {
+"id": "bdd4d59a6959",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNYnVGdU1iMFRVVWlvQ3lBamdOeWZIZ0pTMVZIR2c4YktPR2dEbDBEd1VveFY4cEFINXpPYTRneVVVb1dSUHNZN1FOSUVicW5MWEhBQmMwaUxrVHRXTF9rSjByRERCSG12czFyVDBsRktDUQ?oc=5",
+"d": 1797596980,
+"to": "Legal Center",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "be3af8cbf9e1": {
 "id": "be3af8cbf9e1",
@@ -10158,6 +10468,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c5fd64b3a366": {
+"id": "c5fd64b3a366",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
+"d": 1795974393,
+"to": "Monthly Roundup #48: November 2026",
+"so": "Yes, the world of non-AI things continues, for now, to exist.",
+"lang": "en",
+"seen": 1797603434
 },
 "c611e4642cb5": {
 "id": "c611e4642cb5",
@@ -11009,6 +11329,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d490e794c5b4": {
+"id": "d490e794c5b4",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXdlRlQ0cmZObmxQLWVqcFhYUm5UTmI2VlV1OG96VTBaQ0R2V3NfV1k0bFdoZVRVbEJHS29zOXdTcEhOZ0M3amR1Z2tzZTgzai0zcjVwX09UTWVpRmo2Ql85RHhlUXlLOGRRbmNZTHRFa19MVkJjRVlwZW5saUF2UHlabnROeWwx?oc=5",
+"d": 1797050516,
+"to": "GPT-6.3 Astra vs Claude Opus 5.5 - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "d4991dd48d30": {
 "id": "d4991dd48d30",
 "s": "mistral",
@@ -11078,6 +11408,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d59985f190a7": {
+"id": "d59985f190a7",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
+"d": 1795880543,
+"to": "OpenAI Somewhat Embeds Good Evaluators",
+"so": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same.",
+"lang": "en",
+"seen": 1797603434
 },
 "d5cd20305160": {
 "id": "d5cd20305160",
@@ -11319,6 +11659,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d9c08b1ba8ad": {
+"id": "d9c08b1ba8ad",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+"d": 1796311772,
+"to": "AI #197: Beware the Handover",
+"so": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
+"lang": "en",
+"seen": 1797603434
+},
 "d9c16840ba90": {
 "id": "d9c16840ba90",
 "s": "anthropic",
@@ -11498,6 +11848,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"dc7b511b07b0": {
+"id": "dc7b511b07b0",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXFQd25HWjFVcGpNV0pwZ1dlQlJXZzlKcHRfVWtrTGlvd2xISFZjOEx0ZXkyTG5ubGkzMm9jY2dhWmRKMExSZ09jdGRPaWQydEpISEZOczB3TWNyMkR4UWJIUlVCcnFncUlGSVV0ZnpHNHg4aTllX01tZTRQUkgxUzFn?oc=5",
+"d": 1797457920,
+"to": "Financial Services Roundup: Market Talk",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "dd266df1a6bd": {
 "id": "dd266df1a6bd",
@@ -11819,6 +12179,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e56c5c51cd76": {
+"id": "e56c5c51cd76",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHZjTFVoMF9lQ3VrQ1o1Vm5fR2tzZHB0cjZGTFZCNGlLWjVzU2k2VHpaUUpQRjNSUEhwSFJwSnpQTTNZTXFQQWI3MUYwaW0yTXFhSVVOa2kwb2xTUk1ERGI1YjV1bmZ6UEZPYjdiVHROTjZJUW9tbW43bXhiQ2owaERmTFJGQnRKTy13R3FyaEZvNWstR2xsYnVJZzVKZk5vVnc?oc=5",
+"d": 1797504300,
+"to": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "e5c74e5545c1": {
 "id": "e5c74e5545c1",
 "s": "mitnews",
@@ -11869,6 +12239,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e69e8db85745": {
+"id": "e69e8db85745",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+"d": 1796475919,
+"to": "AI Makes Breakthroughs in Cryptography",
+"so": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
+"lang": "en",
+"seen": 1797603434
+},
 "e6a45363a508": {
 "id": "e6a45363a508",
 "s": "mistral",
@@ -11878,6 +12258,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e6b57e3686db": {
+"id": "e6b57e3686db",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWZDYzJzVm14T2hpRWI5NFVTMzBrUjl0UG5FcGZXNDdqUUVVbHJ4U3lGVUNzMEJRZ1Rjd3FzaFVQWnc2LWxBRXpiWkpONDluVmhxVzdKVmFvSGtfTS1UczcyWHl3TGFGaklXM1JYODB0Ul9NZHRzcHFPa2EzUFNFaUJDR29rSGtLazU0Z01nMWtveFlaZWVlaDM4VlJPNkJpNUNrNnBaWjFkR1lKc3JIZXVwVVVaajJhVTRYS09XNkRnMy1Vc2FPS0F3?oc=5",
+"d": 1797528244,
+"to": "Stellantis recalls about 88,000 US vehicles over brake booster, curtain air bag issues, NHTSA says",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "e6d62871d4f9": {
 "id": "e6d62871d4f9",
@@ -12199,6 +12589,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"eaebacb5fe9d": {
+"id": "eaebacb5fe9d",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+"d": 1797591600,
+"to": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "eb0aec2fba15": {
 "id": "eb0aec2fba15",
 "s": "yt_aiexplained",
@@ -12468,6 +12868,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"ef2eb2b98e26": {
+"id": "ef2eb2b98e26",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUVQdUpNa0trVWlOMmdBOVdpc05sZDhGMm5JNDRjRlpCYnlHLVdPWElqRFV6cXN4MjhZd0wwSFlfandFOVNzWlFDLW0xZFZlc20yTDFHN1B6ZFFvbk1sQV8tN0tzY2NFdnNwdTdLLTRjQVJMNVNSelRwbExQU0diR05zM3Z6M2E3V1BjSHJxVHE?oc=5",
+"d": 1797434220,
+"to": "Treasury Yields Mixed Following Underlying Strength In Retail Sales",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "ef8298a1b452": {
 "id": "ef8298a1b452",
@@ -12759,6 +13169,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"f46ad3154b1b": {
+"id": "f46ad3154b1b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3A0SHFjN2pHUFFCYWJRT0lqTXV2bEdWa09odlpVV3V3d3Z6eDRFWDBHZWtWN3U3ZjdESTBfeS02STByR0xsR3ZiLWhsZG1YVTV5Nk9fbVZKdnItNjBKempiaTFmbU1ZQjJmcnR1Mng1Ukc5ZE84bzNZcEFGa1poSnFHaUIwUHBmWlJtUTIxdUJFOVRnZ2QyanY0QQ?oc=5",
+"d": 1797360679,
+"to": "Use Explore to find and make your own artifacts | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "f4784c304003": {
 "id": "f4784c304003",
 "s": "openai",
@@ -12879,6 +13299,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"f6c3155ab6e5": {
+"id": "f6c3155ab6e5",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnd2ODIyMnMtckZVaHhDb0F3MjhYRENVR3RUQlFYTmhrNGJFSThqWHFpV08yUmljMFBjU1pJWUc2Nk12U0xDS08tTHFMTXdQTVJBeXMzMG11NmV3ZlozRXNMR0xxeUZVQzY0aExJbmhxY0JWOEkwVXpwakwzd1YxU2k4ZVZvMjg0?oc=5",
+"d": 1797494400,
+"to": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
+"so": "",
+"lang": "en",
+"seen": 1797603434
+},
 "f6d4ed0d847d": {
 "id": "f6d4ed0d847d",
 "s": "wsj",
@@ -12998,6 +13428,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f8702c8c18ab": {
+"id": "f8702c8c18ab",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnlPeGpqSkNwVUNiaTR1MFdlWnRFRndtd2FEUlZmWU9rM2QxVEtBc1dWVXpJeG1ndWdTT2liOEtTV3d4eHJGaWlSbHNibFJ0UXdhU0I1VmNBRzBnU1haUjhQYUIxLUJsdVdmZFloaWx4UFcxOHlRb3pJTlpDdGFJSmVTZmN5YlJlYms1RG1wa3BPS21Jb3R4TE82NnU?oc=5",
+"d": 1797440683,
+"to": "Use your Claude account to sign in to other apps | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797603434
 },
 "f88f7032bc4e": {
 "id": "f88f7032bc4e",
