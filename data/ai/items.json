@@ -279,6 +279,26 @@
 "lang": "en",
 "seen": 1797598342
 },
+"044448315fd6": {
+"id": "044448315fd6",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVwendodlFwUFRiU25DY0ZibFJvRnY1VjFyb2p5VjA0RXdkc1NPQWx4bHNLTjB0eHlCRGN1N0JSQ0ZKU2d2S3k1dFNCSlNGS1BIWi1VQ2hLNU5YazNXV3NSX3pQTU8wSElHNnZ2cHpObUJTSnUxd0k1czFUdmZhdXJraHB2ck1UeGdwRnJaV3hOZw?oc=5",
+"d": 1797588125,
+"to": "The ‘Good Guys’ Who Set a Deadly Fire",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
+"04823947f48a": {
+"id": "04823947f48a",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBteE1oN2VaR0RnMHc0dXBaT1VvVUFLMXhJRnl4TTNIcm9OM3gyandkRjJHbHNuaW90NnJXQTlzZTdlSzhMZmlrdS1vaDlRVzdz?oc=5",
+"d": 1796976000,
+"to": "CursorBench 4.0",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "04906fc61dad": {
 "id": "04906fc61dad",
 "s": "axios",
@@ -338,6 +358,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"054d200bc30c": {
+"id": "054d200bc30c",
+"s": "metr",
+"u": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+"d": 1795507200,
+"to": "Interpreting a recent acceleration in pretraining loss",
+"so": "Update (December 4, 2026): Anthropic has since published its own pretraining loss over time , along with some information about its training compute. Its loss also seems to have been falling faster in 2026 than in previous years, but this is less pronounced than in OpenAI’s data.",
+"lang": "en",
+"seen": 1797605239
 },
 "0564b175c02f": {
 "id": "0564b175c02f",
@@ -579,6 +609,16 @@
 "lang": "en",
 "seen": 1797598845
 },
+"094646436443": {
+"id": "094646436443",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tUVl6S1V5VHZ6VkFWRmZrOXhNQ2dTc2hrZll2VWppTlRwQVNEUXJicWcxbWlvUHl6Q1NrTGVlelYyOU5zZUN1UkZVcHlKQTg3OHNDZ1ZTeklCM2NPV0J6dllxZFh5MXFWNEdQZnhzYlNaUGNQWHRj?oc=5",
+"d": 1797460587,
+"to": "Testing the limits of inference scaling for research mathematics",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "094bab3a4f74": {
 "id": "094bab3a4f74",
 "s": "politico",
@@ -639,6 +679,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0aee02e94c3a": {
+"id": "0aee02e94c3a",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFLWdfNXQyYUhEZy04UHoyaENOMjUyOFRVZ0tKVkZNczJxNVEzQnFYdXVBSUhlUUFZdVRQNmJwNWlLS0ZJeWl6ZE1WUQ?oc=5",
+"d": 1796326337,
+"to": "Amazon Ergo",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "0af846b3b0bb": {
 "id": "0af846b3b0bb",
 "s": "politico",
@@ -658,6 +708,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"0b88ff8e67fa": {
+"id": "0b88ff8e67fa",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xT3ZGMVZZb1lPQzRySFcyR3Y5bVZ3b3BUa1BldzJzcTFOblkyUFdJMldwdnZyNkUwVE94bndBV0UwQ3NxWlBfOHBhT29mWXltMk9FLVpGTDI?oc=5",
+"d": 1796976000,
+"to": "Blueprint-Bench 2",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "0bcd01435b1c": {
 "id": "0bcd01435b1c",
@@ -718,6 +778,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"0cf6b21353ba": {
+"id": "0cf6b21353ba",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzBUcExBNFNlazZQM0lJVW02Q0dDeFRKUEdyaUc5eVZGUnJmaks1UTIteDNWM2FaLWlVMENndTlxNnY4MFJCam4yWU4xeENRY0t0R184TXVLTVJud3pfT0NnaWJOd2FWUzlOZ0kyZ1hUME9CYlpobm84cWZOTWpGdlZ0ZmJ6aFZONnlDbG1Pb0FlaHlPSDJqTTNCSFFiVmpOMFdGY0lzY0hWS0ZFOGhYdkpkZUtUQdIBuwFBVV95cUxQclNub1NBc0VmS3lzRjFsZzlDWFh3ZXFTa2ZWQVBUMTlteW1YLU5YR0J2bkZrZF9oZ2RUSTNnSjZ1aGhYX2VPUWpydjJtOENzZXBKTTJSMkJXTHlTYjZ4WXVjZ1A1QmtlTFZhQlRvb3I3bnVxalVYMFF4Y2sxa2JRMUlRYkcxWFBHV3hRQ19ldlpiUXJ2djFVcC1LRjFxdmExbXJjaVhrLUFvVm5XcGJDYlJDVkI5c0FPX2Zj?oc=5",
+"d": 1797604331,
+"to": "L'Argentina di Milei è (di nuovo) in recessione: l'economia della motosega funziona davvero?",
+"so": "",
+"lang": "it",
+"seen": 1797605239
 },
 "0cf8ff134c7c": {
 "id": "0cf8ff134c7c",
@@ -999,6 +1069,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"121212270c06": {
+"id": "121212270c06",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vMjIxLVZjSjNnSE5tcVVNSTFDbXgwWHQwWThrckgyUGgxaThia3ZleVhRUFBnRlkta3gtdExIMnJDTXJiWWNBU0phV3QyemViMmRQQ2VGU3JlOWJYcVhucERIeFZtN3huYVBiRFdkc3VKNGtq?oc=5",
+"d": 1797408000,
+"to": "Man Who Saved a Rare Seabird From Extinction Has Died",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "1225d117e0cb": {
 "id": "1225d117e0cb",
 "s": "anthropic",
@@ -1049,6 +1129,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"1386d176b48f": {
+"id": "1386d176b48f",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iWUVKUVpwMkFxQ1ViUGtiN21MMmFnM0tLOU14YTkzTFJzNVlSMk9uaTRuSDBScmlaM0Z1YXdIRHRPVG5TTXE5dDJpRTRuT09FSnBWSHF3NVFNRWg0VWNjOVdkckI5THRaUDA3VXotdVFZZw?oc=5",
+"d": 1795420800,
+"to": "QTS Cedar Rapids",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "13a7b540754c": {
 "id": "13a7b540754c",
 "s": "reuters",
@@ -1088,6 +1178,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"14b755c13309": {
+"id": "14b755c13309",
+"s": "metr",
+"u": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+"d": 1796976000,
+"to": "How do AI agents behave when facing human and AI adversaries?",
+"so": "Introduction Some AI takeover scenarios involve a rogue deployment 1 that is robust to high-priority human effort to shut it down. These scenarios may require agents to navigate settings very unlike those in traditional evaluations, where they face adversaries (humans and AIs) and react to dynamically changing environments.",
+"lang": "en",
+"seen": 1797605239
 },
 "14f96194c0e1": {
 "id": "14f96194c0e1",
@@ -1529,6 +1629,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"1b3a5f93f9b0": {
+"id": "1b3a5f93f9b0",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhOXNncmxqVDA0aGdZczhGclh2RTNGcV9PQVhXVVNiRGhENk1mNVNPcTFWNXhLODlwZlZMV2tSMkVNQVlzemlzS3M2OFRBU1U3TjJ3OG83X29DS3gxaWwzOHNKZ2FrOUpaOVpIa29NeXJDTy05bVE?oc=5",
+"d": 1796112000,
+"to": "OpenAI Stargate UAE",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "1b8600e7cd0f": {
 "id": "1b8600e7cd0f",
 "s": "corriere",
@@ -1568,6 +1678,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1bdf422fa5b5": {
+"id": "1bdf422fa5b5",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdW9RS0ZzVVBsQ2FuSUNtTkxxTnkzWkZ5cnhpYUdfZW9WVGJ3TUJqNVZXbUVMYzhHNTQ4Mm9VSENvOTVfNVJib05Lb3FJalo5V1Z5QjlWcUFfWEJnSnduYVRvVzg2dDY4clNOX3VqWWpIWDhWREphdG04NTdMb2RQR0JGUQ?oc=5",
+"d": 1796976000,
+"to": "Microsoft Fairwater Wisconsin | AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "1bfd07aab824": {
 "id": "1bfd07aab824",
@@ -1868,6 +1988,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"205c9d58343e": {
+"id": "205c9d58343e",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ybjlleF85U293b0Y2YmNIeEYxNEQ3UENXRk43WWZsanBSQzVSRE9NWWpZQW5ZdE5BR0RabmdULW1TUmNyb0JUNk53dU15UQ?oc=5",
+"d": 1796976000,
+"to": "ARC-AGI-2",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "20a923da5f83": {
 "id": "20a923da5f83",
@@ -2219,6 +2349,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"28b49de8427b": {
+"id": "28b49de8427b",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IVXZ2ZWtsNHFBbTJaSTRmSHo2elA3WUF1OElWck5meHdlOHRqV0ZwUTRaT2E0b2FBUDJaVGNaaEhDT0JCM0N2dkd0cXZQdw?oc=5",
+"d": 1796716800,
+"to": "AI use in research",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "28c4f9f26c44": {
 "id": "28c4f9f26c44",
 "s": "ilpost",
@@ -2339,6 +2479,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2a959c336399": {
+"id": "2a959c336399",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbktrbGpFMWlBbG9Fb0lEZWp6cmRSVGtvWlpHUm5mV3VxeGxxbUZEMENNNjFnWkRBTzZ1czdhOHotVVFfU1hpR09KSE52QzMzRkotMThFNGlDWS1lODdldzczOEwydmwzOVMzcHlUdDFRYUNZWmdRYWlVLVdKLWJzU1lOYTd2MXhRdER2cUNPVUtudjM5LVZoZzBZWFRPSmt0WGQ0bVU4Nm9tazc0VXUtQjNvdGtYbkNMWEVwVHg4MUZtRTQ?oc=5",
+"d": 1797541195,
+"to": "Exclusive | LaGuardia Controllers Suspended, Not Fired, for Leaving Work Before Deadly Crash",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "2a964702e794": {
 "id": "2a964702e794",
 "s": "hfblog",
@@ -2389,6 +2539,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"2b90a1bb4d63": {
+"id": "2b90a1bb4d63",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91NnZoTi1VcHlmNko3d2dKdDlLeXJvazlreVhEZmViOVZ4QU5pdkRqaEwwQkNtT28yVldUV04xVklvbmZ6WWsxQzctUlZtZU1DTjZ4TmJTS0RoNThUWkJEY1FFelpBVE9yWmFRMlJsdEh6TEM0?oc=5",
+"d": 1795420800,
+"to": "Meta Bowling Green",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "2ba49f8a5284": {
 "id": "2ba49f8a5284",
 "s": "axios",
@@ -2408,6 +2568,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"2bc70298c5f4": {
+"id": "2bc70298c5f4",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwbF9KckpKcWYwV2kzTWJtRFVPTG4ySGFFMDNUa3JON0draHg5Q3hwd2lXdFNJNnpuU2VRZndwWnNvSHhxd3gyeTlURFAtNmpJTWJtRndVWklCY3VZYmZ0NU9DZmhEajlhUWc?oc=5",
+"d": 1797540632,
+"to": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "2bce7c1a0227": {
 "id": "2bce7c1a0227",
@@ -2498,6 +2668,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"2de453456e5c": {
+"id": "2de453456e5c",
+"s": "metr",
+"u": "https://metr.org/blog/2026-12-15-monitorability/",
+"d": 1797321600,
+"to": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+"so": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development.",
+"lang": "en",
+"seen": 1797605239
 },
 "2df1a4fb6bed": {
 "id": "2df1a4fb6bed",
@@ -2819,6 +2999,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"32f651de1555": {
+"id": "32f651de1555",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzXzRUYmJURk95ZDFsbm5KWkljNndvSGFQYmUycnZyQzEzWlZkc2dySjRvbU4zNUk1cnFmZGVja3dvaTYxcUc2eUx5c0tpQmlQTWVJ?oc=5",
+"d": 1797080399,
+"to": "Data on Frontier Lab Hiring",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "3362af64c316": {
 "id": "3362af64c316",
 "s": "mitnews",
@@ -3109,6 +3299,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"390df838c3d1": {
+"id": "390df838c3d1",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE?oc=5",
+"d": 1797235200,
+"to": "Largest AI data centers ranked by power capacity, 2026",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "3947eea7a739": {
 "id": "3947eea7a739",
 "s": "wsj",
@@ -3268,6 +3468,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"3b2f28dc9580": {
+"id": "3b2f28dc9580",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ib0lSdTh4UkI5R01RNDc1WUlkUk1Gc2dZUUhVOERQckNjMzBJelF3eG8zOEpWenRjaVVTaDBPVDRCVmNsR1pqdjBqWXNwdnJfSzY3RWY1NnNVRkE?oc=5",
+"d": 1797235200,
+"to": "AI data centers directory",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "3b40420416a8": {
 "id": "3b40420416a8",
@@ -3609,6 +3819,16 @@
 "lang": "en",
 "seen": 1797603434
 },
+"40279227bc71": {
+"id": "40279227bc71",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54R2R0Y185T1Y5cEJtXzdBUmlHMU5oMTNvdjBoemhnZmVydkVkR1o1V2E1YzRVclNxZVJpOURYb3pmUDczUHdDdmNheHNrSFlvNjEyZWZWencwTjJNaUJwQmNqd1JVMkhaVEhrN3o1NDBEWTV3Znc?oc=5",
+"d": 1796198400,
+"to": "Google Cedar Rapids | AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "40778a568335": {
 "id": "40778a568335",
 "s": "politico",
@@ -3658,6 +3878,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797599285
+},
+"410e9ddcbc63": {
+"id": "410e9ddcbc63",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE15a1dER0p0NjMzdVNubDItSmJCRm45REUxei1LY3FpUHRMYWprRjE5YXh3aG1MbkQ1bkFFQS1jc1Fhc2c?oc=5",
+"d": 1797529773,
+"to": "Resources for policymakers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "413ec9ab6699": {
 "id": "413ec9ab6699",
@@ -3878,6 +4108,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"45a01f6d7fdc": {
+"id": "45a01f6d7fdc",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+"d": 1797470880,
+"to": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "45a93c46fa75": {
 "id": "45a93c46fa75",
@@ -4179,6 +4419,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4990d8d06407": {
+"id": "4990d8d06407",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KQkdJTjRGUTBUUzZmcVZfOG1DbExZdU9JWXl6a2VNS21xSXVKS0tGN1BOUVJVdnhHS0trWWtrTGtieUo0V0FZeVM3dW15dw?oc=5",
+"d": 1797235200,
+"to": "Data on AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "49d14c1f92e5": {
 "id": "49d14c1f92e5",
 "s": "googleai",
@@ -4188,6 +4438,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"49ddaf41e1d7": {
+"id": "49ddaf41e1d7",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5HSjhHU3Q4amxuUV9DQk1oS2xvUUNidXVhVF9Vc2RocXhoVlNhRENDaGt0eDBIMmxIZ2doRFBpQ042a00?oc=5",
+"d": 1797235200,
+"to": "Polling on AI usage",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "4a2f02e60a68": {
 "id": "4a2f02e60a68",
@@ -4619,6 +4879,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5256bd6b1f28": {
+"id": "5256bd6b1f28",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhMDFqYjdYZUo2UC1BSkZ0SFZQOTdSdWJ0end5UTV3OUJNd1RPZ0Z1bEpWS2NpN0tuYS16ZWctb3c1em45ZXp5bEdpZzl6S1hHR1E?oc=5",
+"d": 1796457600,
+"to": "Employed software developers and programmers in the US",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "527315cee87c": {
 "id": "527315cee87c",
 "s": "anthropic",
@@ -4648,6 +4918,16 @@
 "so": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?",
 "lang": "en",
 "seen": 1797598342
+},
+"531db21f03b0": {
+"id": "531db21f03b0",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mc3diR1BvS3RENDRwa2tGYlhRZTAweEhjdVdhRlJTLU1Zdmo4VlkxZkFjLVZmdW5CVEd2UWRnZ0UxSGNCZ2dLdV9WTWo0QQ?oc=5",
+"d": 1796889600,
+"to": "Earthborne Rangers (EBR-bench)",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "5333348cdb27": {
 "id": "5333348cdb27",
@@ -4729,6 +5009,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5467ae0628be": {
+"id": "5467ae0628be",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84RjNOVjRxczZ1Y29Mb2J1ZngzMU1QR1M1Y0puamZmLUFUeEM3Y2RBZEJBN0VBTWtqNy1NNTdtMkduSHFmS201STJIcDVRRWdScHNYMmNCUW4xNmVFMlVYUVYtdGk1amRQNmdOYngxWi1JRkk?oc=5",
+"d": 1796112000,
+"to": "Google Fort Wayne | AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "547f64047f9c": {
 "id": "547f64047f9c",
 "s": "corriere",
@@ -4738,6 +5028,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"5489acbbd282": {
+"id": "5489acbbd282",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXN5aFNPWVBNS2xFaFB1YWZDcEQ3SjhpblI0YUJjTjZvcGoxczNTaFNyYjl3aGVBQUtnNE13XzFMeDhfQ2R4RmFxaWIzMy11VEFrZGdTV242akJ3VlJTSVpKSWs1c3NWQXZJN2F3R1dPSThSUVZRTHh5M2pPZDFhUg?oc=5",
+"d": 1797593946,
+"to": "What to Cook",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "54a7f2f0dd68": {
 "id": "54a7f2f0dd68",
@@ -4798,6 +5098,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"55b8eb0cd739": {
+"id": "55b8eb0cd739",
+"s": "metr",
+"u": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+"d": 1796112000,
+"to": "Takeaways from practicing incident investigation",
+"so": "1. Summary METR has recently started investigating incidents at frontier AI companies. To practice conducting these investigations in a low-stakes setting, we at the model behavior team 1 decided to investigate some of our own runs in which we observed unusual agent behavior.",
+"lang": "en",
+"seen": 1797605239
 },
 "55d125d93b23": {
 "id": "55d125d93b23",
@@ -5008,6 +5318,16 @@
 "so": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
 "lang": "en",
 "seen": 1797598342
+},
+"58f2928bf2e9": {
+"id": "58f2928bf2e9",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Fc2Y0TFZISF9FWVlMVHcyVFdGVVQxanpZTnkxcmdkNDVMY0ZYOUY1MS1ONm8zWEk5N1lSc1Z1Q2d1MC1BZnI0UWNvUllsQQ?oc=5",
+"d": 1796803200,
+"to": "Data on AI chip imports",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "590524848c18": {
 "id": "590524848c18",
@@ -5289,6 +5609,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5c663a171386": {
+"id": "5c663a171386",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVQtRXZnVkZ6SWZyaHo1REtYTkNLMURUdUZSbDVsT2dpcFVlY2lBN004ZWZXRVBSS0E1Vm9xMHk4eXAzNlNXMnpvMm84S0Y3Uno1Sll0WWpncXlRQ3NEU0VXYU9USTJralpOWTQxa2VuTlNLUHBLUG1Sdnh1NUcwRFFYcVpHVmxORjBvaXpVeGphck9UYzN3?oc=5",
+"d": 1797602404,
+"to": "The Deadline to Spend Your F.S.A. Money May Be Looming",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "5cc76b6f6547": {
 "id": "5cc76b6f6547",
 "s": "importai",
@@ -5448,6 +5778,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"5fc49c0ebd94": {
+"id": "5fc49c0ebd94",
+"s": "metr",
+"u": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+"d": 1795161600,
+"to": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+"so": "Contents Overview 1 Background 2 Methodology 3 Results 4 Robustness Checks 5 Discussion 6 Acknowledgments Appendices A Difficulty Estimation and Baselining B Time Horizon Diagnostics C MCI Modelling Methodology D Limitations of IRT E MCI Robustness Checks F Estimating Lifecycle Cost for Tasks G Data Integrity and Reward Hacking H Changes…",
+"lang": "en",
+"seen": 1797605239
 },
 "5ff450e9cacf": {
 "id": "5ff450e9cacf",
@@ -5739,6 +6079,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"657986a311cc": {
+"id": "657986a311cc",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yN2V5SXRoa3dGWlRxOUxKekEtaFByNkx0djFoVU5fdXh4TTJnUlRNTFpHelJwYkpFRHd4aVZTUlRpLW5BWTVha2FwSQ?oc=5",
+"d": 1796976000,
+"to": "ARC-AGI-1",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "65ea9e7af9a6": {
 "id": "65ea9e7af9a6",
 "s": "politico",
@@ -5838,6 +6188,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"66d3f7de9c34": {
+"id": "66d3f7de9c34",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WeWFmakRpTGRGNWdERldWcjVmNlQydVp2OUNoWXhQN2NHVDhzLTN5czVHUkc2U3FjdjYzVUhZU05oTFlvVklhTmZUWjRKVmxSXzRzWWhNWWxrOS1HNEhpSlNoOFZQUVlqVjNVTmV3?oc=5",
+"d": 1795766400,
+"to": "Meta Hyperion",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "66f200d06a8c": {
 "id": "66f200d06a8c",
@@ -6139,6 +6499,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6d7b29daeff3": {
+"id": "6d7b29daeff3",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13VEdKV3JXWkROdkM2dS1aZWhfcEFaTm1LdGtKUDluLVJHTG9EM3NrRjVSQTFyX3BXRUlsR2t4Nmg4RU1ITDRPYm8tc0J3Zw?oc=5",
+"d": 1797372600,
+"to": "GPT-6.3 Astra",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "6d941193a2c2": {
 "id": "6d941193a2c2",
 "s": "simonw",
@@ -6228,6 +6598,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"6eba32263a1c": {
+"id": "6eba32263a1c",
+"s": "metr",
+"u": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+"d": 1796457600,
+"to": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+"so": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not.",
+"lang": "en",
+"seen": 1797605239
 },
 "6ec7aadb1945": {
 "id": "6ec7aadb1945",
@@ -6529,6 +6909,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"760c8ad0fce5": {
+"id": "760c8ad0fce5",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHYWR3STFXdXh6bEdCUWxYdHpoSUdjajZKUnBmN0doMXJzWk5YcmhfeFR5aDJKRFdaUTlDSW4wTl9BRThfdjlPRVZTMUJGWTg?oc=5",
+"d": 1795766400,
+"to": "MirrorCode",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "763f7b94f118": {
 "id": "763f7b94f118",
 "s": "openai",
@@ -6568,6 +6958,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"7709711f9abb": {
+"id": "7709711f9abb",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84dm92QXN0bHZKVld5aGRxb0RGa2JwanNWa3B5RUlJQ2Rzb0M5czA3TFZpSnY5LUVDaG9veVl6NUI0dGl2TEYyVVR5Mmd5T2h4cHpSbUN5MVFiVFRR?oc=5",
+"d": 1796976000,
+"to": "Mystery Game Puzzles",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "7723ae062db7": {
 "id": "7723ae062db7",
@@ -6779,6 +7179,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"7b16a7ec2964": {
+"id": "7b16a7ec2964",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEX3BrSktMbnVETm94YklGQnJxX2hoSHlWZUhCT0htRlhyVi1mNGtyeGJPTnltT0RzRHFCZnpxLWJzNEhGUFQ1SUpIR2ZSM0VwYlg0?oc=5",
+"d": 1796889600,
+"to": "Chess Puzzles",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "7b1a45eb0a6a": {
 "id": "7b1a45eb0a6a",
 "s": "hfblog",
@@ -6858,6 +7268,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"7c36cd12bcd2": {
+"id": "7c36cd12bcd2",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VmVkMm9PelBtcVhGUXZ4ZHMyMUJMbWIyMUJOSmhoZkhvX0xycmhEZHMySFZWbnhxaFFsMHVSV0FRUzRGd0pPZkw5VlQteDhzX3V0NUJLenFVbHdROElFdC1mX2x3djBuWFE?oc=5",
+"d": 1796284800,
+"to": "People spot AI-generated images from recent models 54% of the time, close to chance",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "7c6bbded61f7": {
 "id": "7c6bbded61f7",
@@ -6978,6 +7398,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"7e46c4a6a8ed": {
+"id": "7e46c4a6a8ed",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5Cc3JpRjAxX2dwTGw3dVdoTkotT3k3ZXdKYzJRVmNMWDFnMWNHbF9hVUU0YmJjU0VBNThEc3FncDNvZw?oc=5",
+"d": 1797364531,
+"to": "Newsletters",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "7e587f52a90d": {
 "id": "7e587f52a90d",
@@ -7138,6 +7568,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"817e8a3aa3b1": {
+"id": "817e8a3aa3b1",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zSWp1TF92ZzFuOTZrY25ESGI2TjlxS1gwUndiTnRGR2o2bUhFUld3b3ZiX1N1OV9yNXBldUlSaGJSMHdLZFR5OTlpaXpyYmI5dVFLektlNnBqRWR6UWwtZy1qSTctaFU?oc=5",
+"d": 1796198400,
+"to": "AI chip market share by designer",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "81925b0db228": {
 "id": "81925b0db228",
@@ -7318,6 +7758,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"84daa427aff5": {
+"id": "84daa427aff5",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ENDNXYi15ZlJhUEhhYW9KMHVYZWoyYlV1aTdDR1M4TnM1amItWkdLNXc2TXN4S01FbzBkaENTbXBvTG1JSUtCc1NrNGFSLXE1?oc=5",
+"d": 1796976000,
+"to": "APEX-Agents",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "84efc4b64748": {
 "id": "84efc4b64748",
@@ -7739,6 +8189,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"8f5d51a24701": {
+"id": "8f5d51a24701",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tY0VKMnkxcWxwZV8xQkV1Z19ZZ0t1N3dGVE1adTdiMGlrS21XSTNnWlhzdER0QkNvTjhqNlB6RDFLQld2VE1yR2N0YTVVX2NPcXBnbzFYckV6Q2MwWXJyTENSX2xia1Vj?oc=5",
+"d": 1797275155,
+"to": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "8f8bccbcf353": {
 "id": "8f8bccbcf353",
 "s": "wsj",
@@ -7788,6 +8248,16 @@
 "so": "A systems thinking approach to AI Engineering",
 "lang": "en",
 "seen": 1797598342
+},
+"911a516d8834": {
+"id": "911a516d8834",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdDhtbDBXUHZRbUVRdFUzLWZSUWJWWGtLOGZMbWNQem1BdXNiVjZoNENtaDJpRHFUN2tsNmV4V0ZPR05iWXVPaEpOalFOSUZ1bnRKelRRUFdadw?oc=5",
+"d": 1796976000,
+"to": "Furniture Assembly Benchmark",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "911b0a352e69": {
 "id": "911b0a352e69",
@@ -8159,6 +8629,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"98236e18d761": {
+"id": "98236e18d761",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kWHJvQVB0MHNZYi02R0p2ZnZRWmhWZGhkU3I0Uk9lVlZReGhjQXRqS0tCTFV2ZTZ1T0tLVzR6UGw1OTN6ZVJrV1RVd0NzSXBfM3Z5ZzVoNFI5YVFxTEJiUzlnNzFXdEFSOUh6dC05aDFSZngwc2c?oc=5",
+"d": 1797289750,
+"to": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "983f48a26989": {
 "id": "983f48a26989",
 "s": "nyt",
@@ -8308,6 +8788,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"9ba1c52ede0d": {
+"id": "9ba1c52ede0d",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnWHdvVk10aUhqOHJwaktEM3dSUi1rcGZNN0RLLW1pVWpEVUZiNjd4LVdpM0IxbTZMamFHS0ZRWTdQbFlsdE9RcThuV25Idw?oc=5",
+"d": 1796976000,
+"to": "ALE-Bench",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "9ba865b5a6b3": {
 "id": "9ba865b5a6b3",
@@ -8568,6 +9058,26 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"9f83bf810a66": {
+"id": "9f83bf810a66",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HWExkdEYxMEtLLXlTQWhTSm42OVYycDlocmVNVFJZZkItYjVUR1hYQjFEaTZENnlONGxSaGM0Q3VfTUJnam1fZFVycUNfQzg?oc=5",
+"d": 1797408000,
+"to": "SpireClimb",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
+"9f9d778ef7d6": {
+"id": "9f9d778ef7d6",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jUnZabmdiWkFpRHhaSjM3M19Da0xwSXBMdkU1bEZnLXNYM0w5OWhucGFzakRjUVNNZmlkOF81MTM1UHlIcmNqVDlDcmF4NDQ1ZXk1RktYcW9ycFZYcXVWbg?oc=5",
+"d": 1797148800,
+"to": "First-time contributors to the Linux kernel",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "9fe5aa9d86ab": {
 "id": "9fe5aa9d86ab",
@@ -9239,6 +9749,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"ab7bebb63b66": {
+"id": "ab7bebb63b66",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RXpreHVYM0VOQXZ5WUhONWhJX0htc2Y4SXBoZkE2NjlXLXNzdEhlbzhNUTA5dVBlUFFZZWFfOGNuNTJ0NGJra2NqV0Q2VUFSNGx1aUdsSmd1S3VmQzVSSkQwdmF2Zk1v?oc=5",
+"d": 1795420800,
+"to": "Goodnight | AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "abd862efcc81": {
 "id": "abd862efcc81",
 "s": "reuters",
@@ -9389,6 +9909,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"aea17eeaea00": {
+"id": "aea17eeaea00",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
+"d": 1797531576,
+"to": "SpaceX says Musk can gift shares to children after lock-up waiver",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "aecf8eceac41": {
 "id": "aecf8eceac41",
 "s": "politico",
@@ -9428,6 +9958,16 @@
 "so": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are difficult to integrate.",
 "lang": "en",
 "seen": 1797598342
+},
+"afe686c579f6": {
+"id": "afe686c579f6",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZEhCUUcweFNhc3RjTGU5dWk3bGkycEo1TTNyYTA4dzA1ZDhkTUVCaFNYcDJnOWE1Y2l3ZG5ZVS1SWHR3X1M1THVzT2JFOHBzTjlwTkY0Qk1YU2hLNTU4eWpZRkxIaWRUOU1UOHQ4dVhlU1k5?oc=5",
+"d": 1796457600,
+"to": "VNET Bayin Ulanqab",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "b01f4b548a3d": {
 "id": "b01f4b548a3d",
@@ -9639,6 +10179,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b3320918a593": {
+"id": "b3320918a593",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRME13MWM0ZE4taktzbnBEMnZIc0luTnM5TlN5U3h6Q3ZWY2FScXFSalFxYnhYc2p3eUpOTzFkVzdNY1pQWTMxRW5HQXk5dGwyLTJrSnYtbms0cU9iRkE?oc=5",
+"d": 1797296012,
+"to": "Faulty benchmarking could understate frontier AI progress",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "b35b31c9f2de": {
 "id": "b35b31c9f2de",
 "s": "interconnects",
@@ -9648,6 +10198,16 @@
 "so": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
 "lang": "en",
 "seen": 1797598342
+},
+"b37ea192acab": {
+"id": "b37ea192acab",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvcjFWcGFYejVhVTNIcWVWdkJwU0xUaDdqd3FRMXllWlppRWNzbVZ5d1RGbnlPOEhCdjNMMU1aS2hxamZqQnJQNDJabw?oc=5",
+"d": 1796976000,
+"to": "GDP.pdf",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "b3cf6d3a3f55": {
 "id": "b3cf6d3a3f55",
@@ -10389,6 +10949,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"c196fa7c0717": {
+"id": "c196fa7c0717",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBUXJzMFplTWN3bnp6Y1JLbHBXUkQyM3dXLUVRdGRlSG1veXdXM1BhMG9meE5UYjBHLVE0Qm9fT3pNek9NV3NMOEp2SkRCd2tMZnR5dGpOY09rS2JnN0JSbG44WllCcjlGOVpwRFc3UQ?oc=5",
+"d": 1796112000,
+"to": "Google Red Oak | AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "c1db819492c7": {
 "id": "c1db819492c7",
 "s": "artificialanalysis",
@@ -10458,6 +11028,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c3cba2bb18c6": {
+"id": "c3cba2bb18c6",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjaU5EeFlDRE5DSm9CZlZmVHJZUktfa2NCRzd4d1BFNGFfR3JJUnNsY2FLOVhjdXBvZDcxdHhocXZhYWFtMGgtbU5jcXNqdWxOOUVudTdoNzhFa2ozdGdiZVMzb2UzRE10Tk51aHdTVGtxa3duRk14cHp4RE02dw?oc=5",
+"d": 1797523112,
+"to": "Scaling for Performance",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "c42ad53669c7": {
 "id": "c42ad53669c7",
@@ -11129,6 +11709,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"cfa19632b945": {
+"id": "cfa19632b945",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+"d": 1797602061,
+"to": "Wall St set for lower open as Micron results stall chip-led rally; Nike slides",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "cfe25b998ced": {
 "id": "cfe25b998ced",
 "s": "anthropic",
@@ -11318,6 +11908,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d36f424b7e96": {
+"id": "d36f424b7e96",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMTd4SkZuVU1EZHVJc2xzdzlKSDg3M2YtUnR5ZFNCakkxbEJ0VGVvYTJwMm5VbW9nelh5NjlOWnkzVDI2SHI0NmJZMUJQbzUxSDFLMnd3NWxqTXhZRmJaaklyNFpoUDBH?oc=5",
+"d": 1796889600,
+"to": "US labor productivity in the nonfarm business sector",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "d39739373a20": {
 "id": "d39739373a20",
@@ -11588,6 +12188,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797604340
+},
+"d7135e950c54": {
+"id": "d7135e950c54",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Zmd2TFZHQ1ZVLU52YVFuaDNGS0MyUlRvV1FrQ3ZaTDFWV1RrQVBhVWNlNlh1YXhwQmRmMzVZb1QzMjhQbmIxdk9nNFFHeXp0NFlFLUlXRE5KNkM0ZDU2RTBXVWZYZFJG?oc=5",
+"d": 1795420800,
+"to": "YTL Johor | AI data centers",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "d775c010c7f3": {
 "id": "d775c010c7f3",
@@ -12189,6 +12799,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e45df84009bf": {
+"id": "e45df84009bf",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mbWptejBDSjc0YnhMS2NSODRMdFpxWmI2Y09lMzVhYVJ5UUdWeEdfLWVXUExPdXRvWTRaU1NETlNzcE1zQUo2Uk9QUlhMRjB5eUU2RXhVaUZBdjd5bUxzWm9vU1BvNk1Id2U3bll5clk?oc=5",
+"d": 1797235200,
+"to": "Meta Prometheus",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
 "e4610c77c78d": {
 "id": "e4610c77c78d",
 "s": "axios",
@@ -12718,6 +13338,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"eb55b7b89497": {
+"id": "eb55b7b89497",
+"s": "metr",
+"u": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+"d": 1796025600,
+"to": "Measuring AI Uplift on a Fixed Research Task",
+"so": "Summary We piloted a method for measuring researcher uplift by randomly assigning participants to different AI models while they all work on the same fixed task. In this pilot, participants used either Fable 5 or Opus 4.6 and had eight hours of active human time to optimize the runtime of a fine-tuning script.",
+"lang": "en",
+"seen": 1797605239
 },
 "eb62da0bec4a": {
 "id": "eb62da0bec4a",
@@ -13888,6 +14518,26 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fef4bb0974bf": {
+"id": "fef4bb0974bf",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E?oc=5",
+"d": 1796630400,
+"to": "AI can now learn from practice almost as much as humans on EBR-bench",
+"so": "",
+"lang": "en",
+"seen": 1797605239
+},
+"ff11327a8ceb": {
+"id": "ff11327a8ceb",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+"d": 1797604677,
+"to": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
+"so": "",
+"lang": "en",
+"seen": 1797605239
 },
 "ff2380d1c077": {
 "id": "ff2380d1c077",

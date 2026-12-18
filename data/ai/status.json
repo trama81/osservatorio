@@ -31,7 +31,12 @@
  },
  "deepmind": {
   "err": null,
-  "n": 100,
+  "n": 5,
+  "ok": true
+ },
+ "epoch": {
+  "err": null,
+  "n": 49,
   "ok": true
  },
  "filippo": {
@@ -92,6 +97,11 @@
  "latentspace": {
   "err": null,
   "n": 20,
+  "ok": true
+ },
+ "metr": {
+  "err": null,
+  "n": 113,
   "ok": true
  },
  "microsoft": {
