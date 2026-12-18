@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Genera data.js per l'Osservatorio Bitcoin.
+"""Genera i dati dell'Osservatorio, un file per ogni argomento.
 
-Passi: scarica i feed (config/sources.json) -> normalizza -> filtra rumore e altcoin
--> classifica categoria/genere (config/rules.json) -> raggruppa le vicende
--> calcola punteggio, "da non perdere" e breaking -> applica le quote per fonte
--> traduce in italiano i testi inglesi -> scrive data.js e l'archivio data/items.json.
+Argomenti: config/topics.json; per ognuno config/topics/<id>/sources.json e rules.json.
+Passi: scarica i feed di tutti gli argomenti -> per argomento: normalizza -> filtra rumore e fuori
+tema -> classifica categoria/genere -> raggruppa le vicende -> punteggio, "da non perdere" e
+breaking -> quote per fonte -> traduce in italiano i testi inglesi (una sola passata per tutti) ->
+scrive data/<id>/data.js, l'archivio data/<id>/items.json e il riepilogo data/topics.js.
 
 Solo libreria standard; la traduzione usa ctranslate2/sentencepiece se presenti.
 """
@@ -15,7 +16,6 @@ import email.utils
 import hashlib
 import html
 import json
-import math
 import os
 import re
 import sys
@@ -26,10 +26,10 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 osservatorio-bitcoin"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 osservatorio"
 NOW = dt.datetime.now(dt.timezone.utc)
-ARCHIVE = os.path.join(ROOT, "data", "items.json")
-STATUS = os.path.join(ROOT, "data", "status.json")
+CONFIG = os.path.join(ROOT, "config")
+DATA = os.path.join(ROOT, "data")
 
 
 def load_json(path, default=None):
@@ -40,20 +40,46 @@ def load_json(path, default=None):
         return default
 
 
-SOURCES = load_json(os.path.join(ROOT, "config", "sources.json"))["sources"]
-SRC = {s["id"]: s for s in SOURCES}
-RULES = load_json(os.path.join(ROOT, "config", "rules.json"))
 RX = lambda p: re.compile(p, re.I)  # noqa: E731
-BITCOIN_RX = RX(RULES["bitcoin_rx"])
-CRYPTO_RX = RX(RULES["crypto_rx"])
-ALTCOIN_RX = RX(RULES["altcoin_rx"])
-DISCARD = [(RX(d["rx"]), d["why"]) for d in RULES["discard"]]
-CATS = [(c["id"], RX(c["rx"])) for c in RULES["categories"]]
-CAT_PRIO = {c: i for i, c in enumerate(RULES["category_priority"])}
-GENRE_OVR = [(g["from"], RX(g["rx"]), g["to"]) for g in RULES["genre_overrides"]]
-HOT = RULES["hot"]
-HOT_TERMS = [(RX(h["rx"]), h["w"]) for h in HOT["terms"]]
-STOP = set(RULES["stopwords"].split())
+NEVER = re.compile(r"(?!x)x")
+
+
+class Topic:
+    """Configurazione di un argomento (fonti + regole), indipendente dagli altri."""
+
+    def __init__(self, meta):
+        self.meta = meta
+        self.id = meta["id"]
+        base = os.path.join(CONFIG, "topics", self.id)
+        self.sources = load_json(os.path.join(base, "sources.json"))["sources"]
+        self.src = {s["id"]: s for s in self.sources}
+        R = self.rules = load_json(os.path.join(base, "rules.json"))
+        opt = lambda k: RX(R[k]) if R.get(k) else NEVER  # noqa: E731
+        self.topic_rx = opt("topic_rx")
+        self.broad_rx = opt("broad_rx")
+        self.offtopic_rx = opt("offtopic_rx")
+        self.offtopic_label = R.get("offtopic_label", "Fuori tema")
+        self.discard = [(RX(d["rx"]), d["why"]) for d in R.get("discard", [])]
+        self.cats = [(c["id"], RX(c["rx"])) for c in R["categories"]]
+        self.cat_prio = {c: i for i, c in enumerate(R.get("category_priority", []))}
+        self.genre_cat = R.get("genre_default_category", {})
+        self.genre_ovr = [(g["from"], RX(g["rx"]), g["to"]) for g in R.get("genre_overrides", [])]
+        self.hot = R["hot"]
+        self.hot_terms = [(RX(h["rx"]), h["w"]) for h in self.hot["terms"]]
+        self.stop = set(R.get("stopwords", "").split())
+        self.dir = os.path.join(DATA, self.id)
+        self.archive_path = os.path.join(self.dir, "items.json")
+        self.status_path = os.path.join(self.dir, "status.json")
+
+
+def load_topics(only=None):
+    cfg = load_json(os.path.join(CONFIG, "topics.json"))
+    out = []
+    for m in cfg["topics"]:
+        if m.get("off") or (only and m["id"] not in only):
+            continue
+        out.append(Topic(m))
+    return out
 
 
 # --------------------------------------------------------------------------- fetch
@@ -197,56 +223,56 @@ def parse_feed(src, data, gnews=False):
 
 
 # --------------------------------------------------------------------------- classify
-def classify(it):
-    src = SRC[it["s"]]
-    if src.get("release"):
-        return "lightning" if it["s"] in ("lnd_rel", "cln_rel", "ldk_rel") else "protocollo"
+def classify(T, it):
+    src = T.src[it["s"]]
+    if src.get("category"):
+        return src["category"]
     title, desc = it["to"], it.get("so", "")
-    w = RULES["title_weight"]
+    w = T.rules["title_weight"]
     best, best_score = "altro", 0
-    for cid, rx in CATS:
+    for cid, rx in T.cats:
         sc = w * len(set(m.group(0).lower() for m in rx.finditer(title))) + \
             len(set(m.group(0).lower() for m in rx.finditer(desc)))
-        if sc > best_score or (sc == best_score and sc > 0 and CAT_PRIO.get(cid, 99) < CAT_PRIO.get(best, 99)):
+        if sc > best_score or (sc == best_score and sc > 0 and T.cat_prio.get(cid, 99) < T.cat_prio.get(best, 99)):
             best, best_score = cid, sc
-    if best == "altro" and src["genre"] == "sviluppo":
-        return "protocollo"
+    if best == "altro" and src["genre"] in T.genre_cat:
+        return T.genre_cat[src["genre"]]
     return best
 
 
-def genre_for(it):
-    g = SRC[it["s"]]["genre"]
-    for frm, rx, to in GENRE_OVR:
+def genre_for(T, it):
+    g = T.src[it["s"]]["genre"]
+    for frm, rx, to in T.genre_ovr:
         if g == frm and rx.search(it["to"]):
             return to
     return g
 
 
-def discard_reason(it):
-    src = SRC[it["s"]]
+def discard_reason(T, it):
+    src = T.src[it["s"]]
     text = it["to"] + " " + it.get("so", "")
-    if src.get("relevance") == "crypto":
-        if not CRYPTO_RX.search(text):
+    if src.get("relevance") in ("broad", "crypto"):
+        if not T.broad_rx.search(text):
             return "drop"
-    elif src.get("filter") and not BITCOIN_RX.search(text):
-        return "Altcoin o fuori tema" if ALTCOIN_RX.search(text) or CRYPTO_RX.search(text) else "drop"
-    if ALTCOIN_RX.search(it["to"]) and not BITCOIN_RX.search(it["to"]):
-        return "Altcoin"
-    for rx, why in DISCARD:
+    elif src.get("filter") and not T.topic_rx.search(text):
+        return T.offtopic_label + " o fuori tema" if T.offtopic_rx.search(text) or T.broad_rx.search(text) else "drop"
+    if T.offtopic_rx.search(it["to"]) and not T.topic_rx.search(it["to"]):
+        return T.offtopic_label
+    for rx, why in T.discard:
         if rx.search(it["to"]):
             return why
     return None
 
 
 # --------------------------------------------------------------------------- stories
-def tokens(title):
+def tokens(T, title):
     t = re.sub(r"[^\w\s$.-]", " ", title.lower())
     out = set()
     for w in t.split():
         w = w.strip(".-")
         if len(w) < 3 and not re.match(r"\d", w):
             continue
-        if w in STOP or re.fullmatch(r"\d{1,2}", w):
+        if w in T.stop or re.fullmatch(r"\d{1,2}", w):
             continue
         out.add(w)
     return out
@@ -258,10 +284,10 @@ def proper_tokens(title):
     return {w.lower().strip(".-") for i, w in enumerate(words) if i > 0 and (w[:1].isupper() or w.isupper()) and len(w) >= 3}
 
 
-def build_stories(items):
-    cfg = RULES["stories"]
+def build_stories(T, items):
+    cfg = T.rules["stories"]
     pool = [it for it in items if not it["sc"]]
-    toks = {it["id"]: tokens(it["to"]) for it in pool}
+    toks = {it["id"]: tokens(T, it["to"]) for it in pool}
     props = {it["id"]: proper_tokens(it["to"]) for it in pool}
     df = {}
     for ts in toks.values():
@@ -325,7 +351,7 @@ def build_stories(items):
         srcs = {m["s"] for m in members}
         if len(members) < cfg["min_items"] or len(srcs) < cfg["min_sources"]:
             continue
-        members.sort(key=lambda m: (-m["score_base"], 0 if SRC[m["s"]].get("primary") else 1, m["d"]))
+        members.sort(key=lambda m: (-m["score_base"], 0 if T.src[m["s"]].get("primary") else 1, m["d"]))
         members = members[: cfg["max_items"]]
         sid = "v" + hashlib.sha1(members[0]["id"].encode()).hexdigest()[:8]
         for k, m in enumerate(members):
@@ -338,67 +364,54 @@ def build_stories(items):
 
 
 # --------------------------------------------------------------------------- score
-def base_score(it):
+def base_score(T, it):
     s = 0
     title = it["to"]
-    for rx, w in HOT_TERMS:
+    for rx, w in T.hot_terms:
         if rx.search(title):
             s += w
-    if SRC[it["s"]].get("primary"):
-        s += HOT["primary_source_bonus"]
-    s += SRC[it["s"]].get("boost", 0)
-    s += HOT["category_bonus"].get(it["c"], 0)
+    if T.src[it["s"]].get("primary"):
+        s += T.hot["primary_source_bonus"]
+    s += T.src[it["s"]].get("boost", 0)
+    s += T.hot["category_bonus"].get(it["c"], 0)
     return s
 
 
-def final_score(it):
+def final_score(T, it):
     cov = it.get("cov", 1) if it.get("sp") else 1  # la copertura premia solo la principale della vicenda
-    return it["score_base"] + min(HOT["max_coverage_bonus"], HOT["per_extra_source"] * max(0, cov - 1))
-
-
-# --------------------------------------------------------------------------- network
-def network_snapshot():
-    base = "https://mempool.space/api"
-    snap = {}
-    try:
-        snap["height"] = int(fetch(f"{base}/blocks/tip/height", 15))
-        p = json.loads(fetch(f"{base}/v1/prices", 15))
-        snap["usd"], snap["eur"] = p.get("USD"), p.get("EUR")
-        f = json.loads(fetch(f"{base}/v1/fees/recommended", 15))
-        snap["fee"] = {"fast": f.get("fastestFee"), "hour": f.get("hourFee"), "eco": f.get("economyFee")}
-        d = json.loads(fetch(f"{base}/v1/difficulty-adjustment", 15))
-        snap["diff"] = {"change": d.get("difficultyChange"), "remaining": d.get("remainingBlocks"), "eta": d.get("estimatedRetargetDate")}
-        h = json.loads(fetch(f"{base}/v1/mining/hashrate/3d", 15))
-        snap["hashrate"] = h.get("currentHashrate")
-        snap["at"] = int(NOW.timestamp())
-    except Exception as e:  # noqa
-        snap["error"] = str(e)[:120]
-    return snap
+    return it["score_base"] + min(T.hot["max_coverage_bonus"], T.hot["per_extra_source"] * max(0, cov - 1))
 
 
 # --------------------------------------------------------------------------- build
-def build(args):
-    archive = load_json(ARCHIVE, {}) or {}
-    window = RULES["window_days"] * 86400
+def fetch_all(topics):
+    """Scarica in parallelo le fonti di tutti gli argomenti. Ritorna {(topic, fonte): (items, err)}."""
+    out = {}
+    with cf.ThreadPoolExecutor(max_workers=16) as ex:
+        futs = {ex.submit(fetch_source, s): (T, s) for T in topics for s in T.sources}
+        for fu in cf.as_completed(futs):
+            T, s = futs[fu]
+            items, err = fu.result()
+            out[(T.id, s["id"])] = (items, err)
+            print(f"  {T.id:<8} {s['id']:<18} {'OK ' if err is None else 'ERR'} {len(items):>4}  {err or ''}", file=sys.stderr)
+    return out
+
+
+def process(T, fetched):
+    """Archivio + classificazione + vicende + punteggi di un argomento (senza traduzione)."""
+    archive = load_json(T.archive_path, {}) or {}
+    window = T.rules["window_days"] * 86400
     now_ts = int(NOW.timestamp())
 
-    status = {}
-    fresh = []
-    with cf.ThreadPoolExecutor(max_workers=12) as ex:
-        futs = {ex.submit(fetch_source, s): s for s in SOURCES}
-        for fu in cf.as_completed(futs):
-            s = futs[fu]
-            items, err = fu.result()
-            status[s["id"]] = {"ok": err is None, "n": len(items), "err": err}
-            for x in items:
-                x["s"] = s["id"]
-                fresh.append(x)
-            print(f"  {s['id']:<14} {'OK ' if err is None else 'ERR'} {len(items):>4}  {err or ''}", file=sys.stderr)
+    status, fresh = {}, []
+    for s in T.sources:
+        items, err = fetched[(T.id, s["id"])]
+        status[s["id"]] = {"ok": err is None, "n": len(items), "err": err}
+        for x in items:
+            x["s"] = s["id"]
+            fresh.append(x)
 
     # merge nell'archivio
-    seen_titles = {}
-    for a in archive.values():
-        seen_titles[(a["s"], a["to"].lower())] = a["id"]
+    seen_titles = {(a["s"], a["to"].lower()): a["id"] for a in archive.values()}
     for x in fresh:
         if not x["date"]:
             x["date"] = NOW
@@ -409,32 +422,31 @@ def build(args):
         if iid in archive or (x["s"], x["title"].lower()) in seen_titles:
             continue
         archive[iid] = {"id": iid, "s": x["s"], "u": x["url"], "d": ts, "to": x["title"], "so": x["desc"],
-                        "lang": SRC[x["s"]]["lang"], "seen": now_ts}
+                        "lang": T.src[x["s"]]["lang"], "seen": now_ts}
         seen_titles[(x["s"], x["title"].lower())] = iid
     # pulizia titoli/sommari (anche per voci gia' in archivio)
+    norm = lambda x: re.sub(r"\W+", "", x.lower())  # noqa: E731
     for a in archive.values():
-        name = re.escape(SRC[a["s"]]["name"].split(" (")[0]) if a["s"] in SRC else None
+        name = re.escape(T.src[a["s"]]["name"].split(" (")[0]) if a["s"] in T.src else None
         if name:
             a["to"] = re.sub(r"\s+[-–|]\s+" + name + r"\s*$", "", a["to"], flags=re.I)
         a["to"] = re.sub(r"^(\s*(re|fwd?)\s*:\s*)+", "", a["to"], flags=re.I)
         so = a.get("so", "")
-        norm = lambda x: re.sub(r"\W+", "", x.lower())
         if len(so) < 25 or norm(so).startswith(norm(a["to"])[:40]):
             a["so"] = ""
     # rimuove fuori finestra o sorgenti eliminate
-    archive = {k: v for k, v in archive.items() if now_ts - v["d"] <= window and v["s"] in SRC}
+    archive = {k: v for k, v in archive.items() if now_ts - v["d"] <= window and v["s"] in T.src}
 
-    # classificazione
     items = []
     for it in archive.values():
-        why = discard_reason(it)
+        why = discard_reason(T, it)
         if why == "drop":
             continue
         it["sc"] = bool(why)
         it["why"] = why or ""
-        it["c"] = classify(it)
-        it["g"] = genre_for(it)
-        it["score_base"] = base_score(it)
+        it["c"] = classify(T, it)
+        it["g"] = genre_for(T, it)
+        it["score_base"] = base_score(T, it)
         it.pop("st", None); it.pop("sp", None); it.pop("cov", None)
         items.append(it)
 
@@ -446,56 +458,41 @@ def build(args):
         day = dt.datetime.fromtimestamp(it["d"], dt.timezone.utc).strftime("%Y-%m-%d")
         by_day.setdefault((it["s"], day), []).append(it)
     for (sid, _), lst in by_day.items():
-        cap = SRC[sid].get("cap", 4)
+        cap = T.src[sid].get("cap", 4)
         lst.sort(key=lambda x: (-x["score_base"], -x["d"]))
         for it in lst[cap:]:
             it["sc"] = True
             it["why"] = "Oltre la quota giornaliera della fonte"
 
-    stories = build_stories(items)
-    story_items = {s["id"]: s for s in stories}
-
+    stories = build_stories(T, items)
+    H = T.hot
     for it in items:
-        it["score"] = 0 if it["sc"] else final_score(it)
-        it["hot"] = it["score"] >= HOT["hot_threshold"]
+        it["score"] = 0 if it["sc"] else final_score(T, it)
+        it["hot"] = it["score"] >= H["hot_threshold"]
         it["br"] = False
     # breaking: i piu' forti delle ultime ore (una sola voce per vicenda)
-    recent = [it for it in items if it["score"] >= HOT["breaking_threshold"] and now_ts - it["d"] <= HOT["breaking_hours"] * 3600]
+    recent = [it for it in items if it["score"] >= H["breaking_threshold"] and now_ts - it["d"] <= H["breaking_hours"] * 3600]
     recent.sort(key=lambda x: (-x["score"], -x["d"]))
     used_st = set()
     for it in recent:
-        if len(used_st) >= HOT["breaking_max"]:
+        if len(used_st) >= H["breaking_max"]:
             break
         key = it.get("st") or it["id"]
         if key in used_st:
             continue
         used_st.add(key)
         it["br"] = True
+    return {"archive": archive, "status": status, "items": items, "stories": stories}
 
-    # traduzione
-    tr_state = "disattivata"
-    if not args.no_translate:
-        from translate import Translator
-        T = Translator()
-        en = [it for it in items if it["lang"] == "en"]
-        texts = [it["to"] for it in en] + [it["so"] for it in en if it.get("so")]
-        res = T.translate_many(texts)
-        for it in items:
-            if it["lang"] == "en":
-                it["t"] = res.get(it["to"])
-                it["sum"] = res.get(it["so"]) if it.get("so") else ""
-        T.save()
-        tr_state = "attiva" if T.ok else f"non disponibile ({T.reason})"
-        print(f"  traduzione: {tr_state}", file=sys.stderr)
 
-    # storie: etichetta = titolo italiano della principale
+def write_topic(T, res, tr_state):
+    items, stories = res["items"], res["stories"]
     by_id = {it["id"]: it for it in items}
     for s in stories:
         m = by_id[s["main"]]
         s["label"] = m.get("t") or m["to"]
         s["hot"] = any(by_id[i]["hot"] for i in s["items"])
 
-    # output compatto per il frontend
     out_items = []
     for it in sorted(items, key=lambda x: -x["d"]):
         o = {"id": it["id"], "s": it["s"], "u": it["u"], "d": it["d"], "c": it["c"], "g": it["g"],
@@ -522,39 +519,116 @@ def build(args):
     counts = {}
     for it in out_items:
         counts[it["s"]] = counts.get(it["s"], 0) + 1
+    status = res["status"]
+    cats = [{k: c[k] for k in ("id", "label", "icon", "color") if k in c} for c in T.rules["categories"]]
     payload = {
+        "topic": T.id,
         "generatedAt": NOW.isoformat(),
         "translation": tr_state,
-        "categories": [{k: c[k] for k in ("id", "label", "icon")} for c in RULES["categories"]] + [{"id": "altro", "label": "Altro", "icon": "i-dot"}],
-        "genres": RULES["genres"],
+        "categories": cats + [{"id": "altro", "label": "Altro", "icon": "i-dot"}],
+        "genres": T.rules["genres"],
+        "presets": T.rules.get("presets", []),
         "sources": [{"id": s["id"], "name": s["name"], "badge": s["badge"], "site": s["site"], "genre": s["genre"],
-                     "lang": s["lang"], "ok": status.get(s["id"], {}).get("ok", False), "n": counts.get(s["id"], 0)} for s in SOURCES],
+                     "lang": s["lang"], "ok": status.get(s["id"], {}).get("ok", False), "n": counts.get(s["id"], 0)} for s in T.sources],
         "stories": sorted(stories, key=lambda s: -s["d"]),
-        "network": network_snapshot() if not args.offline_network else {},
         "items": out_items,
     }
-    js = "// Generato da scripts/build_data.py - non modificare a mano.\nwindow.OBS_DATA = " + \
-        json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    with open(args.out, "w", encoding="utf-8") as f:
+    os.makedirs(T.dir, exist_ok=True)
+    js = ("// Generato da scripts/build_data.py - non modificare a mano.\n"
+          "window.OBS_DATA_BY = window.OBS_DATA_BY || {};\n"
+          f"window.OBS_DATA_BY[{json.dumps(T.id)}] = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    with open(os.path.join(T.dir, "data.js"), "w", encoding="utf-8") as f:
         f.write(js)
 
-    # archivio (senza campi calcolati) e stato sorgenti
     keep = ("id", "s", "u", "d", "to", "so", "lang", "seen")
-    with open(ARCHIVE, "w", encoding="utf-8") as f:
-        json.dump({k: {f2: v[f2] for f2 in keep if f2 in v} for k, v in sorted(archive.items())}, f, ensure_ascii=False, indent=0)
-    with open(STATUS, "w", encoding="utf-8") as f:
+    with open(T.archive_path, "w", encoding="utf-8") as f:
+        json.dump({k: {f2: v[f2] for f2 in keep if f2 in v} for k, v in sorted(res["archive"].items())}, f, ensure_ascii=False, indent=0)
+    with open(T.status_path, "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1, sort_keys=True)
 
-    sel = sum(1 for i in out_items if not i.get("sc"))
-    print(f"  {len(out_items)} notizie, {sel} selezionate, {sum(1 for i in out_items if i.get('hot'))} da non perdere, "
+    now_ts = NOW.timestamp()
+    sel = [i for i in out_items if not i.get("sc")]
+    day = [i for i in sel if now_ts - i["d"] <= 86400]
+    print(f"  [{T.id}] {len(out_items)} notizie, {len(sel)} selezionate, {sum(1 for i in sel if i.get('hot'))} da non perdere, "
           f"{len(stories)} vicende, {sum(1 for i in out_items if i.get('br'))} breaking", file=sys.stderr)
+    return {"day": len(day), "hot": sum(1 for i in day if i.get("hot")), "br": sum(1 for i in sel if i.get("br")),
+            "ok": sum(1 for s in status.values() if s["ok"]), "n_sources": len(T.sources)}
+
+
+def write_index(topics, summaries):
+    """data/topics.js: elenco argomenti per i riquadri in alto (il sito lo carica per primo)."""
+    out = []
+    for T in topics:
+        m = {k: v for k, v in T.meta.items() if not k.startswith("_")}
+        m.update(summaries.get(T.id, {}))
+        out.append(m)
+    js = ("// Generato da scripts/build_data.py - non modificare a mano.\nwindow.OBS_TOPICS = " +
+          json.dumps({"generatedAt": NOW.isoformat(), "topics": out}, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    with open(os.path.join(DATA, "topics.js"), "w", encoding="utf-8") as f:
+        f.write(js)
+
+
+def build(args):
+    topics = load_topics(set(args.topic) if args.topic else None)
+    all_topics = load_topics()
+    t0 = time.time()
+    fetched = fetch_all(topics)
+    print(f"  download: {time.time() - t0:.0f}s", file=sys.stderr)
+    results = {T.id: process(T, fetched) for T in topics}
+
+    # traduzione: una sola passata (e una sola cache) per tutti gli argomenti
+    tr_state = "disattivata"
+    if not args.no_translate:
+        import translate
+        terms = []
+        for T in all_topics:
+            terms += T.rules.get("keep_terms", [])
+        translate.set_keep_terms(terms)
+        Tr = translate.Translator()
+        en = [it for r in results.values() for it in r["items"] if it["lang"] == "en"]
+        t1 = time.time()
+        res = Tr.translate_many([it["to"] for it in en] + [it["so"] for it in en if it.get("so")])
+        for it in en:
+            it["t"] = res.get(it["to"])
+            it["sum"] = res.get(it["so"]) if it.get("so") else ""
+        if args.topic:
+            # rigenerando solo alcuni argomenti, la cache degli altri non va persa
+            Tr.used.update(Tr.store.keys())
+        Tr.save()
+        tr_state = "attiva" if Tr.ok else f"non disponibile ({Tr.reason})"
+        print(f"  traduzione: {tr_state} ({time.time() - t1:.0f}s)", file=sys.stderr)
+
+    summaries = {}
+    for T in all_topics:
+        if T.id in results:
+            summaries[T.id] = write_topic(T, results[T.id], tr_state)
+    if args.topic:
+        # riepiloghi degli argomenti non rigenerati: si rileggono dal loro data.js
+        for T in all_topics:
+            if T.id not in summaries:
+                summaries[T.id] = summary_from_file(T)
+    write_index(all_topics, summaries)
+    print(f"  totale: {time.time() - t0:.0f}s", file=sys.stderr)
+
+
+def summary_from_file(T):
+    try:
+        with open(os.path.join(T.dir, "data.js"), encoding="utf-8") as f:
+            last = f.read().strip().splitlines()[-1]
+        d = json.loads(last[last.index("= ") + 2:].rstrip(";"))
+    except Exception:
+        return {}
+    now_ts = NOW.timestamp()
+    sel = [i for i in d["items"] if not i.get("sc")]
+    day = [i for i in sel if now_ts - i["d"] <= 86400]
+    return {"day": len(day), "hot": sum(1 for i in day if i.get("hot")), "br": sum(1 for i in sel if i.get("br")),
+            "ok": sum(1 for s in d["sources"] if s["ok"]), "n_sources": len(d["sources"])}
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=os.path.join(ROOT, "data.js"))
+    ap.add_argument("--topic", action="append", help="rigenera solo questo argomento (ripetibile)")
     ap.add_argument("--no-translate", action="store_true")
-    ap.add_argument("--offline-network", action="store_true", help="non interroga mempool.space")
     build(ap.parse_args())
 
 
