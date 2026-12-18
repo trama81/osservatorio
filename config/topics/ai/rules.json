@@ -3,11 +3,15 @@
   "_focus": "Argomento AI: fonti e categorie ispirate all'Osservatorio AI di Enkk (enkk.me/aio).",
   "window_days": 30,
   "title_weight": 3,
-  "topic_rx": "\\bai\\b|\\bia\\b|a\\.i\\.|artificial intelligence|intelligenza artificiale|machine learning|deep learning|neural net|reti neurali|\\bllms?\\b|language models?|modelli? linguistic|foundation models?|frontier models?|generative|generativ|chatbot|chatgpt|\\bgpt-?\\d|openai|anthropic|\\bclaude\\b|gemini|deepmind|mistral|\\bllama\\b|hugging ?face|deepseek|\\bqwen\\b|\\bgrok\\b|\\bxai\\b|copilot|perplexity|nvidia|\\bgpus?\\b|transformer|diffusion|agentic|ai agents?|\\bagi\\b|superintelligen|alignment|inference|fine-?tun|reinforcement learning|\\brlhf\\b|robot|autonomous|computer vision|speech recognition|\\bsora\\b|midjourney|stable diffusion|data ?cent(er|re)s?",
-  "broad_rx": "\\bai\\b|\\bia\\b|artificial intelligence|intelligenza artificiale|machine learning|algorithm|algoritm|tech|tecnolog|software|digital|digitale|data|dati|robot|chip|semiconductor",
+  "topic_rx": "(?-i:\\bAI\\b|\\bIA\\b)|\\bai (model|agent|chip|lab|safety|act)|a\\.i\\.|artificial intelligence|intelligenza artificiale|machine learning|deep learning|neural net|reti neurali|\\bllms?\\b|language models?|modelli? linguistic|foundation models?|frontier models?|generative|generativ|chatbot|chatgpt|\\bgpt-?\\d|openai|anthropic|\\bclaude\\b|gemini|deepmind|mistral|\\bllama\\b|hugging ?face|deepseek|\\bqwen\\b|\\bgrok\\b|\\bxai\\b|copilot|perplexity|nvidia|\\bgpus?\\b|transformer|diffusion|agentic|ai agents?|\\bagi\\b|superintelligen|alignment|inference|fine-?tun|reinforcement learning|\\brlhf\\b|robot|autonomous|computer vision|speech recognition|\\bsora\\b|midjourney|stable diffusion|data ?cent(er|re)s?",
+  "broad_rx": "(?-i:\\bAI\\b|\\bIA\\b)|artificial intelligence|intelligenza artificiale|machine learning|algorithm|algoritm|tech|tecnolog|software|digital|digitale|data|dati|robot|chip|semiconductor",
   "offtopic_rx": "",
   "offtopic_label": "Fuori tema",
   "discard": [
+    {
+      "rx": "^[^:]{2,60}\\bvs\\.? [^:]{2,60}(:|$)|\\bcompar(e|ison)\\b.{0,30}\\bvs\\b",
+      "why": "Pagina di confronto"
+    },
     {
       "rx": "sponsored|partner content|comunicato sponsorizzato|\\bpromo\\b|giveaway|\\bdeals?\\b|discount|sconto|offerta|black friday|cyber monday|coupon",
       "why": "Contenuto promozionale"
@@ -31,6 +35,10 @@
     {
       "rx": "\\bhoroscope|oroscopo|recipe|ricetta",
       "why": "Fuori tema"
+    },
+    {
+      "rx": "ticket|biglietti|register now|iscriviti|summit 20\\d\\d",
+      "why": "Evento o biglietti"
     }
   ],
   "categories": [

@@ -214,6 +214,8 @@ def parse_feed(src, data, gnews=False):
         if gnews or src.get("gnews"):
             title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
             desc = ""  # il sommario di Google News e' solo il titolo
+            if re.match(r"^\s*[-–|]", title):
+                continue  # titolo vuoto: resta solo il nome del sito
         if src.get("release"):
             title = f"{src['name'].replace(' (release)', '')}: {title}" if not title.lower().startswith(src["name"].split()[0].lower()) else title
         if not title or not link.startswith("http"):
@@ -255,7 +257,9 @@ def discard_reason(T, it):
         if not T.broad_rx.search(text):
             return "drop"
     elif src.get("filter") and not T.topic_rx.search(text):
-        return T.offtopic_label + " o fuori tema" if T.offtopic_rx.search(text) or T.broad_rx.search(text) else "drop"
+        if not (T.offtopic_rx.search(text) or T.broad_rx.search(text)):
+            return "drop"
+        return "Fuori tema" if T.offtopic_rx is NEVER else T.offtopic_label + " o fuori tema"
     if T.offtopic_rx.search(it["to"]) and not T.topic_rx.search(it["to"]):
         return T.offtopic_label
     for rx, why in T.discard:
@@ -435,7 +439,8 @@ def process(T, fetched):
         if len(so) < 25 or norm(so).startswith(norm(a["to"])[:40]):
             a["so"] = ""
     # rimuove fuori finestra o sorgenti eliminate
-    archive = {k: v for k, v in archive.items() if now_ts - v["d"] <= window and v["s"] in T.src}
+    archive = {k: v for k, v in archive.items() if now_ts - v["d"] <= window and v["s"] in T.src
+               and not re.match(r"^\s*[-–|]", v["to"])}
 
     items = []
     for it in archive.values():
