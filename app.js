@@ -432,6 +432,8 @@
     $("#btn-settings").addEventListener("click", function () { $("#dlg-settings").showModal(); });
     $("#btn-theme").addEventListener("click", function () { settings.dark = !settings.dark; saveSettings(); });
     $("#btn-open-filters").addEventListener("click", function () { $("#filters").classList.add("open"); });
+    $("#btn-collapse-filters").addEventListener("click", function () { setCollapsed(true); $("#btn-expand-filters").focus(); });
+    $("#btn-expand-filters").addEventListener("click", function () { setCollapsed(false); $("#btn-collapse-filters").focus(); });
     $("#btn-close-filters").addEventListener("click", function () { $("#filters").classList.remove("open"); });
     [["#s-dark", "dark"], ["#s-newtab", "newtab"], ["#s-resume", "resume"], ["#s-new", "markNew"], ["#s-orig", "orig"]].forEach(function (p) {
       var el = $(p[0]); el.checked = !!settings[p[1]];
@@ -443,6 +445,14 @@
     });
     window.addEventListener("hashchange", function () { F = parse(location.hash.slice(1)); $("#q").value = F.q; render(); });
     window.addEventListener("pagehide", function () { LS.set("lastVisit", Date.now() / 1000); });
+  }
+  function setCollapsed(on) {
+    settings.filtersCollapsed = !!on;
+    document.body.classList.toggle("filters-collapsed", !!on);
+    $("#btn-expand-filters").hidden = !on;
+    $("#btn-expand-filters").setAttribute("aria-expanded", on ? "false" : "true");
+    $("#btn-collapse-filters").setAttribute("aria-expanded", on ? "false" : "true");
+    LS.set("settings", settings);
   }
   function saveSettings() {
     document.documentElement.dataset.theme = settings.dark ? "dark" : "light";
@@ -458,6 +468,7 @@
   $("#q").value = F.q;
   saveSettings();
   bind();
+  setCollapsed(settings.filtersCollapsed);
   render();
   genInfo();
   setNet(DATA.network);
