@@ -2319,6 +2319,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2567d980c372": {
+"id": "2567d980c372",
+"s": "googlecloud",
+"u": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+"d": 1797617842,
+"to": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+"so": "",
+"lang": "en",
+"seen": 1797617842
+},
 "257bab04e1f6": {
 "id": "257bab04e1f6",
 "s": "openai",
@@ -4009,6 +4019,16 @@
 "lang": "en",
 "seen": 1797603434
 },
+"3ffc0b6d1bd7": {
+"id": "3ffc0b6d1bd7",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPemEyRzM2RzYtdVo4dHN0VGhYX1ZXSXlXX0FzVmdmVmE5YmE1Mk5hSUpHbXV2el9SdGhUcFpPYmxkYm9BbWNYZzI0V3lVUG1xNWVFX1RpUTJTUHBZT1V4aVB5T1pwS0hFUnFtVnpMTEpBRjh2aHdxOUVfekNKS2VQemdVNXNuV2JXVC1yWWNmbWMtY1ZZMWxqeHRkZmE1TTF6WlpVaXhUTG9ZZXVhcjU0VHlZZUNjUC14QkhoUnUzN0YtR2ZJZDdlMFcybnJiZ203Y0tZcHg5UjNLUFRKOEJ2eVpYcW9nalpzd1dxYjBhRnpiMXY1RmpobG0yR0FXaDdrT3BuNHkyYk54RnRwcUVrXzJnZUNFZTdQaGdDdVdFRHBYTHBTWXBkYkxaSWVyOHIzOFJLTnhwT2RWT2JSWmc1eXZ6bnMwdXZuNTh5RWlSONIB1AJBVV95cUxQNm1wZFZKa0VQQUhiaU5uUDhZMzBEVlZPZ2ZaTjdaSkx1WjhrMncwemNKdHNJTjNlOHRCbmxZVEdDcFY2bW1VMWxraWoxMk9rX09jaFBQbUJCeWZSZHNEZzBhQ2JwY1N5T0JNemQ0aHZ2VDM2d2RTdU9sdnNPX3MxUWQ5SzNGbUF0SWxNdjJnLUstSFhsMkNLRVg2SVZBUm04X2JIRFJ4V0dSUjB3WVRZbFF0dnI2RE5sWjJFQ1JIX0VSakxHZ0REd3Y5ckhJX1pmVjdiUUZyTTNlUy1aaTR6MWJFSnpGdjNleWtmMHBMVVZSZmZEbEItM2hKNmItUFUtT1g3UTJDcmF4dVpvcUdYUm84bEROMkl1M3B4TGR3UTBxRmJFeGNrWUFyRy1WVWs0LXEzdmdEdGFYYXRPRlNhTFowTFp5OWNtejEtMGVvclU0dDlF?oc=5",
+"d": 1797616685,
+"to": "Clark Gable torna in scena grazie all'intelligenza artificiale: sarà il protagonista della miniserie «The King of Hollywood\"»",
+"so": "",
+"lang": "it",
+"seen": 1797617842
+},
 "4021789b9aaa": {
 "id": "4021789b9aaa",
 "s": "corriere",
@@ -4388,6 +4408,16 @@
 "so": "An MIT and Dana-Farber Institute-led team used large language models to examine nearly 4,000 studies and hundreds of code repositories, revealing gaps in the information needed to scrutinize and reuse published research.",
 "lang": "en",
 "seen": 1797598342
+},
+"467bbcd8f35e": {
+"id": "467bbcd8f35e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVNzJVX2NEZC02dTFudEpzLUNINHVnbzRnd0JwRFQ5dGE2Rm9vX2gtNGxpeGVwa3duYVdpM0wtSHZFSUtYMlhQMQ?oc=5",
+"d": 1797528161,
+"to": "Tecnologia",
+"so": "",
+"lang": "it",
+"seen": 1797617842
 },
 "467c422ab842": {
 "id": "467c422ab842",
@@ -6375,16 +6405,6 @@
 "u": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
 "d": 1796945353,
 "to": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
-"652211f5c064": {
-"id": "652211f5c064",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/genie-4-is-now-available/",
-"d": 1795025622,
-"to": "Genie 4 is now available",
 "so": "",
 "lang": "en",
 "seen": 1797598342
@@ -9469,6 +9489,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"9c29c8258599": {
+"id": "9c29c8258599",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhUkFxQkRUeVBLQThnQkxBaE1xMkd0dU1lMTRndFZ4eEk4M3dDOTlBZFcxaXpLSEZ1YUVQUV93VjhzNThqRUxGS1JVcDhrUDF4aHE3MGplZWRPOWduRjQ0azIxalZyYlhvQ0FwWjcxNWZvMW84eTItQURn?oc=5",
+"d": 1797607170,
+"to": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+"so": "",
+"lang": "en",
+"seen": 1797617842
+},
 "9c6cce9ed406": {
 "id": "9c6cce9ed406",
 "s": "axios",
@@ -12359,6 +12389,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"ccc157d90328": {
+"id": "ccc157d90328",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3pvYmNyXzctX0d2Njl3dGtIM2g3SmtfcXRyaFlfcF9HcFd5X0NiQnFTajFiZDVpdzNLeXBRZEhTNHlkRnpwUWxDaC10dThreUxmN0RTd0NNS1MzMDFma3MxOTBaVWRMZnYtc3RoWTd6bEVnakg2UGIyT0l1QU9KNFo4SkpoRHVsWi1xWmFjb09uREFVOVBObzRVWjlNd2pjNHlIcDhaS25aNmFjWUtUbVkweEgzS0dBRzFKeA?oc=5",
+"d": 1797531180,
+"to": "Errant Strike Inflames Debate Over Israel’s Controversial Presence in Syria",
+"so": "",
+"lang": "en",
+"seen": 1797617842
+},
 "ccce03c2783f": {
 "id": "ccce03c2783f",
 "s": "anthropic",
@@ -13458,6 +13498,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"dcb13bd9beff": {
+"id": "dcb13bd9beff",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+"d": 1797594992,
+"to": "China confirms first MERS cases since 2015, with one death",
+"so": "",
+"lang": "en",
+"seen": 1797617842
 },
 "dd266df1a6bd": {
 "id": "dd266df1a6bd",
@@ -15358,6 +15408,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fb143126790a": {
+"id": "fb143126790a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT05hTHJzNmFvb1lqb191cmhLQXVQZU4ydF8wSUJocXNvei1SRUNMc1h2S0ctQ1RwTXo4dGRMamVMTDhYc2xEak5EVTR0MjJPeXR0aVRYUWFaa2FNMXF1SjR1WUszNmtYR3p5XzRkWHFWWk0tTDVCOEZGZVYtNUhZTnR5Z0tzSTF3YTZIMFBsVkRUMXNOQTRlR3dwNmV1YnFCS2VUbXFWYldpYjYxNGVmUG9UU1c1cVVXNFlIcw?oc=5",
+"d": 1797577996,
+"to": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+"so": "",
+"lang": "en",
+"seen": 1797617842
 },
 "fb4a938525d5": {
 "id": "fb4a938525d5",
