@@ -5,7 +5,7 @@ Argomenti: config/topics.json; per ognuno config/topics/<id>/sources.json e rule
 Passi: scarica i feed di tutti gli argomenti -> per argomento: normalizza -> filtra rumore e fuori
 tema -> classifica categoria/genere -> raggruppa le vicende -> punteggio, "da non perdere" e
 breaking -> quote per fonte -> traduce in italiano i testi inglesi (una sola passata per tutti) ->
-scrive data/<id>/data.js, l'archivio data/<id>/items.json e il riepilogo data/topics.js.
+scrive data/<id>/data.js (ultimi 7 giorni), data/<id>/data-old.js (giorni precedenti), l'archivio data/<id>/items.json e il riepilogo data/topics.js.
 
 Solo libreria standard; la traduzione usa ctranslate2/sentencepiece se presenti.
 """
@@ -31,6 +31,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 NOW = dt.datetime.now(dt.timezone.utc)
 CONFIG = os.path.join(ROOT, "config")
 DATA = os.path.join(ROOT, "data")
+RECENT_DAYS = 7  # notizie in data.js (apertura del sito); le altre in data-old.js
 
 
 def load_json(path, default=None):
@@ -554,6 +555,7 @@ def write_topic(T, res, tr_state):
             o["sco"] = it["score"]
         out_items.append(o)
 
+    now_ts = NOW.timestamp()
     counts = {}
     for it in out_items:
         counts[it["s"]] = counts.get(it["s"], 0) + 1
@@ -570,13 +572,21 @@ def write_topic(T, res, tr_state):
         "sources": [{"id": s["id"], "name": s["name"], "badge": s["badge"], "site": s["site"], "genre": s["genre"],
                      "lang": s["lang"], "ok": status.get(s["id"], {}).get("ok", False), "n": counts.get(s["id"], 0)} for s in T.sources],
         "stories": sorted(stories, key=lambda s: -s["d"]),
-        "items": out_items,
+        "items": [it for it in out_items if now_ts - it["d"] <= RECENT_DAYS * 86400],
     }
+    # i giorni precedenti in un file a parte, scaricato dal sito solo quando servono
+    # (periodo "30 giorni", preferiti, vicende); un giorno di sovrapposizione copre lo scarto tra i due file
+    old = {"generatedAt": NOW.isoformat(),
+           "items": [it for it in out_items if now_ts - it["d"] > (RECENT_DAYS - 1) * 86400]}
     os.makedirs(T.dir, exist_ok=True)
-    js = ("// Generato da scripts/build_data.py - non modificare a mano.\n"
-          "window.OBS_DATA_BY = window.OBS_DATA_BY || {};\n"
+    head = "// Generato da scripts/build_data.py - non modificare a mano.\n"
+    js = (head + "window.OBS_DATA_BY = window.OBS_DATA_BY || {};\n"
           f"window.OBS_DATA_BY[{json.dumps(T.id)}] = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n")
     with open(os.path.join(T.dir, "data.js"), "w", encoding="utf-8") as f:
+        f.write(js)
+    js = (head + "window.OBS_OLD_BY = window.OBS_OLD_BY || {};\n"
+          f"window.OBS_OLD_BY[{json.dumps(T.id)}] = " + json.dumps(old, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    with open(os.path.join(T.dir, "data-old.js"), "w", encoding="utf-8") as f:
         f.write(js)
 
     keep = ("id", "s", "u", "d", "to", "so", "lang", "seen", "ac")
@@ -585,7 +595,6 @@ def write_topic(T, res, tr_state):
     with open(T.status_path, "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1, sort_keys=True)
 
-    now_ts = NOW.timestamp()
     sel = [i for i in out_items if not i.get("sc")]
     day = [i for i in sel if now_ts - i["d"] <= 86400]
     print(f"  [{T.id}] {len(out_items)} notizie, {len(sel)} selezionate, {sum(1 for i in sel if i.get('hot'))} da non perdere, "

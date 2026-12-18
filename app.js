@@ -6,6 +6,9 @@
   var EMPTY = { items: [], categories: [], genres: [], sources: [], stories: [], presets: [] };
   var TOPICS = (window.OBS_TOPICS && window.OBS_TOPICS.topics) || [];
   window.OBS_DATA_BY = window.OBS_DATA_BY || {};
+  // data.js ha solo gli ultimi 7 giorni; data-old.js (giorni precedenti) si scarica quando serve
+  window.OBS_OLD_BY = window.OBS_OLD_BY || {};
+  var oldLoading = {};
   var TOPIC = null;   // argomento corrente (oggetto di TOPICS)
   var DATA = EMPTY;
   var store = function (k) { return "obtc." + k; };
@@ -300,12 +303,14 @@
 
   function render() {
     var now = Date.now() / 1000;
+    if (needOld()) loadOld(TOPIC.id);
     renderFilters(now);
     var items = visibleItems(now).sort(function (a, b) { return b.d - a.d; });
     var all = DATA.items.filter(function (it) { return now - it.d <= F.p * 86400; });
     var sel = all.filter(function (it) { return !it.sc; });
     $("#counters").textContent = items.length + " notizie mostrate · nel periodo " + all.length + " raccolte, di cui " +
-      sel.length + " selezionate e " + sel.filter(function (it) { return it.hot; }).length + " da non perdere";
+      sel.length + " selezionate e " + sel.filter(function (it) { return it.hot; }).length + " da non perdere" +
+      (oldLoading[TOPIC.id] ? " · carico i giorni precedenti…" : "");
 
     // barra dei giorni
     var days = [], byDay = {};
@@ -343,6 +348,11 @@
   // ---------------------------------------------------------------- vicenda
   function openStory(id) {
     var st = storyById[id]; if (!st) return;
+    // una vicenda puo' avere notizie piu' vecchie di 7 giorni
+    if (!window.OBS_OLD_BY[TOPIC.id] && st.items.some(function (x) { return !itemById[x]; })) {
+      var tid = TOPIC.id;
+      return loadOld(tid, function () { if (TOPIC.id === tid) openStory(id); });
+    }
     $("#story-title").textContent = itemById[st.main] ? itemTitle(itemById[st.main]) : st.label;
     var body = $("#story-body"); body.textContent = "";
     var list = h("ul", { class: "story-list" });
@@ -368,7 +378,10 @@
       if (tid !== TOPIC.id || nd.generatedAt === DATA.generatedAt) return;
       var old = new Set(DATA.items.map(function (x) { return x.id; }));
       var added = nd.items.filter(function (x) { return !old.has(x.id) && !x.sc; }).length;
-      DATA = nd; PRESETS = DATA.presets || []; index(); applyCatColors(); render(); genInfo();
+      // i giorni precedenti, se gia' scaricati, si rinfrescano ogni 6 ore
+      var od = window.OBS_OLD_BY[tid];
+      if (od && Date.parse(nd.generatedAt) - Date.parse(od.generatedAt) > 6 * 3600000) loadOld(tid, null, true);
+      DATA = withOld(nd, tid); PRESETS = DATA.presets || []; index(); applyCatColors(); render(); genInfo();
       if (added) {
         var nb = $("#newbar"); nb.hidden = false; nb.textContent = "";
         nb.appendChild(h("span", { text: added + (added === 1 ? " nuova notizia" : " nuove notizie") + " aggiunta ora." }));
@@ -591,6 +604,30 @@
 
   // ---------------------------------------------------------------- argomenti
   function dataUrl(id) { return "data/" + id + "/data.js"; }
+  // notizie recenti + giorni precedenti (senza doppioni: i due file si sovrappongono di un giorno)
+  function withOld(d, id) {
+    var od = window.OBS_OLD_BY[id];
+    if (!od || !od.items.length) return d;
+    var have = new Set(d.items.map(function (x) { return x.id; }));
+    return Object.assign({}, d, { items: d.items.concat(od.items.filter(function (x) { return !have.has(x.id); })) });
+  }
+  function needOld() { return F.p > 7 || F.fav; }
+  function loadOld(id, cb, refresh) {
+    if (window.OBS_OLD_BY[id] && !refresh) { if (cb) cb(); return; }
+    if (oldLoading[id]) return;
+    oldLoading[id] = true;
+    var sc = document.createElement("script");
+    sc.src = "data/" + id + "/data-old.js?t=" + Math.floor(Date.now() / (refresh ? 60000 : 3600000));
+    sc.onload = sc.onerror = function () {
+      oldLoading[id] = false;
+      if (!window.OBS_OLD_BY[id]) window.OBS_OLD_BY[id] = { generatedAt: new Date().toISOString(), items: [] };
+      if (TOPIC.id === id && window.OBS_DATA_BY[id]) {
+        DATA = withOld(window.OBS_DATA_BY[id], id); index(); applyCatColors(); render();
+      }
+      if (cb) cb();
+    };
+    document.head.appendChild(sc);
+  }
   function topicById(id) { return TOPICS.find(function (t) { return t.id === id; }); }
   function splitHash() {
     // "#ai&p=3&c=modelli" -> argomento "ai" + filtri; "#p=3" (vecchi link) -> solo filtri
@@ -731,7 +768,7 @@
     $("#feed").textContent = "";
     loadTopicData(t.id, function (d) {
       if (TOPIC.id !== t.id) return;
-      DATA = d; PRESETS = DATA.presets || [];
+      DATA = withOld(d, t.id); PRESETS = DATA.presets || [];
       index(); applyCatColors();
       var last = LS.tget("lastFilters", "");
       if (filters) F = parse(filters);

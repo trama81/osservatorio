@@ -192,7 +192,9 @@ I valori tra parentesi sono quelli di Bitcoin: ogni argomento li fissa nel propr
 ### 4.12 Scrittura dei file (`write_topic`, `write_index`)
 `data/<id>/data.js` assegna `window.OBS_DATA_BY["<id>"]` con:
 `topic`, `generatedAt`, `translation`, `ai`, `categories`, `genres`, `presets`, `sources`
-(con esito e numero di notizie), `stories` e `items`.
+(con esito e numero di notizie), `stories` e `items` (solo gli ultimi 7 giorni, `RECENT_DAYS`).
+`data/<id>/data-old.js` assegna `window.OBS_OLD_BY["<id>"]` con `generatedAt` e gli `items` più vecchi
+di 6 giorni (un giorno di sovrapposizione con `data.js`, così nessuna notizia si perde tra due giri).
 
 Campi compatti di ogni notizia:
 
@@ -242,7 +244,9 @@ File: `.github/workflows/weekly-report.yml`, `scripts/weekly_report.py`, `script
 ## 7. Come il sito usa i dati
 `index.html` carica `data/topics.js`, poi `app.js` carica il `data.js` dell'argomento scelto e, quando serve,
 `reports.js`. Ogni 60 secondi `app.js` riscarica `data.js` e `topics.js` senza cache: se `generatedAt` è
-cambiato ridisegna la pagina e segnala le notizie nuove. Preferiti, filtri e impostazioni stanno nel
+cambiato ridisegna la pagina e segnala le notizie nuove. `data-old.js` si scarica solo quando servono notizie
+più vecchie di 7 giorni (periodo 30 giorni, "Solo preferiti", una vicenda con notizie vecchie); le due liste
+si uniscono togliendo i doppioni, e se la pagina resta aperta i giorni precedenti si riscaricano ogni 6 ore. Preferiti, filtri e impostazioni stanno nel
 `localStorage` del browser, separati per argomento. Dopo modifiche ad `app.js` o `styles.css` va aumentato
 `?v=` in `index.html` (cache di Pages di 10 minuti).
 
