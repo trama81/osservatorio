@@ -799,6 +799,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"219121f5fe21": {
+"id": "219121f5fe21",
+"s": "stacker",
+"u": "https://www.bbc.com/news/articles/c699eeg377vgo",
+"d": 1797594959,
+"to": "Five countries first to receive cash from UN loss and damage climate fund",
+"so": "",
+"lang": "en",
+"seen": 1797598845
+},
 "21badddfa840": {
 "id": "21badddfa840",
 "s": "btcmag",
@@ -4098,6 +4108,16 @@
 "so": "[-- Attachment 1: Type: text/plain, Size: 4445 bytes --] Hi Shannon, I ran the §18.3 MuSig2 example on a fresh Bitcoin Core 31.1 regtest. The tr(musig(...)) descriptor and both PSBT signing rounds worked, and the finalized transaction was accepted into the mempool. One detail I had to infer was the funding amount.",
 "lang": "en",
 "seen": 1797595112
+},
+"b5248c7b5e9f": {
+"id": "b5248c7b5e9f",
+"s": "decrypt",
+"u": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+"d": 1797598558,
+"to": "Why Bitcoin's $40K Zone Is 'a Level to Watch Rather Than a Line to Defend'",
+"so": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+"lang": "en",
+"seen": 1797598845
 },
 "b6064c793f3d": {
 "id": "b6064c793f3d",

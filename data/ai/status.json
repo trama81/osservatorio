@@ -31,7 +31,7 @@
  },
  "deepmind": {
   "err": null,
-  "n": 100,
+  "n": 5,
   "ok": true
  },
  "filippo": {
@@ -101,7 +101,7 @@
  },
  "mistral": {
   "err": null,
-  "n": 73,
+  "n": 74,
   "ok": true
  },
  "mitnews": {
