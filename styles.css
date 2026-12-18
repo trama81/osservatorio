@@ -225,3 +225,17 @@ body.filters-collapsed .filters { display: none; }
 .mine-chip .x { padding: 4px 8px; color: var(--muted); border-left: 1px solid var(--line); }
 .presets button.saved .del { margin-left: 6px; opacity: .6; padding: 0 2px; }
 .presets button.saved .del:hover { opacity: 1; }
+
+/* icona tema: luna nel tema chiaro, sole nel tema scuro */
+#btn-theme { display: inline-flex; align-items: center; justify-content: center; }
+#btn-theme .ico-sun { display: none; }
+[data-theme="dark"] #btn-theme .ico-sun { display: block; }
+[data-theme="dark"] #btn-theme .ico-moon { display: none; }
+/* Come funziona */
+.how-src { margin: 0 0 8px; font-size: 14px; }
+.how-src summary { cursor: pointer; color: var(--accent-ink); }
+.how-src ul { columns: 2; column-gap: 20px; padding-left: 18px; margin: 6px 0; }
+.how-src li { break-inside: avoid; }
+.how-src .off { color: var(--muted); }
+kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; background: var(--chip); }
+@media (max-width: 600px) { .how-src ul { columns: 1; } }

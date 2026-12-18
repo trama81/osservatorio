@@ -431,7 +431,7 @@
       inp.value = ""; inp.hidden = true; render();
     });
     $("#mf-name").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); $("#btn-save-filter").click(); } });
-    $("#btn-how").addEventListener("click", function () { $("#dlg-how").showModal(); });
+    $("#btn-how").addEventListener("click", function () { renderHowSources(); $("#dlg-how").showModal(); });
     $("#btn-settings").addEventListener("click", function () { $("#dlg-settings").showModal(); });
     $("#btn-theme").addEventListener("click", function () { settings.dark = !settings.dark; saveSettings(); });
     $("#btn-open-filters").addEventListener("click", function () { $("#filters").classList.add("open"); });
@@ -461,8 +461,19 @@
     $("#btn-collapse-filters").setAttribute("aria-expanded", on ? "false" : "true");
     LS.set("settings", settings);
   }
+  function renderHowSources() {
+    var ul = $("#how-sources"); ul.textContent = "";
+    var src = DATA.sources.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
+    $("#how-nsrc").textContent = String(src.length);
+    src.forEach(function (s) {
+      ul.appendChild(h("li", { class: s.ok ? "" : "off", title: s.ok ? "" : "Non raggiungibile all'ultimo aggiornamento" },
+        s.name + " (" + s.site + ")" + (s.ok ? "" : " · non raggiungibile")));
+    });
+  }
   function saveSettings() {
     document.documentElement.dataset.theme = settings.dark ? "dark" : "light";
+    var tb = $("#btn-theme"), lab = settings.dark ? "Passa al tema chiaro" : "Passa al tema scuro";
+    tb.setAttribute("aria-label", lab); tb.title = lab;
     $("#s-dark").checked = settings.dark;
     LS.set("settings", settings);
     if (TOPIC) applyAccent();
