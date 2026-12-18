@@ -335,7 +335,8 @@
 "to": "Bitcoin Core 30.5 released",
 "so": "Bitcoin Core version 30.5 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "0c62fb6aedea": {
 "id": "0c62fb6aedea",
@@ -831,7 +832,8 @@
 "to": "Intelligent Mining, Volume II — Part 1: The Gearbox on the S21 Pro",
 "so": "In this blog post, we put the S21 Pro’s nine LuxOS gears on real ERCOT West Zone prices and show where an intelligent fleet actually runs.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "1bc2dc061310": {
 "id": "1bc2dc061310",
@@ -1159,6 +1161,16 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"23c315e3cbcc": {
+"id": "23c315e3cbcc",
+"s": "sec",
+"u": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+"d": 1797628359,
+"to": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+"so": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+"lang": "en",
+"seen": 1797634943
+},
 "23cabc10f8a9": {
 "id": "23cabc10f8a9",
 "s": "criptovaluta",
@@ -1199,7 +1211,8 @@
 "to": "Luxor Hashrate Lookback Series — November 2026",
 "so": "November 2026’s hashrate and hashprice trends, forward market participation, trading activity and contract performance.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "249b5f06f4cb": {
 "id": "249b5f06f4cb",
@@ -1690,7 +1703,8 @@
 "to": "Practical Quantum Safe Bitcoin",
 "so": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 50 Comments: 55",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "sicurezza"
 },
 "3807ad6c48f5": {
 "id": "3807ad6c48f5",
@@ -1786,7 +1800,8 @@
 "to": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
 "so": "The Securities and Exchange Commission today charged eight Colorado-based entities, likely operated by individuals located overseas, for defrauding U.S. investors out of more than $37 million. The defendants allegedly lured investors to believe they were…",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "3ae866dfddc0": {
 "id": "3ae866dfddc0",
@@ -1868,7 +1883,8 @@
 "to": "Analyzing the Broad Market Sell-Off",
 "so": "",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "macro"
 },
 "3d9469740dd4": {
 "id": "3d9469740dd4",
@@ -1878,7 +1894,8 @@
 "to": "Strategy Watch #10",
 "so": "Our monthly analysis of strategy performance and capital flows in digital assets. We examine fund returns, structured product trends, and allocator shifts to reveal how institutional demand and exposure are evolving across crypto markets.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "3da5a2017817": {
 "id": "3da5a2017817",
@@ -1931,7 +1948,8 @@
 "to": "The Canary in the Coal Mine",
 "so": "Bitcoin gave back the NVIDIA rally within hours, and stocks are starting to follow. Price is back at the summer lows. Leverage is mostly cleared and losses are the heaviest since FTX, but US buyers are missing. Every past bear market went below the Realized Price, now at $53.2K.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "macro"
 },
 "3e9e9386f6b5": {
 "id": "3e9e9386f6b5",
@@ -2184,7 +2202,8 @@
 "to": "The call to action - and a plan.",
 "so": "",
 "lang": "en",
-"seen": 1797609745
+"seen": 1797609745,
+"ac": "governance"
 },
 "46890366a75d": {
 "id": "46890366a75d",
@@ -2380,7 +2399,8 @@
 "to": "Institutional Holdings of Bitcoin ETPs Reach New All-Time High",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "etf"
 },
 "4cd0fd91af37": {
 "id": "4cd0fd91af37",
@@ -2486,7 +2506,8 @@
 "to": "Bitcoin Optech Newsletter #434",
 "so": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "4e8bf6ff7741": {
 "id": "4e8bf6ff7741",
@@ -2642,7 +2663,8 @@
 "to": "Bitcoin Core 31.3 released",
 "so": "Bitcoin Core version 31.3 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "534818e3f8d0": {
 "id": "534818e3f8d0",
@@ -2724,7 +2746,8 @@
 "to": "Intelligent Mining, Volume II — Part 4: The Stack That Executes",
 "so": "In this blog post, we cover the software and the retail provider that turn market signals into machine decisions: Commander and Luxor Energy.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "58e860af68ae": {
 "id": "58e860af68ae",
@@ -3019,7 +3042,8 @@
 "to": "Bitcoin's Path to Quantum Resistance",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "6230e9bae8c6": {
 "id": "6230e9bae8c6",
@@ -3214,7 +3238,8 @@
 "to": "The Intelligent Miner, Volume II: From the Machine to the Megawatt",
 "so": "A new edition of our guide to intelligent mining: the S21 Pro’s gearbox, the grid’s four layers of value, and the stack that executes them.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "69f115acb15e": {
 "id": "69f115acb15e",
@@ -3318,7 +3343,8 @@
 "to": "BTC Market Pulse: Week 48",
 "so": "Bitcoin trades near $63k on Monday after a weekly slide of about 6%. Leverage was flushed and ETF outflows hit the heaviest since July, while short-term holders sit at a deep loss and momentum stays oversold.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "6eea3324faef": {
 "id": "6eea3324faef",
@@ -3943,7 +3969,8 @@
 "to": "Intelligent Mining, Volume II — Part 2: The Grid Is the Second Stage",
 "so": "In this blog post, we cover how an ERCOT price is built, who gets paid for congestion, and how one interval sets a month’s credit.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "85ca12ef2ec7": {
 "id": "85ca12ef2ec7",
@@ -4166,7 +4193,8 @@
 "to": "Fear at the Floor",
 "so": "Bitcoin is testing the $54K-$59K band, which it fell through twice in 2021 and which has held every sell-off since 2024. The selling has run long, fear is high and options price no extra movement. We lean bullish while the band holds; a weekly close below $54K could open a multi-year downtrend.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "8c426ca99bb2": {
 "id": "8c426ca99bb2",
@@ -4228,7 +4256,8 @@
 "to": "Intelligent Mining, Volume II — Part 3: Coincident Peaks, Ancillary Services and SPP",
 "so": "In this blog post, we cover the transmission charge set by four intervals a year, the move to twelve, and getting paid to stand ready.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "8e5a65b60183": {
 "id": "8e5a65b60183",
@@ -4311,7 +4340,8 @@
 "to": "Bitcoin Optech Newsletter #432",
 "so": "This week’s newsletter summarizes an analysis of decentralized mining pool payouts, describes the disclosure of a fixed denial-of-service vulnerability in Eclair, and links to continued discussion about whether stale tip relay should include block data.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "protocollo"
 },
 "917a705a1808": {
 "id": "917a705a1808",
@@ -4802,7 +4832,8 @@
 "to": "CVE-2026-117348 - Node stall through duplicate orphan announcements",
 "so": "A peer could stop a node from processing blocks and transactions temporarily by repeatedly announcing an orphan transaction with many missing parents. A fix was released in Bitcoin Core versions 30.5, 31.3 and 32.1. Affected versions are 29.0 to 29.5, 30.0 to 30.4 and 31.0 to 31.2.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "a28b7d2ef05b": {
 "id": "a28b7d2ef05b",
@@ -5146,7 +5177,8 @@
 "to": "BTC Looks Directionless After 7 Weeks of Losses",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "b0b896e68bc2": {
 "id": "b0b896e68bc2",
@@ -5283,7 +5315,8 @@
 "to": "CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "b3be4a76b0b1": {
 "id": "b3be4a76b0b1",
@@ -5442,7 +5475,8 @@
 "to": "Hashprice At All Time Lows, So Far",
 "so": "How Can Miners Utilize the Hashrate Forward Curve?",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "b8665ee0b15b": {
 "id": "b8665ee0b15b",
@@ -5514,7 +5548,8 @@
 "to": "Hashrate Index Roundup (November 23, 2026)",
 "so": "Your weekly mining metrics.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mining"
 },
 "bb5c29bd5b11": {
 "id": "bb5c29bd5b11",
@@ -6043,7 +6078,8 @@
 "to": "MARKETS",
 "so": "",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "c95cbf15df9a": {
 "id": "c95cbf15df9a",
@@ -6208,7 +6244,8 @@
 "to": "Bitcoin Optech Newsletter #433",
 "so": "This week’s newsletter describes a vulnerability affecting older versions of Bitcoin Core, summarizes the disclosure of a denial-of-service vulnerability in Core Lightning, and relays discussion about refreshing the BIP editor team.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "sicurezza"
 },
 "cdcb16c7c56b": {
 "id": "cdcb16c7c56b",
@@ -6572,7 +6609,8 @@
 "to": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
 "so": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "d82c15852e82": {
 "id": "d82c15852e82",
@@ -6855,7 +6893,8 @@
 "to": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
 "so": "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 222 Comments: 52",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "protocollo"
 },
 "e1dc9bae8138": {
 "id": "e1dc9bae8138",
@@ -7166,7 +7205,8 @@
 "to": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
 "so": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "policy"
 },
 "eb8bd7a9395c": {
 "id": "eb8bd7a9395c",
@@ -7375,7 +7415,8 @@
 "to": "BTC Market Pulse: Week 50",
 "so": "Bitcoin trades near $47k on Monday after a violent break lower. Heavy turnover, flushed leverage and deep holder losses carry the marks of capitulation, with no clear sign yet of durable demand.",
 "lang": "en",
-"seen": 1797593707
+"seen": 1797593707,
+"ac": "mercato"
 },
 "f417f6bbf990": {
 "id": "f417f6bbf990",
@@ -7472,7 +7513,8 @@
 "to": "Bitcoin drops below $50k on fears AI will crack its encryption",
 "so": "Article URL: https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html Comments URL: https://news.ycombinator.com/item?id=50765013 Points: 53 Comments: 33",
 "lang": "en",
-"seen": 1797593960
+"seen": 1797593960,
+"ac": "sicurezza"
 },
 "f7efea7058b2": {
 "id": "f7efea7058b2",

@@ -16,7 +16,7 @@
  },
  "bleeping": {
   "err": null,
-  "n": 13,
+  "n": 12,
   "ok": true
  },
  "btcmag": {
@@ -86,7 +86,7 @@
  },
  "esma": {
   "err": null,
-  "n": 33,
+  "n": 32,
   "ok": true
  },
  "fidelity": {
