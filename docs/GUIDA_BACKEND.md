@@ -50,9 +50,9 @@ File: `.github/workflows/update-data.yml`.
 
 **Quando parte**
 - su `push` a `main` che tocca `config/**` o `scripts/**` (modifica delle fonti = rigenerazione immediata);
-- da se stesso, ogni 15 minuti: a fine giro aspetta il prossimo quarto d'ora + 2 minuti e rilancia
+- da se stesso, ogni 30 minuti: a fine giro aspetta la prossima mezz'ora (:00 o :30) + 2 minuti e rilancia
   `workflow_dispatch` (catena). Serve perché il cron di GitHub qui non è mai partito;
-- dal cron `2,17,32,47 * * * *`, tenuto come riserva per far ripartire la catena;
+- dal cron `2,32 * * * *`, tenuto come riserva per far ripartire la catena;
 - a mano da Actions → Aggiorna notizie → Run workflow (se la catena si interrompe).
 
 `concurrency: update-data` impedisce giri paralleli: al massimo uno in corso e uno in attesa.
@@ -139,7 +139,7 @@ Facoltativa e sempre sopra le parole chiave, che restano motore di base e ripieg
 - **Modelli**: `gemini-3.5-flash-lite`, poi `gemini-3.1-flash-lite`. Un modello che sbaglia non si riprova
   nello stesso giro.
 - **Quota** (`data/gemini_usage.json`, giorno = mezzanotte di Los Angeles):
-  - oltre 350 chiamate → modalità *oraria* (solo nei giri dei primi 15 minuti dell'ora);
+  - oltre 350 chiamate → modalità *oraria* (solo nel giro dei primi 15 minuti dell'ora, cioè quello delle :02);
   - oltre 450 → pausa fino al giorno dopo;
   - HTTP 429 → pausa fino al giorno dopo; 400/401/403 → pausa con "controllare la chiave".
 - Lo stato (attiva, oraria, in pausa, disattivata) e la quota di notizie classificate da Gemini vs parole

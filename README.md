@@ -29,7 +29,7 @@ data/<id>/status.json               stato di ogni sorgente all'ultimo aggiorname
 data/topics.js                      riepilogo per i riquadri in alto
 data/translations.json              cache delle traduzioni (comune a tutti gli argomenti)
 index.html, app.js, styles.css      interfaccia (nessuna dipendenza)
-.github/workflows/update-data.yml   aggiornamento automatico ogni ora
+.github/workflows/update-data.yml   aggiornamento automatico ogni 30 minuti
 ```
 
 ## Aggiungere un argomento
@@ -105,8 +105,8 @@ python3 scripts/build_data.py --topic ai --no-translate
 
 Dopo una modifica a `app.js` o `styles.css` aumenta il numero `?v=` in `index.html`, così i browser non usano la copia vecchia (GitHub Pages la tiene in cache 10 minuti).
 
-Il workflow `update-data.yml` gira ogni ora e committa `data/` solo se cambia.
+Il workflow `update-data.yml` gira ogni 30 minuti e committa `data/` solo se cambia.
 Per pubblicare con GitHub Pages (gratuito solo per repo pubblici): Settings → Pages → Deploy from a
-branch → `main` / root. Con il repo pubblico si può portare il cron a ogni 15 minuti.
+branch → `main` / root.
 
 Non è consulenza finanziaria. Titoli e contenuti appartengono alle rispettive fonti.
