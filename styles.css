@@ -116,7 +116,9 @@ a:hover { color: var(--accent-ink); }
 
 /* layout */
 .layout { max-width: 1280px; margin: 0 auto; padding: 14px 24px 40px; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 24px; }
-.filters { position: sticky; top: 12px; align-self: start; max-height: calc(100vh - 24px); overflow-x: hidden; overflow-y: auto; padding-right: 10px; }
+.filters { position: sticky; top: 12px; align-self: start; max-height: calc(100vh - 24px); overflow-x: hidden; overflow-y: auto; padding-right: 10px;
+  /* 4 px a sinistra per non tagliare il bordo blu dei campi selezionati, senza spostare il contenuto */
+  padding-left: 4px; margin-left: -4px; }
 .filters-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; }
 .filters h2 { font-size: 15px; margin: 0 0 6px; }
 #btn-expand-filters { font-weight: 700; }
@@ -228,7 +230,7 @@ a:hover { color: var(--accent-ink); }
   .top { flex-wrap: wrap; }
   .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .only-mobile { display: inline-block; }
-  .filters { position: fixed; inset: 0 25% 0 0; max-height: none; background: var(--bg); z-index: 20; padding: 16px; transform: translateX(-105%); transition: transform .2s; border-right: 1px solid var(--line); }
+  .filters { position: fixed; inset: 0 25% 0 0; max-height: none; background: var(--bg); z-index: 20; padding: 16px; margin-left: 0; transform: translateX(-105%); transition: transform .2s; border-right: 1px solid var(--line); }
   .filters.open { transform: none; }
   #btn-how { display: none; }
 }
