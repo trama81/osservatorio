@@ -485,6 +485,8 @@
     var ul = $("#how-sources"); ul.textContent = "";
     var src = DATA.sources.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
     $("#how-nsrc").textContent = String(src.length);
+    var nOk = src.filter(function (s) { return s.ok; }).length;
+    $("#how-ok").textContent = "Fonti raggiungibili all'ultimo aggiornamento: " + nOk + " su " + src.length + ".";
     var ai = DATA.ai, tot = ai ? ai.gemini + ai.kw : 0;
     var how = $("#how-ai");
     how.classList.toggle("ai-warn", !!ai && ai.state !== "disattivata" && (ai.kw > 0 || ai.state !== "attiva"));
@@ -874,6 +876,7 @@
       var t = el.dataset.topic;
       el.hidden = !(t === TOPIC.id || (t === "*" && !document.querySelector('[data-topic="' + TOPIC.id + '"]')));
     });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-topic-note]"), function (el) { el.hidden = el.dataset.topicNote.split(" ").indexOf(TOPIC.id) < 0; });
     Array.prototype.forEach.call(document.querySelectorAll("[data-topic-name]"), function (el) { el.textContent = TOPIC.name; });
     Array.prototype.forEach.call(document.querySelectorAll("[data-topic-about]"), function (el) { el.textContent = TOPIC.about || ""; });
     applyAccent();
