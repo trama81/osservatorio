@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=33">
+<link rel="stylesheet" href="styles.css?v=34">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -96,10 +96,13 @@
       <ul class="checks sources" id="f-src"></ul>
     </div>
 
-    <div class="fgroup">
+    <div class="fgroup" id="save-view">
       <h3>Salva una vista</h3>
       <p class="muted small-note">Salva la combinazione di filtri attuale: comparirà in alto, tra le viste.</p>
-      <input type="text" id="mf-name" class="mf-name" placeholder="Nome della vista" maxlength="40" hidden>
+      <div class="mf-row" id="mf-row" hidden>
+        <input type="text" id="mf-name" class="mf-name" placeholder="Nome della vista" maxlength="40">
+        <button type="button" class="mf-close" id="mf-close" aria-label="Chiudi" title="Chiudi">×</button>
+      </div>
       <button type="button" class="btn small" id="btn-save-filter">Salva vista</button>
     </div>
 
@@ -182,6 +185,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=33"></script>
+<script src="app.js?v=34"></script>
 </body>
 </html>
