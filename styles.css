@@ -105,7 +105,7 @@ a:hover { color: var(--accent-ink); }
 [data-theme="dark"] .up { color: #4ade80; } [data-theme="dark"] .down { color: #f87171; }
 
 /* breaking */
-.breaking { margin: 4px 0 8px; }
+.breaking { margin: 8px 0; }
 .breaking-box { border: 1px solid var(--accent); border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 8%, var(--panel)); padding: 10px 14px; }
 .breaking-box h2 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-ink); }
 .breaking-box ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
@@ -156,7 +156,7 @@ a:hover { color: var(--accent-ink); }
 .newbar button { font: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; color: inherit; }
 
 /* feed */
-.day-h { position: sticky; top: 0; background: var(--bg); z-index: 1; font-size: 13px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); padding: 10px 0 6px; margin: 6px 0 0; border-bottom: 1px solid var(--line); }
+.day-h { position: sticky; top: 0; background: var(--bg); z-index: 1; font-size: 13px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); padding: 10px 0 6px; margin: 6px 0 0; }
 .card {
   position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 12px 14px 10px 16px; margin: 8px 0; box-shadow: var(--shadow);
