@@ -117,7 +117,7 @@ a:hover { color: var(--accent-ink); }
 /* layout */
 .layout { max-width: 1280px; margin: 0 auto; padding: 14px 24px 40px; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 24px; }
 .filters { position: sticky; top: 12px; align-self: start; max-height: calc(100vh - 24px); overflow: auto; padding-right: 6px; }
-.filters-head { display: flex; justify-content: space-between; align-items: center; }
+.filters-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; }
 .filters h2 { font-size: 15px; margin: 0 0 6px; }
 #btn-expand-filters { font-weight: 700; }
 .fgroup { border-top: 1px solid var(--line); padding: 10px 0; }
