@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 65,
   "ok": true
  },
  "cftc": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1797669143,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptonomist": {
   "down": null,
@@ -116,7 +116,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 21,
   "ok": true
  },
  "glassnode": {

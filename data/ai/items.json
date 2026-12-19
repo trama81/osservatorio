@@ -496,6 +496,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"0525541bdffe": {
+"id": "0525541bdffe",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHelR5alNUTFRpa3hDTkZWLUN4eFo1bnlLQTJjZF9memZEMTVqRnhnMXFyajR3TkJrNFZfT1UxQ0pDcXlISVlXdG1zR0NZTnNMdjROZXJYSDgtZkM2Zy1NS245NVF1blVNX0NEc1dBbzRTM0FZVWRTQ1dyWVg?oc=5",
+"d": 1797549480,
+"to": "Opinion | Sam Altman Can Save Us From Himself",
+"so": "",
+"lang": "en",
+"seen": 1797669143
+},
 "054a85e5f8e0": {
 "id": "054a85e5f8e0",
 "s": "wsj",
@@ -2130,6 +2140,17 @@
 "lang": "en",
 "seen": 1797605239
 },
+"1b4802f3a4f4": {
+"id": "1b4802f3a4f4",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mUXZfMS1Da3h6b2FiY1F2Z0wtWGtWbzU0NGZuRElOR3dJc0ptUnAxRHpNem1SQzRHd1pDZ2M2cm14ZndTSEViN0UySkROa2ZDOU9RTEpueXV2a01FTFhWclZ6dU9Gbm5wdGc?oc=5",
+"d": 1797622009,
+"to": "You can now enter PINs and API keys in a secure form",
+"so": "",
+"lang": "en",
+"seen": 1797669143,
+"ac": "strumenti"
+},
 "1b781dab3d09": {
 "id": "1b781dab3d09",
 "s": "wsj",
@@ -3451,6 +3472,17 @@
 "lang": "en",
 "seen": 1797631342,
 "ac": "prodotti"
+},
+"2c4f94e84f76": {
+"id": "2c4f94e84f76",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEdvR1cwdTB2S0UyUVBseUY1NlhTWkNDMG9veVZvUHBScUs3Qi1CZURMVkFRUGVIUVlNQm9qVFp3LXB1QWZtRFdKZXZKZHhLZURJUkczWmJLRGo2NUt3QUpVdlBBWmFiNmwySGFPVmN2TTY4a0dGNmJUeEVqTkVXX01UdUcxckZ1VlFQM3dTR2VwdkRvbE53?oc=5",
+"d": 1797543840,
+"to": "Tech Stocks Soar as Investors Rush Back in to AI",
+"so": "",
+"lang": "en",
+"seen": 1797669143,
+"ac": "business"
 },
 "2caeab0d1c20": {
 "id": "2caeab0d1c20",
@@ -8057,6 +8089,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"66df87d8892d": {
+"id": "66df87d8892d",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1VlVnZIYkUwTEx1MUdtdVotSHFNa2RrSlVSQmRHbXhNTVBwNE10WElaWERacTBqeDdpc0E2UlNxVjlnTXl1Mm5xNU9aRGJVS1I5dFJrdHZfNHJqRnREVXZPNjVEaGcxZFZ6WTBvWlRoMHRfdWpPa0ZfbTNJeHgxcDBjZGVoVUsy?oc=5",
+"d": 1797535560,
+"to": "Cyber Risk Gets Trickier to Manage",
+"so": "",
+"lang": "en",
+"seen": 1797669143
+},
 "66f200d06a8c": {
 "id": "66f200d06a8c",
 "s": "axios",
@@ -8482,6 +8524,16 @@
 "seen": 1797660144,
 "ac": "evaluation"
 },
+"6d5f3817560e": {
+"id": "6d5f3817560e",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZmtkeWd0LUx4RkdtMnVkSXNwOGtZOTl0dG1qRHNTdDVkNWJ4WjY1cFVxTmc1SEZnbzh3NlhaTXF6YjZJY2VmTExibV9HYV9ENXRZdGhxTnNKS18tSWhubGh4bTlVbkRMQzlUUTdwX01OQXpNU1Z5TlRwaVlHMzdJR3lzdmQwQzFqZk56MDRpOWZnY255bHg0Vkk1WXp6NlNJX0ltV3ZMaS1ObWEwbHIwdkw1djZEaHNoLWZSekkzdFZ4SXBPVmFYaDhuam8zX3FNejJUaWh0Zm01U2x6a1JvV0c0dFZUQk9ST0g3VlNUbVJkdXFCTVFzSVkwSHp3MDRqcW9PdFg0TVY5c1NhOWc?oc=5",
+"d": 1797625158,
+"to": "«No, però c'ho la maglietta»: il videoclip del brano di Lillo Petrolo presentato a «Sarà Sanremo»",
+"so": "",
+"lang": "it",
+"seen": 1797669143
+},
 "6d7b29daeff3": {
 "id": "6d7b29daeff3",
 "s": "epoch",
@@ -8829,6 +8881,22 @@
 "lang": "en",
 "seen": 1797640343
 },
+"71896b8fe1ba": {
+"id": "71896b8fe1ba",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QQnVTTVF5YjRuR2tFeEtmLU9yVDFHdVQwdlNaTnNxVDlVTEs3QlFDSFJCV3MzM1FhdmZXdXF6SEQ5UmRYSUkzSGVWNlZzLVdOV2c5cGxWWm8xS0lBVmczUTBCTVRkY1RBUkE?oc=5",
+"d": 1797624292,
+"to": "Auto mode changes on February 16, 2027",
+"so": "",
+"lang": "en",
+"seen": 1797669143,
+"ac": "strumenti",
+"ev": {
+"d": "2027-02-16",
+"t": "Modifiche alla modalità automatica di Anthropic",
+"k": "aggiornamento"
+}
+},
 "71a8ffa87fbc": {
 "id": "71a8ffa87fbc",
 "s": "corriere",
@@ -9166,6 +9234,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"767c0be41624": {
+"id": "767c0be41624",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMV8zcUhsOHR2NkExXzRubUpwNlBwVjNNcnFhdHhVTnZLV2NHSTAyRUpLUG1PZnpZNGFuVzZNYUc2WHdRYVR6TVI4cHFydjBxdk1Xa1d1YVMxNzllem5IYjFialBQVFhONmpnZllidnhzYTYyM3dSVVdENXhrb3F5dnNCU1hpcUpZN1NuUDExcGJQTk5HWkFYM09iVEp5MEhjb0s5ejNoTFlJTnRzc2J0NDk5NA?oc=5",
+"d": 1797566700,
+"to": "Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight",
+"so": "",
+"lang": "en",
+"seen": 1797669143
 },
 "769e6a5e87da": {
 "id": "769e6a5e87da",
@@ -10702,6 +10780,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797634943
+},
+"8d3409219d68": {
+"id": "8d3409219d68",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+"d": 1797666605,
+"to": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+"so": "",
+"lang": "en",
+"seen": 1797669143,
+"ac": "business"
 },
 "8d3b1ef22f9d": {
 "id": "8d3b1ef22f9d",
@@ -16915,6 +17004,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797624143
+},
+"e059eccc6a17": {
+"id": "e059eccc6a17",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
+"d": 1797528360,
+"to": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials",
+"so": "",
+"lang": "en",
+"seen": 1797669143
 },
 "e06b1fae95a5": {
 "id": "e06b1fae95a5",
