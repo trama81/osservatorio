@@ -1,0 +1,339 @@
+{
+  "_note": "Regole di classificazione. Tutte le espressioni sono regex Python, case-insensitive, applicate a titolo + sommario originali (il titolo pesa di piu'). Le sigle corte sono dentro (?-i:...) cioe' valgono solo in maiuscolo, e con \\b (parola intera) per non trovarle dentro altre parole (es. PAC in 'capacita'). topic_rx = parla di finanza personale (fonti con filter:true); broad_rx = finanza in senso ampio (le voci che lo toccano ma non topic_rx finiscono tra le scartate 'fuori tema' invece di sparire); offtopic_rx = fuori perimetro. Gli scarti valgono sul titolo; con \"src\" solo per quelle fonti.",
+  "_focus": "Finanza personale: notizie, analisi e novita' normative con impatto concreto sulle decisioni finanziarie quotidiane di una persona o di una famiglia (risparmio, investimenti, previdenza, fisco, credito, economia familiare). Regole e fonti proposte da Mattia (19 dic 2026).",
+  "window_days": 30,
+  "title_weight": 3,
+  "topic_rx": "finanz[ai]|risparm|investiment|investitor|portafoglio|patrimoni|conto corrente|conti correnti|conto deposito|conti deposito|cointestat|\\bmutu[oi]\\b|pension|previdenz|\\bfisc|\\btasse\\b|tassazion|tribut|imposta|assicura|polizz|prestit|finanziament[oi] (personal|auto|finalizzat|rateal)|stipend|busta paga|salari|inflazion|\\btassi\\b|\\bbanc(a|he)\\b|bancari|pagament|bonific|(?-i:\\bETF|\\bETP\\b|\\bBTP|\\bBOT\\b|\\bPAC\\b|\\bTFR\\b|\\bISEE\\b|\\bIRPEF\\b|\\bIMU\\b|\\bINPS\\b|\\bNASpI\\b|\\bBCE\\b|\\bTAEG\\b|\\bCONSOB\\b|\\bIVASS\\b|\\bCOVIP\\b)|fondi comuni|fondi? pension|obbligazion|\\bazioni\\b|titoli di stato|detrazion|deduzion|\\bbonus\\b|\\b730\\b|assegno unico|card anziani|carta (di credito|di debito|prepagata|dedicata)|rottamazione|cartell(a|e) esattorial|riscossione|consumator|truff|\\bfrod[ei]\\b|phishing|abusivism|educazione finanziaria|financial literacy|personal finance|savings|investing|investors?\\b|retirement|pensions?\\b|mortgage|insurance|interest rates?|monetary policy|politica monetaria|tax relief|household|consumer|assegn[oi] (sociale|unico|di inclusione|pensionistic)|cedolino|invalidit|caregiver|congedo|indennit|naspi|proiezioni macroeconomiche|crescita economica|(?-i:\\bPIL\\b)|digital wallet|debito pubblico|aste (dei |di )?(titoli|btp|bot)|calendario delle aste|economic outlook|economy",
+  "broad_rx": "finanz[ae]|personal finance|risparm|investiment|banking|\\bbanc(a|he)\\b|mercati finanziari|financial markets|(?-i:\\bETF)|\\bfondi\\b|pension|previdenz|\\bmutu[oi]\\b|credito|prestiti|assicura|\\bfisc|tassazion|inflazion|\\btassi\\b|pagamenti|borsa|consumer finance|household finance|financial education|economia|economy",
+  "offtopic_rx": "bitcoin|criptovalut|\\bcrypto|blockchain|(?-i:\\bNFT)|\\btokens?\\b|memecoin|forex signals|segnali forex|scommess|\\bcasin[oò]\\b|trading bot|copy trading|leva 100x",
+  "offtopic_label": "Fuori perimetro",
+  "discard": [
+    {
+      "rx": "sponsored|partner content|contenuto sponsorizzato|pubbliredazionale|advertorial|paid partnership",
+      "why": "Contenuto sponsorizzato"
+    },
+    {
+      "rx": "miglior[ei] broker|miglior[ei] cont[oi]\\b|classifica dei broker|\\btop \\d+ (broker|ETF|azioni|conti)|best (brokers?|stocks|ETFs|savings accounts)|codice sconto|bonus di benvenuto|cashback esclusivo|apri un conto e ricevi|^promozioni",
+      "why": "Classifica o promozione commerciale"
+    },
+    {
+      "rx": "compra ora|investi subito|guadagna facilmente|rendimento garantito|profitto sicuro|zero rischi|segnale di acquisto|buy now\\b|guaranteed return|get rich|sure profit",
+      "why": "Promessa di rendimento o invito promozionale"
+    },
+    {
+      "rx": "price prediction|previsioni? di prezzo|target price|prezzo obiettivo|titolo da comprare|azioni da comprare|what to buy now|best stocks to buy|su cui puntare|idea di investimento",
+      "why": "Previsione speculativa o consiglio d'acquisto"
+    },
+    {
+      "rx": "webinar|podcast|livestream|diretta video|episode \\d+|registrazione dell'evento",
+      "why": "Evento o contenuto audio/video"
+    },
+    {
+      "rx": "oroscopo|\\blotto\\b|superenalotto|scommesse sportive|pronostici|casino online|reclamo e opinione",
+      "why": "Contenuto non pertinente"
+    },
+    {
+      "rx": "^(daily discussion|weekly discussion|thread settimanale|forum libero|off topic)",
+      "why": "Discussione ricorrente senza notizia specifica"
+    },
+    {
+      "rx": "^borsa:|^borse (europee|ue|asiatiche|di|in)\\b|piazza affari (chiude|apre|in rialzo|in calo|positiva|negativa)|^la finestra su piazza affari|^lo spread (apre|chiude)",
+      "why": "Bollettino di borsa"
+    },
+    {
+      "rx": "^N\\. ?\\d{4} ?-|temi di discussione|questioni di economia|situazione contabile|bilancia dei pagamenti|^mercato finanziario -|^finanza pubblica: fabbisogno|^moneta e banche|^statistiche",
+      "why": "Ricerca o statistica di routine",
+      "src": [
+        "bancaditalia"
+      ]
+    },
+    {
+      "rx": "^imprese (italiane|estere)|^lista (dei )?siti|prova di idoneità|^elenco",
+      "why": "Elenco o avviso amministrativo",
+      "src": [
+        "ivass"
+      ]
+    },
+    {
+      "rx": "^delibera n|^comunicato stampa del|area pubblica",
+      "why": "Atto senza titolo informativo",
+      "src": [
+        "consob"
+      ]
+    },
+    {
+      "rx": "^procedura per la nomina|livello dirigenz|^gara\\b|^avviso|\\bbando\\b|\\bG20\\b|\\bG7\\b|interpell",
+      "why": "Avviso amministrativo",
+      "src": [
+        "mef",
+        "fiscooggi"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "risparmio",
+      "label": "Risparmio",
+      "color": "#15803d",
+      "icon": "i-chart",
+      "ai": "Budget familiare, gestione delle spese, bollette, risparmio, fondo emergenze, potere d'acquisto delle famiglie.",
+      "rx": "risparm|budget|bilancio familiare|spese (familiar|delle famiglie)|gestione del denaro|fondo (di )?emergenz|fondo di riserva|accantonament|depositi bancari|potere d'acquisto|costo della vita|caro ?vita|bollett[ae]|\\bsavings?\\b|household budget|emergency fund|cost of living"
+    },
+    {
+      "id": "banche",
+      "label": "Banche & Pagamenti",
+      "color": "#0369a1",
+      "icon": "i-bank",
+      "ai": "Conti correnti e deposito, carte, commissioni bancarie, banche digitali, bonifici, pagamenti, tutela dei depositi.",
+      "rx": "conto corrente|conti correnti|conto deposito|conti deposito|cointestat|carta di credito|carte di credito|carta di debito|carta prepagata|commissioni bancarie|canone (del |di )?conto|bonific|(?-i:\\bIBAN\\b|\\bPSD[23]\\b|\\bFITD\\b)|tutela dei depositi|garanzia dei depositi|pagamenti digitali|pagamento elettronico|instant payment|digital wallet|open banking|banca digitale|neobank|bank account|savings account|bank fees|credit card|debit card|digital payments|deposit (insurance|guarantee)"
+    },
+    {
+      "id": "investimenti",
+      "label": "Investimenti",
+      "color": "#2563eb",
+      "icon": "i-chart",
+      "ai": "ETF, fondi, azioni, obbligazioni, BTP, PAC, diversificazione, rischio e rendimento. Priorita' a novita' di prodotto, costi, regole e dati utili al risparmiatore; non singoli titoli da comprare.",
+      "rx": "(?-i:\\bETF|\\bETP\\b|\\bETC\\b|\\bBTP|\\bBOT\\b|\\bCCT\\b|\\bPAC\\b|\\bTER\\b|\\bELTIF)|fondi comuni|fondi di investimento|\\bazioni\\b|azionari|obbligazion|titoli di stato|piano di accumulo|portafoglio|asset allocation|diversificazion|volatilità|drawdown|tracking error|replica (fisica|sintetica)|rendimento netto|rendiment|\\bcedol[ae]\\b|commissioni di gestione|costi degli investimenti|gestione patrimoniale|consulen(za|ti) finanziari|investment funds?|\\bbonds?\\b|stock market|portfolio|diversification|expense ratio|index funds?"
+    },
+    {
+      "id": "pensioni",
+      "label": "Pensioni & Previdenza",
+      "color": "#9333ea",
+      "icon": "i-users",
+      "ai": "Pensione pubblica, previdenza complementare, fondi pensione, TFR, contributi, riscatti, finestre e requisiti pensionistici.",
+      "rx": "pension|previdenz|quota \\d+|opzione donna|ape sociale|contribut(i|o) (previdenzial|volontari|figurativ)|contributiv[oi]|retributiv[oi]|uscita anticipata|vecchiaia|riscatto (della )?laurea|fondo pensione|fondi pensione|(?-i:\\bTFR\\b|\\bCOVIP\\b)|trattamento di fine rapporto|assegno sociale|cedolino|retirement|pension fund|social security"
+    },
+    {
+      "id": "casa",
+      "label": "Casa & Mutui",
+      "color": "#a16207",
+      "icon": "i-home",
+      "ai": "Mutui, tassi fissi e variabili, surroghe, acquisto casa, affitti, condominio, IMU, bonus edilizi e costi immobiliari.",
+      "rx": "\\bmutu[oi]\\b|surroga|rinegoziazion|tasso fisso|tasso variabile|rata del mutuo|estinzione anticipata|(?-i:\\bIRS\\b|\\bLTV\\b|\\bIMU\\b)|euribor|spread (del |sul )?mutuo|acquisto (della )?casa|prima casa|mercato immobiliare|immobil|prezzi delle case|affitt|locazion|cedolare secca|condomini|bonus (casa|ristrutturazion|mobili)|ecobonus|superbonus|agevolazioni edilizie|mortgage|home loan|housing market|\\brent\\b|property tax"
+    },
+    {
+      "id": "credito",
+      "label": "Prestiti & Debiti",
+      "color": "#c2410c",
+      "icon": "i-bank",
+      "ai": "Prestiti personali, finanziamenti, credito al consumo, carte revolving, pagamenti a rate, tassi applicati, debiti e sovraindebitamento.",
+      "rx": "prestit|finanziament[oi] (personal|auto|finalizzat|rateal)|credito al consumo|credito revolving|carta revolving|cessione del quinto|(?-i:\\bTAEG\\b|\\bTAN\\b|\\bBNPL\\b)|sovraindebitament|ristrutturazione del debito|consolidamento (dei )?debiti|morosità|insolvenz|debiti delle famiglie|buy now,? pay later|personal loan|consumer credit|credit card debt|debt consolidation|household debt|over-?indebtedness"
+    },
+    {
+      "id": "fisco",
+      "label": "Fisco",
+      "color": "#4f46e5",
+      "icon": "i-scale",
+      "ai": "IRPEF, dichiarazione dei redditi, 730, detrazioni, deduzioni, bonus fiscali, ISEE, cartelle e rottamazione, tassazione di investimenti e risparmi, legge di bilancio.",
+      "rx": "(?-i:\\bIRPEF\\b|\\bISEE\\b|\\bIVA\\b|\\b730\\b)|dichiarazione dei redditi|modello redditi|precompilata|detrazion|deduzion|aliquot|imposta sostitutiva|imposta di bollo|plusvalenz|minusvalenz|capital gains?|tassazion|regime (forfettario|amministrato|dichiarativo)|bonus fiscal|credito d'imposta|agenzia delle entrate|\\bfisc|\\btasse\\b|tribut|rottamazione|cartell(a|e)\\b|riscossione|legge di bilancio|manovra|tax return|income tax|tax deduction|tax credit|tax relief"
+    },
+    {
+      "id": "assicurazioni",
+      "label": "Assicurazioni",
+      "color": "#0f766e",
+      "icon": "i-shield",
+      "ai": "Polizze vita, salute, casa e auto, RC auto, coperture, franchigie, sinistri e tutela del patrimonio.",
+      "rx": "assicura|polizz|(?-i:\\bIVASS\\b|\\bLTC\\b)|rc ?auto|responsabilità civile|premio assicurativo|franchigia|massimale|liquidazione (del )?sinistr|\\bsinistr[io]\\b|infortuni|long term care|insurance|insurer"
+    },
+    {
+      "id": "reddito",
+      "label": "Lavoro & Welfare",
+      "color": "#be185d",
+      "icon": "i-users",
+      "ai": "Stipendi, buste paga, contratti, NASpI, assegno unico, bonus sociali e per le famiglie, welfare aziendale e redditi familiari.",
+      "rx": "stipend|busta paga|retribuzion|salari|minimo salariale|contratt[oi] collettiv|(?-i:\\bCCNL\\b)|naspi|dis-?coll|lavoro dipendente|lavoro autonomo|partite iva|assegno unico|assegno di inclusione|bonus (sociale|bebè|nido|famiglia|tredicesima)|carta (dedicata a te|acquisti)|card anziani|tredicesima|welfare aziendale|buoni pasto|fringe benefit|congedo|indennità|reddito familiare|payroll|salary|wages|unemployment benefit|family benefits|employee benefits"
+    },
+    {
+      "id": "tutela",
+      "label": "Tutela & Truffe",
+      "color": "#dc2626",
+      "icon": "i-shield",
+      "ai": "Truffe, frodi, phishing, abusivismo finanziario, siti oscurati, diritti dei risparmiatori e dei consumatori, educazione finanziaria.",
+      "rx": "educazione finanziaria|alfabetizzazione finanziaria|tutela (del risparmio|dei risparmiatori|dei consumatori)|diritti dei (consumatori|risparmiatori)|associazioni dei consumatori|truff|\\bfrod[ei]\\b|phishing|smishing|vishing|sim swap|fals[oi] broker|falso investimento|abusivism|intermediari? abusiv|oscura(ti|to|mento)|furto d'identità|\\bscams?\\b|financial literacy|investor protection|consumer protection|fraud|identity theft|trappol|consumatori"
+    },
+    {
+      "id": "macro",
+      "label": "Economia & Tassi",
+      "color": "#57534e",
+      "icon": "i-globe",
+      "ai": "Inflazione, tassi BCE e decisioni delle banche centrali, crescita, occupazione, debito pubblico, cambio euro-dollaro e impatto sul risparmio.",
+      "rx": "inflazion|deflazion|prezzi al consumo|(?-i:\\bBCE\\b|\\bECB\\b|\\bFED\\b|\\bPIL\\b|\\bIstat\\b)|tassi (di interesse|BCE|ufficiali)|politica monetaria|banca centrale|banche centrali|federal reserve|rialzo dei tassi|taglio dei tassi|costo del denaro|crescita economica|recession|\\bdisoccupazion|\\boccupazion|mercato del lavoro|debito pubblico|\\bspread\\b|cambio euro|euro-dollaro|EUR/USD|proiezioni macroeconomiche|monetary policy|inflation|interest rates|central bank|economic growth|unemployment|public debt|exchange rate|governing council"
+    }
+  ],
+  "category_priority": [
+    "tutela",
+    "fisco",
+    "pensioni",
+    "casa",
+    "credito",
+    "assicurazioni",
+    "reddito",
+    "banche",
+    "investimenti",
+    "risparmio",
+    "macro"
+  ],
+  "genre_default_category": {
+    "istituzioni": "macro"
+  },
+  "genres": [
+    {
+      "id": "media",
+      "label": "Media",
+      "icon": "g-media"
+    },
+    {
+      "id": "istituzioni",
+      "label": "Istituzioni & Regolatori",
+      "icon": "g-inst"
+    },
+    {
+      "id": "analisi",
+      "label": "Analisi & Commenti",
+      "icon": "g-analisi"
+    },
+    {
+      "id": "educazione",
+      "label": "Educazione & Guide",
+      "icon": "g-dev"
+    }
+  ],
+  "genre_overrides": [
+    {
+      "from": "media",
+      "rx": "^(opinion|op-ed|analysis|analisi|editoriale|commento)\\b|\\b(opinion|analysis)\\s*[:|]",
+      "to": "analisi"
+    },
+    {
+      "from": "media",
+      "rx": "\\bguida\\b|come fare|how to|spiegat[oa]|explained|educazione finanziaria|financial literacy",
+      "to": "educazione"
+    }
+  ],
+  "hot": {
+    "terms": [
+      {
+        "rx": "approva|approvato|entra in vigore|nuova legge|decreto|circolare|scadenza fiscale|riforma fiscale|riforma (delle )?pensioni",
+        "w": 4
+      },
+      {
+        "rx": "taglia i tassi|rialza i tassi|alza i tassi|decisione (della )?BCE|decisione (della )?FED|interest rate decision|monetary policy decisions|rate cut|rate hike",
+        "w": 3
+      },
+      {
+        "rx": "truff|\\bfrod[ei]\\b|phishing|allerta|avviso ai risparmiatori|abusivismo finanziario|fallimento (della )?banca|bail-in",
+        "w": 4
+      },
+      {
+        "rx": "nuovo bonus|bonus confermat|bonus cancellat|detrazion|deduzion|nuove aliquote|nuovo 730",
+        "w": 3
+      },
+      {
+        "rx": "pensione|(?-i:\\bINPS\\b|\\bTFR\\b)|fondo pensione|contributi|riscatto (della )?laurea",
+        "w": 2
+      },
+      {
+        "rx": "\\bmutui\\b|surroga|tasso variabile|rata del mutuo|(?-i:\\bTAEG\\b)",
+        "w": 2
+      },
+      {
+        "rx": "inflazione|caro ?vita|potere d'acquisto|prezzi al consumo",
+        "w": 2
+      },
+      {
+        "rx": "nuove commissioni|aumento (del )?canone|costi (del )?conto corrente|costi bancari",
+        "w": 2
+      },
+      {
+        "rx": "sospende i prelievi|blocco dei conti|insolvenza|\\bdefault\\b|bancarotta",
+        "w": 4
+      }
+    ],
+    "primary_source_bonus": 2,
+    "per_extra_source": 2,
+    "max_coverage_bonus": 6,
+    "category_bonus": {
+      "tutela": 3,
+      "fisco": 2,
+      "pensioni": 2,
+      "credito": 1,
+      "casa": 1
+    },
+    "hot_threshold": 5,
+    "breaking_threshold": 8,
+    "breaking_hours": 24,
+    "breaking_max": 3
+  },
+  "stories": {
+    "max_gap_hours": 96,
+    "jaccard": 0.3,
+    "min_shared_rare": 2,
+    "rare_df": 4,
+    "min_items": 2,
+    "min_sources": 2,
+    "max_items": 10,
+    "rare_frac": 0.03,
+    "long_token": 7,
+    "jaccard_named": 0.15
+  },
+  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima conto conti banca banche finanza finanziario finanziaria risparmio investimenti economia",
+  "presets": [
+    {
+      "id": "selezione",
+      "label": "Ultimi 7 giorni",
+      "f": {
+        "p": 7
+      }
+    },
+    {
+      "id": "settimana",
+      "label": "Da non perdere della settimana",
+      "f": {
+        "p": 7,
+        "hot": true
+      }
+    },
+    {
+      "id": "tutto",
+      "label": "Tutto",
+      "f": {
+        "p": 30,
+        "disc": true
+      }
+    }
+  ],
+  "keep_terms": [
+    "Banca d'Italia",
+    "MEF",
+    "Agenzia delle Entrate",
+    "INPS",
+    "CONSOB",
+    "IVASS",
+    "COVIP",
+    "BCE",
+    "IRPEF",
+    "ISEE",
+    "TFR",
+    "NASpI",
+    "ETF",
+    "BTP",
+    "BOT",
+    "PAC",
+    "TAEG",
+    "TAN",
+    "fondo pensione",
+    "previdenza complementare",
+    "mutuo",
+    "surroga",
+    "conto deposito",
+    "conto corrente",
+    "plusvalenza",
+    "minusvalenza",
+    "detrazione",
+    "deduzione",
+    "assegno unico",
+    "cedolare secca",
+    "Altroconsumo",
+    "Il Sole 24 Ore"
+  ]
+}

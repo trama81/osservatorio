@@ -153,7 +153,14 @@ def parse_date(s):
         d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
         return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
     except Exception:
-        return None
+        pass
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)  # es. INPS: "18/12/2026"
+    if m:
+        try:
+            return dt.datetime(int(m[3]), int(m[2]), int(m[1]), 12, tzinfo=dt.timezone.utc)
+        except ValueError:
+            pass
+    return None
 
 
 TAG_RX = re.compile(r"<[^>]+>")
