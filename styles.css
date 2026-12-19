@@ -48,7 +48,7 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scrollbar-gutter: stable; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
@@ -69,7 +69,7 @@ a:hover { color: var(--accent-ink); }
 .btn:hover { border-color: var(--accent); }
 .btn.ghost { background: transparent; }
 .btn.small { font-size: 13px; padding: 4px 10px; }
-.btn.icon { width: 34px; padding: 6px 0; text-align: center; }
+.btn.icon { width: 34px; height: 37px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
 
 /* header */
 .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px 10px; max-width: 1280px; margin: 0 auto; }
