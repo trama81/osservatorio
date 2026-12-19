@@ -2020,6 +2020,17 @@
 "seen": 1797593707,
 "ac": "altro"
 },
+"36ed18f78bbc": {
+"id": "36ed18f78bbc",
+"s": "stacker",
+"u": "https://x.com/trylolli/status/1983882600512155733",
+"d": 1797712625,
+"to": "Lolli has just acquired Slice",
+"so": "",
+"lang": "en",
+"seen": 1797714141,
+"ac": "adozione"
+},
 "3758063fe95f": {
 "id": "3758063fe95f",
 "s": "btcmag",
@@ -3810,6 +3821,17 @@
 "so": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.",
 "lang": "en",
 "seen": 1797595023
+},
+"6a9b673ee35e": {
+"id": "6a9b673ee35e",
+"s": "stacker",
+"u": "https://stacker.news/items/1633648",
+"d": 1797712990,
+"to": "SN Saturday Newsletter 12/19/26",
+"so": "",
+"lang": "en",
+"seen": 1797714141,
+"ac": "protocollo"
 },
 "6b891f842127": {
 "id": "6b891f842127",

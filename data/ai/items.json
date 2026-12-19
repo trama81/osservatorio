@@ -5872,6 +5872,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"4039949702f6": {
+"id": "4039949702f6",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5",
+"d": 1797592611,
+"to": "Former German chancellor Schroeder leaves Russian company board after EU sanctions",
+"so": "",
+"lang": "en",
+"seen": 1797714141
+},
 "403f5a024c93": {
 "id": "403f5a024c93",
 "s": "corriere",
@@ -9555,6 +9565,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"68145b9a2fff": {
+"id": "68145b9a2fff",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BaS01TVpSR29hQ3ZHMHdEZjhFWUN3NzJnV2dXcFpLWmRCNFlmRWxzazIwb3pSd0JXSktiWXFuc3NhM2xIQVdBRW03VTAwVElXbDQyXzVkaG5NU0ctekR5VU9FM2hiaGNnX2NidWktelZmOThTeWpHRDB3?oc=5",
+"d": 1797710405,
+"to": "Opinion | My Sister Has a Neuroscience Degree. Stripping Makes More Sense to Her.",
+"so": "",
+"lang": "en",
+"seen": 1797714141
+},
 "6820e4fcc737": {
 "id": "6820e4fcc737",
 "s": "artificialanalysis",
@@ -10146,6 +10166,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"6ef81beef915": {
+"id": "6ef81beef915",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XZmFSVEQyYTlJaHlxeVJyaTBRTjgzTEZlZ2c3ek1xYXpudl8zUmkydVBqV3h4ZEJFVElGcEl4ZFVnSWllTzNQMDBiZllFQ2s?oc=5",
+"d": 1796716800,
+"to": "UK data breaches caused by cyberattacks",
+"so": "",
+"lang": "en",
+"seen": 1797714141,
+"ac": "sicurezza"
 },
 "6f13014c53ea": {
 "id": "6f13014c53ea",
@@ -11547,6 +11578,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598538
+},
+"7f4bc3d0d659": {
+"id": "7f4bc3d0d659",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIR2dQRnNSOFE5a0d4STluamdDLXQ3WnN5bVVDcHhKSmtmRUJ5bXhiVmd0Y1Atbl9rbjVDN1RpVEtpZ3JPbWlOVDd3TWtCLWhBS3RfNjJuY2NtT2toT0VYSjlmWGJtZlVheWhKMmhXdl85dURrMTBQbnpxbw?oc=5",
+"d": 1797542958,
+"to": "Share and unshare chats | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797714141
 },
 "7f52488a4b75": {
 "id": "7f52488a4b75",
@@ -15152,6 +15193,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"aa768be6189f": {
+"id": "aa768be6189f",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXZ4MUVCY2pWeE9pNWtxY192bVNuZUdKUklST1JLTVhkc1dkSFUxT3pFdFB6SFVVNE45RGpFNmNHYllvUk43R1NCNjZUVzQzQ1pfSnRaRUJ2SlFQN0NWdy1LVlRDTUZkNlhnMkpScFpfcm93clRRcTRyUnRVdm92SEIwVmlPWXAtQVV4eml0TkRLUFFMRmpQWnNhM1ZScHFSTzlFUFo0b1pGaDR0QTBma2ZfRnZVcmpvVG5tdUpudkRVUFNtejF1NEpiV2tNTGFCU2c?oc=5",
+"d": 1797666436,
+"to": "New York, una gigantesca voragine si apre a Brooklyn: il video",
+"so": "",
+"lang": "it",
+"seen": 1797714141
 },
 "aa936c3c419d": {
 "id": "aa936c3c419d",
@@ -19577,6 +19628,17 @@
 "seen": 1797706945,
 "ac": "modelli"
 },
+"dafe27feb623": {
+"id": "dafe27feb623",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JOURjX1AyYUEtWlpfc2Q1ZlpqT2c4d0R4djh3b0ItXy1hNzVHQkNHaWkyMjB2R2VjbEI3M2ViS2hpbm5lN1R1VUhGTWZlMlVueXQ5UnBmN1lvSUpZXzlQR0h6cWdzbHF6X1Nyd3NaZ1dvNGx1TkE?oc=5",
+"d": 1796928734,
+"to": "Open models store 2.3× more tokens per GB per layer each year",
+"so": "",
+"lang": "en",
+"seen": 1797714141,
+"ac": "ricerca"
+},
 "db1d58329726": {
 "id": "db1d58329726",
 "s": "reuters",
@@ -19649,6 +19711,17 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "business"
+},
+"dbac23fc743d": {
+"id": "dbac23fc743d",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=50968353",
+"d": 1797704970,
+"to": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+"so": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now.",
+"lang": "en",
+"seen": 1797714141,
+"ac": "bio"
 },
 "dbb2285f26a4": {
 "id": "dbb2285f26a4",
@@ -19742,6 +19815,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"dc71109b07a6": {
+"id": "dc71109b07a6",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQk03dEQwYjE3d2YySXlSWWR3WUF0aFJfX0lVbnRHWHpQcVRWWFBxUTd4cy03SGVSZ2Y4THdKYnZPRHlLS0h6S0ctbUhJTWdmZzVXVE5VQThHQUhsWHNWejk1Rk1xVldHTU5UVXJTQ094VTIzY01MdXJod09aa0tjZXJEZDJtQlBfZnJSb25wTGllMk4yNGl2dy1yd0dJZTlodzQyYTBZbFVmTzZRQm5uMklOcnptXzlpMkZ6cVpXajhPTkJQb1ZrRkJ4aERNNkczRlBkYXpJdVFVUDcyeVFBeXRtVU9uWWNNaDR5U2pKTU1DMmpSNlNF?oc=5",
+"d": 1797671405,
+"to": "Ecco l'hotel in Finlandia fatto solo di ghiaccio e neve: camere fino a 1.110 euro per una notte",
+"so": "",
+"lang": "it",
+"seen": 1797714141
 },
 "dc7b511b07b0": {
 "id": "dc7b511b07b0",
@@ -19857,6 +19940,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"dec471b0fb9b": {
+"id": "dec471b0fb9b",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQmNBLU1MSnpaTUJvUFA2T0hFLXEtSW12X2tMeEk5NExYVHJrQjBYTU5TbkdkZXBaWXdOeFpjdHNqVVFGTkdyWVJmeW9NV2FsR3NVcXNQcEZyTnhzdkdYQzNPc1BQX3hvRGlkY29SLVlYcF9DMlVwbjc2SklYb2tHNnluUHB6NW1meGJTYzJrQUxnYzlzT1Brc1U3NUV2QmtobVN0bFJfcFFOVUtjREJGWTJaTGE5QU9GOTg4MW1lVEdxcTc3Zjl5SGpWMWdwdUFPam1MWjV4QnpKNmVaRHJDUl9HeUM1MVVlcmZF?oc=5",
+"d": 1797492796,
+"to": "Polonia, operai tagliano l'erba lungo il ruscello nonostante la neve: ecco perché",
+"so": "",
+"lang": "it",
+"seen": 1797714141
 },
 "dee12882e789": {
 "id": "dee12882e789",
@@ -21251,6 +21344,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"ee78df1f6dda": {
+"id": "ee78df1f6dda",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzFxNXkwcExUcXRoVm9PQUozcEZQUnFFSjlweTF5QXJ1ZTV0SHExcFJOaDNyT2UycE5kN0xiMVltaVRkQWtCc09WOGFNMWNhSXZsU2hzTXVnSGcxRDFZejFXcFV1V3JRU1BCNUt0WE1KRU5SRjdReFZmWWVOeDhZQVV2SzV3Z0p2eUVCWTNvVlBpel94XzVScXh3X2tOQi1vZ2d2NUFtdWk3MmtHSGdwZTBqcVNNc1BfVWdvVS1BY213d2c?oc=5",
+"d": 1797600463,
+"to": "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
+"so": "",
+"lang": "en",
+"seen": 1797714141
+},
 "ee8982235d00": {
 "id": "ee8982235d00",
 "s": "nyt",
@@ -21970,6 +22073,16 @@
 "lang": "en",
 "seen": 1797656539,
 "ac": "strumenti"
+},
+"f65fed77f44a": {
+"id": "f65fed77f44a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+"d": 1797709652,
+"to": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+"so": "",
+"lang": "en",
+"seen": 1797714141
 },
 "f69189fc5aa3": {
 "id": "f69189fc5aa3",
