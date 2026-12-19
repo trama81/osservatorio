@@ -96,7 +96,6 @@ a:hover { color: var(--accent-ink); }
 .topics.sorting .topic { cursor: grabbing; }
 .topic.dragging { opacity: .55; outline: 2px dashed var(--t-accent); outline-offset: 2px; }
 .topic[aria-pressed="true"] { border-color: var(--t-accent); box-shadow: inset 0 0 0 1px var(--t-accent), var(--shadow); background: color-mix(in srgb, var(--t-accent) 8%, var(--panel)); }
-.topic[aria-pressed="true"]::before { content: ""; position: absolute; left: -1px; top: -1px; bottom: -1px; width: 4px; background: var(--t-accent); border-radius: var(--radius) 0 0 var(--radius); }
 .topic img { flex: none; }
 .topic-txt { display: flex; flex-direction: column; min-width: 0; }
 .topic-name { font-size: 15px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
