@@ -2530,17 +2530,6 @@
 "k": "lancio"
 }
 },
-"4c0a9e529700": {
-"id": "4c0a9e529700",
-"s": "galaxy",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR012X19rOVRRVjBoRGFxcTdVUEY5YmxLX2d6TGlnZHpGbmtacDJCVXhfWkNxUVdMQ2xFc3BSdWpqOXZxbzVmaWZZbldXX19YWHM3TVFwbmJUYjdhNm11bk1rdDJ3ajFfellGdWl2WThYOXdIUDRMTll6UFlSZmZEZWdaRElRZU10cEVfeGtvcHpETGdVSHJPMG1ydXVZZHhVM1o1aXRpb1M2OGJmbVpmNzIzdlA?oc=5",
-"d": 1795075200,
-"to": "Institutional Holdings of Bitcoin ETPs Reach New All-Time High",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "etf"
-},
 "4cd0fd91af37": {
 "id": "4cd0fd91af37",
 "s": "coindesk",
@@ -5121,6 +5110,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"a325a7c33da2": {
+"id": "a325a7c33da2",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+"d": 1797665034,
+"to": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+"so": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October.",
+"lang": "en",
+"seen": 1797667361
 },
 "a3c5d430389f": {
 "id": "a3c5d430389f",

@@ -20,7 +20,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 96,
   "ok": true
  },
  "corriere": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 88,
+  "n": 87,
   "ok": true
  },
  "mitnews": {
@@ -152,7 +152,7 @@
  "ncsc": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 4,
   "ok": true
  },
  "netflix": {
@@ -182,7 +182,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "politico": {

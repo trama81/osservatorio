@@ -1984,16 +1984,6 @@
 "lang": "it",
 "seen": 1797598342
 },
-"188f9f787639": {
-"id": "188f9f787639",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzAtQ2hxOUlza25PMGFfTFBKSUlUbE1WR1pOelBySzNrN1dpLXNxU0FWQ3Q0V3dxWUFJelZWSmlZNjA0WEg4MkI3Z2RBdmhEZVI1cm9JMm9iSkNVeGJ0azFSNVJQYmp0M3lQNHNVUUxuT2FQM1FUNFoyZlFTYlZxVS14OTRaS3BDei13VU56eUNKbWtYLXFkUTJ3?oc=5",
-"d": 1795075200,
-"to": "Zero-touch enrolment",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
 "1892b127ca8e": {
 "id": "1892b127ca8e",
 "s": "hfblog",
@@ -2265,16 +2255,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
-},
-"1ca3d66a2742": {
-"id": "1ca3d66a2742",
-"s": "mistral",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OcUttZzVoWGQ0Y3NZZWkydTlqSHRjS0lMczNRbi1uSndZbjY0TzZyNmpJNjRoOVlsbzNXR2xoci12MFd3WjVWeUg2eE5QWmdTRWVEVXNhS3BzQ0tndG1FMEtFaWxlUHRHcWh3SFBMazRpdVJQNWpCUXpmdDE?oc=5",
-"d": 1795075200,
-"to": "Mistral AI Status",
-"so": "",
-"lang": "en",
-"seen": 1797598342
 },
 "1cadc8a64e71": {
 "id": "1cadc8a64e71",
@@ -3139,6 +3119,16 @@
 "lang": "en",
 "seen": 1797665554
 },
+"27ebda55b4fe": {
+"id": "27ebda55b4fe",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMmNlcXlZODlIZG84UkxRNVVoQWFIbDlSRVVUSkVXZTdMbjVCRFJ0QTdTeUFPSnNETkp2TGFjdUh6VVRwWG1TUWtQR2hRR1R0U2k0RG82YjUxOTBRaU1vc2dGMTNLbFd0eV8xZzZvLXA4Wk11Qjd3bDllUEJWZUppSGlyeC1Dc2FfX3c1Ync5Z25pWm93VVVWWnpvWG56R2UtSjBKVkF1MlV6QkpNZWdvbTBqOEx0UHVPaTlkQWZXaG5oWU5lVmFfSXFZQklMMHpCRFVCc1BOQ0tGNjZjZ0xMclhvblFyZDJWNDdkcEtLSFRMSUxYUExzcFhB?oc=5",
+"d": 1797518253,
+"to": "A 99 anni si laurea all'università della Florida: il video pubblicato dall'ateneo",
+"so": "",
+"lang": "it",
+"seen": 1797667361
+},
 "2823d63cdd31": {
 "id": "2823d63cdd31",
 "s": "nvidia",
@@ -3492,6 +3482,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797656539
+},
+"2d2eaa65f804": {
+"id": "2d2eaa65f804",
+"s": "hackernews",
+"u": "https://www.cockroachlabs.com/blog/source-code-protection/",
+"d": 1797627026,
+"to": "New versions of CockroachDB are going to be closed source",
+"so": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 326 Comments: 200",
+"lang": "en",
+"seen": 1797667361
 },
 "2d762d23dd2d": {
 "id": "2d762d23dd2d",
@@ -6012,17 +6012,6 @@
 "lang": "it",
 "seen": 1797598342
 },
-"4ce1a2c85da5": {
-"id": "4ce1a2c85da5",
-"s": "garante",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94ajlsSjFOX2NvTUxEYklzSnNtZWFpYThDVXc2TkRqTjFqMThXdlpwRUlpOUF0X0tjSDY2UmpxTi16TEZTMDFGQURQbjBSUXpuRmZHcVdmNk5zVk1seFJnWWlzWkVpb1lzZmhONUY3MmFjMTV0ZWFGYzk3U3dfZDQ?oc=5",
-"d": 1795074754,
-"to": "Fascicolo sanitario, sì alle nuove regole per le deleghe digitali",
-"so": "",
-"lang": "it",
-"seen": 1797598342,
-"ac": "policy"
-},
 "4ce22417a00c": {
 "id": "4ce22417a00c",
 "s": "latentspace",
@@ -8026,17 +8015,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"6687f7be62c3": {
-"id": "6687f7be62c3",
-"s": "openai",
-"u": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-"d": 1795075200,
-"to": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-"so": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
-},
 "66880a93295c": {
 "id": "66880a93295c",
 "s": "artificialanalysis",
@@ -8808,6 +8786,16 @@
 "lang": "en",
 "seen": 1797613342,
 "ac": "strumenti"
+},
+"7027c6e72b5b": {
+"id": "7027c6e72b5b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
+"d": 1797531081,
+"to": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+"so": "",
+"lang": "en",
+"seen": 1797667361
 },
 "7084f22f46fc": {
 "id": "7084f22f46fc",
@@ -9951,6 +9939,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797616942
+},
+"801648d0039e": {
+"id": "801648d0039e",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTnBXRlBVeUEzSjc5R00yeUlWSWdsQWhVQlJwU2NLMi1kMVhvQzFaakplY2ROM2kwb0p4eHpPQ2F4TVc0MUlVQnVhTjVzaGdjMFNIcjBJc2JFU0ZQYmR1Ym9fUS1LcFVoTGNCdnlWY3F4aVZBSkZHbzdORWxGQTlRQmVUb1lqVElnUEEzOVNPQS1DV0xVbHRwZ1ZuNkNWVXFxS1V1Y2YzaG9Oem9WZ25rSmM2eFVPeUlBVGhPeHhiY3lFUGZvTTRveUNCajBfNERHNkxCajkydHFvT2ZzcndBS0lmRnJ5VTVWM3lTQ1l3OERrWVJCVXhwQldEZw?oc=5",
+"d": 1797623591,
+"to": "A New York i funerali dello chef cinese pestato brutalmente in metropolitana: presente anche il sindaco Mamdani",
+"so": "",
+"lang": "it",
+"seen": 1797667361
 },
 "807ae4a5bca5": {
 "id": "807ae4a5bca5",
@@ -17014,16 +17012,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797654740
-},
-"e18812d3797c": {
-"id": "e18812d3797c",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnB6dHc3Rk00M2NaUkVxUmRodFpRcVhCUGJXd0xBQXB3SlI3MXBXeEoxZDNTXzR2azJRdHpvQ1hUdldqSjQzUVAwZ0VZMHVTYVhLS3JYT05PeGlaZ1Q1M1VWMW9Pa3FId3NVM1QtYTRHOXl1aktsWGNacnF1MVl0OTZ3NTRMN0tNUnRFUjcxZDk3NkY0QjRLcU5jdUdXd1Ni?oc=5",
-"d": 1795075200,
-"to": "In Italia ci sono pochi laureati in materie scientifiche",
-"so": "",
-"lang": "it",
-"seen": 1797598342
 },
 "e1c113cf7eac": {
 "id": "e1c113cf7eac",
