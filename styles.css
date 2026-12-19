@@ -164,7 +164,7 @@ a:hover { color: var(--accent-ink); }
   position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 12px 14px 10px 16px; margin: 8px 0; box-shadow: var(--shadow);
 }
-.card.hot::before { content: ""; position: absolute; left: -1px; top: -1px; bottom: -1px; width: 4px; background: var(--hot); border-radius: var(--radius) 0 0 var(--radius); }
+.card.hot::before { content: ""; position: absolute; left: -1px; top: -1px; bottom: -1px; width: 2px; background: var(--hot); border-radius: var(--radius) 0 0 var(--radius); }
 .card.disc { opacity: .62; }
 .card.flash { animation: flash 1.4s ease; }
 @keyframes flash { 0% { box-shadow: 0 0 0 3px var(--accent); } 100% { box-shadow: var(--shadow); } }
