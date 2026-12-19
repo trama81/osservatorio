@@ -361,6 +361,16 @@
 "lang": "en",
 "seen": 1797708744
 },
+"03622027f339": {
+"id": "03622027f339",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
+"d": 1797706307,
+"to": "Costa Rica extradites suspected drug trafficking ringleader to US",
+"so": "",
+"lang": "en",
+"seen": 1797719537
+},
 "036a5d8cffea": {
 "id": "036a5d8cffea",
 "s": "artificialanalysis",
@@ -1027,6 +1037,16 @@
 "lang": "it",
 "seen": 1797694351,
 "ac": "business"
+},
+"0a43f03aff2a": {
+"id": "0a43f03aff2a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+"d": 1797693898,
+"to": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "0a8ae484e6d4": {
 "id": "0a8ae484e6d4",
@@ -6401,17 +6421,6 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
-"4665289b81f8": {
-"id": "4665289b81f8",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
-"d": 1795126500,
-"to": "AI helps researchers investigate how thousands of medical studies share code",
-"so": "An MIT and Dana-Farber Institute-led team used large language models to examine nearly 4,000 studies and hundreds of code repositories, revealing gaps in the information needed to scrutinize and reuse published research.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
-},
 "467bbcd8f35e": {
 "id": "467bbcd8f35e",
 "s": "ilpost",
@@ -7696,6 +7705,16 @@
 "lang": "it",
 "seen": 1797670943
 },
+"54092eafef1c": {
+"id": "54092eafef1c",
+"s": "hackernews",
+"u": "https://github.com/emberian/swarmholler",
+"d": 1797617076,
+"to": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+"so": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.",
+"lang": "en",
+"seen": 1797719537
+},
 "540ecb219f2a": {
 "id": "540ecb219f2a",
 "s": "nyt",
@@ -8411,6 +8430,16 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "societa"
+},
+"5a34d5f26820": {
+"id": "5a34d5f26820",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QakduQkU4MXVwYmpBOS1zcVBsVG54MEF6dk9uTi1hM2I2YzdCb0Q4WGRUZkFfVHhZRW5CNTdraTM5czNSTnUtb21KLW5BeFZqTE10SVpEeGRXZmdyRGpmSU5Bbw?oc=5",
+"d": 1797614134,
+"to": "Gemini Heliumモデル：知能・性能・料金の比較",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "5a3da60e4983": {
 "id": "5a3da60e4983",
@@ -9522,6 +9551,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"678598112a62": {
+"id": "678598112a62",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
+"d": 1797702472,
+"to": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "678ae9756702": {
 "id": "678ae9756702",
@@ -11125,6 +11164,16 @@
 "seen": 1797626841,
 "ac": "sicurezza"
 },
+"7aa24b955c0b": {
+"id": "7aa24b955c0b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3p1a1BQSW9tSWR3T0drMXpHenEzN0tOQWNENEhZb21NZWtsS09Kb2x4ZE1HT2JBVzVZV0loc3V5NkcxdExoaWVPQzBrTjFVYmhQRDNFaFl4M05FMloxUG5xTnRnSURZT2RwYmZEOWpVSGZ1dEd2Y1dRbmxxR2pwYm41ejFMUjR4QkhIUTYwc1RjeVZuMGtmNlY2QXo4NEdXc1EzeFlFNWxJNTNmdkJHV3BiVWZETElhUkRPcEFLQnM?oc=5",
+"d": 1797674169,
+"to": "India court tells police to register case over Sonia Gandhi voter registration allegations",
+"so": "",
+"lang": "en",
+"seen": 1797719537
+},
 "7ac2334245e6": {
 "id": "7ac2334245e6",
 "s": "reuters",
@@ -12331,6 +12380,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"8957e4c3f680": {
+"id": "8957e4c3f680",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHZSVHlCSVFrd01Idkg4NnFxSTJRbktQRGdGT1MyTFpxaXZpWWhrRUZjM0N2NXJKbmVDMDNhby1SLVJubHNaNzZkQTltZFlNc0FXRXItV09TQ2J1NEtDYlZKbE1MckNnY19Sajg3UzNhMkhncTlVWU83NlF5azZ1RTFmcEZBN2NySE5fRVhDaUszLVp6eHNxeWNqMDZvUzFIaDJDZko0YVM2UQ?oc=5",
+"d": 1797638400,
+"to": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
+"so": "",
+"lang": "en",
+"seen": 1797719537
+},
 "89b84e528391": {
 "id": "89b84e528391",
 "s": "simonw",
@@ -12453,6 +12512,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8c2c96298eb9": {
+"id": "8c2c96298eb9",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmZqVldzS0NodW40SUFoX1BGZXlxTTVXaW9xTDB2bjJMVmRMQkwzMWl2cUdjeF85QjlfNHdHYUV1T0RzWUE4ZHluNFV5ZmRQQmZXZEtkQ0c2bHVNd21NSjNfQ1lQc1lGMzhCNml4RTI1bWpHVTJtcFJ1UWFJMjRxOWk2dlJWbWlqQld2YkdKaERCaWc0YmFqckFOZmo4bWJYbHhPa19TMzl6VXFUN3lEVEl0OA?oc=5",
+"d": 1797630148,
+"to": "Sudan seeks automatic 2030 World Cup berth on humanitarian grounds",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "8c79506abb0e": {
 "id": "8c79506abb0e",
@@ -16286,6 +16355,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"b57b96990a5c": {
+"id": "b57b96990a5c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
+"d": 1797712473,
+"to": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+"so": "",
+"lang": "en",
+"seen": 1797719537
+},
 "b57feb517008": {
 "id": "b57feb517008",
 "s": "artificialanalysis",
@@ -16864,6 +16943,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797690737
+},
+"bbc5bb7a87e2": {
+"id": "bbc5bb7a87e2",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+"d": 1797717204,
+"to": "Quoting Maciej Cegłowski",
+"so": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
+"lang": "en",
+"seen": 1797719537,
+"ac": "societa"
 },
 "bbdea4a84e88": {
 "id": "bbdea4a84e88",
@@ -17550,6 +17640,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"c3205f713a91": {
+"id": "c3205f713a91",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQy1Ea1BBX2FJdk0zUGxEZnVqMEFSX2ZUS3poNkcyWU5QM095N0hxUGttdmJvb09Zb0FmQjVUSW1weTJhQmlCM2U4alNBX08ydW1FTGczVVAtbE81d1hOYmxGdzBJWXc2WFpJRDZZWE1yMlllOVdBM1NHY0tSOFp5Szk1bFJOWTJ6cWJEdVBEYkdQcUtpOTFuSmVTWDFLSTRxSXdaQk9vVWpMczc4UkpvU0o5QmxQZm9hU3F2QlRIUHpic0RPOG1Dd1hleVIzTTg?oc=5",
+"d": 1797716338,
+"to": "Kosovo, in migliaia protestano a Pristina contro le unioni civili",
+"so": "",
+"lang": "it",
+"seen": 1797719537
+},
 "c32107bf63ba": {
 "id": "c32107bf63ba",
 "s": "reuters",
@@ -17663,6 +17763,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797708744
+},
+"c4feeeae7014": {
+"id": "c4feeeae7014",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDh5Tm5vWlRVSFpjN042YVhaQTEzRE1CZDhUUUMxUWU3ekUtTEVUUV81T19MNUx2TFRYN3ZhZ1h6WDdBa3pCdW5aZ2NBc1ZBZVV1ZHJ5cFIwWHduU0FURmw1d25sa0pIay1VRENnb050SjlzU0NYcWR3M0NoSDdoamlGYXVZR3k0NFRLNHI4UUo3ak5zeVp0OUZTb3BKZWJIM2x5WjhrNTRyMDk5a2lkLTFDbkY4REhNWHhTVkY0NnluY1BaZnFjdmtkbGI4WWtt?oc=5",
+"d": 1797716338,
+"to": "In migliaia in piazza a Tel Aviv contro il nuovo governo Eisenkot",
+"so": "",
+"lang": "it",
+"seen": 1797719537
 },
 "c53532ae1573": {
 "id": "c53532ae1573",
@@ -18070,6 +18180,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"ca59491ee326": {
+"id": "ca59491ee326",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVpVdXRjOWZQZnJjYjlfYktlQldvRkJUdVZkYm1NNmZDSlNPa0pPVm1ReTFDNEJUZEpSMzk2RktFNDVxSzFnSVE2TDdEX21FckkzcjN5M3Z6RVFTd2ZYSXluenFlaDM2SnRaT0RKWXRxaF83QVRkTU5Oc0NhczAySjdqdjZ5MXhNWHNuWFBTTEl2QTNfNmdPUFBqTXRvSXJTZGtyMWFsMXFsR1NWeDQwRUsxaU4?oc=5",
+"d": 1797620383,
+"to": "Takeover target Imperial should seek £52 a share or walk away, investor says",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "ca736531097e": {
 "id": "ca736531097e",
@@ -18606,6 +18726,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"cfff8900e1e1": {
+"id": "cfff8900e1e1",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
+"d": 1797623080,
+"to": "Turkey wants to dispose of Russian S-400s, defence minister says",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "d005e02abc0d": {
 "id": "d005e02abc0d",
@@ -19937,6 +20067,16 @@
 "lang": "en",
 "seen": 1797643948,
 "ac": "strumenti"
+},
+"dcf24c8d475c": {
+"id": "dcf24c8d475c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
+"d": 1797687225,
+"to": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "dd266df1a6bd": {
 "id": "dd266df1a6bd",
@@ -21977,6 +22117,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"f4791f0dccca": {
+"id": "f4791f0dccca",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTFvc3ZJekM2NHRKQS1sNjhQWG9BMFhmT216SVhjeU55emw1SDZQWnZqUHpZd21BVG5kOGc3ekl2SEZsdEdkUEw4NzJtOEM0WHFMSFNscXBNUTJud19rNE15QkV6YWFYYUpVa01FVERiY0s0VVhuRGhLTlJOXzM0ckFsZ1U2ejVuN1NmVVRfblFLOU0?oc=5",
+"d": 1797627688,
+"to": "Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’",
+"so": "",
+"lang": "en",
+"seen": 1797719537
+},
 "f48301cf6e95": {
 "id": "f48301cf6e95",
 "s": "wsj",
@@ -22239,6 +22389,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"f7e8530ded7b": {
+"id": "f7e8530ded7b",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVFjSkM5Ul9TZDBXSk5tSDdIMlBCODlLdV9pYXBvNWhiZmhhVjM5T1N5MnB2c1VHcHEtSnNQU09EcjZiSWlfb0Nfc0h1THUxaGxac1o4OEJreVpsRzBDek11RmlLZjBBTTU1bDhldVYzUDN4WV9GUnc4dDdtLXFwNFFGRm0?oc=5",
+"d": 1797539764,
+"to": "Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress",
+"so": "",
+"lang": "en",
+"seen": 1797719537
 },
 "f7fa9eaf2037": {
 "id": "f7fa9eaf2037",
