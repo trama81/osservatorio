@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=31">
+<link rel="stylesheet" href="styles.css?v=32">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -50,9 +50,11 @@
 <div class="views" role="tablist" aria-label="Vista">
   <button type="button" role="tab" id="v-news" aria-selected="true" aria-controls="layout">Notizie</button>
   <button type="button" role="tab" id="v-report" aria-selected="false" aria-controls="report">Report settimanale</button>
+  <button type="button" role="tab" id="v-trends" aria-selected="false" aria-controls="trends">Tendenze</button>
 </div>
 
 <section class="report" id="report" role="tabpanel" aria-labelledby="v-report" hidden></section>
+<section class="trends" id="trends" role="tabpanel" aria-labelledby="v-trends" hidden></section>
 
 <div class="layout" id="layout">
   <aside class="filters" id="filters" aria-label="Filtri">
@@ -178,6 +180,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=31"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>
