@@ -85,6 +85,16 @@
 "seen": 1797622356,
 "ac": "altro"
 },
+"0409d14fa66d": {
+"id": "0409d14fa66d",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/capitalizzazione-di-anthropic/",
+"d": 1797678866,
+"to": "Anthropic supera i 2.000 miliardi di capitalizzazione prima dell’ingresso nel Nasdaq-100",
+"so": "La capitalizzazione di Anthropic supera i 2 trilioni di dollari con azioni in rialzo del 12% venerdì 18 dicembre, atteso ingresso nel Nasdaq-100.",
+"lang": "it",
+"seen": 1797679939
+},
 "04be82b6bfc9": {
 "id": "04be82b6bfc9",
 "s": "delving",
@@ -1014,6 +1024,16 @@
 "so": "Tree-SHA512: 20a4b8ac74bddc41616a353f614e801ba52ec8b6cdc9572e3066ea14d82d8692a399919a3abfe167480ed16af4633446e0ca421605454b9aa3dd7e403fe61941",
 "lang": "en",
 "seen": 1797593707
+},
+"1e10ba16fd29": {
+"id": "1e10ba16fd29",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/gemini-helium-di-google/",
+"d": 1797679743,
+"to": "Google stima che Gemini Helium riduca del 20-30% alcuni costi di coding",
+"so": "Il modello Gemini Helium di Google abbassa i costi di coding dal 20% al 30%, promettendo un risparmio per programmatori e aziende.",
+"lang": "it",
+"seen": 1797679939
 },
 "1e6ee53bd63e": {
 "id": "1e6ee53bd63e",
@@ -3184,6 +3204,16 @@
 "seen": 1797595112,
 "ac": "protocollo"
 },
+"61c3e388cd92": {
+"id": "61c3e388cd92",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/jensen-huang-e-nvidia/",
+"d": 1797679116,
+"to": "Il Senato vuole chiarimenti sulla sicurezza del ritorno di Jensen Huang alla guida di Nvidia",
+"so": "Jensen Huang e Nvidia registrano un aumento del 17 dicembre mentre il Senato sollecita chiarimenti sulle sue dimissioni e reintegro.",
+"lang": "it",
+"seen": 1797679939
+},
 "61e0cd4a5f29": {
 "id": "61e0cd4a5f29",
 "s": "hashrateindex",
@@ -4554,6 +4584,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"8f9a0e5333ca": {
+"id": "8f9a0e5333ca",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196079/bitcoin-forza-dollaro-condiziona-mercato-crypto/",
+"d": 1797679020,
+"to": "Bitcoin e Dollar Index: la forza del dollaro condiziona gli equilibri del mercato crypto",
+"so": "Il dollaro si avvicina a una resistenza chiave: dalla sua reazione può dipendere il prossimo passo di Bitcoin. L'articolo Bitcoin e Dollar Index: la forza del dollaro condiziona gli equilibri del mercato crypto proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797679939,
+"ac": "macro"
+},
 "8fa30f8c07d3": {
 "id": "8fa30f8c07d3",
 "s": "galaxy",
@@ -4804,6 +4845,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797631342
+},
+"965c8b7d89f2": {
+"id": "965c8b7d89f2",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/sicurezza-quantistica-di-bittensor/",
+"d": 1797679395,
+"to": "La rete di Bittensor adotta la sicurezza quantistica: i wallet restano fermi",
+"so": "L'aggiornamento di Bittensor migliora la sicurezza quantistica della rete e protegge chiavi di validator. TAO non deve spostare i wallet.",
+"lang": "it",
+"seen": 1797679939
 },
 "969c9a9b7f3b": {
 "id": "969c9a9b7f3b",
@@ -8086,6 +8137,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"f6f608890897": {
+"id": "f6f608890897",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/aggiornamento-quantistico-di-ethereum/",
+"d": 1797678302,
+"to": "L’aggiornamento quantistico di Ethereum fissa due modifiche per ritirare chiavi",
+"so": "L'aggiornamento quantistico di Ethereum punta a migliorare la sicurezza post-quantum con modifiche alle chiavi ECDSA e scadenze fissate.",
+"lang": "it",
+"seen": 1797679939
+},
 "f70c345b5d5a": {
 "id": "f70c345b5d5a",
 "s": "btcmag",
@@ -8264,6 +8325,16 @@
 "so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
 "lang": "en",
 "seen": 1797665554
+},
+"fb7cefdd0997": {
+"id": "fb7cefdd0997",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/attacco-hacker-a-panoptic/",
+"d": 1797678475,
+"to": "Dopo un sospetto attacco hacker a Panoptic, la piattaforma DeFi ferma i mercati V2",
+"so": "Il sospetto attacco hacker a Panoptic ha portato alla sospensione dei mercati V2 e alle indagini degli sviluppatori per il recupero dei fondi.",
+"lang": "it",
+"seen": 1797679939
 },
 "fc2735344a2f": {
 "id": "fc2735344a2f",

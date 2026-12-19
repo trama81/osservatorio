@@ -464,6 +464,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"04b7893597c1": {
+"id": "04b7893597c1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82Mm5CaWxLaDA5MTF1NEJpOEhkMVM3eU8ydnZyU0lzNzBhdjNua3k5M3ZxemhST1U4dF9ZTHBGdW5lTW44ZWRiT0VxMnMtZVNVcXd2cG5fZjI2OUlCU1JjLThYeGdQTVUyR2ZrREZGUWR6UFlY?oc=5",
+"d": 1797448543,
+"to": "Claude for PowerPoint now builds slides in parallel",
+"so": "",
+"lang": "en",
+"seen": 1797679939,
+"ac": "prodotti"
+},
 "04d45176bd62": {
 "id": "04d45176bd62",
 "s": "reuters",
@@ -1758,6 +1769,16 @@
 "so": "What does it mean to pace the frontier? What concrete steps must be taken?",
 "lang": "en",
 "seen": 1797603434
+},
+"1663bcc1863c": {
+"id": "1663bcc1863c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn?oc=5",
+"d": 1797531665,
+"to": "Trump fires deputy UN envoy after reports of friction at US mission",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "1699cc806004": {
 "id": "1699cc806004",
@@ -3199,6 +3220,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797665554
+},
+"27e08b379d34": {
+"id": "27e08b379d34",
+"s": "netflix",
+"u": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+"d": 1797678991,
+"to": "Generative Recommendation at Netflix with Semantic IDs",
+"so": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story.",
+"lang": "en",
+"seen": 1797679939,
+"ac": "prodotti"
 },
 "27ebda55b4fe": {
 "id": "27ebda55b4fe",
@@ -5228,6 +5260,16 @@
 "lang": "it",
 "seen": 1797672751
 },
+"404ea5fc9225": {
+"id": "404ea5fc9225",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHU2cDFpdzNtdDBSQ2NaUlBxSjNwMFVZTFdaRDZKZ1BRSV9xbS1haEp4anRNeVBYcy1ONGxsVk1lRDBhX29mRTBZbTZpb2x3emI5UmFBbG1HeDdmVE84NlRnV2lEbGFfNFVmUWtjdEJVNVpLeEZpZmtyaENNdUlmWXdNa3psNXQzdmhFcGo3VktJWkE2VnlxVF9mMlBmQQ?oc=5",
+"d": 1797633111,
+"to": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
+"so": "",
+"lang": "en",
+"seen": 1797679939
+},
 "40778a568335": {
 "id": "40778a568335",
 "s": "politico",
@@ -6952,6 +6994,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"563047c14cbc": {
+"id": "563047c14cbc",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
+"d": 1797519300,
+"to": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+"so": "",
+"lang": "en",
+"seen": 1797679939
+},
 "5633b5e86b83": {
 "id": "5633b5e86b83",
 "s": "nvidia",
@@ -7696,6 +7748,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"5de243345aac": {
+"id": "5de243345aac",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRm5OZWtXTFFoZXFWN2U5ZXBHZ25BNS1PcjZfcFFDRmdVYUk1RzVzM2ZheEticjVlTTBRZ1Z5UnFfV0R3X00tNUxmUTdiVzgxRVk2NVpCNnVFNHdObjVtcVhuZVR0Qk9YcE1wR3p2UWdDSnFwUmhNWHBmNmJ0MDQteUZTUnB2ODVuV01zQlkzY2ZsX2pRT09jTDdIbUd5ZGwwODA4bUJQUGdqSHJacENneXR1M0xUdlE?oc=5",
+"d": 1797619549,
+"to": "EXCLUSIVE: Brazil's J&F, owner of meatpacker JBS, aims for investment grade rating from 2028",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "5de4573584ed": {
 "id": "5de4573584ed",
@@ -9040,6 +9102,16 @@
 "so": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho.",
 "lang": "en",
 "seen": 1797643948
+},
+"6fc467819ec9": {
+"id": "6fc467819ec9",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGVtQ3hDdFhiand6ckxqMjhPN1ZYVTl2TFJ0MzlubzdMS3NHWDVDZUd3UzBjOTNqYUE5WDhkMDR1VlpsMm5NcGlRSXBHMlVrZDdTTGVWUkNCQmdkNThEZEFTa0h1UmM1QkxLTnl1UVV3d2REcDdVVmZ0MHp3YXFEa0RRU1lrRTF1dUo2X0dHUVhYd2cwbzZjLUpwbnd5Q0dXcTBaa1Nvaw?oc=5",
+"d": 1797537565,
+"to": "Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "6fd3c6d20740": {
 "id": "6fd3c6d20740",
@@ -10615,6 +10687,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"84b361615721": {
+"id": "84b361615721",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+"d": 1797531356,
+"to": "EU adopts new Russia sanctions package targeting athletes and crypto",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "84c3bcd563bc": {
 "id": "84c3bcd563bc",
@@ -12512,6 +12594,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"9dcd7313aa01": {
+"id": "9dcd7313aa01",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83V3R3ZEFwdXUtOWp2SThDRVMwMUhtOXQyZndVRGZsaWtjVEJ5Nlg5MDB6aU5fWG1OWk0telNYOVJjZ1pYV05seTZXU0FZbGctN1YzTFJoQW9Sd1dMS19GdHJrN0RqSWxsY2hWLW1hOWFOSm1PdkFndHlPWlBZQQ?oc=5",
+"d": 1797050605,
+"to": "GPT-6.3 Astra vs GLM-5.4 - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "9dd092ee7a09": {
 "id": "9dd092ee7a09",
@@ -15025,6 +15117,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"bf69b91e5ef9": {
+"id": "bf69b91e5ef9",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNlpkWXE2Z2prTGppWDVqRXNDT0hhdFI5a1g5aElpUEF1dFhNZHpjZ3JGS18tZGp2US1XaXRsTGRNcHlHdDI0M3l5MjMzRzRfT0tiZUkyUXFnQ1luNEVlNjN3b0RNQmphZG1ldmgxc2dINGFqck1QVmc4Rkkwa1R5R0M2d1RONWJP?oc=5",
+"d": 1797611078,
+"to": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
+"so": "",
+"lang": "en",
+"seen": 1797679939
+},
 "bf6d309d265a": {
 "id": "bf6d309d265a",
 "s": "nvidia",
@@ -16998,6 +17100,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d91fb3af21a7": {
+"id": "d91fb3af21a7",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hXMGtUX3R2RF85dTRSSEo2WjUtdkpJNVNSYWVBU2xGNVRWU3NKSV9jZW0xQTUwR2JWZTh5QjFOZlhqcGx5NjltdlNWcGdfbmpic3hqUEgtbnd0SzU4bm1CX2llNk1HRmFJZEd1SHNKR1d5R2xuMzAxenZxdUo4b0NrMU5JSFJx?oc=5",
+"d": 1797460891,
+"to": "They’re No Longer Bowing Before Trump at Home or Abroad",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "d931750f0da9": {
 "id": "d931750f0da9",
@@ -20094,6 +20206,16 @@
 "lang": "en",
 "seen": 1797638541,
 "ac": "business"
+},
+"ffda3fa6bfe6": {
+"id": "ffda3fa6bfe6",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVJSb09GaGtsRzBrazhuN1YyRUpiZGZMV3E1emRvTGRqeHk0V3RkMHlzV1JZTlFTeG5HekdKYkFDalNUSzJZWUU4cHBJQ2lwdURHN2N0TEpDVVBBeENHTGwxTFF2MVZLSEVVeWkxbXB4LVJlS1RzYmtla1VEOS1HeGNMX3Q2d0k?oc=5",
+"d": 1797627544,
+"to": "Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.",
+"so": "",
+"lang": "en",
+"seen": 1797679939
 },
 "fff04eca4766": {
 "id": "fff04eca4766",
