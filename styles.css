@@ -116,7 +116,7 @@ a:hover { color: var(--accent-ink); }
 
 /* layout */
 .layout { max-width: 1280px; margin: 0 auto; padding: 14px 24px 40px; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 24px; }
-.filters { position: sticky; top: 12px; align-self: start; max-height: calc(100vh - 24px); overflow: auto; padding-right: 6px; }
+.filters { position: sticky; top: 12px; align-self: start; max-height: calc(100vh - 24px); overflow: auto; padding-right: 10px; }
 .filters-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; }
 .filters h2 { font-size: 15px; margin: 0 0 6px; }
 #btn-expand-filters { font-weight: 700; }
@@ -132,7 +132,13 @@ a:hover { color: var(--accent-ink); }
 .checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .checks label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; padding: 2px 0; }
 .checks .n { margin-left: auto; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
-.checks.sources { max-height: 300px; overflow: auto; }
+.checks.sources { max-height: 300px; overflow: auto; padding-right: 10px; }
+/* barre di scorrimento sottili nei filtri, che non coprono il testo */
+.filters, .checks.sources { scrollbar-gutter: stable; }
+@supports not selector(::-webkit-scrollbar) { .filters, .checks.sources { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--muted) 40%, transparent) transparent; } }
+.filters::-webkit-scrollbar, .checks.sources::-webkit-scrollbar { width: 6px; }
+.filters::-webkit-scrollbar-thumb, .checks.sources::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--muted) 40%, transparent); border-radius: 3px; }
+.filters::-webkit-scrollbar-track, .checks.sources::-webkit-scrollbar-track { background: transparent; }
 .checks .off { opacity: .5; }
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 .presets { display: flex; flex-wrap: wrap; gap: 6px; }
