@@ -1105,6 +1105,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1d642c62ba49": {
+"id": "1d642c62ba49",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834",
+"d": 1797709192,
+"to": "Unmigrated coins: getting the data on the table",
+"so": "Once the output-type discussion settles, the next hard question is what happens to coins that never migrate, and whether a freeze is part of the answer. That debate will likely start in earnest early in the new year.",
+"lang": "en",
+"seen": 1797710546,
+"ac": "protocollo"
+},
 "1d95deb6f6d2": {
 "id": "1d95deb6f6d2",
 "s": "stacker",
@@ -3858,6 +3869,17 @@
 "t": "Udienza per Roman Storm",
 "k": "udienza"
 }
+},
+"6d692237a366": {
+"id": "6d692237a366",
+"s": "stacker",
+"u": "https://stacker.news/items/1633563",
+"d": 1797701862,
+"to": "Bitcoin Vendor Spotlight: Bloom Audio",
+"so": "",
+"lang": "en",
+"seen": 1797710546,
+"ac": "adozione"
 },
 "6d947a2d87e2": {
 "id": "6d947a2d87e2",
@@ -8738,6 +8760,17 @@
 "so": "Prezzo di Zcash stabile a 640,50$ con quadro tecnico debole; analisi dettagliata di supporti, resistenze e possibili scenari rialzisti e ribassisti.",
 "lang": "it",
 "seen": 1797598342
+},
+"f2db66627508": {
+"id": "f2db66627508",
+"s": "stacker",
+"u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.xsjl.K-7rou_ZTLc0&smid=url-share",
+"d": 1797709716,
+"to": "U.S. Intelligence Points at Russian Spies for Deadly Serbian Factory Explosions",
+"so": "",
+"lang": "en",
+"seen": 1797710546,
+"ac": "altro"
 },
 "f2e2bbfee681": {
 "id": "f2e2bbfee681",

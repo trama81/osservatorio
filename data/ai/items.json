@@ -2548,6 +2548,16 @@
 "seen": 1797598342,
 "ac": "media"
 },
+"1c2e7111f92f": {
+"id": "1c2e7111f92f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpybndRMElFMjJoQjBFV0FXb1hFeHJZWkYwbkFmRDJ2NlVhU3hQd1UyWUVSY1F4S2lKakkwRFNvWFpoTDJqYkp2TS1xR2Y1cWF4YmMzX29IQXFkTDJ0NWUwWWRnNE5DXzlFSlk5MVdibHhtWVM2Y1RtcjFXLV9lc0JZbGVJTHc3V3dBeVRKZ2ktblpfdXUtOHYzTzJzaHMwaFdRTGpqSDZoNWxDbGZKeHB3RUVSYnIzWEp4RVlNZWg?oc=5",
+"d": 1797593797,
+"to": "India halts subsidised rooftop solar applications after reaching target",
+"so": "",
+"lang": "en",
+"seen": 1797710546
+},
 "1c3200bf98c4": {
 "id": "1c3200bf98c4",
 "s": "corriere",
@@ -6156,6 +6166,16 @@
 "t": "Rilascio plugin datasette-secrets 0.3a1",
 "k": "rilascio"
 }
+},
+"43cdbefbd1f5": {
+"id": "43cdbefbd1f5",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmcwYjZtZ2ZTOEJ6WVl0SXphS1pYU3E0RGt4cklGOTlQWlRiZ0FrVk5BemdxTjVfb1k2dF9ON2RveVc4MEUzZGJkOVcyLTJkdkVfdFhrNGdmWW96WG9zRFNMcHhjRklfa1hSTDVrY3g5MDJDSU1SWE4wU3hXRUpWb0FRTTN4SUdRMFo0?oc=5",
+"d": 1797627544,
+"to": "Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder",
+"so": "",
+"lang": "en",
+"seen": 1797710546
 },
 "43dde1f3e0f5": {
 "id": "43dde1f3e0f5",
@@ -15384,6 +15404,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"acc2ced0a88d": {
+"id": "acc2ced0a88d",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlJIaXlnS19sbllCb1JnUGhhTWFoNExtdDhsQTc5R2ZNZzBqUWZscWxNMmFVbXdrV2ZRbGRZRnFLVTBBWVMtb1c4RFJSN3UtTzNMaHFxZTFoaFA2R2wtV0lwRVVsVXNMWnVVeDg5OUU5SlFnM3EwM1VOeGFuLVk3VE5HT0E4aDZxSmp5V0pYeDJiUHpoQzN3MUxQTmQ2UWZ4aFE2RGNtLW41dndVUDhQMmlyYmpPNHdDckJhZVpXTE43NTZo0gHKAUFVX3lxTE80T1ZiX0dQbTdqVmtyaDM0MW5kbFloR01rRXQ3QTNocTJXZTZkeUNzcG9yX3VXQ1Y4eENFWVdMOU04VDRyNFFvWG5JbEtPSUkxNEV0ZEFfUUI0STQ3Q0s0bkFkSDJuWjhFZVVHLXBJOXpES05HM2lDb0tZVVZPTTI3a19IQktfS1ljRWoxcXFwN2poSmx6ODlGaEpKTzFhTnJGT0RyXzFTMHhxRTdaR0JlbDltUGZqZ2xtNXpEWUUxcWR2TjNIbDVheGc?oc=5",
+"d": 1797708465,
+"to": "Perché imparare? Per fare le domande",
+"so": "",
+"lang": "it",
+"seen": 1797710546
+},
 "acd263542669": {
 "id": "acd263542669",
 "s": "reuters",
@@ -17284,6 +17314,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c226ed6d151d": {
+"id": "c226ed6d151d",
+"s": "hackernews",
+"u": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+"d": 1797627416,
+"to": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+"so": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 348 Comments: 127",
+"lang": "en",
+"seen": 1797710546
 },
 "c26eb4a99160": {
 "id": "c26eb4a99160",
@@ -22349,6 +22389,16 @@
 "lang": "en",
 "seen": 1797683539,
 "ac": "prodotti"
+},
+"fbd258e9e7bc": {
+"id": "fbd258e9e7bc",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
+"d": 1797503400,
+"to": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+"so": "",
+"lang": "en",
+"seen": 1797710546
 },
 "fc141976c77e": {
 "id": "fc141976c77e",
