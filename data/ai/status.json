@@ -20,7 +20,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 77,
+  "n": 78,
   "ok": true
  },
  "corriere": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 68,
+  "n": 67,
   "ok": true
  },
  "filippo": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "importai": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 89,
+  "n": 90,
   "ok": true
  },
  "mitnews": {
