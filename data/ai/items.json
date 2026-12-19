@@ -454,6 +454,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"04d45176bd62": {
+"id": "04d45176bd62",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOC13a0NpNjAxcmtyZjFMeXNSNUpnakxCRHVCSHpjS21iaVZUbnpvUS1pQW04SWVDdjBTaUxycDl0ZTd4RG8zTHRGbmZ2SkZ6emtGWjZFMkNvaFpzb3lidl9BbWFiLTJHWG9YOFhqcXZ6eC1DVVh6dEU1QW9XVS1uc2FMcWw4bVFvSUNnMTlXS1M2SUhvRmN6Qk13?oc=5",
+"d": 1797616543,
+"to": "Death toll in Serbia's explosives factory blast rises to 16",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "05140a7f9eb8": {
 "id": "05140a7f9eb8",
 "s": "wsj",
@@ -505,7 +515,12 @@
 "so": "Update (December 4, 2026): Anthropic has since published its own pretraining loss over time , along with some information about its training compute. Its loss also seems to have been falling faster in 2026 than in previous years, but this is less pronounced than in OpenAI’s data.",
 "lang": "en",
 "seen": 1797605239,
-"ac": "ricerca"
+"ac": "ricerca",
+"ev": {
+"d": "2026-12-04",
+"t": "Pubblicazione dati Anthropic su perdita di preaddestramento",
+"k": "rilascio"
+}
 },
 "0564b175c02f": {
 "id": "0564b175c02f",
@@ -608,7 +623,12 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
-"ac": "prodotti"
+"ac": "prodotti",
+"ev": {
+"d": "2027-06",
+"t": "Rilascio versione enterprise di Muse AI",
+"k": "rilascio"
+}
 },
 "071e0f0b9f8f": {
 "id": "071e0f0b9f8f",
@@ -2331,6 +2351,16 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"1dda6595a1cf": {
+"id": "1dda6595a1cf",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEtRdjZMd0M2SERoSkIzLXczbzMzVWluVVBMYWFUWkdGSmYxT2pjVWMwTTJTZll5ZzBsRWQ0Z2RCU1J3RlFNNzRZcExGcDl3UWwyeVBMam03UEZsUmt3Z1NGYmpQQklwRFVoc3ZpdEYxLUdWVEFLRnVNWHBTaXB1b1ZDM3VLMldjZ2FHRnNFUk5PaVNPMFFyWW1yU3NKaTlha3ZzU2t4M1RvdS1ZY3ZGOXZ3?oc=5",
+"d": 1797590607,
+"to": "Bank of England's Mann favours early rate hikes to see off inflation risks",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "1e20d0ec0ee6": {
 "id": "1e20d0ec0ee6",
 "s": "wsj",
@@ -3371,6 +3401,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"2ce5518044c2": {
+"id": "2ce5518044c2",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5",
+"d": 1797601926,
+"to": "Canada to commit $250 billion in India investments under trade deal, minister says",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "2d762d23dd2d": {
 "id": "2d762d23dd2d",
 "s": "garante",
@@ -3748,6 +3788,16 @@
 "lang": "it",
 "seen": 1797603434,
 "ac": "business"
+},
+"322dfad37011": {
+"id": "322dfad37011",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+"d": 1797622650,
+"to": "UN Security Council backs phased UNIFIL exit from Lebanon",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "322ec32eca6f": {
 "id": "322ec32eca6f",
@@ -4259,7 +4309,12 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
-"ac": "societa"
+"ac": "societa",
+"ev": {
+"d": "2027-01",
+"t": "Conferenza Anthropic Dialogues",
+"k": "conferenza"
+}
 },
 "39e3d5d604b0": {
 "id": "39e3d5d604b0",
@@ -4753,7 +4808,12 @@
 "to": "datasette-auth-atproto 0.1",
 "so": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2026-12-12",
+"t": "Rilascio plugin autenticazione Datasette",
+"k": "rilascio"
+}
 },
 "3f243cb51cb3": {
 "id": "3f243cb51cb3",
@@ -5118,7 +5178,12 @@
 "to": "datasette-secrets 0.3a1",
 "so": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2026-12-15",
+"t": "Rilascio plugin datasette-secrets 0.3a1",
+"k": "rilascio"
+}
 },
 "4401c1aa5e32": {
 "id": "4401c1aa5e32",
@@ -6161,6 +6226,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"509e8f1de219": {
+"id": "509e8f1de219",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5",
+"d": 1797622106,
+"to": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "50fbcc7b9c4b": {
 "id": "50fbcc7b9c4b",
 "s": "reuters",
@@ -6551,6 +6626,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"569eb39fd339": {
+"id": "569eb39fd339",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEpDLXpFdThMVW9ZeU44Y2tWcUR6Y0d3dHMxeEFjelJQOXNScm1vVzJvMkZMVUU5QUNtMThVM24tWXZiLWdKTHp1WEVvSXB1dXU0V3cyX3RFYkJIamZKS3dlWnk4S0lYQXo4dWpKNXhncDc2QnZVR3A2Q3doV3l3bVMta3BMUG9qT1FIcmNCbGRRWmRYRno1dVlpNndLR2tXWG56X215R3hQZw?oc=5",
+"d": 1797502166,
+"to": "India's Punjab National Bank approves $1.09 billion fundraise",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "56d0d0add524": {
 "id": "56d0d0add524",
@@ -10129,6 +10214,16 @@
 "lang": "en",
 "seen": 1797632238
 },
+"87231c7193a0": {
+"id": "87231c7193a0",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ybVhaSmdXR29WempjXzB3cDZfZ2dnbXJEQW1GLWhrSlJrMnE2NER3eVF4TWwyWUtCVkRhYkhITVk0LVM2bF93LTk1UmV5ZUVFS3pkRktmSldxdmc?oc=5",
+"d": 1797477672,
+"to": "Business - Page 9",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "877de6e3f07b": {
 "id": "877de6e3f07b",
 "s": "artificialanalysis",
@@ -10617,6 +10712,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8f8f66a6ef4f": {
+"id": "8f8f66a6ef4f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcENaUTNSZFNHWVRNUFBVRmszLWlfYm5MUHdyZC1fdE9iUjJROXZOaElybGlRbXRad0xSNXRzenp5UnM3bUh5TVJUWjJtdmQ5UjlYYi1zSXAzZFo2RGxpeFo1ZUNuSGJRZlFralI3VUdjcmRzRWhZSk1CU1Y0NDh1TzlTczJ5QXVhWTYyMl96clNnSzdHTnFvMGZOeUhXNXdxUjZtejVtNkttSWZFZ21ocjdlT043aEhLTFpaag?oc=5",
+"d": 1797611230,
+"to": "Aid groups say Gaza aid curbs persist under new Israeli government",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "8ff57e5177f9": {
 "id": "8ff57e5177f9",
@@ -11297,7 +11402,12 @@
 "to": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2026-12",
+"t": "Proposta di legge su scommesse in trial clinici",
+"k": "legge"
+}
 },
 "9940d0ae32d7": {
 "id": "9940d0ae32d7",
@@ -11538,7 +11648,12 @@
 "to": "datasette-agent-sandbox 0.1a0",
 "so": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2026-12-15",
+"t": "Rilascio plugin datasette-agent-sandbox 0.1a0",
+"k": "rilascio"
+}
 },
 "9c29c8258599": {
 "id": "9c29c8258599",
@@ -11622,6 +11737,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797607047
+},
+"9d01c1de4a5a": {
+"id": "9d01c1de4a5a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+"d": 1797640423,
+"to": "Russia accuses Ukraine of Black Sea escalation",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "9d2088865661": {
 "id": "9d2088865661",
@@ -12649,7 +12774,12 @@
 "to": "Tram a Bologna, Lepore: «Test su strada positivi, attiveremo i servizi in primavera». I lavori (ancora) in corso: ecco dove",
 "so": "",
 "lang": "it",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2027-03",
+"t": "Attivazione servizi tram a Bologna",
+"k": "lancio"
+}
 },
 "ab71b402b5d0": {
 "id": "ab71b402b5d0",
@@ -12742,7 +12872,12 @@
 "so": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely.",
 "lang": "en",
 "seen": 1797598342,
-"ac": "strumenti"
+"ac": "strumenti",
+"ev": {
+"d": "2026-12",
+"t": "Lancio di Gemini 4 Neon",
+"k": "lancio"
+}
 },
 "ac580c40c691": {
 "id": "ac580c40c691",
@@ -13431,7 +13566,12 @@
 "to": "datasette-agent-sandbox-sprites 0.1a0",
 "so": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2026-12-15",
+"t": "Rilascio plugin datasette-agent-sandbox-sprites 0.1a0",
+"k": "rilascio"
+}
 },
 "b69e7916eb05": {
 "id": "b69e7916eb05",
@@ -13763,7 +13903,12 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
-"ac": "business"
+"ac": "business",
+"ev": {
+"d": "2027-01",
+"t": "Introduzione budget token AI Meta",
+"k": "aggiornamento"
+}
 },
 "ba2aeecae33d": {
 "id": "ba2aeecae33d",
@@ -14056,7 +14201,12 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
-"ac": "evaluation"
+"ac": "evaluation",
+"ev": {
+"d": "2026-12",
+"t": "AI Evaluation Intensive",
+"k": "conferenza"
+}
 },
 "be4b9c966968": {
 "id": "be4b9c966968",
@@ -14444,6 +14594,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"c4c85de60c00": {
+"id": "c4c85de60c00",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXNjcXhHR0RDZndFT2FDU3pGOWJ2MkdvSGl4dEpENVVYT3h1dmpsSnFhcWJnRlFZZ3kwdjNuZ3l4a0kyeTJ4RWlkdm5wN2otR2VxLVNPSU9kLUI5SE9xZkZPaVd5YzNXX2VFYWhxMjdBNVhTdHpBanJpTGpmRUJjamUyRjQyRnhsc0RIT0NReGtYanpBM0pxbjUxLVZCbTRx?oc=5",
+"d": 1797651051,
+"to": "Pro Rata Premium: 🐣 Fertile feelings",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "c53532ae1573": {
 "id": "c53532ae1573",
@@ -14979,7 +15139,12 @@
 "to": "Il 18 e 19 dicembre a Ferrara gli Stati Generali per l'Umanizzazione delle Cure e il Benessere Organizzativo",
 "so": "",
 "lang": "it",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2026-12-18",
+"t": "Stati Generali per l'Umanizzazione delle Cure",
+"k": "conferenza"
+}
 },
 "cc9daf6570aa": {
 "id": "cc9daf6570aa",
@@ -15350,6 +15515,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d0b03db72369": {
+"id": "d0b03db72369",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVF2T3U1MnlwX184ckRsa2Ezc3BIZjFNVkVZMERUdFFhRm8wdDZSSGZCOU5OMThlNkszYUkxWElfM1dZNjBadmhJXzhNQl9YbGc0clJYV0ZpX2tUR0ZYenZVMDJpb0oxM2doZTdlazB6RTNXUHpZbVh2eVpuTWpzTlpfSUJKdmJlb25tc2lGMi1BUUExSmwtZXNhSXdlR1VDMGQ3Q0dEN3ZlWFV1dGozb00zUGNGOW8?oc=5",
+"d": 1797529717,
+"to": "Jeffrey Epstein's ties to politicians, business titans and other figures",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "d0c14dbf5a76": {
 "id": "d0c14dbf5a76",
@@ -15832,6 +16007,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d701453d31b9": {
+"id": "d701453d31b9",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0ExbXlrMTdMNmZkWFZra09HZklTOHRCTlpiTHA5Y0s1bWNHbHhSTDFqN0NpTE5Obm5zX0ctRV8ycFVZbDlXQ2w1NnNndGJ0Z0xIZjFhUU1XUEVFdHc3SW9HS1ZHZFFxLXI0RTJIc1U0elhBTUpILUlNeEZJVUloZzJZVXFIcThuVXAtQVZoUlczV05SNElLWTlRR1pyQjliRnNFemZsQzM2VGRvcHlRaWptaGVLWE9qZXB1V1JiMzM?oc=5",
+"d": 1797517676,
+"to": "Philippine Senate convicts VP Duterte, disqualifies her from future office",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "d704da09f770": {
 "id": "d704da09f770",
 "s": "wsj",
@@ -16260,6 +16445,16 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "altro"
+},
+"dbffb8f8b9af": {
+"id": "dbffb8f8b9af",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
+"d": 1797637181,
+"to": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+"so": "",
+"lang": "en",
+"seen": 1797656539
 },
 "dc24842d6ed2": {
 "id": "dc24842d6ed2",
@@ -17813,6 +18008,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"f11ffc353b55": {
+"id": "f11ffc353b55",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
+"d": 1797606651,
+"to": "Japan's biggest postwar military buildup reaches factories and homes",
+"so": "",
+"lang": "en",
+"seen": 1797656539
+},
 "f1530adda30c": {
 "id": "f1530adda30c",
 "s": "reuters",
@@ -18213,6 +18418,17 @@
 "lang": "en",
 "seen": 1797635855
 },
+"f65bec287a64": {
+"id": "f65bec287a64",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zRHJXMG5rRnd2RDQwWVZFRmF3LUJrbkpiNlZYNUFsbmhaczNkOVdFV01xSFNwTVV0RjZxa3FIeUgxTk9UOC1xMVEzeThBQUE2czhMM0x2bE8zMHhvUTBVUEtNejFCVXJfZUVLSFV5MA?oc=5",
+"d": 1797631341,
+"to": "The self-hosted Agent Proxy for Claude Code is now available in beta",
+"so": "",
+"lang": "en",
+"seen": 1797656539,
+"ac": "strumenti"
+},
 "f69189fc5aa3": {
 "id": "f69189fc5aa3",
 "s": "politico",
@@ -18338,7 +18554,12 @@
 "to": "EU’s summit-lite leaves all the tough stuff for next year",
 "so": "",
 "lang": "en",
-"seen": 1797598342
+"seen": 1797598342,
+"ev": {
+"d": "2027-01",
+"t": "Summit UE rimandato al prossimo anno",
+"k": "conferenza"
+}
 },
 "f847e0b829d0": {
 "id": "f847e0b829d0",

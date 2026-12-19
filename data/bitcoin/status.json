@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 61,
+  "n": 62,
   "ok": true
  },
  "cftc": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "cryptonomist": {
-  "down": 1797654740,
-  "err": "HTTPError: HTTP Error 415: Unsupported Media Type",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 10,
+  "ok": true
  },
  "cryptoslate": {
   "down": null,
