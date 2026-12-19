@@ -2386,6 +2386,16 @@
 "seen": 1797593707,
 "ac": "altro"
 },
+"41e95e3584a3": {
+"id": "41e95e3584a3",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFFST20xLTVVeHBoN1lXOS1fUEJNdHJZZ3Z4OHNYWXhocmlPM2JOamRZQ1VUWXVWZjM4NXBMakhwREJzV0xPMGU0Yzl5QlVvdEdEd2V3WnliVXVibDk1dlhKbkZwdnU5emFVTF9wdzJIcXdrZjVIbGRmTTBMTnlMYTJMZms5RGc2RTRrWWVfX0xIWVVHRTJubTNYZDlWVTJlbm96THpsWUxsQ0x5bmxQdFNqc1pmMG1wME9CMERTMXRpTTlYbTRHdEFJLXZOMHJ5c3dSQWYzb0U?oc=5",
+"d": 1796284800,
+"to": "COMUNICATO STAMPA",
+"so": "",
+"lang": "it",
+"seen": 1797701541
+},
 "41fa0ab1d976": {
 "id": "41fa0ab1d976",
 "s": "coindesk",
@@ -2438,6 +2448,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "etf"
+},
+"43c2eca42ce6": {
+"id": "43c2eca42ce6",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
+"d": 1797701406,
+"to": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+"so": "Nearly $2.8 billion backing Donald Trump's USD1 stablecoin was invested in a single Fidelity money market fund at the end of October. At the prevailing interest rate, that investment could have generated $107.6 million a year for the businesses behind the stablecoin, while the people holding USD1 had no claim to the money.",
+"lang": "en",
+"seen": 1797701541
 },
 "43f762c270dd": {
 "id": "43f762c270dd",
@@ -3553,6 +3573,16 @@
 "so": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
 "lang": "en",
 "seen": 1797593707
+},
+"64ba91a12d0e": {
+"id": "64ba91a12d0e",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196409/devasini-ricco-no-ferrero-bloomberg/",
+"d": 1797701400,
+"to": "Chi è il più ricco d’Italia? Per Forbes è Devasini, Bloomberg gli attribuisce 40 miliardi in meno",
+"so": "Per Forbes è ancora una volta Giancarlo Devasini il più ricco d'Italia, per Bloomberg no. L'articolo Chi è il più ricco d’Italia? Per Forbes è Devasini, Bloomberg gli attribuisce 40 miliardi in meno proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797701541
 },
 "657cbfc1ea4b": {
 "id": "657cbfc1ea4b",
@@ -5232,6 +5262,17 @@
 "t": "Aggiornamento rete Zcash",
 "k": "aggiornamento"
 }
+},
+"98485e87b11c": {
+"id": "98485e87b11c",
+"s": "stacker",
+"u": "https://www.anthropic.com/conjectures",
+"d": 1797691208,
+"to": "Introducing Claude Conjectures",
+"so": "",
+"lang": "en",
+"seen": 1797701541,
+"ac": "altro"
 },
 "9860a767227d": {
 "id": "9860a767227d",
