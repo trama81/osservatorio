@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 91,
+  "n": 89,
   "ok": true
  },
  "mitnews": {
@@ -224,7 +224,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

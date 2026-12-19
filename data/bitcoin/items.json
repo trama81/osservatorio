@@ -3900,6 +3900,17 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"79f606e76d7c": {
+"id": "79f606e76d7c",
+"s": "stacker",
+"u": "https://stacker.news/items/1633334",
+"d": 1797658571,
+"to": "What if Satoshi coins aren's \"lost\" rather sitting as pre-signed nLockTime txs",
+"so": "",
+"lang": "en",
+"seen": 1797660144,
+"ac": "protocollo"
+},
 "7a5d9def831f": {
 "id": "7a5d9def831f",
 "s": "btcmag",
