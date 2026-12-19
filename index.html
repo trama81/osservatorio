@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=25">
+<link rel="stylesheet" href="styles.css?v=26">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -149,7 +149,7 @@
     <li><b>Vista</b>: combinazioni di filtri già pronte. Con «Salva vista» aggiungi le tue, che compaiono nello stesso riquadro.</li>
     <li><b>Periodo, Categoria e Fonte</b>: restringono il feed. Per essere veloce, all'apertura il sito scarica solo gli ultimi 7 giorni: i giorni precedenti arrivano da soli quando scegli «30 giorni», i preferiti o una vicenda più vecchia. Categoria e Fonte si comprimono cliccando sul titolo, e tutto il pannello si chiude con «Comprimi».</li>
     <li><b>Cerca</b>: premi <kbd>/</kbd> e scrivi; cerca in titoli, sintesi e fonti.</li>
-    <li><b>Preferiti</b> (♡), <b>Solo da non perdere</b> e <b>Mostra scartate</b> per vedere anche quello che è stato escluso, con il motivo.</li>
+    <li><b>Preferiti</b> (☆), <b>Solo da non perdere</b> e <b>Mostra scartate</b> per vedere anche quello che è stato escluso, con il motivo.</li>
     <li><b>Impostazioni</b>: tema, apertura dei link, traduzione in italiano sì o no, titoli originali, segnalazione delle novità dall'ultima visita e notizie già aperte attenuate.</li>
   </ul>
   <h3>Privacy</h3>
@@ -178,6 +178,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>
