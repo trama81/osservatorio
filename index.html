@@ -49,12 +49,14 @@
 
 <div class="views" role="tablist" aria-label="Vista">
   <button type="button" role="tab" id="v-news" aria-selected="true" aria-controls="layout">Notizie</button>
-  <button type="button" role="tab" id="v-report" aria-selected="false" aria-controls="report">Report settimanale</button>
+  <button type="button" role="tab" id="v-report" aria-selected="false" aria-controls="report">Report<span class="v-long"> settimanale</span></button>
   <button type="button" role="tab" id="v-trends" aria-selected="false" aria-controls="trends">Tendenze</button>
+  <button type="button" role="tab" id="v-agenda" aria-selected="false" aria-controls="agenda">Agenda</button>
 </div>
 
 <section class="report" id="report" role="tabpanel" aria-labelledby="v-report" hidden></section>
 <section class="trends" id="trends" role="tabpanel" aria-labelledby="v-trends" hidden></section>
+<section class="agenda" id="agenda" role="tabpanel" aria-labelledby="v-agenda" hidden></section>
 
 <div class="layout" id="layout">
   <aside class="filters" id="filters" aria-label="Filtri">
@@ -180,6 +182,7 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
+<script src="data/agenda-preview.js"></script>
 <script src="app.js?v=32"></script>
 </body>
 </html>

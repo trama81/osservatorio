@@ -465,6 +465,7 @@
     $("#v-news").addEventListener("click", function () { setView("news"); });
     $("#v-report").addEventListener("click", function () { setView("report"); });
     $("#v-trends").addEventListener("click", function () { setView("trends"); });
+    $("#v-agenda").addEventListener("click", function () { setView("agenda"); });
     window.addEventListener("pagehide", function () { if (TOPIC) LS.tset("lastVisit", Date.now() / 1000); });
   }
   function setCollapsed(on) {
@@ -511,7 +512,7 @@
 
   // ---------------------------------------------------------------- report settimanale
   window.OBS_REPORTS_BY = window.OBS_REPORTS_BY || {};
-  var VIEW = ["report", "trends"].indexOf(LS.get("view", "news")) >= 0 ? LS.get("view", "news") : "news";
+  var VIEW = ["report", "trends", "agenda"].indexOf(LS.get("view", "news")) >= 0 ? LS.get("view", "news") : "news";
   var repSel = {};   // report scelto nell'archivio, per argomento
   function loadReports(id, cb) {
     if (window.OBS_REPORTS_BY[id]) return cb(window.OBS_REPORTS_BY[id]);
@@ -597,7 +598,7 @@
     });
   }
   function setView(v) {
-    VIEW = ["report", "trends"].indexOf(v) >= 0 ? v : "news";
+    VIEW = ["report", "trends", "agenda"].indexOf(v) >= 0 ? v : "news";
     LS.set("view", VIEW);
     $("#v-news").setAttribute("aria-selected", VIEW === "news" ? "true" : "false");
     $("#v-report").setAttribute("aria-selected", VIEW === "report" ? "true" : "false");
@@ -605,6 +606,9 @@
     $("#layout").hidden = VIEW !== "news";
     $("#report").hidden = VIEW !== "report";
     $("#trends").hidden = VIEW !== "trends";
+    $("#v-agenda").setAttribute("aria-selected", VIEW === "agenda" ? "true" : "false");
+    $("#agenda").hidden = VIEW !== "agenda";
+    if (VIEW === "agenda" && TOPIC) renderAgenda();
     if (VIEW === "report" && TOPIC) renderReport();
     if (VIEW === "trends" && TOPIC) renderTrends();
   }
@@ -732,6 +736,72 @@
     }));
     box.appendChild(tCard("Fonti più attive", "Notizie negli ultimi 7 giorni; in colore pieno quelle tra i \"da non perdere\" (★).", flist));
     box.appendChild(h("p", { class: "tr-foot", text: "Statistiche calcolate dal tuo browser sulle notizie raccolte (escluse quelle scartate). Nessun modello AI." }));
+  }
+
+  // ---------------------------------------------------------------- agenda (eventi letti nelle notizie da Gemini, nella stessa chiamata della classificazione)
+  var AG_KIND = { rilascio: "Rilascio", aggiornamento: "Aggiornamento", lancio: "Lancio", conferenza: "Evento", scadenza: "Scadenza", legge: "Legge", udienza: "Tribunale", voto: "Decisione" };
+  var agKind = "all";
+  function agDate(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, p[2] ? +p[2] : 1, 12); }
+  function agIcs(e) {
+    var f = function (x) { return x.getFullYear() + String(x.getMonth() + 1).padStart(2, "0") + String(x.getDate()).padStart(2, "0"); };
+    var end = new Date(e.dt); end.setDate(end.getDate() + 1);
+    var txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Osservatorio//Agenda//IT", "BEGIN:VEVENT",
+      "UID:" + f(e.dt) + "-" + e.t.replace(/\W+/g, "").slice(0, 30) + "@osservatorio", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
+      "DTSTART;VALUE=DATE:" + f(e.dt), "DTEND;VALUE=DATE:" + f(end), "SUMMARY:" + e.t, "URL:" + e.u, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar" })); a.download = "evento.ics"; a.click();
+  }
+  function renderAgenda() {
+    var box = $("#agenda"); box.textContent = "";
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var thisMonth = new Date(today.getFullYear(), today.getMonth(), 1);
+    var byUrl = {}; DATA.items.forEach(function (it) { byUrl[it.u] = it; });
+    var all = ((window.OBS_EVENTS_BY || {})[TOPIC.id] || []).map(function (e) {
+      return Object.assign({ dt: agDate(e.d), mo: e.d.length === 7, it: byUrl[e.u] }, e);
+    }).filter(function (e) { return (!e.it || !e.it.sc || /quota/.test(e.it.why || "")) && (e.mo ? e.dt >= thisMonth : e.dt >= today); })
+      .sort(function (a, b) { return a.dt - b.dt || a.mo - b.mo; });
+    var list = all.filter(function (e) { return agKind === "all" || e.k === agKind; });
+    var inDays = function (e) {
+      if (e.mo) return e.dt <= today ? "questo mese" : "nel corso del mese";
+      var n = Math.round((e.dt - today) / 86400000); return n <= 0 ? "oggi" : n === 1 ? "domani" : n < 60 ? "tra " + n + " giorni" : "tra " + Math.round(n / 30.4) + " mesi";
+    };
+    var fmtWhen = function (e) { return e.mo ? "Nel corso di " + e.dt.toLocaleDateString("it-IT", { month: "long", year: "numeric" }) : e.dt.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); };
+    var main = h("div", { class: "ag-main" });
+    var kinds = ["all"].concat(Object.keys(AG_KIND).filter(function (k) { return all.some(function (e) { return e.k === k; }); }));
+    main.appendChild(h("div", { class: "ag-chips", role: "group", "aria-label": "Tipo di evento" }, kinds.map(function (k) {
+      var n = k === "all" ? all.length : all.filter(function (e) { return e.k === k; }).length;
+      return h("button", { type: "button", class: "ag-chip", "aria-pressed": agKind === k ? "true" : "false", onclick: function () { agKind = k; renderAgenda(); } },
+        k === "all" ? "Tutti" : AG_KIND[k], h("span", { text: String(n) }));
+    })));
+    var next = list.filter(function (e) { return !e.mo; })[0];
+    if (next) main.appendChild(h("section", { class: "ag-next" },
+      h("p", { class: "ag-kicker", text: "Prossimo evento · " + inDays(next) }),
+      h("h3", { text: next.t }),
+      h("p", { class: "ag-when", text: fmtWhen(next) }),
+      h("p", { class: "ag-note" }, "Dalla notizia: ", h("a", { href: next.u, target: "_blank", rel: "noopener", text: next.it ? itemTitle(next.it) : next.news }), " · " + next.src)));
+    var month = "", ol = h("ol", { class: "ag-list" });
+    list.filter(function (e) { return e !== next; }).forEach(function (e) {
+      var m = e.dt.toLocaleDateString("it-IT", { month: "long", year: "numeric" });
+      if (m !== month) { month = m; ol.appendChild(h("li", { class: "ag-month", text: m.charAt(0).toUpperCase() + m.slice(1) })); }
+      ol.appendChild(h("li", { class: "ag-ev k-" + e.k + (e.mo ? " ag-mo" : "") },
+        h("div", { class: "ag-date", "aria-hidden": "true" }, h("b", { text: e.mo ? e.dt.toLocaleDateString("it-IT", { month: "short" }) : String(e.dt.getDate()) }),
+          h("span", { text: e.mo ? "mese" : e.dt.toLocaleDateString("it-IT", { weekday: "short" }) })),
+        h("div", { class: "ag-body" },
+          h("p", { class: "ag-meta" }, h("span", { class: "ag-kind", text: AG_KIND[e.k] || e.k })),
+          h("p", { class: "ag-title", text: e.t }),
+          h("p", { class: "ag-src" }, "Dalla notizia: ", h("a", { href: e.u, target: "_blank", rel: "noopener", text: e.it ? itemTitle(e.it) : e.news }), " · " + e.src)),
+        h("div", { class: "ag-side" }, h("span", { class: "ag-in", text: inDays(e) }),
+          e.mo ? null : h("button", { type: "button", class: "ag-ics", title: "Aggiungi al calendario (.ics)", "aria-label": "Aggiungi " + e.t + " al calendario", onclick: function () { agIcs(e); } }, "+ Calendario"))));
+    });
+    main.appendChild(ol);
+    if (!list.length) main.appendChild(h("p", { class: "rep-empty", text: "Nessun evento in arrivo citato nelle notizie." }));
+    box.appendChild(main);
+    box.appendChild(h("aside", { class: "ag-aside" }, h("section", { class: "tr-card ag-how" }, h("h3", { text: "Da dove arrivano" }),
+      h("ul", null,
+        h("li", { text: "Gemini legge ogni notizia mentre la classifica e segna gli eventi con una data futura. Nessuna chiamata in più." }),
+        h("li", { text: "Ogni evento porta alla notizia da cui è stato letto." }),
+        h("li", { text: "Se la notizia dice solo il mese, l'evento compare senza giorno." }),
+        h("li", { text: "Quando la data passa, l'evento sparisce da solo." })))));
   }
 
   // ---------------------------------------------------------------- argomenti
@@ -915,6 +985,7 @@
       render(); genInfo();
       if (VIEW === "report") renderReport();
       if (VIEW === "trends") renderTrends();
+      if (VIEW === "agenda") renderAgenda();
       // la visita corrente diventa "ultima visita" dopo 10 secondi
       setTimeout(function () { if (TOPIC.id === t.id) LS.tset("lastVisit", Date.now() / 1000); }, 10000);
     });
