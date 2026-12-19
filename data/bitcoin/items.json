@@ -2709,6 +2709,17 @@
 "seen": 1797593707,
 "ac": "governance"
 },
+"54bd13788b36": {
+"id": "54bd13788b36",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
+"d": 1797637253,
+"to": "Bitcoin users may need custodians to prove their wallets have quantum protection",
+"so": "Waystone would make a hash-based backup optional, so the same address format could represent different defenses against quantum attacks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797638541,
+"ac": "sicurezza"
+},
 "5576d54b5e25": {
 "id": "5576d54b5e25",
 "s": "sec",
@@ -6092,6 +6103,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"c87ffcecf7e7": {
+"id": "c87ffcecf7e7",
+"s": "stacker",
+"u": "https://www.bloomberg.com/news/features/2026-12-16/-cash-maxxers-chase-banks-and-bonuses-to-avoid-high-rates-risky-assets?srnd=homepage-americas",
+"d": 1797444365,
+"to": "Affluent Cash Maxxers Chase Savings-Account Rates Instead of Stocks - Bloomberg",
+"so": "",
+"lang": "en",
+"seen": 1797638541,
+"ac": "macro"
+},
 "c89b1bad7255": {
 "id": "c89b1bad7255",
 "s": "stacker",
@@ -6164,6 +6186,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"ca7960a403e8": {
+"id": "ca7960a403e8",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTVhTOXd0Yks3cWRvWWxYM0xub2c4alhXWFZZWUFSR3k2MFNvVXd6WUlVTDZ2bkpOc3l5MmtZX192RGQwSWJWbjZDdDYyV2hLOFZCSjdiaFdJOEJTR2FEb05pdGplR1ZrSmhOLUJaR3lrMkpGb0JYQng0VnEzaEw3dldPY1JwZEZXY1ROTF9IMEdqLVVyMFNLR2dldGhaRmRjR0RFMWdLWm9pblMtalp0bDZIc3YtSWduMkhQY0l2LVp2N2M?oc=5",
+"d": 1797634416,
+"to": "Bitcoin Magazine 10th Anniversary Edition (Historic Issue)",
+"so": "",
+"lang": "en",
+"seen": 1797638541,
+"ac": "altro"
 },
 "ca91d76b3a45": {
 "id": "ca91d76b3a45",

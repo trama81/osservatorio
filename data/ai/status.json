@@ -26,7 +26,7 @@
  "corriere": {
   "down": null,
   "err": null,
-  "n": 97,
+  "n": 96,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 34,
+  "n": 32,
   "ok": true
  },
  "github": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 90,
+  "n": 89,
   "ok": true
  },
  "mitnews": {
@@ -176,7 +176,7 @@
  "openai": {
   "down": null,
   "err": null,
-  "n": 1479,
+  "n": 1480,
   "ok": true
  },
  "pagellapolitica": {

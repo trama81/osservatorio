@@ -725,6 +725,16 @@
 "lang": "en",
 "seen": 1797598845
 },
+"094354633d47": {
+"id": "094354633d47",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXl0Y0JHRHYwbmFmSFhNcjZUYVoycEVBQVFRS3dsaHJWcnF6aG1oU1FsS1lrNmROSW5mSFdRdUZEUWJRX3BYbVdCQjlXSVpWRll0clI2eHRpLXUtdGJZQWxJT2FTSjRLeXkyTzVERTQ4V2puRm1aTTNRWUg1UVVydGowNkVFTXhrVTVqTmt4NTZtMDZZ?oc=5",
+"d": 1796153723,
+"to": "Use 2-step verification (2SV) to protect your online accounts",
+"so": "",
+"lang": "en",
+"seen": 1797638541
+},
 "094646436443": {
 "id": "094646436443",
 "s": "epoch",
@@ -1268,6 +1278,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"11eec6863d12": {
+"id": "11eec6863d12",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRExMeHFPdjNGMnlwNERJWmVXSlhvc1d3NllUdXp2UWJEWElXM01FSklIajRiYTN0N29nWm9oME1pbzRkYkZlb1ViclRIMktfOGVnMFhfYVV6VE5TRmluRFJETnhCZjVLOU9Lbm9EZ0FxdjJMa3dzc3lKRUY4UmZrYkMwZkJXR1RnMDNj?oc=5",
+"d": 1797624225,
+"to": "9 Ways Science Is Under Siege",
+"so": "",
+"lang": "en",
+"seen": 1797638541
+},
 "121212270c06": {
 "id": "121212270c06",
 "s": "nyt",
@@ -1287,6 +1307,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1243c73f5074": {
+"id": "1243c73f5074",
+"s": "hackernews",
+"u": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+"d": 1797481249,
+"to": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+"so": "https://www.youtube.com/watch?v=z8LU6oyhloM Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 327 Comments: 355",
+"lang": "en",
+"seen": 1797638541,
+"ac": "societa"
 },
 "1275ae17bde1": {
 "id": "1275ae17bde1",
@@ -2602,6 +2633,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"24330fc6bbb8": {
+"id": "24330fc6bbb8",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+"d": 1797623686,
+"to": "datasette-open-data-search 0.1a0",
+"so": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+"lang": "en",
+"seen": 1797638541
+},
 "2443fe47d4ad": {
 "id": "2443fe47d4ad",
 "s": "mitnews",
@@ -3155,6 +3196,16 @@
 "lang": "en",
 "seen": 1797631342,
 "ac": "prodotti"
+},
+"2caeab0d1c20": {
+"id": "2caeab0d1c20",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldHdzFKUHV4QWtTcE92Nl9fZnRYeVB0bkpKWUxYa3NBeXY4NkcxZDdqREw5bldNQUltXzFwbU45ZEdRdVZ1bHpDbHhRUFVsWUs0T2phMnlxT0ZfckMwSFFja2N1amRRMUJ0SGh0RXRCUWVjcGlaMUthRzlWalhNNEZuSS16V3h6NXc?oc=5",
+"d": 1797636688,
+"to": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+"so": "",
+"lang": "en",
+"seen": 1797638541
 },
 "2cb3916c7a13": {
 "id": "2cb3916c7a13",
@@ -5466,17 +5517,6 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
-"4b08ec50268e": {
-"id": "4b08ec50268e",
-"s": "openai",
-"u": "https://openai.com/business/learn/deploying-daybreak-red",
-"d": 1795046400,
-"to": "Deploying Daybreak Red",
-"so": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "4b0e731d39ee": {
 "id": "4b0e731d39ee",
 "s": "corriere",
@@ -5686,6 +5726,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"4eb37024a0a9": {
+"id": "4eb37024a0a9",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
+"d": 1797633624,
+"to": "Trump says a meeting with North Korean leader will be arranged next year",
+"so": "",
+"lang": "en",
+"seen": 1797638541
 },
 "4ec108569af6": {
 "id": "4ec108569af6",
@@ -6885,6 +6935,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"5d240ca05369": {
+"id": "5d240ca05369",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vbDE3RmdQQmE5c2U3dnF6cVp3SmRjNkFNWExCMnoxWjVlV0xrNllFUndYQmU0bWNlTkliZ2NLLXJDMGJNaU9lQVVJdUY3bENOVE8zaFJhcU5ZWVg2YUp2MnFUWQ?oc=5",
+"d": 1797630557,
+"to": "Muse Glimmer 1.5 - Intelligence, Performance & Price Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797638541
 },
 "5d4063a54447": {
 "id": "5d4063a54447",
@@ -8246,6 +8306,16 @@
 "lang": "en",
 "seen": 1797621439,
 "ac": "strumenti"
+},
+"7331f45a06e5": {
+"id": "7331f45a06e5",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+"d": 1797623911,
+"to": "datasette-import-from-url 0.1a1",
+"so": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+"lang": "en",
+"seen": 1797638541
 },
 "73470957e4b2": {
 "id": "73470957e4b2",
@@ -11476,17 +11546,6 @@
 "seen": 1797598342,
 "ac": "bio"
 },
-"a2fb00344062": {
-"id": "a2fb00344062",
-"s": "openai",
-"u": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-"d": 1795046400,
-"to": "Get started with Daybreak Blue",
-"so": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
-},
 "a2fc921d6399": {
 "id": "a2fc921d6399",
 "s": "anthropic",
@@ -13094,6 +13153,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"b9c813d1d27d": {
+"id": "b9c813d1d27d",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hQXJjU2JRenZXNFIwQldsRVBzVHRqOE02Z2FHWmw1dVlYR1B6alo1dnJnNzRZdmJKZXpuVzFvQ3A5VjlPcUlpd0dQWmpoWEZ4RjNKNlA1b3hZZVlNd0hhTnZUZ1AtME1fLWJUcg?oc=5",
+"d": 1797633546,
+"to": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters",
+"so": "",
+"lang": "en",
+"seen": 1797638541,
+"ac": "evaluation"
+},
 "b9e810194345": {
 "id": "b9e810194345",
 "s": "ilpost",
@@ -13283,6 +13353,17 @@
 "lang": "en",
 "seen": 1797621439,
 "ac": "strumenti"
+},
+"bd2f381b0c8c": {
+"id": "bd2f381b0c8c",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
+"d": 1797630540,
+"to": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+"so": "",
+"lang": "en",
+"seen": 1797638541,
+"ac": "business"
 },
 "bd769828e6bd": {
 "id": "bd769828e6bd",
@@ -13828,6 +13909,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"c73524dff5e6": {
+"id": "c73524dff5e6",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZHZZaUdOOXJOYXM4bG5DQlBQMDVDb2pFazNDSkdDdjVzVkktQjF4RHlKR0ZENzdwMnU3OXFhQ2dNZDgyTEJ2MmtoNDBKQ0NORlRSdmtObnFuampyXzlHRnNQdTNpbUtKR205bWNjVDE4WjR5ZGxBTVdoQmw5Q2JQSGdaS2VfYWtsTENqa1ZSVXJ3XzNTaVE?oc=5",
+"d": 1797638226,
+"to": "Opinion | JD Vance’s Warning to American Business",
+"so": "",
+"lang": "en",
+"seen": 1797638541
+},
 "c7d3920d14be": {
 "id": "c7d3920d14be",
 "s": "wsj",
@@ -14145,17 +14236,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
-},
-"cb99e2baa62e": {
-"id": "cb99e2baa62e",
-"s": "openai",
-"u": "https://openai.com/business/learn/pr-scans-demo",
-"d": 1795046400,
-"to": "See PR scans in action",
-"so": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
 },
 "cba2ad4e5f0b": {
 "id": "cba2ad4e5f0b",
@@ -14579,6 +14659,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d0c14dbf5a76": {
+"id": "d0c14dbf5a76",
+"s": "openai",
+"u": "https://openai.com/business/customer-stories/qodo",
+"d": 1797552000,
+"to": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+"so": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+"lang": "en",
+"seen": 1797638541,
+"ac": "strumenti"
 },
 "d0e0c3863b68": {
 "id": "d0e0c3863b68",
@@ -15812,17 +15903,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"e29ac258c013": {
-"id": "e29ac258c013",
-"s": "openai",
-"u": "https://openai.com/business/learn/codex-security-plugin-demo",
-"d": 1795046400,
-"to": "Explore the Codex Security Plugin",
-"so": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "e2e2c938517a": {
 "id": "e2e2c938517a",
 "s": "mistral",
@@ -15967,6 +16047,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"e5d170c665d7": {
+"id": "e5d170c665d7",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT25GVkNzcmxudWNXbGxNTkJPdmVMdTBUTkxqRGlaVGVWNHNtMW1xcVg4VHJmTzNCUDlVdV9KXzRwRHo5ZFRBOGRWWUdaNWVhNzljN2VfSnZha21BUzdYN0R2UlJMMFg1cE9iZ21pTnRSNkNFYjhQVUZScFJaeGxTcldUSGVFQQ?oc=5",
+"d": 1797637747,
+"to": "Gemini Helium vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797638541
 },
 "e5d48c2336c3": {
 "id": "e5d48c2336c3",
@@ -18051,6 +18141,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"ff896f4a8a36": {
+"id": "ff896f4a8a36",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
+"d": 1797638482,
+"to": "Meta's AI ambitions circle back to advertising",
+"so": "",
+"lang": "en",
+"seen": 1797638541,
+"ac": "business"
 },
 "fff04eca4766": {
 "id": "fff04eca4766",
