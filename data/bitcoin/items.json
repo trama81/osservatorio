@@ -713,6 +713,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"13ec56537b4c": {
+"id": "13ec56537b4c",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/skydive-di-chatgpt/",
+"d": 1797692207,
+"to": "Skydive di ChatGPT controlla il Mac in diretta; su Windows le fonti divergono",
+"so": "Skydive di ChatGPT consente di controllare il computer tramite comandi vocali o testuali, con disponibilità su macOS; sul Windows le fonti divergono.",
+"lang": "it",
+"seen": 1797692542
+},
 "13f28588e6e8": {
 "id": "13f28588e6e8",
 "s": "stacker",
@@ -2048,17 +2058,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"3a68823c8dae": {
-"id": "3a68823c8dae",
-"s": "sec",
-"u": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-"d": 1795099142,
-"to": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
-"so": "The Securities and Exchange Commission today charged eight Colorado-based entities, likely operated by individuals located overseas, for defrauding U.S. investors out of more than $37 million. The defendants allegedly lured investors to believe they were…",
-"lang": "en",
-"seen": 1797593707,
-"ac": "policy"
-},
 "3ae866dfddc0": {
 "id": "3ae866dfddc0",
 "s": "thn",
@@ -3083,6 +3082,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5a7ea6665a2f": {
+"id": "5a7ea6665a2f",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/alphabet-azioni-alphabet-segnali-contrastanti/",
+"d": 1797691807,
+"to": "Le azioni Alphabet chiudono in rialzo dello 0,92%, ancora sotto l’EMA50 giornaliera a 294,97 dollari",
+"so": "Le azioni Alphabet chiudono a 282,49 dollari con un MACD a 0,81 e RSI14 giornaliero a 49,41, sopra l’EMA20 ma sotto l’EMA50 a 294,97 dollari.",
+"lang": "it",
+"seen": 1797692542
+},
 "5b4a40f87106": {
 "id": "5b4a40f87106",
 "s": "cryptonomist",
@@ -3534,6 +3543,16 @@
 "lang": "it",
 "seen": 1797606164
 },
+"685f95c0da31": {
+"id": "685f95c0da31",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/strategy-azioni-stock-59-15-dollari/",
+"d": 1797692112,
+"to": "Azioni di Strategy in rialzo dello 0,6% a 59,15 dollari in chiusura, ancora sotto le tre EMA giornaliere",
+"so": "Il titolo Strategy ha chiuso venerdì a 59,15 dollari, in rialzo dello 0,6%.",
+"lang": "it",
+"seen": 1797692542
+},
 "68ff4429cb28": {
 "id": "68ff4429cb28",
 "s": "decrypt",
@@ -3973,6 +3992,16 @@
 "so": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
 "lang": "en",
 "seen": 1797593707
+},
+"75c5c71400eb": {
+"id": "75c5c71400eb",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/chipotle-azioni-chiudono-35-73/",
+"d": 1797691620,
+"to": "Le azioni Chipotle hanno guadagnato il 3,3% ma hanno chiuso sotto l’EMA20 giornaliera a 36,99 dollari",
+"so": "Le azioni Chipotle presentano una configurazione giornaliera neutrale.",
+"lang": "it",
+"seen": 1797692542
 },
 "763b015dd2f2": {
 "id": "763b015dd2f2",
@@ -5066,6 +5095,16 @@
 "seen": 1797636740,
 "ac": "lightning"
 },
+"9715f616074f": {
+"id": "9715f616074f",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/coreweave-azioni-chiudono-55-51-dollari/",
+"d": 1797692421,
+"to": "Le azioni CoreWeave chiudono in rialzo del 7,56% a 55,51 dollari, con l’RSI orario a 78,25",
+"so": "Le azioni CoreWeave mostrano una configurazione giornaliera cautamente rialzista.",
+"lang": "it",
+"seen": 1797692542
+},
 "97523fa24044": {
 "id": "97523fa24044",
 "s": "thn",
@@ -5123,6 +5162,16 @@
 "lang": "en",
 "seen": 1797687139,
 "ac": "macro"
+},
+"98e0c7de8c3a": {
+"id": "98e0c7de8c3a",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/anthropic-azioni-15507-dollari-rsi-ipercomprato/",
+"d": 1797691442,
+"to": "Le azioni Anthropic balzano del 12,78%: l’RSI è in ipercomprato su tre orizzonti temporali",
+"so": "Il titolo Anthropic mantiene un orientamento rialzista giornaliero.",
+"lang": "it",
+"seen": 1797692542
 },
 "98fc5a74d7e9": {
 "id": "98fc5a74d7e9",
@@ -5290,6 +5339,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"9e3b8b76c64f": {
+"id": "9e3b8b76c64f",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
+"d": 1797691987,
+"to": "New Pos-Quantum Future",
+"so": "Subject: Exploring zk-STARK Signature Aggregation to Mitigate Witness Overhead in Waystone Hi everyone, Thank you for putting together the Waystone proposal. Transitioning toward post-quantum security via P2MR and hash-based signatures like SHRINCS is a well-thought-out direction for Bitcoin.",
+"lang": "en",
+"seen": 1797692542,
+"ac": "protocollo"
 },
 "9f11bb59349a": {
 "id": "9f11bb59349a",
@@ -8613,6 +8673,17 @@
 "seen": 1797598342,
 "ac": "macro"
 },
+"fae4d6783fcc": {
+"id": "fae4d6783fcc",
+"s": "stacker",
+"u": "https://www.au10tix.com/blog/security-incident-update",
+"d": 1797691044,
+"to": "Coinbase confirms a data breach",
+"so": "",
+"lang": "en",
+"seen": 1797692542,
+"ac": "sicurezza"
+},
 "fae80d6339d6": {
 "id": "fae80d6339d6",
 "s": "coindesk",
@@ -8748,6 +8819,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"fea4d31df676": {
+"id": "fea4d31df676",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+"d": 1797692006,
+"to": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+"so": "Wallets using the old routes need to switch to the Core Vault and check the result of each request on Flare. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797692542
 },
 "ff2bc2040374": {
 "id": "ff2bc2040374",
