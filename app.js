@@ -535,16 +535,23 @@
   }
   // testo del modello -> nodi: "[3]" diventa un rimando alla fonte 3, il resto resta testo
   function withRefs(text, n) {
-    var out = [], re = /\[(\d+)\]/g, last = 0, m;
+    var out = [], re = /\[(\d+)\]/g, last = 0, m, prevRef = false;
     while ((m = re.exec(text))) {
-      if (m.index > last) out.push(text.slice(last, m.index));
-      var k = +m[1];
-      if (k >= 1 && k <= n) out.push(h("sup", null, h("a", { href: "#", "data-ref": k, title: "Fonte " + k, text: String(k) })));
+      var gap = text.slice(last, m.index), k = +m[1];
+      if (gap.trim()) prevRef = false;
+      if (gap) out.push(gap);
+      if (k < 1 || k > n) { last = re.lastIndex; continue; }
+      out.push(h("sup", prevRef ? { class: "rep-more" } : null, h("a", { href: "#", "data-ref": k, title: "Fonte " + k, text: String(k) })));
+      prevRef = true;
       last = re.lastIndex;
     }
     if (last < text.length) out.push(text.slice(last));
     return out;
   }
+  // in stampa l'elenco delle fonti va mostrato anche se compresso
+  window.addEventListener("beforeprint", function () {
+    document.querySelectorAll(".rep-srcbox").forEach(function (d) { d.open = true; });
+  });
   function renderReport() {
     var box = $("#report"), tid = TOPIC.id;
     box.textContent = "";
@@ -579,10 +586,10 @@
         }),
         (r.watch || []).length ? h("div", { class: "rep-watch" }, h("h3", { text: "Da seguire la prossima settimana" }),
           h("ul", null, r.watch.map(function (w) { return h("li", null, withRefs(w, ns)); }))) : null,
-        ns ? h("h3", { text: "Fonti" }) : null,
-        ns ? h("ol", { class: "rep-src" }, r.sources.map(function (s, i) {
-          return h("li", { id: "rep-s" + (i + 1) }, (s.s ? s.s + ": " : ""), h("a", linkAttrs(s.u), s.t));
-        })) : null,
+        ns ? h("details", { class: "rep-srcbox" }, h("summary", null, h("h3", { text: "Fonti (" + ns + ")" })),
+          h("ol", { class: "rep-src" }, r.sources.map(function (s, i) {
+            return h("li", { id: "rep-s" + (i + 1) }, (s.s ? s.s + ": " : ""), h("a", linkAttrs(s.u), s.t));
+          }))) : null,
         h("p", { class: "rep-foot", text: "Sintesi scritta automaticamente da un modello AI (" + (r.model || "Gemini") + ") il " +
           new Date(r.generatedAt).toLocaleString("it-IT", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +
           ", a partire da titoli e sintesi delle notizie raccolte. Può contenere imprecisioni: verifica sempre sulla fonte originale." })
@@ -592,7 +599,7 @@
         if (!a) return;
         e.preventDefault();
         var li = document.getElementById("rep-s" + a.dataset.ref);
-        if (li) { li.scrollIntoView({ block: "center" }); li.querySelector("a").focus(); }
+        if (li) { li.closest("details").open = true; li.scrollIntoView({ block: "center" }); li.querySelector("a").focus(); }
       });
       var side = h("aside", { class: "rep-side" }, h("h3", { text: "Archivio" }),
         h("ul", null, reps.map(function (x) {
