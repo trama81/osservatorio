@@ -80,6 +80,10 @@ Solo chi ha accesso in scrittura al repository può farlo (i visitatori del sito
 
 Allo stesso modo il `rules.json` dell'argomento contiene parole chiave, categorie e pesi dell'importanza.
 
+## Agenda
+
+La scheda "Agenda" elenca gli eventi futuri citati nelle notizie (rilasci, aggiornamenti di rete, lanci, conferenze, scadenze, leggi, udienze, decisioni). Li legge Gemini nella stessa chiamata della classificazione, quindi senza chiamate in più: ogni evento è salvato nell'archivio come `ev` e pubblicato in `data.js` come `events`, con il link alla notizia. Se la notizia dice solo il mese, l'evento compare senza giorno; quando la data passa sparisce da solo. Sono esclusi gli eventi di notizie scartate come fuori tema. `data/<argomento>/events_seed.json` contiene gli eventi della prova del 19 dicembre 2026 e si può cancellare dopo il 20 gennaio 2027.
+
 ## Report settimanale
 
 Ogni lunedì alle 6:00 UTC il workflow **Report settimanale** chiede a un modello Gemini una sintesi in italiano delle notizie tenute negli ultimi 7 giorni, per ogni argomento. Il testo finisce in `data/<argomento>/reports.js` (ultime 26 settimane) e il sito lo mostra nella scheda "Report settimanale". Ogni report si può scaricare in PDF o Markdown: i file sono in `data/<argomento>/reports/`, creati da `scripts/report_files.py`.

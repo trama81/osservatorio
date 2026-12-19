@@ -13,6 +13,7 @@ azzerate a mezzanotte di Los Angeles):
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -67,9 +68,19 @@ class Usage:
             json.dump(self.u, f, ensure_ascii=False, indent=1, sort_keys=True)
 
 
+# eventi citati nelle notizie (tab Agenda): chiesti nella stessa chiamata, nessun costo in piu'
+EV_KINDS = ["rilascio", "aggiornamento", "lancio", "conferenza", "scadenza", "legge", "udienza", "voto"]
+EV_DATE = re.compile(r"^\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$")
+
+
 def call(key, model, prompt, enum):
+    ev = {"type": "OBJECT", "nullable": True, "properties": {
+        "data": {"type": "STRING", "description": "AAAA-MM-GG, oppure AAAA-MM se il giorno non e' noto"},
+        "titolo": {"type": "STRING", "description": "in italiano, massimo 80 caratteri"},
+        "tipo": {"type": "STRING", "enum": EV_KINDS + ["nessuno"]}},
+        "required": ["data", "titolo", "tipo"]}
     schema = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
-        "n": {"type": "INTEGER"}, "c": {"type": "STRING", "enum": enum}}, "required": ["n", "c"]}}
+        "n": {"type": "INTEGER"}, "c": {"type": "STRING", "enum": enum}, "ev": ev}, "required": ["n", "c"]}}
     body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
                                             "responseSchema": schema}}).encode()
@@ -86,7 +97,12 @@ def build_prompt(block, topics):
     for tid, _ in block:
         if tid not in present:
             present.append(tid)
-    parts = ["Classifica ogni notizia in UNA categoria del suo argomento. Rispondi con l'id della categoria.", ""]
+    parts = ["Classifica ogni notizia in UNA categoria del suo argomento. Rispondi con l'id della categoria.",
+             "Inoltre, SOLO se la notizia annuncia un evento preciso non ancora avvenuto alla data della notizia",
+             "(rilascio di software, aggiornamento di rete, lancio di un prodotto, conferenza, scadenza, entrata in",
+             "vigore di una legge, udienza, voto o decisione attesa), compila 'ev': data assoluta calcolata dalla data",
+             "della notizia (AAAA-MM se manca il giorno) e titolo breve in italiano. Ometti 'ev' per previsioni,",
+             "obiettivi di prezzo, tendenze, eventi gia' avvenuti o date solo con l'anno. Non inventare date.", ""]
     for tid in present:
         T = topics[tid]
         parts.append(f"Categorie per l'argomento {tid} ({T.meta.get('name', tid)}):")
@@ -94,15 +110,29 @@ def build_prompt(block, topics):
             parts.append(f"- {c['id']}: {c.get('ai') or c['label']}")
         parts.append("- altro: nessuna delle precedenti")
         parts.append("")
-    parts.append("Notizie (numero | argomento | fonte | titolo | sintesi):")
+    parts.append("Notizie (numero | argomento | data | fonte | titolo | sintesi):")
     for n, (tid, it) in enumerate(block, 1):
         T = topics[tid]
         src = T.src.get(it["s"], {}).get("name", it["s"])
-        line = f"[{n}] {tid} | {src} | {it['to']}"
+        day = dt.datetime.fromtimestamp(it["d"], dt.timezone.utc).strftime("%Y-%m-%d")
+        line = f"[{n}] {tid} | {day} | {src} | {it['to']}"
         if it.get("so"):
             line += " | " + it["so"][:240]
         parts.append(line)
     return "\n".join(parts)
+
+
+def valid_event(ev, it):
+    """Evento proposto da Gemini, se ben formato e successivo alla notizia; altrimenti None."""
+    if not isinstance(ev, dict):
+        return None
+    d, t, k = str(ev.get("data", "")).strip(), str(ev.get("titolo", "")).strip(), ev.get("tipo")
+    if not EV_DATE.match(d) or not t or k not in EV_KINDS:
+        return None
+    news_day = dt.datetime.fromtimestamp(it["d"], dt.timezone.utc).strftime("%Y-%m-%d")
+    if d < news_day[:len(d)]:
+        return None  # data precedente alla notizia: evento gia' avvenuto
+    return {"d": d, "t": t[:100], "k": k}
 
 
 def classify_new(topics, candidates, usage_path, now):
@@ -170,6 +200,9 @@ def classify_new(topics, candidates, usage_path, now):
                 if c in valid[tid] and "ac" not in it:
                     it["ac"] = c
                     done += 1
+                    e = valid_event(r.get("ev"), it)
+                    if e:
+                        it["ev"] = e
         # chi non ha avuto una risposta valida resta alle parole chiave, senza ritentare all'infinito
         for tid, it in block:
             it.setdefault("ac", "")
