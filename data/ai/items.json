@@ -868,6 +868,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"0976057858b8": {
+"id": "0976057858b8",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN25qUGtjUEVVaTJJeHN3b2NFbG96QV9Ec3ZLMDBZaDNlbFNMNHoxek56bUdiek9HLXBIUVZXR2U4MVZxbmZTOG1rUUtTQUNvU0xXdXM3dG85a1A0c0dNajZyTElWWXFxcHlSYmtITktMUGhxUUNEQl9FNF9EZDdET29sRThxYkhsVk1NcmVzR1BKNzN2NFpiaGo1cTQwRTVxSkJxS1NfZkl1cEN4OXBCbDBmVTVETkhHNFBz?oc=5",
+"d": 1797424620,
+"to": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
+"so": "",
+"lang": "en",
+"seen": 1797678138
+},
 "097bc5f7c4a8": {
 "id": "097bc5f7c4a8",
 "s": "wsj",
@@ -4182,6 +4192,16 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"343c14f44454": {
+"id": "343c14f44454",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OZWUwODdvWUk0ZWU4OGtpbXhmOFNCVkZqVzE5enNIUkRJMkxxTGxnbXFBM0xqcWtTTEtQQ1VIS0hURWtwaWs1ODZEMURqaDluNldzZU5DbkZsaGtJdkdmSld0X05PYUJOR3NfM1pn?oc=5",
+"d": 1796748988,
+"to": "Muse Ember 1.1: API Provider Performance Benchmarking & Price Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797678138
+},
 "3477993a179d": {
 "id": "3477993a179d",
 "s": "politico",
@@ -5258,6 +5278,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797616039
+},
+"40e27d02d134": {
+"id": "40e27d02d134",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbWhNVzZKTUF5U2tOLUJmbkhsdEhjeGk4dEl5RDMwd25JT0ZUbVVSUTBXRFV6b205UXpjeElSejE1VW1qTWVlVGhCejhSYzMzMjlnU3lJMVVSSHdGX19udGtzMEtkVUNnQVBsallySkl5d0NPRk8yYld1b3VkZDFadmF1aUNmbkVrcWlNcUlRbnRDdHdodHhlY3YyNmNxdzFZb0Zlc0dkRHh5UndzcW1uOGFSSkJnRW5Gdlk4RnE2YXdGNGJTdjlubGdUTV9kMmdWSkZCem45WnQ4U3ZhR29leGlQV0QzMkI0ZTVFQUUxSkJQYWQzMmRlNTJrZm55dG1lVkRtcQ?oc=5",
+"d": 1797673193,
+"to": "Viaggio nella città fantasma di Kramatorsk, in Ucraina: tra edifici sventrati dalle bombe e strade deserte",
+"so": "",
+"lang": "it",
+"seen": 1797678138
 },
 "40feb6ac61b6": {
 "id": "40feb6ac61b6",
@@ -7005,16 +7035,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797645741
-},
-"573dbc51c9ca": {
-"id": "573dbc51c9ca",
-"s": "mistral",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQXFCY3Rod2ktNjcybWJpeU9KUzJvUHlVejZYaEZjUjhDLW9zODVMajNLS3JfcVFXWGNQd0s1VG12YjBwZ1I1SXBhcVpFOEpUdVpraUJqZw?oc=5",
-"d": 1795085611,
-"to": "Slides",
-"so": "",
-"lang": "en",
-"seen": 1797598342
 },
 "574d73863e27": {
 "id": "574d73863e27",
@@ -9470,6 +9490,16 @@
 "lang": "en",
 "seen": 1797669143
 },
+"7690c91dec63": {
+"id": "7690c91dec63",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVnhabVBFSjdTM2FtaGxfZ2h3Q2pNcm5KdEYtNEw0ckd3UF9nQ3hDamQ5NDJpRVctOXVQOVRITHM2QkdKT2k4Sl9JV01Pc2RySUJIU29wNlNkNTlKOHRHelBRM0p6MTlNa1RHOGdmeXIxVnpDSUpBdElQRUdhYnVVR1RUR1c0N0Ztazk5Tk91bw?oc=5",
+"d": 1797541219,
+"to": "Let Claude use your computer in Cowork | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797678138
+},
 "769e6a5e87da": {
 "id": "769e6a5e87da",
 "s": "nature",
@@ -9532,6 +9562,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"778e5a770e64": {
+"id": "778e5a770e64",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOUVd1X1RtVDhvWFQxdFExNDhlWjJEQ1U4c1B5NkxCUnN2ZDlfYm4yUTBBbUxDdjVsRVpnRTdhSjNETFVyQTB0dEo1VF9JcXhmWkRDcmw2MWhkOFNlM0ctaC1ueXlhbEZDRVhFSzZNTlZVRUpfNmtaSHl2QkFSUWZxTTNGVk9EVUR3TkxTUUx4UFBYazBWWExjN2pzMUVoeE5mVWVtNDE5Sm9nRVNBSEVTaFBTX3pEMmM5LUVFVHNuUjZ2MmwxVF9fcExOOWxWTkMxWk1YTU9VTTFWUEMwZjZuYXYzcUVTa1JJdndLOVVHcmZCTlBXbFdOUmV5ZGQ3eWxPa2JSbXk5WkY5T3U5UE1kdUZJb3pSZF9WUkg5WkpzdXFlV3BTMU10WWIyTnc0LXIyWm1JdQ?oc=5",
+"d": 1797677158,
+"to": "Il presidio dei lavoratori Decathlon a Milano: «Chiediamo condizioni di lavoro migliori ma l'azienda è cieca e sorda ai bisogni dei dipendenti",
+"so": "",
+"lang": "it",
+"seen": 1797678138
 },
 "77ed80f7ef22": {
 "id": "77ed80f7ef22",
@@ -13687,6 +13727,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"aebb3f414719": {
+"id": "aebb3f414719",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
+"d": 1797548520,
+"to": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+"so": "",
+"lang": "en",
+"seen": 1797678138
+},
 "aecf8eceac41": {
 "id": "aecf8eceac41",
 "s": "politico",
@@ -15707,16 +15757,6 @@
 "seen": 1797598342,
 "ac": "policy"
 },
-"cacac893b8d0": {
-"id": "cacac893b8d0",
-"s": "mistral",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OdHY2UTVzZlV5YWswaWctOXFHWlQ5ZHN3RmxWSTJDWlRQTDgxMmZGdWFJS25zT1F0YjZVYWdpcGtwbXJnQ1BQNUg0WkhYR0U3Mm1TUUNxMi1kS2VaY1VrcVhLRnFscUd6VEFPS3I3Rm1sS00?oc=5",
-"d": 1795084727,
-"to": "Present, export, and share",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
 "cacbcdade3e5": {
 "id": "cacbcdade3e5",
 "s": "zvi",
@@ -16552,16 +16592,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
-},
-"d4c213bb2613": {
-"id": "d4c213bb2613",
-"s": "mistral",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qOWlzbXFTdno5ajkzS0dWaDJELW9CWXRwX3pWX1hLaWxZMll5dGZaekliWHNDNS0yUXBmT240VUNVelE1a1JzZzE0R3dVbURQWXdXaTRXVldRb2oyamVvVWpVQUJSMEU?oc=5",
-"d": 1795085607,
-"to": "Edit slides",
-"so": "",
-"lang": "en",
-"seen": 1797598342
 },
 "d4c7a23ce37b": {
 "id": "d4c7a23ce37b",
@@ -19198,6 +19228,16 @@
 "lang": "en",
 "seen": 1797608841,
 "ac": "sicurezza"
+},
+"f4c5ca96555e": {
+"id": "f4c5ca96555e",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjZrQVhaVktSZzFaSW00UGZleVpacHVuZzJJc3lRSXhPcm9NbFJleVVlMThTSTRVSUstc09sMURndHA2X1k2c19IeEF6WXZKc1ZBUHVYcXpNblFGcTFRbWVJX01SUWE1VnJvT3c3OENMVm4xMHNLUGRlRzEzYnZnbVlsMHRLRnBJOUd3U19kaVFJS2s?oc=5",
+"d": 1797639356,
+"to": "Hochul Will Veto Bill Requiring Conductors on Subway Trains, Again",
+"so": "",
+"lang": "en",
+"seen": 1797678138
 },
 "f4f045fd424b": {
 "id": "f4f045fd424b",

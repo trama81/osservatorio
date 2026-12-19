@@ -182,6 +182,17 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"083fab60a3e6": {
+"id": "083fab60a3e6",
+"s": "stacker",
+"u": "https://stacker.news/items/1633402",
+"d": 1797678010,
+"to": "This Day on SN: December 19",
+"so": "",
+"lang": "en",
+"seen": 1797678138,
+"ac": "altro"
+},
 "0849dc45a056": {
 "id": "0849dc45a056",
 "s": "cln_rel",
@@ -358,6 +369,17 @@
 "lang": "en",
 "seen": 1797612445,
 "ac": "protocollo"
+},
+"0cd1695d7222": {
+"id": "0cd1695d7222",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/vendite-di-bitcoin-dei-miner/",
+"d": 1797677870,
+"to": "Le vendite di Bitcoin dei miner di MARA e Riot valgono 4,5 miliardi",
+"so": "Le vendite di Bitcoin dei miner nel 2026 mostrano che MARA e Riot hanno incassato insieme circa 4,5 miliardi di dollari.",
+"lang": "it",
+"seen": 1797678138,
+"ac": "mining"
 },
 "0cea1aba462e": {
 "id": "0cea1aba462e",
@@ -1464,6 +1486,16 @@
 "so": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
 "lang": "en",
 "seen": 1797593707
+},
+"2a14819022f9": {
+"id": "2a14819022f9",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/stablecoin-usde-di-ethena/",
+"d": 1797677043,
+"to": "La stablecoin USDe di Ethena: uscire da 1 miliardo può richiedere 21 giorni lavorativi",
+"so": "Ethena può allocare fino a 1 miliardo di dollari a sostegno della stablecoin USDe di Ethena; l'uscita sotto stress potrebbe richiedere 21 giorni lavorativi.",
+"lang": "it",
+"seen": 1797678138
 },
 "2a34c54eb604": {
 "id": "2a34c54eb604",
@@ -3286,6 +3318,16 @@
 "so": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
 "lang": "en",
 "seen": 1797593707
+},
+"65e8f8440926": {
+"id": "65e8f8440926",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/tokenizzazione-delle-azioni-di-bullish/",
+"d": 1797677441,
+"to": "Lo staff SEC apre alla tokenizzazione delle azioni, con diritti intatti",
+"so": "Lo staff SEC concede una lettera no-action alla tokenizzazione delle azioni di Bullish ed Equiniti, per convertire titoli tradizionali e tokenizzati.",
+"lang": "it",
+"seen": 1797678138
 },
 "668edc28c1ef": {
 "id": "668edc28c1ef",
@@ -5434,6 +5476,16 @@
 "seen": 1797603434,
 "ac": "lightning"
 },
+"aca05fbcb474": {
+"id": "aca05fbcb474",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/exploit-del-bridge-di-gala/",
+"d": 1797676783,
+"to": "GALA perde il 22% dopo le segnalazioni sul sospetto exploit del bridge di GALA",
+"so": "Il token GALA cala del 22% dopo un sospetto exploit del bridge di GALA, che ha creato 1,4 miliardi di token senza autorizzazione.",
+"lang": "it",
+"seen": 1797678138
+},
 "ad41659bcc69": {
 "id": "ad41659bcc69",
 "s": "coindesk",
@@ -5454,6 +5506,16 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "governance"
+},
+"af0fab3221d8": {
+"id": "af0fab3221d8",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/bad-debt-di-aave-2/",
+"d": 1797677233,
+"to": "TokenLogic propone fino a 53 milioni per la bad debt di Aave su Ethereum",
+"so": "Aave valuta di saldare 53 milioni di dollari di bad debt su Ethereum dopo un attacco. Fondi e liquidazioni al centro del piano di recupero.",
+"lang": "it",
+"seen": 1797678138
 },
 "af8357d81de8": {
 "id": "af8357d81de8",
@@ -5627,6 +5689,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797620542
+},
+"b2d3162ebbe1": {
+"id": "b2d3162ebbe1",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/flussi-degli-etf-crypto/",
+"d": 1797678052,
+"to": "I flussi degli ETF crypto Usa perdono 842,6 milioni; i fondi Bitcoin 902,4",
+"so": "I flussi degli ETF crypto evidenziano perdite significative per Bitcoin, con 842,6 milioni in uscita e deflussi netti complessivi.",
+"lang": "it",
+"seen": 1797678138,
+"ac": "etf"
 },
 "b2e701ae85ed": {
 "id": "b2e701ae85ed",
@@ -6560,6 +6633,16 @@
 "t": "Voto assemblea azionisti Metaplanet",
 "k": "voto"
 }
+},
+"cac776297c7c": {
+"id": "cac776297c7c",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/data-breach-di-coinbase/",
+"d": 1797676577,
+"to": "Il data breach di Coinbase: l’exchange lascia Au10tix per le verifiche d’identità",
+"so": "Coinbase affronta un data breach che ha interessato i dati dei clienti attraverso Au10tix, salvaguardando fondi e credenziali di accesso.",
+"lang": "it",
+"seen": 1797678138
 },
 "cae207d7b55f": {
 "id": "cae207d7b55f",
@@ -7872,6 +7955,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"f18ad42d437a": {
+"id": "f18ad42d437a",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196360/bitcoin-rimbalzo-halving-minimo/",
+"d": 1797676620,
+"to": "Bitcoin rimbalza dal minimo annuale: per il ciclo di halving è nei tempi dei bottom storici",
+"so": "Bitcoin risale da tre sedute dopo il minimo di dicembre, mentre la fase ribassista eguaglia i 14 mesi del bear market più lungo. L'articolo Bitcoin rimbalza dal minimo annuale: per il ciclo di halving è nei tempi dei bottom storici proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797678138,
+"ac": "mercato"
 },
 "f19e8a14fbbd": {
 "id": "f19e8a14fbbd",
