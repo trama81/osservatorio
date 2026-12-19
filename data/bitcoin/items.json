@@ -2319,6 +2319,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"46e13da90090": {
+"id": "46e13da90090",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazJKeDJjNVFGVDNRUEp0S2NlLTBuM3lYekxLTVg4Y2s0RHhCOXpBb0R0c3RNOG9GQUM0V3l6TkxydkZGUnEwUlR5TU4wUUdSbVJEUjBtRXNReFFsMG01Q0pROW5CZER5VklFSFRPbXZTa1IyWTlvLWZGeTBfaUNZZzBXY01MeW55VmFld2ZkSlA5WmZkX0d1UTNhRnQteGM?oc=5",
+"d": 1797652249,
+"to": "Lightning Issue Cover Tee",
+"so": "",
+"lang": "en",
+"seen": 1797658360,
+"ac": ""
+},
 "470aa0e44381": {
 "id": "470aa0e44381",
 "s": "btcmag",
@@ -7114,6 +7125,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"de289ad7650d": {
+"id": "de289ad7650d",
+"s": "theblock",
+"u": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+"d": 1797658200,
+"to": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+"so": "",
+"lang": "en",
+"seen": 1797658360,
+"ac": "sicurezza"
 },
 "de3aa8d5a465": {
 "id": "de3aa8d5a465",
