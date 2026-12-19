@@ -112,6 +112,16 @@
 "lang": "it",
 "seen": 1797623247
 },
+"0150c03bcf7b": {
+"id": "0150c03bcf7b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+"d": 1797635703,
+"to": "US agrees to extend Trump tariff refunds for smaller importers",
+"so": "",
+"lang": "en",
+"seen": 1797652946
+},
 "016e984a03bd": {
 "id": "016e984a03bd",
 "s": "politico",
@@ -867,6 +877,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797619671
+},
+"0aa26f00cd53": {
+"id": "0aa26f00cd53",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acDc1Qnc3b2k0SXppaVVpY0psVm0wOHlHMC1OdnhTQUVpODdnX2dBQ1FQc2hMNDNDa2VFVm5WRkRqMEluMVdaWVplUU03eTIxNXNFTnBR?oc=5",
+"d": 1797645338,
+"to": "Precision Chess",
+"so": "",
+"lang": "en",
+"seen": 1797652946
 },
 "0ae0429261b7": {
 "id": "0ae0429261b7",
@@ -5081,6 +5101,16 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"4425dc7e94a5": {
+"id": "4425dc7e94a5",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+"d": 1797617509,
+"to": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+"so": "",
+"lang": "en",
+"seen": 1797652946
+},
 "4474ad40f155": {
 "id": "4474ad40f155",
 "s": "openai",
@@ -7517,6 +7547,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"64159d6ad4f3": {
+"id": "64159d6ad4f3",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2cxN215V2VoeFJsZ09odzdzMVhrd2tFVjd0bXBHTGduNUluQmpaNUVldUo0Vzg3eDZvb2ladmExRXlFbXZxODJBOTRMSlI4T0tpaWtZSWRMVUtiRklGeHlxLVY2SW9BZU5ETDRsdGk5eDRLMVlEQnJRSElidTVuc1owYnRFcGdvQ0E?oc=5",
+"d": 1796911527,
+"to": "Run your code during a run or an optimization",
+"so": "",
+"lang": "en",
+"seen": 1797652946,
+"ac": "strumenti"
 },
 "641b37434bb7": {
 "id": "641b37434bb7",
@@ -10314,6 +10355,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8d3bb957cc7e": {
+"id": "8d3bb957cc7e",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MM0VpazdMaWdoaUIxN2l1aE12blFNYTR2eVhSeFNPOWpPazlDT3VoNHljcG9WWkYtUHl0UHZxZXgxcEFQb2lFeW91eWJPQVY4cHVWVUlQdEVtV0VDMmRXZF9yano3ZWZQbDRzUlV3?oc=5",
+"d": 1797027470,
+"to": "Anthropic’s life sciences job postings have grown 6× since March",
+"so": "",
+"lang": "en",
+"seen": 1797652946,
+"ac": "business"
+},
 "8dbddbec8e9f": {
 "id": "8dbddbec8e9f",
 "s": "axios",
@@ -10343,6 +10395,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"8e1501c6b9cf": {
+"id": "8e1501c6b9cf",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+"d": 1797650461,
+"to": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+"so": "",
+"lang": "en",
+"seen": 1797652946,
+"ac": "prodotti"
 },
 "8e283eb33d30": {
 "id": "8e283eb33d30",
@@ -10494,6 +10557,26 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "robotica"
+},
+"9089e5a72d53": {
+"id": "9089e5a72d53",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJsUFBObWdyMlF2SXVuaF9lZDRBSDlPQlMyNFdKU3lZMFdFcDhwNUE5V1FxY2stS1RweDZFclRmR3dlaXl5ZFJhT3VldXEtcmhybDVVQUpTeC04RG1neEIxVDI3ZnJlRWcxVWFBV2QtOGtleGdGVU56R0hYODhLTkthOVRLM1UzM2JRNUhpVVE1RDRuS3lrZ3c4eHA2MFU3X0pSZHljSVhSVVUtb2tQUlloM2lOemQxX0o3ekNSZ0tTQkhL?oc=5",
+"d": 1797633960,
+"to": "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
+"so": "",
+"lang": "en",
+"seen": 1797652946
+},
+"90c3ee810053": {
+"id": "90c3ee810053",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmpCTXZLSTg2eGd2RDc1VG5KV0EzSGVyWDU5c3paMGpkSzRTblpPSWFGVzBSQjRkV3gzM05ZVmJrVklnVi1HaXdyRk1KSFZQNGpHN3JCN3h1WXdiNnU3RHUzMFM5RUFRdU51dHRqNHVaUmNIcEs1RGdQOHJrYnMxMHZYOUsyR0dhMy1mdl94WVZBS2owT1M5MU1hV2JXUWwtYUF5RE1QSDBhX3E0eU9CaWxpQjFHQQ?oc=5",
+"d": 1797498961,
+"to": "India's bank cash deficit hits near 2-year high on advance tax outflows",
+"so": "",
+"lang": "en",
+"seen": 1797652946
 },
 "91015cc9f976": {
 "id": "91015cc9f976",
@@ -10999,6 +11082,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"97f3929be024": {
+"id": "97f3929be024",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5",
+"d": 1797628733,
+"to": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+"so": "",
+"lang": "en",
+"seen": 1797652946
 },
 "98236e18d761": {
 "id": "98236e18d761",
@@ -11640,6 +11733,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"9f2d72be5576": {
+"id": "9f2d72be5576",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkR1hhX3RGaVNGbUd0by1ITHN0WFBtbW1RbXJVajlMdEVJbkJoS09ab09YbWYyekJTRWxIRlhxMjFZU0w4SlhaeFRpYXNwVF9mVXJlUlRwRVB3OXZCMDBqVTQtZ0gzSDQ?oc=5",
+"d": 1797547286,
+"to": "Mistral 5 Nanoの知能、性能、料金の分析",
+"so": "",
+"lang": "en",
+"seen": 1797652946
+},
 "9f83bf810a66": {
 "id": "9f83bf810a66",
 "s": "epoch",
@@ -12111,6 +12214,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797634943
+},
+"a6d82a00bb60": {
+"id": "a6d82a00bb60",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZU9KdWw1VXc2LXBqQlpFU0x4NWhWSm5Dc0hEc1pBRl82VnplMDR4bmFfeURjOHZvRXY4LWI3Y0NJRjFpcWRmQ1A0MkZDeW9XdmljWnZ1R1lBSm94WVJUcVE5UUdOX3VrbGdNU05zM3hSR3Y0US1pX1pxVmRhV05pY1BRQmZTSU9qLU51bUNR?oc=5",
+"d": 1797651569,
+"to": "Fiction: The Novels AI Could Not Write",
+"so": "",
+"lang": "en",
+"seen": 1797652946,
+"ac": "societa"
 },
 "a6f88e92b5ca": {
 "id": "a6f88e92b5ca",
@@ -15199,6 +15313,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d207b59331c4": {
+"id": "d207b59331c4",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+"d": 1797611611,
+"to": "India coal mine rescue resumes despite deadly gases, death toll hits 42",
+"so": "",
+"lang": "en",
+"seen": 1797652946
+},
 "d27885b37893": {
 "id": "d27885b37893",
 "s": "reuters",
@@ -16941,6 +17065,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797607047
+},
+"e9d23c463682": {
+"id": "e9d23c463682",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQzAyVXdOSnVTYVBnZnlNRjNkOXdpOXpnV0U3OERxVmxJLUtPc18zWm90cEpnbkF0UUJMY1loUzZOUkRUaTBfN1dxN09HN2ZyRmxReXNUMldwdjZ2ZlE3TmFiM0QyMl9MOTZzUG1pQnRKT2pYQmhNRHN1b2FkYk1QX2dwT041NkZ0SGFsZWM1THVjQjc3Rkc3c1AwSjNBRGRXSzVMZDlpWGFjdXRjRXlOTEdTX1YybjRGLWhIWThTeTEydDctaWhORHVJakk?oc=5",
+"d": 1797617025,
+"to": "American Bar Association fights to retain law school accreditor role during appeal",
+"so": "",
+"lang": "en",
+"seen": 1797652946
 },
 "e9e709dd7903": {
 "id": "e9e709dd7903",
