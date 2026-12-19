@@ -192,6 +192,17 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"0833afe4457a": {
+"id": "0833afe4457a",
+"s": "stacker",
+"u": "https://stacker.news/items/1633096",
+"d": 1797616052,
+"to": "Strategy Daily, Day 6 (Dec 18): mNAV stuck at 1, all eyes on Monday's 8-K",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "etf"
+},
 "083fab60a3e6": {
 "id": "083fab60a3e6",
 "s": "stacker",
@@ -294,6 +305,17 @@
 "lang": "en",
 "seen": 1797613342,
 "ac": "adozione"
+},
+"09f4af31a899": {
+"id": "09f4af31a899",
+"s": "stacker",
+"u": "https://stacker.news/items/1633221",
+"d": 1797630450,
+"to": "Market Daily, Day 5 (Dec 18): stocks best week in a month, BTC worst December",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "macro"
 },
 "0a0266c73024": {
 "id": "0a0266c73024",
@@ -443,6 +465,22 @@
 "so": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
 "lang": "en",
 "seen": 1797593707
+},
+"0dd48d4f125a": {
+"id": "0dd48d4f125a",
+"s": "stacker",
+"u": "https://stacker.news/items/1633104",
+"d": 1797616756,
+"to": "Metaplanet Daily, Day 6 (Dec 18): meeting fails on turnout, vote moves to Dec 30",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "etf",
+"ev": {
+"d": "2026-12-30",
+"t": "Voto Metaplanet",
+"k": "voto"
+}
 },
 "0ddb38fc0258": {
 "id": "0ddb38fc0258",
@@ -1237,6 +1275,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"223864660bd3": {
+"id": "223864660bd3",
+"s": "stacker",
+"u": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+"d": 1797607791,
+"to": "Why Does Nature Rhyme?",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "altro"
 },
 "22887545355e": {
 "id": "22887545355e",
@@ -4097,6 +4146,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"7d2459a09dd9": {
+"id": "7d2459a09dd9",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
+"d": 1797683940,
+"to": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "mercato"
+},
 "7d5ffa44af35": {
 "id": "7d5ffa44af35",
 "s": "stacker",
@@ -4562,6 +4622,17 @@
 "lang": "en",
 "seen": 1797606164,
 "ac": "protocollo"
+},
+"8e099b8661a0": {
+"id": "8e099b8661a0",
+"s": "stacker",
+"u": "https://stacker.news/items/1632911",
+"d": 1797596325,
+"to": "Triple Witching today: what it is and why it's mostly noise",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "mercato"
 },
 "8e114fe2b69b": {
 "id": "8e114fe2b69b",
@@ -5317,6 +5388,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"a4e16a8e735f": {
+"id": "a4e16a8e735f",
+"s": "stacker",
+"u": "https://www.wsj.com/arts-culture/books/the-american-way-of-welfare-review-how-not-to-aid-the-poor-9e7c0bf6",
+"d": 1797083654,
+"to": "The American Way of Welfare, Book Review (WSJ, Leslie Lenkowsky)",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "altro"
 },
 "a6575c5bdac7": {
 "id": "a6575c5bdac7",
@@ -7650,6 +7732,17 @@
 "lang": "it",
 "seen": 1797593960
 },
+"e3ece5b6fc00": {
+"id": "e3ece5b6fc00",
+"s": "stacker",
+"u": "https://stacker.news/items/1631531",
+"d": 1797375199,
+"to": "Capitalism Book Club #8: CHAPTER 5, Intense Industry...and the Chocolate Theory",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "altro"
+},
 "e5adae28d471": {
 "id": "e5adae28d471",
 "s": "cftc",
@@ -8156,6 +8249,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"f50ac741516b": {
+"id": "f50ac741516b",
+"s": "stacker",
+"u": "https://www.axios.com/2026/12/14/ai-valley-economic-pain",
+"d": 1797608468,
+"to": "The AI valley: Pain now, payoff later",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "altro"
+},
 "f53d04eff9d3": {
 "id": "f53d04eff9d3",
 "s": "decrypt",
@@ -8177,6 +8281,17 @@
 "lang": "en",
 "seen": 1797595023,
 "ac": "sicurezza"
+},
+"f638bde69ac9": {
+"id": "f638bde69ac9",
+"s": "stacker",
+"u": "https://stacker.news/items/1633173",
+"d": 1797623130,
+"to": "Gold Faces Historic Decline as Momentum Shifts Against the Metal",
+"so": "",
+"lang": "en",
+"seen": 1797685342,
+"ac": "macro"
 },
 "f6c7f3062396": {
 "id": "f6c7f3062396",
