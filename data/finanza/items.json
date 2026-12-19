@@ -9,6 +9,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"00dcc3624967": {
+"id": "00dcc3624967",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjV3l2SHZwSk9ic0c1b2VKWldRWnBoVm14cDRkY05WQXVkam1vY09sZDM3QjB2RzBBTzZYTGFoemkyYW8wRTdNMVZaNFUxMFd0b2wwRFBjeFhRUzl3VUNHM0NuU3NYN1E2Z25pMnlibTFMNmZD?oc=5",
+"d": 1797510709,
+"to": "BoE: mantiene tasso riferimento invariato al 4% (RCO)",
+"so": "",
+"lang": "it",
+"seen": 1797696138
+},
 "0129e6720574": {
 "id": "0129e6720574",
 "s": "quifinanza",
@@ -2021,6 +2031,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"6058f98d8bab": {
+"id": "6058f98d8bab",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html",
+"d": 1797694866,
+"to": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+"so": "Salta la rateizzazione in dieci anni, restano le scadenze originarie",
+"lang": "it",
+"seen": 1797696138
+},
 "609536f16589": {
 "id": "609536f16589",
 "s": "fiscooggi",
@@ -2457,6 +2477,17 @@
 "lang": "it",
 "seen": 1797681748
 },
+"769d3f05f458": {
+"id": "769d3f05f458",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_54e84848-54db-4573-99a0-796f623f7f13.html",
+"d": 1797694834,
+"to": "Fonti Mit, costo Ponte Stretto non cambia, fondi già previsti rimodulati",
+"so": "'Mero riallineamento temporale di finanziamenti già iscritti'",
+"lang": "it",
+"seen": 1797696138,
+"ac": "macro"
+},
 "76a9a2d6cdb0": {
 "id": "76a9a2d6cdb0",
 "s": "inps",
@@ -2655,6 +2686,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "fisco"
+},
+"82c0227460fc": {
+"id": "82c0227460fc",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_fbdee8da-a37d-4179-89d0-b2bd7d50f9a9.html",
+"d": 1797694853,
+"to": "Salvini, sono convinto che la norma sull'idroelettrico si possa cambiare",
+"so": "Il ministro, Regioni del Nord hanno fatto bene a rivolgersi alla Consulta",
+"lang": "it",
+"seen": 1797696138
 },
 "82f395de8f47": {
 "id": "82f395de8f47",
@@ -3058,6 +3099,17 @@
 "t": "Modifiche bonus mamme",
 "k": "aggiornamento"
 }
+},
+"92108571dfba": {
+"id": "92108571dfba",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/auto-senza-assicurazione-controlli-ogni-3-mesi-2027-garage/1028662/",
+"d": 1797694948,
+"to": "Auto senza assicurazione, controlli ogni 3 mesi dal 2027: quando è obbligatoria anche in garage",
+"so": "Dal 2027 controlli ogni 3 mesi sulla Rc Auto incrociando 5 banche dati: cosa cambia, le multe e l'obbligo anche per le auto ferme in garage.",
+"lang": "it",
+"seen": 1797696138,
+"ac": "assicurazioni"
 },
 "921ed1b05a7c": {
 "id": "921ed1b05a7c",

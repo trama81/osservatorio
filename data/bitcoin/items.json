@@ -1084,6 +1084,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1d95deb6f6d2": {
+"id": "1d95deb6f6d2",
+"s": "stacker",
+"u": "https://www.zerohedge.com/personal-finance/microsoft-ai-boss-says-your-kids-shouldnt-inherit-your-wealth-calls-massive",
+"d": 1797693221,
+"to": "Microsoft AI Boss Calls For Massive Inheritance Tax Hike",
+"so": "",
+"lang": "en",
+"seen": 1797696138,
+"ac": "macro"
+},
 "1dc3fb1466c9": {
 "id": "1dc3fb1466c9",
 "s": "cointelegraph",
@@ -2395,6 +2406,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "etf"
+},
+"43f762c270dd": {
+"id": "43f762c270dd",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTF9FMmMxaDdwY1ZLR2lxZmtmM0hERVhTd1BLZXc2YlFtYWU4ZVpFZk1mZzhSbTdkejFDX2VjVjBVc1ZjdjhFczBwRXA1bko2aW1nWjVSSnJTS2hYM3lFZWFzblE5djdRN2packR6czhFVEF4MWdmZ1lXSGVPX1BxY0pPVDEyRzZHU08yQml4Z2FWYVU3QUVlbW8xQncyNHA4c0FhUk5oRTR3UnBsUWtVNERfOUpoSDdRUjRlRDh0TQ?oc=5",
+"d": 1797689059,
+"to": "Article 123 General investigative powers -",
+"so": "",
+"lang": "en",
+"seen": 1797696138
 },
 "44362936af8d": {
 "id": "44362936af8d",
@@ -6207,6 +6228,17 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "sicurezza"
+},
+"b6281a690d54": {
+"id": "b6281a690d54",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
+"d": 1797695609,
+"to": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
+"so": "If you're going to put a Bitcoin miner's name on somebody's electricity bill, the best place to do it is probably right next to a minus sign. TeraWulf has negotiated just such a spot on the winter bills of households across eastern Kentucky.",
+"lang": "en",
+"seen": 1797696138,
+"ac": "mining"
 },
 "b629c048c7ca": {
 "id": "b629c048c7ca",
