@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 11,
+  "n": 13,
   "ok": true
  },
  "btcmag": {
@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 5,
   "ok": true
  },
  "core_rel": {
@@ -90,10 +90,10 @@
   "ok": true
  },
  "decrypt": {
-  "down": 1797696138,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 37,
+  "ok": true
  },
  "delving": {
   "down": null,
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 33,
   "ok": true
  },
  "fidelity": {

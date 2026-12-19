@@ -404,6 +404,16 @@
 "lang": "en",
 "seen": 1797670943
 },
+"03e1d6d20b8f": {
+"id": "03e1d6d20b8f",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2dhMlE1aHhLaXhjYWtGeXRFUk01blVtbmJwNGRBanRqVU9wTWIyMGdob0N1eV9hTVZHUUtSTTZYaXlUaGd5U1F0TTgxVkFLX2EyVGxweThjWXJ5TzdJb0JvMWFPWVZNbzFrSlAyMHo4dVJwRndGaW1GdTdaNXZmTDRPNG9XaGZ0QkVsdHV1OTY5aW12SThvaU8zQlZLaG5TbDhjRDlGU2VITl93TE9Vbmp4RQ?oc=5",
+"d": 1797524100,
+"to": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
+"so": "",
+"lang": "en",
+"seen": 1797697954
+},
 "03e45e3c38bc": {
 "id": "03e45e3c38bc",
 "s": "politico",
@@ -1658,6 +1668,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"135e4d356c08": {
+"id": "135e4d356c08",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+"d": 1797671863,
+"to": "US Treasury lifts sanctions on six companies and nine tankers",
+"so": "",
+"lang": "en",
+"seen": 1797697954
+},
 "13790b45f902": {
 "id": "13790b45f902",
 "s": "hfpapers",
@@ -2569,6 +2589,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"1db3c98e1f37": {
+"id": "1db3c98e1f37",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjJFb1R1TXpfV2diM090T3d3VGx1ZDVqNG9BVVo2VnZ3QWJFZEp4X1dDNkhUMWZ6eXZSTElnZUZsUlI1U3FDT21CaWhLcFhWQkJOSFE0c1hIZ2lVbktmczhpZVpZV0hUMHp3MXozNWlMYUcxWHhyaVNHWWc3RTlyVQ?oc=5",
+"d": 1797469307,
+"to": "How to create custom skills | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797697954
 },
 "1dbc30a1f356": {
 "id": "1dbc30a1f356",
@@ -3826,6 +3856,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797656539
+},
+"2d1679adeeab": {
+"id": "2d1679adeeab",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVlBjTy1YVFFZTkV1ZWxjYVhVQ0F1Uk1uRzNZNUVtOE9tRjktbGxCVDRxbnMxTk1rOTd2U3lkNEpFdnR5N2xpaG5DQ3ZzSjBFcUlyaDhrZzRtYjZ2eUNsYUN4QjZnZ0JkV0hfYndOSDdXS2x4QXhySUdkQ3NfQmdGOHE0bjJuTm1GX3VmYXlfSDVkMkE?oc=5",
+"d": 1797697602,
+"to": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI",
+"so": "",
+"lang": "it",
+"seen": 1797697954,
+"ac": "sicurezza"
 },
 "2d2eaa65f804": {
 "id": "2d2eaa65f804",
@@ -5827,6 +5868,22 @@
 "k": "rilascio"
 }
 },
+"43dde1f3e0f5": {
+"id": "43dde1f3e0f5",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bWlPa0YxM2xoTHN2VmZFQVRMWlBfWGVtWHpQbDZoUVJ0OVhwam5WSVhzT09oalRmSHFUMWdKUU1Sem90blpjWHdWV092MjBFRmxybnFNVDJOM3Q1OGpDWXV1NUlrZw?oc=5",
+"d": 1797629864,
+"to": "Self-hosted Agent Proxy",
+"so": "",
+"lang": "en",
+"seen": 1797697954,
+"ac": "strumenti",
+"ev": {
+"d": "2026-12-18",
+"t": "Rilascio di Self-hosted Agent Proxy",
+"k": "rilascio"
+}
+},
 "4401c1aa5e32": {
 "id": "4401c1aa5e32",
 "s": "nyt",
@@ -6631,6 +6688,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"4cb2c144b712": {
+"id": "4cb2c144b712",
+"s": "hackernews",
+"u": "https://weirdware.io/aurora/cyberpunk-performance.html",
+"d": 1797643904,
+"to": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+"so": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 355 Comments: 219",
+"lang": "en",
+"seen": 1797697954
+},
 "4ce22417a00c": {
 "id": "4ce22417a00c",
 "s": "latentspace",
@@ -7354,6 +7421,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"550f5b152a1e": {
+"id": "550f5b152a1e",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=50960937",
+"d": 1797649638,
+"to": "Ask HN: How can one help improve open models?",
+"so": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 350 Comments: 123",
+"lang": "en",
+"seen": 1797697954,
+"ac": "ricerca"
+},
 "555bda7e2f6b": {
 "id": "555bda7e2f6b",
 "s": "corriere",
@@ -7857,6 +7935,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"59c0549b7070": {
+"id": "59c0549b7070",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUTBPUzZfMC0yZ0pVZXVjWUs4X1FDWUtubVhlUnFMTWxfdFNrUnNUM2VLQzcxekp6UHRFZUVxUkduRmx2a2pQLUloa0p2N2pSUlBRX1piTGFGWTNHNm1rSnJWQ3Bjd0w2SHNZOFhpOVZJdGFkQXg2Mm02NkNnT0NfeEh6Y1FkYzk3RXE0ZWtuTQ?oc=5",
+"d": 1797674505,
+"to": "Wirecutter Dream Jobs: Playing Games and Lounging on Beach Chairs",
+"so": "",
+"lang": "en",
+"seen": 1797697954
 },
 "59d297005c7c": {
 "id": "59d297005c7c",
@@ -13632,6 +13720,16 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"a0e40231c57d": {
+"id": "a0e40231c57d",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOFd4RnRIY29GU3ltREt1U3VvcnlRa21tMHJtQk04UWd1SC1uTmxCN2Z6bDIxdjBGcXRLYmNzQTJocEN1ZXFLSFpvS2xYMXpMNFY0RlU5STQ1QS1tbl9lVGpOZlFRdkdOWExWN1hPajhTVEEwOHZFd1RNbEVIZTVBQnB6WHVieTJGc2FoVDVKZHdIYW5WTmt4a0I4b1ZqNWdYOXRfMDdqaHB1U09DaXlwaml3SE9VQzdxaG13VVNGR0RMN3hQekJBS1FZN3N1THhUVHFLWF9JOUZqTVFBc1FmdGo2MWdObDl6M05xR0lGSUxMZHJYWVhIQzEyU3RSZ25tMEFnTTBQTXNQaWMxVTlMcktTcU5zRkE?oc=5",
+"d": 1797624520,
+"to": "Israele, il bilancio a una settimana dall'insediamento del governo di Eisenkot: il racconto dell'inviata",
+"so": "",
+"lang": "it",
+"seen": 1797697954
+},
 "a1047e958456": {
 "id": "a1047e958456",
 "s": "anthropic",
@@ -14461,6 +14559,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"ab32ea7f82b6": {
+"id": "ab32ea7f82b6",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGpvQVF1TmlGbzFFbnVDM0hwemJULXl6UUtmWENXZF9sbEQzdjFyNjcwRUNIR1FQdHQ4YzJfX2ZYMFVYMkI1bEdjVVlnR1NHSzFzS3hyX3ZzMTZCdDJTQVZoRm1OZktaQzU5eDhldjlVZFUyRlZrVnc2U2NNdVdkUHcwUDc0WTVkb2RYZldZcnoyR1QxRk5ZNmhVTkJNemNHeFcwZzA2X3hXeEstazdoUVNuY0VNS2xfOEN1UHpKbjlnUjV0d3BneEtn?oc=5",
+"d": 1797642696,
+"to": "Trump administration sued over use of airline passenger data for immigration arrests",
+"so": "",
+"lang": "en",
+"seen": 1797697954
 },
 "ab7112be6a94": {
 "id": "ab7112be6a94",
@@ -16767,6 +16875,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"c8674f293dc3": {
+"id": "c8674f293dc3",
+"s": "hackernews",
+"u": "https://twitter.com/mark_k/status/2134189805395120497",
+"d": 1797689184,
+"to": "Anthropic is becoming one of the greatest threats to scientific freedom",
+"so": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 373 Comments: 131",
+"lang": "en",
+"seen": 1797697954,
+"ac": "societa"
 },
 "c873a9be810c": {
 "id": "c873a9be810c",
@@ -20292,6 +20411,16 @@
 "lang": "en",
 "seen": 1797656539
 },
+"f143c73a7c41": {
+"id": "f143c73a7c41",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUhrYkpRckNwUXR0dmMtQkFISVczNi12ZzhodW5ZTnJXVjc0Sjg2TVlVNW5FT3NxRkdkYndwS2UxVDU1dHVfWDdycDdwbU5aNG9yYkRMdzdtWVlGdkpJX1lyS2ZYaXpNd3YybFRpNFJRcGwycGNxMlNrZGJjR1M4X2N5UHdhU0g5SUVqalhnMC02Nko1VEEtRw?oc=5",
+"d": 1797609917,
+"to": "Beyond Meat Founder Ethan Brown Ousted as President, CEO",
+"so": "",
+"lang": "en",
+"seen": 1797697954
+},
 "f1530adda30c": {
 "id": "f1530adda30c",
 "s": "reuters",
@@ -20574,6 +20703,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797631342
+},
+"f462c2a1904f": {
+"id": "f462c2a1904f",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVl9rWFNkdmhpWHhlcEQzMWl0eExOejRrcHR2RU9qZ1pLWGdIM0NzRFdmNVc1YlN6ZXdZenZieG9SLXVKd2F6MW0zTHN3QThPaDNfbEdQN2VKTjc1UFFtWXVwQ09KU1ZKMUtaaWJHMV9tY2xuN3lYeHA4bzdZSUJ0MGRaZjZJQQ?oc=5",
+"d": 1797548993,
+"to": "Claude Code model configuration | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797697954
 },
 "f46ad3154b1b": {
 "id": "f46ad3154b1b",

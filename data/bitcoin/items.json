@@ -568,6 +568,16 @@
 "seen": 1797603434,
 "ac": "mercato"
 },
+"0ee4c42eb006": {
+"id": "0ee4c42eb006",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT3ZDMWdIOHhjbHdMR3VGZnNNdzhOc2FacHNZMXR5ZFNzM2VHWnozMEZoVm02SUFvV1R5NWVnWUZoTjhMZlVxUzZOeXkxNGtnZHdxeF9JT3FwSU4tUllmS1JBUmpwdnY2OGxsaVE0UzJ1OVZYSnhMbWdXQmlLWWlfM1A1Z1RMWjZHeGJLM1RVd1VxT0xMSjZPc1hPRElPdWVDTXVNeFlPZjVaeVVmcHljVg?oc=5",
+"d": 1797693310,
+"to": "Unknown ransomware: .haoLFkzVY extension and haoLFkzVY.README.txt - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1797697954
+},
 "0eef05ff3757": {
 "id": "0eef05ff3757",
 "s": "decrypt",
@@ -796,6 +806,17 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": ""
+},
+"155d06cfcbab": {
+"id": "155d06cfcbab",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/deleveraging-sui-derivati-bitcoin/",
+"d": 1797696205,
+"to": "Il deleveraging sui derivati Bitcoin cancella $23 miliardi di open interest",
+"so": "Il deleveraging sui derivati Bitcoin ha portato a perdite significative, cancellando 23 miliardi di open interest tra Binance e CME.",
+"lang": "it",
+"seen": 1797697954,
+"ac": "mercato"
 },
 "15f03ad739c7": {
 "id": "15f03ad739c7",
@@ -2139,6 +2160,17 @@
 "so": "Database Migrations Native SQL nodes add the and tables on upgrade, even when BOLT 12 receiving is disabled. If you use or , create both tables before starting the node. Automatic migration between a legacy KVDB wallet and a native SQL wallet is unsupported. Review Database and Breaking Changes before upgrading or downgrading.",
 "lang": "en",
 "seen": 1797616942
+},
+"3b676a5fc723": {
+"id": "3b676a5fc723",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmpmalN0d0lNS202ZUt4ellqUzhsRVdyY0lzMlJXcUFUb0hDeEpVSWI4aG90T1RJNzgyUkhHWFBxQ2FJdEtfOUllaThqaHRka1JMQUwxcjZqRkFtM2pta0RWR0ptR0w1S2tBRjVzbWx5ZDh6MHdSbFdoRWxjUXhtMDRPeTZaYkFmWENlVGZha2NVYU56bnpBUG02UFJiaDQ?oc=5",
+"d": 1797696011,
+"to": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+"so": "",
+"lang": "en",
+"seen": 1797697954,
+"ac": "macro"
 },
 "3cc5959b7519": {
 "id": "3cc5959b7519",
