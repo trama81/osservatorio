@@ -1391,6 +1391,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"12c2670f8d8d": {
+"id": "12c2670f8d8d",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTl4b3N1a1Z1dUxEdllLTzB0eW9sNE5hUE85ak1kVm9LZHZtOU9oQ3ZWQVlBQ3AtWnhuUFBfdm5MVTgtdG5HREh2R0ZMNENob21HVjZwZGdpSDktU3ZSVVRWYnA3UG5ZMEFra3RIR3VoYkYydzFQN1dDTzVUcjN0MU90Vm9UWjRwUlJSaVdmWExSTVE?oc=5",
+"d": 1797541599,
+"to": "Mistral 5 Flash vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797645741
+},
 "1309b4756cb5": {
 "id": "1309b4756cb5",
 "s": "corriere",
@@ -6199,6 +6209,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5390aff26697": {
+"id": "5390aff26697",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1lmamd3UDRlSFdaQlBGcXZVN1U2QTk1QllIQWtoeGRPdGFiX1M0TUhkM0ZRSkZGM1FRemtXNS1jcTRwT0U4ZGFnY0VZUmZacmZjMnY5Y2F3aUJWZ3NKUmhRR1hsWTd5Tm83N0xVRkhXVzdaOEhNd1B5TUU2VDcwa0hPZTVINl9pSi1hODhaMA?oc=5",
+"d": 1797541524,
+"to": "Mistral 5 Flash vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797645741
+},
 "53b204447d12": {
 "id": "53b204447d12",
 "s": "wsj",
@@ -6462,6 +6482,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"5732d961348e": {
+"id": "5732d961348e",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNak9oYjBaWFdRbGk4Y3VzZGdMZVphUE1hb2E1dlBvTHZDTDhxbDRxX1Z6N1hWVC1ySjlCNHdYWEFCbml3SnJZSVI1Tlk0VmhTTXBDS0tBUEF5U0dfOFJ4LUZValMzVnR4RU9MbXpUZ1hhckZIcVdjbnV1UW00b1NZbDdOdGVIUQ?oc=5",
+"d": 1797637450,
+"to": "Gemini Helium vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797645741
 },
 "573dbc51c9ca": {
 "id": "573dbc51c9ca",
@@ -9288,6 +9318,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"7da1744c7b9a": {
+"id": "7da1744c7b9a",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56QnVmUHpma0s2c3NsS2h1RUZJdEpuZTJESGc3LTRQLWdYSjlaUHdTZ2ZzdFV2WlRfMjEwWnNCb2ZHUTRlQmVEWGNNNjhjbHZqZ0lYLUtnd0kyV1dfUHJGSWNKX2tKZXZB?oc=5",
+"d": 1796221653,
+"to": "Content Credentials in Vibe",
+"so": "",
+"lang": "en",
+"seen": 1797645741,
+"ac": "prodotti"
 },
 "7db99705162a": {
 "id": "7db99705162a",
@@ -13020,6 +13061,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"b52e03f1de7a": {
+"id": "b52e03f1de7a",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xZ3REUzBJb1BRcEhzRjNmM1ZDaXFKYTNVNUVaVWdLUFE0aDFId1Q2TXd2cC1yNndZN0pCdXRkOHc3ZTFFbElTdVFBWDR2ODdsTnB1ZGo3S01SdHh0VnRB?oc=5",
+"d": 1797622632,
+"to": "USA, Megaspeed Indonesia inserita in black list",
+"so": "",
+"lang": "it",
+"seen": 1797645741
 },
 "b53d4c7c03f8": {
 "id": "b53d4c7c03f8",
@@ -17730,6 +17781,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797635855
+},
+"f69189fc5aa3": {
+"id": "f69189fc5aa3",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTNKR1kwbkZJWGlhcG5fQWdzMkthNm9ZUmFFQ2hsdVRLX3lFY0JTcXFBTWpkWm5yMkxpSk1vYUh2Ni1pM04tM1U5dkhIYUEzQWx6dG1KS0pJWmFZZ2Z6cXN4cnU1VTkxbkNpQzg0MGJLSzNncEFLclNsMS1Ya2lMaDR0Nkc?oc=5",
+"d": 1797615720,
+"to": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+"so": "",
+"lang": "en",
+"seen": 1797645741,
+"ac": "policy"
 },
 "f6a07373e18d": {
 "id": "f6a07373e18d",
