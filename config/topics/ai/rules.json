@@ -354,35 +354,6 @@
       }
     },
     {
-      "id": "nerd",
-      "label": "Per nerd",
-      "f": {
-        "p": 7,
-        "c": [
-          "ricerca",
-          "modelli",
-          "evaluation",
-          "sicurezza",
-          "strumenti",
-          "scienza",
-          "matematica"
-        ]
-      }
-    },
-    {
-      "id": "industria",
-      "label": "Industria e regole",
-      "f": {
-        "p": 7,
-        "c": [
-          "business",
-          "policy",
-          "societa",
-          "prodotti"
-        ]
-      }
-    },
-    {
       "id": "tutto",
       "label": "Tutto",
       "f": {
