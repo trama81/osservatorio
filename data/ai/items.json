@@ -215,6 +215,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"025eb59b393d": {
+"id": "025eb59b393d",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXoyalpMcTVjYWdJVDZQc1NTU0ZGUEV0Tklwd2Q0S2xnVDROLWE3Qmh6V0J1VXl2WEg4b0ZRY21CTUh6ZS1nQkZwX1F6S3FoeEdsY2UzVHVfbTZKdUhPLWFUQWJuMUI3SWtiRGZUYVVQSFFvc0MwUEs0elpkdkp5YWlxalY2WkVEQ1hBU0R0Z0tSaEZ0SjVYQm9OR3JFVG1OYk5QMmZMaHlBUXRE?oc=5",
+"d": 1797584434,
+"to": "Rayson jumps 44% in Hong Kong debut after $128 million IPO",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "0277a08c1b64": {
 "id": "0277a08c1b64",
 "s": "nyt",
@@ -1430,6 +1440,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"116eaa3ba270": {
+"id": "116eaa3ba270",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bb2o0dExWdVMzUG5hX3FYbmRxT3J1M2VtR0xPRmtOREJnb1BPNk5PNDB6eWpGa292Qk5SM3p3RjFBMWE2VldKeDRIc29wUkpYRkFncHB4X1NMei16bGJBSl9HSC1vSmJ2MUhlcWRxcFNIaTRYNTgwOUNxb0JVc0U?oc=5",
+"d": 1797675307,
+"to": "Andrew Garfield Feels It All. Including in This Interview.",
+"so": "",
+"lang": "en",
+"seen": 1797683539
 },
 "118e2ad99456": {
 "id": "118e2ad99456",
@@ -3729,6 +3749,16 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"2db91a71ca1e": {
+"id": "2db91a71ca1e",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRndzLVZwUUVNcG9saWlCTXRod0NSS0RRM25OZEp2eG1rU1BYUS1nSFJfYjJDVDlZVE4ycHhjS1N4YXlOUUFyVl9QZm1xLTYzMllqbVpmMVV2TlJmOW5FbnBJNDRyTi1YMFJPSDFrZGN3bENFczJTUzZpX01rbVJzTFY4VmI5WG8?oc=5",
+"d": 1797681627,
+"to": "Opinion | A Lame-Duck Trump Faces a Changing World",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "2dca75d021ad": {
 "id": "2dca75d021ad",
 "s": "hackernews",
@@ -5075,6 +5105,16 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"3da15efd9713": {
+"id": "3da15efd9713",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNanhmck5QRWp1ZndjeUxGdEtMWmJPS05PWUdtUzRMLTBfeHlfVGRXdlZRUXh2ZFVpemMxQXpMYjJUVnVjSWxvMDZOTnc2V1YzbkNWLXR5Qjk3R3JGYXh5Y0M4STVJNXY0UUwtVEJvaUFub3p4M3pXbVZhRkYwd1VQOGdXaWttQzJvVEJuUFZsZWtwTEl6T0hFSnJMUUphSDEz?oc=5",
+"d": 1797550251,
+"to": "How large is the context window on paid Claude plans? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "3dadb54d1d3c": {
 "id": "3dadb54d1d3c",
 "s": "politico",
@@ -6369,6 +6409,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4c541914c728": {
+"id": "4c541914c728",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU96QjBKcGsxMm9IN0RheGMzUS1lUHV2dHkyRUdpS1dvNnhXQ2J0aDRMUHdJZjhHNVU0ZWV4bV95c2xZUUNkMTVHYW5jZ2M5RU1LSmFmN1VNczFfbGpET0Z6V2FQTU1YeDJQZHljejZWbktZRVJYOFgwNjFwM3JXVHBXQ2ZrNHcxSTVseFNxLW5hTzBDTzVUcmZYRXk1TC04Q0FIMVBmZFlxdw?oc=5",
+"d": 1797527844,
+"to": "WTO panel to examine additional US tariffs on Brazilian goods",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "4c652b419848": {
 "id": "4c652b419848",
 "s": "openai",
@@ -6421,6 +6471,16 @@
 "lang": "en",
 "seen": 1797658360,
 "ac": "sicurezza"
+},
+"4cfedafa060f": {
+"id": "4cfedafa060f",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLTAxRVdDcThZNnJMOG5uNXpKbjJ2d0dwcUVZZ3FJak9uQVN3clRZMmFJa3VEOXE2UXV3aUN4ay1nWGZ5OHdWS1JyWGhFV0lXRFJvMENwMzBGdFJCLUlkUEZWekNsSlY2d3RDdzN1eGtDajFKYWdCdXBMZ0I4bnhFUFdhRGhUdjJPOXcxc29oVGZRLTNvSVNjeHRNYl9JbUN1X25IbjQ4Z01IS0pPekJOdmJlQU5vcExBSG5UUXBVRUN4ODBhQkFIRUN3S2Z6NEwwOEcw?oc=5",
+"d": 1797682275,
+"to": "Lo sciopero dei dipendenti Decathlon a Roma: «Non arriviamo a fine mese»",
+"so": "",
+"lang": "it",
+"seen": 1797683539
 },
 "4d1142888f07": {
 "id": "4d1142888f07",
@@ -9050,6 +9110,16 @@
 "seen": 1797660144,
 "ac": "evaluation"
 },
+"6d5eb50d42a5": {
+"id": "6d5eb50d42a5",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+"d": 1797678231,
+"to": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "6d5f3817560e": {
 "id": "6d5f3817560e",
 "s": "corriere",
@@ -10596,6 +10666,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"7fa8286ef7f2": {
+"id": "7fa8286ef7f2",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+"d": 1797629607,
+"to": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+"so": "",
+"lang": "en",
+"seen": 1797683539
 },
 "7fcd699caefd": {
 "id": "7fcd699caefd",
@@ -12170,6 +12250,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"967329096e7d": {
+"id": "967329096e7d",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdUZjZ0xsQ2lweDR0bjlGaktJZHVscmNHdTM2VkVaZHhuYUJKT0FfRWsyYWNnOFEwX3VzOU9Sb0VmNXZVRnItUnNLdWF4QnBrQXNFUXVRSlpuNHBaR3djV05kMUJpeTdmRkZaS3ZrZFlKVUlzRGVXNFd1U2t6emRjWEloN0dhTUtZdmg5UFM4VDJKTGNFbjgyLXNyQ1FMRklFYTdIWlpyWmxUd2dQTlQ0VlhDWURsTEFXUUhqTUgzbw?oc=5",
+"d": 1797583450,
+"to": "Advent-backed Svatantra Microfin's India IPO fully booked on final day of bidding",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "96e31092a079": {
 "id": "96e31092a079",
 "s": "zvi",
@@ -13060,6 +13150,17 @@
 "lang": "en",
 "seen": 1797652946
 },
+"9f818b236e20": {
+"id": "9f818b236e20",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xUnNNRERmLVN0cE5namlyTC05RVFNRnhrYVAzLTRqOVNzdS1WM19NTFJEX3FhaXV5cTktSERicWNMZEZNS0JBQVZLa294RjJVd3FjVHltaGRkLWdOeXlqWA?oc=5",
+"d": 1796911649,
+"to": "Review and use the result",
+"so": "",
+"lang": "en",
+"seen": 1797683539,
+"ac": "strumenti"
+},
 "9f83bf810a66": {
 "id": "9f83bf810a66",
 "s": "epoch",
@@ -13879,6 +13980,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"aabd83b5a352": {
+"id": "aabd83b5a352",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW9WUHhWWDFSa0N0MXBQN2xfRnZ0X2pGcWpVeFpCQ09uYmxTNmh5VUhDSmVFOTlTRWg1SVFlNE95OS1vdXh0aFNKWkRMNWdYY1N5S3NqLUt3OUhfb3V1RnNJZkV4M2pvck9KM3Vvdm1teWloM2xIQktVZE5keUFMZ0FvMjhmZWJkT0MxN0dtU21BSUtZODB4bWFXR1V6YWVSeXp0Y0ZHX09Nb2QxTUpfUA?oc=5",
+"d": 1797596368,
+"to": "Rule of law key for advancing Ukraine's EU membership talks, commissioner says",
+"so": "",
+"lang": "en",
+"seen": 1797683539
 },
 "aacecf095faf": {
 "id": "aacecf095faf",
@@ -15753,6 +15864,16 @@
 "seen": 1797612445,
 "ac": "societa"
 },
+"c2700ecb7850": {
+"id": "c2700ecb7850",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNLNUY5dGVJNzU4Tm44Nkw2bmZ3bDRGdlByd0xrRl91MXQ5U3lKaF9oYWpEUGtVMC1IbjNMNDZWLUMzY3g3LWFldGlFdHZ1bE8tWjlEWEhpeUpCc0ZUcW45UVN1ZEF6S00xeEpkbXh1M1phNm5KSmxYcFBpYjJ5R2M1aHNRQlQ4UmJYNTdZaVIwOEUtNFhqaUxtZm96dl9UYjN1X2kxT1BGeDZheUY1SWFrYmVLZw?oc=5",
+"d": 1797582560,
+"to": "India's ethanol makers urge duty-free corn imports and rice export curbs",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "c27498758e96": {
 "id": "c27498758e96",
 "s": "axios",
@@ -17188,6 +17309,16 @@
 "lang": "en",
 "seen": 1797634943
 },
+"d4d5c1a74a8a": {
+"id": "d4d5c1a74a8a",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2tGZTJwZHhXUHIzUFR5NEFIV1dkQUlob2RRNFdEVEJabjQ4T3hoSGFBN2dYbTNvQ2k4azh4c2s0UjNHSkxUQUFCRllEalloMVA3VjBzZFN3akFmc2RPN3BQcUZnd1RZaUx0NTFtTFVkdXQ3c2J3NzQ0d2swNy1MLU5GQ2NrU3FEQ0N1T1pwdHB0SVhsVEI3Tk1hQ1pMT0kybjRybC1vSQ?oc=5",
+"d": 1797674498,
+"to": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War",
+"so": "",
+"lang": "en",
+"seen": 1797683539
+},
 "d5588dce7309": {
 "id": "d5588dce7309",
 "s": "mistral",
@@ -18092,6 +18223,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797612445
+},
+"dfe824cb8f89": {
+"id": "dfe824cb8f89",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1ZFOHp0a1kxV2lJR1RzX21jalZZQWZ1OXA1UUxFR3I2NHdpcUhaUlprUmd3amg5aUd0cjlINW90azFISFpROWNRdGw5UnM4QmkxMWZ6cEhtTDBJMmlhX2xLN1I5cnJKTFl5UnM1M0dGSFVHaHVaUUxWTEpDeWVKald1bFQtZ2tUTElfQUpGekxidEt6NG1UWExXdjZyUDdqaXVoNEtQNXAweWh0SG00dHJLbjlla2RVZlhEa2ZZSmItMG05eURuOHZuam1mVGp3VTZPRWhmNTNJX01aLUtkeHRnNjFFY0dfd2dMMU5nbW5CaExuenFKMmt6RUxRTndpOW5scDZwQWw0ZzF1YzJHSmJvU3FMWHVpOW9YeWdveUdkMkxRTlZ0OWpfQVdYQ3kzY1FBMnhKODJFRHpvOGExUl85MERJZ9IBywJBVV95cUxOWTB4aG9VbnFCZXhnSjdtR3NQUks0b01jZ2l2WnNIcnI3UVM3Rmo0dFNQeUZfSFpTOVZuckRKZHJMSnBOX1c2ZmdxbFo0b3Z2eTAwVHd5S01JV3UtVGdubG4yeWdNQmNvSTBEM19mVDZXZDFqV2NPNmRoZGJJekJpV3dCbGFzRDVsREFFWHNOS1JHTlRCUVZQWkdPbVd1cWZLVWpNeXRoZkREZV9xQ1pBaVo1TUFRWE1TLUxXOExFbGRaVWpINngxZXZ3VmljNXRQbkdFSW4xeTY4em9GTjRQbV9rcWUzQ09aZWpvTlVXVl9WUW1Oc1RXYjNIOW9mUFVNcF9RY3RvMUR2dHpEMUpycG44NlJuS0V3bjBGLWZDZnlzN1phNHlGTk9RODdqS0Q1YV9mS09WQjk1YlhzOEF3LWhXVlRuaU1CR2lv?oc=5",
+"d": 1797584693,
+"to": "Da Roma all'Arabia Saudita, il calcio vale miliardi: Fienga, l'italiano che ha portato Cristiano Ronaldo in Arabia",
+"so": "",
+"lang": "it",
+"seen": 1797683539
 },
 "e00a68566996": {
 "id": "e00a68566996",
@@ -20438,6 +20579,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fbc3f3f3e511": {
+"id": "fbc3f3f3e511",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0hHUnNUTFFTSEJQX29uZ05EQ0ZQOENzREc1ZlVJdVFTQlZKdGlUX1ppMExqSzc4MmxyRmk5bGJQMTQ1RWZFUFhTVjhRV2VTYVNVeWJFV1BoTjd0M2VveUtkTUNqdzBSNzctdTZEcDRyZmhwdjlDcjM4MHRrTG90NU1OMA?oc=5",
+"d": 1796315056,
+"to": "Vibe Slides: generate, refine and deliver PowerPoint decks in Vibe Work",
+"so": "",
+"lang": "en",
+"seen": 1797683539,
+"ac": "prodotti"
 },
 "fc141976c77e": {
 "id": "fc141976c77e",

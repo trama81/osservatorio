@@ -1,9 +1,9 @@
 {
  "bancaditalia": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 4,
+  "ok": true
  },
  "bdk_rel": {
   "down": null,
@@ -18,16 +18,16 @@
   "ok": true
  },
  "bleeping": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 12,
+  "ok": true
  },
  "btcmag": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 65,
+  "ok": true
  },
  "cftc": {
   "down": null,
@@ -42,10 +42,10 @@
   "ok": true
  },
  "coindesk": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests; HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 100,
+  "ok": true
  },
  "cointelegraph": {
   "down": null,
@@ -54,10 +54,10 @@
   "ok": true
  },
  "consob": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 5,
+  "ok": true
  },
  "core_rel": {
   "down": null,
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1797683539,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptonomist": {
   "down": null,
@@ -102,22 +102,22 @@
   "ok": true
  },
  "esma": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 31,
+  "ok": true
  },
  "fidelity": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 5,
+  "ok": true
  },
  "galaxy": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 21,
+  "ok": true
  },
  "glassnode": {
   "down": null,
@@ -150,10 +150,10 @@
   "ok": true
  },
  "lynalden": {
-  "down": 1797681748,
-  "err": "ParseError: not well-formed (invalid token): line 1, column 119; HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 2,
+  "ok": true
  },
  "optech": {
   "down": null,
@@ -192,9 +192,9 @@
   "ok": true
  },
  "unchained": {
-  "down": 1797681748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 1,
+  "ok": true
  }
 }
