@@ -200,9 +200,15 @@ a:hover { color: var(--accent-ink); }
 .foot { max-width: 1280px; margin: 0 auto; padding: 10px 24px 30px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); }
 
 .only-mobile { display: none; }
-.layout { transition: grid-template-columns .2s ease; }
-body.filters-collapsed .layout { grid-template-columns: minmax(0, 1fr); }
-body.filters-collapsed .filters { display: none; }
+/* pannello filtri comprimibile (PC): la colonna si stringe e il contenuto sfuma */
+@media (min-width: 821px) {
+  .layout { transition: grid-template-columns .28s ease, column-gap .28s ease; }
+  .filters { transition: opacity .2s ease .08s, visibility 0s linear 0s; }
+  .filters > * { min-width: 264px; }
+  body.filters-collapsed .layout { grid-template-columns: 0px minmax(0, 1fr); column-gap: 0; }
+  body.filters-collapsed .filters { opacity: 0; visibility: hidden; overflow: hidden; padding-right: 0; transition: opacity .12s ease, visibility 0s linear .28s; }
+}
+@media (prefers-reduced-motion: reduce) { .layout, .filters { transition: none !important; } }
 @media (max-width: 820px) {
   .only-desktop { display: none !important; }
   body.filters-collapsed .filters { display: block; }
