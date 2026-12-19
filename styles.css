@@ -151,10 +151,7 @@ a:hover { color: var(--accent-ink); }
 .toolbar { display: flex; gap: 8px; }
 .search { flex: 1; }
 .search input { width: 100%; font: inherit; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
-.counters { color: var(--muted); font-size: 13px; margin: 8px 0; }
-.daybar { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 4px; scrollbar-width: thin; }
-.daybar button { font: inherit; font-size: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 8px; padding: 3px 8px; cursor: pointer; white-space: nowrap; }
-.daybar button b { font-variant-numeric: tabular-nums; color: var(--muted); font-weight: 500; margin-left: 4px; }
+.counters { color: var(--muted); font-size: 12.5px; line-height: 1.45; margin: 14px 0 0; }
 .newbar { background: color-mix(in srgb, var(--accent) 12%, var(--panel)); border: 1px solid var(--accent); border-radius: 8px; padding: 6px 10px; font-size: 13px; margin-bottom: 8px; display: flex; justify-content: space-between; gap: 8px; }
 .newbar button { font: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; color: inherit; }
 
@@ -305,7 +302,6 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
   #btn-open-filters { min-height: 44px; padding: 0 14px; font-weight: 600; }
   .search input { min-height: 44px; font-size: 16px; }
   .counters { font-size: 12.5px; }
-  .daybar button { font-size: 14px; padding: 8px 12px; border-radius: 999px; }
   .day-h { top: 61px; }
   .breaking-box li { flex-direction: column; gap: 0; padding: 4px 0; }
   .breaking-box a { font-size: 15.5px; line-height: 1.35; }

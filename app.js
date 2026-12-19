@@ -297,6 +297,8 @@
 
   function render() {
     var now = Date.now() / 1000;
+    // vista non più esistente (es. salvata prima che fosse tolta): diventa "Personalizzato"
+    if (F.v && F.v !== "custom" && !PRESETS.some(function (x) { return x.id === F.v; })) F.v = "custom";
     if (needOld()) loadOld(TOPIC.id);
     renderFilters(now);
     var items = visibleItems(now).sort(function (a, b) { return b.d - a.d; });
@@ -305,16 +307,6 @@
     $("#counters").textContent = items.length + " notizie mostrate · nel periodo " + all.length + " raccolte, di cui " +
       sel.length + " selezionate e " + sel.filter(function (it) { return it.hot; }).length + " da non perdere" +
       (oldLoading[TOPIC.id] ? " · carico i giorni precedenti…" : "");
-
-    // barra dei giorni
-    var days = [], byDay = {};
-    items.forEach(function (it) { var k = dayKey(it.d); if (!byDay[k]) { byDay[k] = []; days.push(k); } byDay[k].push(it); });
-    var bar = $("#daybar"); bar.textContent = "";
-    days.forEach(function (k) {
-      var first = byDay[k][0];
-      bar.appendChild(h("button", { type: "button", onclick: function () { ensureShown(first.id); var e = document.getElementById("d-" + k); if (e) e.scrollIntoView(); } },
-        dayLabel(first.d), h("b", { text: String(byDay[k].length) })));
-    });
 
     var feed = $("#feed"); feed.textContent = "";
     if (!items.length) {

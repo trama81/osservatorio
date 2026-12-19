@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=20">
+<link rel="stylesheet" href="styles.css?v=21">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -98,6 +98,8 @@
       <input type="text" id="mf-name" class="mf-name" placeholder="Nome della vista" maxlength="40" hidden>
       <button type="button" class="btn small" id="btn-save-filter">Salva vista</button>
     </div>
+
+    <p class="counters" id="counters"></p>
   </aside>
 
   <main class="main">
@@ -109,8 +111,6 @@
         <input type="search" id="q" placeholder="Cerca titolo, sintesi, fonte…  ( / )" autocomplete="off">
       </label>
     </div>
-    <p class="counters" id="counters"></p>
-    <div class="daybar" id="daybar" aria-label="Giorni"></div>
     <section class="breaking" id="breaking" hidden aria-label="Breaking"></section>
     <div class="newbar" id="newbar" hidden></div>
     <div class="sincebar" id="sincebar" hidden></div>
@@ -178,6 +178,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=20"></script>
+<script src="app.js?v=21"></script>
 </body>
 </html>

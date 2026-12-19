@@ -278,46 +278,6 @@
       }
     },
     {
-      "id": "dev",
-      "label": "Sviluppo, sicurezza e governance",
-      "f": {
-        "p": 7,
-        "c": [
-          "protocollo",
-          "governance",
-          "sicurezza"
-        ]
-      }
-    },
-    {
-      "id": "nerd",
-      "label": "Per nerd",
-      "f": {
-        "p": 30,
-        "c": [
-          "protocollo",
-          "governance",
-          "lightning",
-          "sicurezza",
-          "mining"
-        ]
-      }
-    },
-    {
-      "id": "mercati",
-      "label": "Mercati e regole",
-      "f": {
-        "p": 7,
-        "c": [
-          "etf",
-          "policy",
-          "mercato",
-          "macro",
-          "adozione"
-        ]
-      }
-    },
-    {
       "id": "tutto",
       "label": "Tutto",
       "f": {
