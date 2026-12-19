@@ -1507,6 +1507,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2bccd7938749": {
+"id": "2bccd7938749",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+"d": 1797663424,
+"to": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+"so": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.",
+"lang": "en",
+"seen": 1797665554
+},
 "2c0623dc2299": {
 "id": "2c0623dc2299",
 "s": "galaxy",
@@ -5332,6 +5342,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"ab64a5c7d225": {
+"id": "ab64a5c7d225",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196309/bitcoin-tether-gold-correlazione/",
+"d": 1797665220,
+"to": "Tra Bitcoin e Tether Gold la correlazione scende, sull’oro pesano Fed, dollaro e rendimenti",
+"so": "Bitcoin e Tether Gold verso un 2026 in rosso, correlazione in calo da dicembre. Dopo il rialzo dei tassi Fed accelera il dollaro. L'articolo Tra Bitcoin e Tether Gold la correlazione scende, sull’oro pesano Fed, dollaro e rendimenti proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797665554,
+"ac": "macro"
+},
 "abae5a5d7a64": {
 "id": "abae5a5d7a64",
 "s": "coindesk",
@@ -8066,6 +8087,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797594588
+},
+"fb7a1aeafc60": {
+"id": "fb7a1aeafc60",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+"d": 1797662946,
+"to": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+"so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
+"lang": "en",
+"seen": 1797665554
 },
 "fc2735344a2f": {
 "id": "fc2735344a2f",
