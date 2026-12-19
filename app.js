@@ -692,7 +692,7 @@
     var many = TOPICS.length > 1;
     orderedTopics().forEach(function (t) {
       var on = TOPIC && t.id === TOPIC.id;
-      var sub = t.day == null ? "" : "24 ore: " + t.day + (t.day === 1 ? " notizia" : " notizie") + (t.hot ? " · " + t.hot + " da non perdere" : "");
+      var sub = t.day == null ? "" : "24 ore: " + t.day + (t.day === 1 ? " notizia" : " notizie");
       var b = h("button", { type: "button", class: "topic", "data-id": t.id, "aria-pressed": on ? "true" : "false",
         title: "Osservatorio " + t.name + (many ? " (trascina per cambiare l'ordine)" : ""),
         onclick: function (e) { if (dragJustEnded) { e.preventDefault(); return; } if (!on) switchTopic(t.id); } },
