@@ -3091,6 +3091,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2a4fdbbb560c": {
+"id": "2a4fdbbb560c",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlIQUE5Qzd4RjJNSVV3TUdnU0ltbXBBdUdfRmtIY3FYSnNQSkxJelZ3cndMaHBSMUNBQVlqM2lKRUpnREFxdmRqVFhKMUQ0NWdvQWQtYm5NSzNQYzJUcjZBY3FOQ2ZkLTdYNjd4X2MzSW5xak9RZV9UclNsOTYwemdXMlFEcTd0bGFINXpBVkJtRnBuMURkYjdUYXdEdjE3amlvRkVDcjRFd05iWjF5WWFmelY?oc=5",
+"d": 1797632940,
+"to": "DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop",
+"so": "",
+"lang": "en",
+"seen": 1797642141
+},
 "2a959c336399": {
 "id": "2a959c336399",
 "s": "wsj",
@@ -4465,6 +4475,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"3cb99f5ebb76": {
+"id": "3cb99f5ebb76",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQXRKazBJRGdFcjM3YklvUXo1dy00UlhlZEpvclFjeEhqeTEwMEZYTTBBNnVJZVJnZXZtMjJ6ZmtNYURwNWZfMEN4OHZXdnIyQXZkN2x2NjdWOHBPeFhkZkI3YjdHV1pFdnVaWHJBSkd1M2c?oc=5",
+"d": 1796735797,
+"to": "Bringing QuickBooks Financial Platform into Claude",
+"so": "",
+"lang": "en",
+"seen": 1797642141,
+"ac": "prodotti"
 },
 "3ccbeb664def": {
 "id": "3ccbeb664def",
@@ -10139,6 +10160,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"8e3f2f011327": {
+"id": "8e3f2f011327",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmJ4aEZWR3JxWDJkNnk4UzQ5d2E5LXlFb3VRMUc1U0tYSDBCY0Jtcks3Nmp2Y0lWaVdfZndkbmlKTG0yU2xmOC1yRE5xMjM3S0pwRElVTWg0RVcyMWZkOGI4LUpoR3VPTFFDRFJ1cjBFd01FT29DQU9XcWdvdmwtVTNDU3NuWlFsQWc?oc=5",
+"d": 1797619129,
+"to": "Learn what a skill is · AI Fluency for Scientists (beta)",
+"so": "",
+"lang": "en",
+"seen": 1797642141,
+"ac": "strumenti"
+},
 "8e49ed977203": {
 "id": "8e49ed977203",
 "s": "hfblog",
@@ -13586,6 +13618,16 @@
 "lang": "it",
 "seen": 1797607946,
 "ac": "business"
+},
+"bef325c43971": {
+"id": "bef325c43971",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDRiMFFrT3dBb2Y1dGlLbHpDWTUtTEdmNFZ1RzV6WGx3UTB2NUpUZnA5NlNaS0RSZHB5dlVmN1Vhbk1CY2oyTnlKekZxQXZjRVkzRnZLVGFRVHUxVnZEVkdrc0hjNjNYMXE4OUtaR3NfV1pRWGF5RzFQdDJubTNPRmF6MXpzNDZoMlRlcnhndjhPRVRwZkNxSTdyZFJ5WUlINDNnUlotZWJSYzhfbUFobnZac2swTkEyZ0NkZ1pGb1lNZw?oc=5",
+"d": 1797632743,
+"to": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
+"so": "",
+"lang": "en",
+"seen": 1797642141
 },
 "bf06e779a013": {
 "id": "bf06e779a013",
