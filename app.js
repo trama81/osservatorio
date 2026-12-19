@@ -302,12 +302,6 @@
     if (needOld()) loadOld(TOPIC.id);
     renderFilters(now);
     var items = visibleItems(now).sort(function (a, b) { return b.d - a.d; });
-    var all = DATA.items.filter(function (it) { return now - it.d <= F.p * 86400; });
-    var sel = all.filter(function (it) { return !it.sc; });
-    $("#counters").textContent = items.length + " notizie mostrate · nel periodo " + all.length + " raccolte, di cui " +
-      sel.length + " selezionate e " + sel.filter(function (it) { return it.hot; }).length + " da non perdere" +
-      (oldLoading[TOPIC.id] ? " · carico i giorni precedenti…" : "");
-
     var feed = $("#feed"); feed.textContent = "";
     if (!items.length) {
       feed.appendChild(h("p", { class: "empty", text: "Nessuna notizia con questi filtri." }));
@@ -393,9 +387,10 @@
   }
   function genInfo() {
     var d = new Date(DATA.generatedAt || Date.now());
-    var ok = DATA.sources.filter(function (s) { return s.ok; }).length;
-    $("#gen-info").textContent = "Ultimo aggiornamento: " + d.toLocaleString("it-IT") + " · fonti raggiungibili " + ok + "/" + DATA.sources.length +
-      (DATA.translation && DATA.translation !== "attiva" ? " · traduzione " + DATA.translation : "");
+    var tl = $("#tagline");
+    tl.innerHTML = '<svg class="tl-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span class="sr">Ultimo aggiornamento: </span>';
+    tl.appendChild(document.createTextNode(d.toLocaleString("it-IT")));
+    tl.title = "Ultimo aggiornamento";
   }
 
   // ---------------------------------------------------------------- eventi
@@ -872,7 +867,6 @@
     var title = "Osservatorio " + TOPIC.name;
     document.title = title;
     $("#title").textContent = title;
-    $("#tagline").textContent = TOPIC.tagline || "";
     $("#brand-icon").src = TOPIC.icon || "assets/icon.svg";
     var fav = document.querySelector('link[rel="icon"]');
     if (fav && TOPIC.icon) fav.href = TOPIC.icon;
