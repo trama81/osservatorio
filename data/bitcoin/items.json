@@ -3172,6 +3172,17 @@
 "seen": 1797616039,
 "ac": "macro"
 },
+"593eb57dd715": {
+"id": "593eb57dd715",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+"d": 1797711064,
+"to": "Hashstone: Hashcover + P-521",
+"so": "Hashstone is Hashcover with the addition of P-521. The addition comes after significant community demand for additional ECC options. Philosophy The right approach is the most minimal change that solves for a possible secp256k1 failure. secp256k1 could still be very useful even under weakened security.",
+"lang": "en",
+"seen": 1797712338,
+"ac": "protocollo"
+},
 "599e4a06c8f6": {
 "id": "599e4a06c8f6",
 "s": "coindesk",
@@ -6047,6 +6058,16 @@
 "seen": 1797665554,
 "ac": "macro"
 },
+"ab8892027325": {
+"id": "ab8892027325",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+"d": 1797712204,
+"to": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+"so": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797712338
+},
 "abae5a5d7a64": {
 "id": "abae5a5d7a64",
 "s": "coindesk",
@@ -7856,6 +7877,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797621439
+},
+"d79e7425fe8b": {
+"id": "d79e7425fe8b",
+"s": "stacker",
+"u": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal?utm_source=firefox-newtab-en-us",
+"d": 1797708486,
+"to": "Are some trees immortal?",
+"so": "",
+"lang": "en",
+"seen": 1797712338,
+"ac": "altro"
 },
 "d7ab0029cc21": {
 "id": "d7ab0029cc21",

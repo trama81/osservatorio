@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 4,
+  "n": 3,
   "ok": true
  },
  "bdk_rel": {
@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 66,
+  "n": 65,
   "ok": true
  },
  "cftc": {
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 33,
+  "n": 31,
   "ok": true
  },
  "fidelity": {
@@ -116,7 +116,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "glassnode": {

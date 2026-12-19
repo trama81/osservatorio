@@ -8616,6 +8616,16 @@
 "lang": "en",
 "seen": 1797616039
 },
+"5c9f57351e39": {
+"id": "5c9f57351e39",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjVDMmtzbmRZLVJPWThGRDNoYkJ6UlNzZlJ4aGRXTnc4aXNTLUI5bW1SQWZETzF3RXQxQ3N2YzB6eTVwYmRpR0UwN00xeENEX0k0a1pWZE9XaG1kUXRvQXY5RW9sdGtnSkwtTXQ5bFZxMUdhUWVMRFhSZTJmRG5IQWhUaHd1YnRJSmJpZnJTV2F0bTZwc01HTThMSU1xWUE?oc=5",
+"d": 1797710856,
+"to": "Gold Futures Gain as Yields, U.S. Dollar Slip",
+"so": "",
+"lang": "en",
+"seen": 1797712338
+},
 "5cc76b6f6547": {
 "id": "5cc76b6f6547",
 "s": "importai",
@@ -8862,6 +8872,16 @@
 "so": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1856 Comments: 526",
 "lang": "en",
 "seen": 1797598342
+},
+"5f4793420cef": {
+"id": "5f4793420cef",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0R6OEpoajlyU3lzcEo4djZ0VEhuOHdQNC1NQnFRQjZTVURkbkRldVpXbW5WcFBZcDVXREs3RnNqMHVBelFJVmxiWXVGMVJLeFh5ckZHTUU4MXZoRm16S2dQZXVJbW9iV0NzRkMwTGVjY3VIeTJhUFBTRkFtRGNjYV9yZEkwWkl5VVdzbFJOMzZNM2tGOVIxTEx6clJMSHo4aFJLVE5XS3Y4NHU1ZnQ4bHdUTXRLbjA?oc=5",
+"d": 1797480107,
+"to": "Exclusive | Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
+"so": "",
+"lang": "en",
+"seen": 1797712338
 },
 "5f94cb1f74c5": {
 "id": "5f94cb1f74c5",
@@ -11766,17 +11786,6 @@
 "lang": "en",
 "seen": 1797607946
 },
-"81bd1184d9fb": {
-"id": "81bd1184d9fb",
-"s": "yt_aiexplained",
-"u": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
-"d": 1795118590,
-"to": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
-},
 "81d2faa8ab89": {
 "id": "81d2faa8ab89",
 "s": "reuters",
@@ -12169,6 +12178,16 @@
 "so": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 349 Comments: 227",
 "lang": "en",
 "seen": 1797708744
+},
+"87d1a00afd32": {
+"id": "87d1a00afd32",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzIxaG1FQ0pvaFpZbnhVb0lkOTRIeFU3a0ZKRU5DYWVvRHdlRUVaOXJVTzdYc1N0UWpmZUxMdXFPS3ZqcXkycEJhR0xlN3lXal9SVTR6RTN3Nm13dnRHV2h2NnVKQTVIdWw1eWdXdnhmeEw3WUd2MzN1OEExOUVPUHBqdmNjSklWY0JHbkxMM2YxZkFRaW1ScUF5WUo0N0llMEo0M1pYRlNNVmF3M1RBdkNpLXItY2lSeFZTYkVxNDM?oc=5",
+"d": 1797508800,
+"to": "Exclusive | Watch Point Capital Raises $687 Million for Government- and Defense-Tech Bets",
+"so": "",
+"lang": "en",
+"seen": 1797712338
 },
 "87d8a7c08845": {
 "id": "87d8a7c08845",
@@ -16030,6 +16049,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"b467db827b47": {
+"id": "b467db827b47",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSUnBRZkYtOUh3dmN0V3JEcEJGNzZtVmprUGZCZ09ScnB1cG93Mk1yZzNMT2xhT0pCRS1oQWo3c2VyYjFnZUFvWkFiTWM4TWhZUVdibmFMb2E?oc=5",
+"d": 1795366907,
+"to": "Axios CEO Newsletter",
+"so": "",
+"lang": "en",
+"seen": 1797712338
+},
 "b47e3a31d0b1": {
 "id": "b47e3a31d0b1",
 "s": "anthropic",
@@ -16449,6 +16478,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"b8d9a4d8ff91": {
+"id": "b8d9a4d8ff91",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+"d": 1797689544,
+"to": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+"so": "",
+"lang": "en",
+"seen": 1797712338
 },
 "b8ff748a23cc": {
 "id": "b8ff748a23cc",
@@ -17304,6 +17343,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"c1bb0b3e5522": {
+"id": "c1bb0b3e5522",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPczJkNU9yNl96Z1FRWWdJa2tsUFFlVFZhQTlkYWpvQW10NEd3ckc3aGRSWGRZNEVGa3BnMWttOFdrT2hISzZycFhMdWxnOHJ0UmJMT0dMZ0lPblNweDItcjI4WVZhdTMyX2VrMmpEaDR3YTB3WDd3Wm9TTUNfQnM0QXdBMlktQXE1bmpJeWdwRi1fTFJDODdYNGk0YktoNVVQTXhHWDZpbUllR09wbFg5OTVlaDlzU2NESk1sZWRIWHQ3cTFDeUx1VUYtWUpkUEQxVy16LWtVaWdoN0hMNkQ4RHZWZjVFQWJ0YUV6dTdkdw?oc=5",
+"d": 1797706738,
+"to": "Il presidente della Romania Nicusor Dan: «Attacchi a navi mercantili lanciati dalla Russia»",
+"so": "",
+"lang": "it",
+"seen": 1797712338
 },
 "c1db819492c7": {
 "id": "c1db819492c7",
@@ -20859,6 +20908,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"eaa43865d462": {
+"id": "eaa43865d462",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZnBqc18zTkc2NWJKdVJkRlN5Ql9tZWpiRHNPcGR3M05CZzVodHdmUDZQbUNNckI1bmZWUEE4MXdvNExaeHlIOEdPdUZmV2dFRkJPMW9UaGpaS0VFNlJ1eW00Q0phVldMdEJGT1N0LUszSDlOR05GLWVIcFNhaGhZNGRHZW43R0tELWVsRUtn?oc=5",
+"d": 1797627106,
+"to": "He Was a Pioneer in Evolutionary Psychology. Then His Life Unraveled.",
+"so": "",
+"lang": "en",
+"seen": 1797712338
+},
 "eaebacb5fe9d": {
 "id": "eaebacb5fe9d",
 "s": "reuters",
@@ -21534,6 +21593,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"f246b2c70fe5": {
+"id": "f246b2c70fe5",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+"d": 1797686780,
+"to": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
+"so": "",
+"lang": "en",
+"seen": 1797712338
 },
 "f258e33b5eb5": {
 "id": "f258e33b5eb5",
