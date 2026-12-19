@@ -340,7 +340,7 @@
   "presets": [
     {
       "id": "selezione",
-      "label": "La selezione",
+      "label": "Ultimi 7 giorni",
       "f": {
         "p": 7
       }
