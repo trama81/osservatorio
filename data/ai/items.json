@@ -40,6 +40,17 @@
 "seen": 1797628642,
 "ac": "ricerca"
 },
+"006f7a8235b2": {
+"id": "006f7a8235b2",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmUDFxMkVraFRSdG4wWkFEdTAzXzRYTmFqMzBmOHhMZmZ1ODJjLVNsZ18xZFlsX0Ruakp2RWRIYlFqamdlSnNxS1FYQlU3UGp0d2xVUWU3WDV5NlRxM3FvclBoYkx5Ym85dmxpQ1R2bFFKams0cldzU3ZVTnEtN25ZQ1Zn?oc=5",
+"d": 1797522670,
+"to": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+"so": "",
+"lang": "en",
+"seen": 1797690737,
+"ac": "policy"
+},
 "0072a5bf7357": {
 "id": "0072a5bf7357",
 "s": "hackernews",
@@ -1702,6 +1713,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797663741
+},
+"14e5f9d9b8e1": {
+"id": "14e5f9d9b8e1",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
+"d": 1797519836,
+"to": "Trump vetoes Epstein bill requiring release of more files",
+"so": "",
+"lang": "en",
+"seen": 1797690737
 },
 "14f96194c0e1": {
 "id": "14f96194c0e1",
@@ -4373,6 +4394,17 @@
 "so": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 500 Comments: 174",
 "lang": "en",
 "seen": 1797598342
+},
+"33e277dfbecc": {
+"id": "33e277dfbecc",
+"s": "interconnects",
+"u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+"d": 1797690283,
+"to": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+"so": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+"lang": "en",
+"seen": 1797690737,
+"ac": "sicurezza"
 },
 "34019ad79910": {
 "id": "34019ad79910",
@@ -15629,6 +15661,16 @@
 "lang": "en",
 "seen": 1797616942
 },
+"bbbad3ec58a2": {
+"id": "bbbad3ec58a2",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGY3TDVqTGN6Y0podjU2M2xYaFRsTFJQZUtmOGtLaENkcUpBaUlvWERsUGxYZy1XTXBPWHJGNFQ2dTVIaE9VMHl5Ri1TWnA5NzB3ZnBEclV2SjVYRnhqQWdrM0k3QlFJMmVNckFUbnlhUUNYZjVyZTJFTndrYmNjWHk2MThVN1JxclF5ZWFzOU4tWkJQcFE?oc=5",
+"d": 1797684300,
+"to": "AstraZeneca weighs Rhythm, Airbus sheds space, Advent's new area",
+"so": "",
+"lang": "en",
+"seen": 1797690737
+},
 "bbdea4a84e88": {
 "id": "bbdea4a84e88",
 "s": "axios",
@@ -15896,6 +15938,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797642141
+},
+"bf004057f123": {
+"id": "bf004057f123",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWFVlM3hXbHhHeGYyWk9OY2p3N3JZbnFtY0xfOWRfUF9CVXY2VFZRRjNjTFEzOENydjc3VVRaNHZPdTB4aFlrWnF6dnIxbHVBWkVzYVFDdzZ5RXdlOE1Ea3Uyd3FTbExzbEo2cV9JSWFoQ2hHV296Ri1pN0V1cUZzdEhjTmtvNm5GX2dMYXBBN0lvUnpqQlZZV1NFN2NKQjdMTUtlUzJmLU91dmIwa0JuVmlsRVdVbkN1V0Nmb3R6S1Z0azY0R0hVSXVBaW5ycDJQLVp6TXFpd3BJMGNFQjFUeDJhSjNaTVNQcS1VYlJRbTlRaUNSa08wQ0pR?oc=5",
+"d": 1797689063,
+"to": "Piantedosi a Lampedusa all'indomani del naufragio: «Nessun motivo per ipotizzare sottovalutazione",
+"so": "",
+"lang": "it",
+"seen": 1797690737
 },
 "bf06e779a013": {
 "id": "bf06e779a013",
@@ -20296,6 +20348,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f4a164685f31": {
+"id": "f4a164685f31",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJbDdLaEVGdk5vN0FTRmoteFNsRTBQNlJTN1JxOEhHcmhQRm5pRVF6RnFRWERmZkpNYkJjeXd0dGxsOHU1bWM4SUFGMkhWRGpQaUZDZ2lhQ0hKU2EzLUdFcWI2QW16NXhIMjMw?oc=5",
+"d": 1797628542,
+"to": "Saved logins for Claude's browser tasks",
+"so": "",
+"lang": "en",
+"seen": 1797690737,
+"ac": "strumenti"
 },
 "f4a4cbd0cbc1": {
 "id": "f4a4cbd0cbc1",

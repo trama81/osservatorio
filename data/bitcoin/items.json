@@ -2648,6 +2648,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"4c00befc6fd5": {
+"id": "4c00befc6fd5",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEQXNDSm0zeHZ6UmtTUmZCa1RTMDVOZUdSdklrSzZweEhGeTJCblVTQUpJLVBxWkRLMUtOMzNJN29NOW1XSktYUnlKTlY0RkpJYzFYb2VBR3BsUzlERklkR1BnR1ZDN3VuaFRld29RY1lpeFIxMnc?oc=5",
+"d": 1797654511,
+"to": "ESMA_QA_3004 -",
+"so": "",
+"lang": "en",
+"seen": 1797690737
+},
 "4c05641224a1": {
 "id": "4c05641224a1",
 "s": "criptovaluta",
@@ -4243,6 +4253,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"7eab8499253a": {
+"id": "7eab8499253a",
+"s": "stacker",
+"u": "https://stacker.news/items/1633489",
+"d": 1797688963,
+"to": "The World’s 20 Largest Defense Companies",
+"so": "",
+"lang": "en",
+"seen": 1797690737,
+"ac": "macro"
+},
 "7ee7ea736fa1": {
 "id": "7ee7ea736fa1",
 "s": "criptovaluta",
@@ -5529,6 +5550,17 @@
 "seen": 1797593707,
 "ac": "governance"
 },
+"a6da54f3ba2d": {
+"id": "a6da54f3ba2d",
+"s": "stacker",
+"u": "https://video.nostr.build/f3d062127f7af15f916653e2942f15858f34ec5abe1004d2636b5f8fcadcc79b.mp4",
+"d": 1797586476,
+"to": "Electricity Generation Capacitiy by Country (1985-2024) ⚡",
+"so": "",
+"lang": "en",
+"seen": 1797690737,
+"ac": "mining"
+},
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
 "s": "coindesk",
@@ -6153,6 +6185,17 @@
 "so": "Il rally di Wall Street cresce grazie a Nvidia, che balza del 12,06%. L'S&P 500 segna un incremento del 3,2% e il Nasdaq sale del 4,1%.",
 "lang": "it",
 "seen": 1797593960
+},
+"b881312fd830": {
+"id": "b881312fd830",
+"s": "stacker",
+"u": "https://stacker.news/items/1633496",
+"d": 1797689707,
+"to": "A Lodging for Wayfaring Men Book Club: Chapter 6",
+"so": "",
+"lang": "en",
+"seen": 1797690737,
+"ac": "altro"
 },
 "b9c1b222c6e1": {
 "id": "b9c1b222c6e1",
@@ -7360,6 +7403,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"d76dc783b686": {
+"id": "d76dc783b686",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXlGNzMxN0wtYi11RXA2VnFMT3FUNE9SSGZTYlVmN3dzMDZkbF84djlpdWl2aWd5SnU2WjczZ1d6bEFuUWJrV2EtcjBmN0JzZFFDNzlXLXNxQi13aWgxQVBDR3duUlp1bFp6eUNqNjdQMG1FUkVLaFdkNGdRYTVteU9ycw?oc=5",
+"d": 1797682417,
+"to": "Nakamoto Smile Tee",
+"so": "",
+"lang": "en",
+"seen": 1797690737,
+"ac": "adozione"
 },
 "d790539851a5": {
 "id": "d790539851a5",
