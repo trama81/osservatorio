@@ -40,6 +40,26 @@
 "seen": 1797628642,
 "ac": "ricerca"
 },
+"0072a5bf7357": {
+"id": "0072a5bf7357",
+"s": "hackernews",
+"u": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+"d": 1797564392,
+"to": "My first hardware project in Shenzhen",
+"so": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 322 Comments: 130",
+"lang": "en",
+"seen": 1797643948
+},
+"007fcacd3f09": {
+"id": "007fcacd3f09",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8td3ozay1zWEdkdnFOdkVuT0lRc19DLWpvYWhwYVkycU0yWm9iSDg2RkU0blQtTXZSNEtBTE5wc2JwNVpxaUFyLXFaWWpXRUpyNUNLeEp3emFmckswS2poUVB4YVMtUjBFRTFRTVFrd1ZSUFhlVXc?oc=5",
+"d": 1797379200,
+"to": "Pro Briefing – Burnham’s 10-year plan: what to expect – The recording",
+"so": "",
+"lang": "en",
+"seen": 1797643948
+},
 "0083472a3042": {
 "id": "0083472a3042",
 "s": "anthropic",
@@ -1607,6 +1627,16 @@
 "so": "What does it mean to pace the frontier? What concrete steps must be taken?",
 "lang": "en",
 "seen": 1797603434
+},
+"1699cc806004": {
+"id": "1699cc806004",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFRSbmRZX3ZjRUFtMzlySFlicGFVZG9xZkdrR2U2QTlIcFAwVTRVeW8wcnJIVURNNUlYc2dJU0d2TzJva2YzV3FQZGIzLW5vRXFpUzEzRkJkUEd5eFB3aUsyRHN1NXZGWW1xU0t6bE5PNzh1OElUZG8zaGZlX05yZ1BjaS1ZQjJIU3c?oc=5",
+"d": 1797633254,
+"to": "Muse Glimmer 1.5 vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797643948
 },
 "169bcc44c620": {
 "id": "169bcc44c620",
@@ -4592,6 +4622,16 @@
 "seen": 1797599285,
 "ac": "business"
 },
+"3e689ff7f765": {
+"id": "3e689ff7f765",
+"s": "hackernews",
+"u": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+"d": 1797547568,
+"to": "Pangram Bounty Claimed",
+"so": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 Comments: 251",
+"lang": "en",
+"seen": 1797643948
+},
 "3ea993db7e3c": {
 "id": "3ea993db7e3c",
 "s": "openai",
@@ -5642,6 +5682,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4b8b10c3eb85": {
+"id": "4b8b10c3eb85",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcnplc0NUUFFza0xlTTVISkQwaG05OGNhTVE5bzJ6ZGhFX0VEQ19DaFFoTzFzRFpXdDBURzYtaFY5U2FrV1dJdFlwOS1ObF9GUkp4UlpLZlU3Tkx2VkN4T192RlVma3Y1cFFUNW90LUdCMnEwVm9fdlBMTUJCZXBTaXBlUFd0bkx4ZVFZ?oc=5",
+"d": 1797635761,
+"to": "Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare CEO Killing",
+"so": "",
+"lang": "en",
+"seen": 1797643948
+},
 "4bd8488fdcda": {
 "id": "4bd8488fdcda",
 "s": "hfpapers",
@@ -5841,6 +5891,17 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "sicurezza"
+},
+"4f282129605c": {
+"id": "4f282129605c",
+"s": "hackernews",
+"u": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+"d": 1797523510,
+"to": "Mistral 5 Flash and Nano",
+"so": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 309 Comments: 9",
+"lang": "en",
+"seen": 1797643948,
+"ac": "modelli"
 },
 "4f334eb85d3d": {
 "id": "4f334eb85d3d",
@@ -7259,6 +7320,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"6126c7e77893": {
+"id": "6126c7e77893",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+"d": 1797636460,
+"to": "Nvidia board consulted US national security officials before Huang's return",
+"so": "",
+"lang": "en",
+"seen": 1797643948,
+"ac": "business"
+},
 "6149e173e6b7": {
 "id": "6149e173e6b7",
 "s": "aisi",
@@ -8251,6 +8323,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"6f878a2664d1": {
+"id": "6f878a2664d1",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=50950472",
+"d": 1797596718,
+"to": "Ask HN: Should HN have its own /meet page?",
+"so": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho.",
+"lang": "en",
+"seen": 1797643948
 },
 "6fd3c6d20740": {
 "id": "6fd3c6d20740",
@@ -9749,6 +9831,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"862be2fabc7b": {
+"id": "862be2fabc7b",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuX2NDcC0wVExFV3JENmJsc1JWX2doN21nSnNOYmlJZG1tV0x6MTB5N01qc3pSVHNRaHdtc09EMFUyMzlwc0oyZndMSEFYMWc?oc=5",
+"d": 1795161600,
+"to": "ProofBench",
+"so": "",
+"lang": "en",
+"seen": 1797643948
 },
 "866a634da0d6": {
 "id": "866a634da0d6",
@@ -11651,6 +11743,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"a2b4a955f658": {
+"id": "a2b4a955f658",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
+"d": 1797629640,
+"to": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+"so": "",
+"lang": "en",
+"seen": 1797643948
 },
 "a2b91963fed9": {
 "id": "a2b91963fed9",
@@ -13701,6 +13803,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797640343
+},
+"c0143fe2f1f0": {
+"id": "c0143fe2f1f0",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YUh3MlBEbzg4SDV6d1NncDJvZFFCOUdROWFnT2JwRjdON19uS2pzM2dpQTV5RHRpRy1WTGM4bnFrazBkMkQ5dDMwc0h5OWdDTGxHZDRVTjVKUU9adFIyLVVKUWNVdw?oc=5",
+"d": 1797620409,
+"to": "New York: al centro degli acquisti CoreWeave",
+"so": "",
+"lang": "it",
+"seen": 1797643948
 },
 "c01600d41603": {
 "id": "c01600d41603",
@@ -15769,6 +15881,17 @@
 "lang": "en",
 "seen": 1797617842
 },
+"dce29ffe0cf0": {
+"id": "dce29ffe0cf0",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMUxSYjZ0Tk9EUmVEaHFzU0NONGdmblkxNl81RnA0bWtyMkpQclJ3NTR4dkFHMGN0bnFNTDdIUlJZaWc0QWhHLWRCbFBneFZTamhrbGY0eEpTUQ?oc=5",
+"d": 1797539345,
+"to": "Smart Reports MCP is now available in beta",
+"so": "",
+"lang": "en",
+"seen": 1797643948,
+"ac": "strumenti"
+},
 "dd266df1a6bd": {
 "id": "dd266df1a6bd",
 "s": "axios",
@@ -17019,6 +17142,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"ee8982235d00": {
+"id": "ee8982235d00",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PMjktYXdtU3NHS3NkN2o5NVdWcjZPZ3BjS2wxZHJCV0NDLUpsYjBtNmtfMmx5ZzFiVlozN2o2TnlEbTlad0xUTk9pZFg0Sm9UNGFZaV9ubFBGRjc3bHdYcG45cDlUWHR1T21sZUNDTFN2bFJwRXlZR1BzcmhqUQ?oc=5",
+"d": 1797632779,
+"to": "Waymo Mounts Renewed Push to Legalize Robotaxis in New York",
+"so": "",
+"lang": "en",
+"seen": 1797643948,
+"ac": "robotica"
 },
 "eebfcb5c322c": {
 "id": "eebfcb5c322c",

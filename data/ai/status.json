@@ -26,7 +26,7 @@
  "corriere": {
   "down": null,
   "err": null,
-  "n": 96,
+  "n": 95,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {

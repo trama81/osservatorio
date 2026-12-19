@@ -3358,6 +3358,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"6dd862f6a2eb": {
+"id": "6dd862f6a2eb",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/c2d15627-d146-4d9b-8947-199c933e26fd@activediscovery.net/",
+"d": 1797638917,
+"to": "Joint statement on post-quantum signature prioritization",
+"so": "[-- Attachment 1: Type: text/plain, Size: 4908 bytes --] \"Once the network establishes that soft forks can restrict or expire dormant outputs to mitigate external risks, that precedent becomes permanent.",
+"lang": "en",
+"seen": 1797643948,
+"ac": "sicurezza"
+},
 "6de04b54eec2": {
 "id": "6de04b54eec2",
 "s": "core_rel",
