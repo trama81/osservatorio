@@ -13,6 +13,7 @@
     {"id": "sole", "name": "Il Sole 24 Ore", "badge": "SOLE", "site": "ilsole24ore.com", "url": "https://news.google.com/rss/search?q=site:ilsole24ore.com+(mutui+OR+mutuo+OR+pensioni+OR+pensione+OR+detrazioni+OR+bonus+OR+ISEE+OR+risparmio+OR+ETF+OR+BTP+OR+%22conto+corrente%22)+when:7d&hl=it&gl=IT&ceid=IT:it", "genre": "media", "lang": "it", "filter": true, "cap": 6, "boost": 1, "gnews": true},
     {"id": "ansa_economia", "name": "ANSA - Economia", "badge": "ANSA", "site": "ansa.it", "url": "https://www.ansa.it/sito/notizie/economia/economia_rss.xml", "genre": "media", "lang": "it", "filter": true, "cap": 5},
     {"id": "milano_finanza", "name": "Milano Finanza", "badge": "MF", "site": "milanofinanza.it", "url": "https://news.google.com/rss/search?q=site:milanofinanza.it+(risparmio+OR+investimenti+OR+mutui+OR+pensioni)+when:7d&hl=it&gl=IT&ceid=IT:it", "genre": "media", "lang": "it", "filter": true, "cap": 4, "gnews": true},
+    {"id": "quifinanza", "name": "QuiFinanza", "badge": "QF", "site": "quifinanza.it", "url": "https://quifinanza.it/feed/", "genre": "media", "lang": "it", "filter": true, "cap": 3},
     {"id": "altroconsumo", "name": "Altroconsumo - Investi", "badge": "ALT", "site": "altroconsumo.it", "url": "https://news.google.com/rss/search?q=(site:altroconsumo.it/investi+OR+site:altroconsumo.it/finanza)+when:7d&hl=it&gl=IT&ceid=IT:it", "genre": "educazione", "lang": "it", "filter": true, "cap": 4, "boost": 1, "gnews": true}
   ]
 }
