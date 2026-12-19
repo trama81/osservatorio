@@ -4003,6 +4003,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"35c3ba7bed47": {
+"id": "35c3ba7bed47",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjlJNmtyaG1qS1RKNGctcjBfMmhuSEVqZ2I2dElEdGc5US1udjJnRk1aVjhhYlcyUVZMR0h0RUdxeWd6Tnc0SGlpRjdGeVg0blZ4RlZVZ2Q2V2o2MGVTOG9XZzRwSWEtdjg4bkZTdDFTR0wwOHpGbllQQl9nYjNYZzhUbDdjdTA4VFNvWg?oc=5",
+"d": 1797646106,
+"to": "Gemini Helium vs. Claude Opus 5.5：发布智能、性能与价格对比",
+"so": "",
+"lang": "en",
+"seen": 1797647545
+},
 "35cf4a39ce30": {
 "id": "35cf4a39ce30",
 "s": "nyt",
@@ -5797,6 +5807,16 @@
 "seen": 1797621439,
 "ac": "modelli"
 },
+"4d2efdcd871d": {
+"id": "4d2efdcd871d",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWk82dExMQnFEZVhlMTBaYXBTbVRjeFFjcFJzbGVnZVJIamx4a3lZNGlSZUFuOGxPS0tabnloN0hYbmczWThlbnpwdTNHSWJXRUFPYS1RUUl0N2lScUdiOS01V3M0SnpyMi1IUXVxMHhJal96c1RpSXBaRFpNeF8tSFIyamFWbXBpVDdROHR0MHR3anIz?oc=5",
+"d": 1797645849,
+"to": "Gemini Helium vs. Nemotron 3.5 Super VL: comparación de inteligencia, rendimiento y precio de los lanzamientos",
+"so": "",
+"lang": "en",
+"seen": 1797647545
+},
 "4db8a496e63e": {
 "id": "4db8a496e63e",
 "s": "nature",
@@ -7120,6 +7140,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"5d479e5a8ba3": {
+"id": "5d479e5a8ba3",
+"s": "garante",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHSFdBZFBjVVFaOUtfbDZreDliNEg4Sm1kMGJPb3BrdXF1X3psSXpoeE9pYWZyWk13VnNSN3o5UUMtREVuS3d6Y212NERlcUNQRGJ1enBXc0VsbzJILWRjRlNXVzU4ejB5?oc=5",
+"d": 1795810654,
+"to": "Registro elettronico",
+"so": "",
+"lang": "it",
+"seen": 1797647545,
+"ac": "policy"
 },
 "5d85047cbf15": {
 "id": "5d85047cbf15",
@@ -8628,6 +8659,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"74e5f65b4bef": {
+"id": "74e5f65b4bef",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+"d": 1797644719,
+"to": "Expanding our safeguards on AI research",
+"so": "",
+"lang": "en",
+"seen": 1797647545,
+"ac": "sicurezza"
 },
 "74f74d44d8f4": {
 "id": "74f74d44d8f4",
@@ -13519,6 +13561,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"baf687bc2c99": {
+"id": "baf687bc2c99",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmhjcV8xN1VSRWR1NFF4X043aWg2VHFndGo4WndxUUMzakVnNll4akdiSGVzQmdSRldSSi1KWGUxMTNLVEotU01HdU5QWGZVdkFjU2MxMkNhVDV1azI5emdKR2tadmJyV200eUtLOHFVQ0tFWXQtaFBhRWE0RG1ZeEZXVlhYSlZm?oc=5",
+"d": 1797646053,
+"to": "Gemini Helium vs. Qwen3.5 0.8B：发布智能、性能与价格对比",
+"so": "",
+"lang": "en",
+"seen": 1797647545
+},
 "bb13ab8b3ac9": {
 "id": "bb13ab8b3ac9",
 "s": "nyt",
@@ -13916,6 +13968,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"c0c7f0abf1ca": {
+"id": "c0c7f0abf1ca",
+"s": "hackernews",
+"u": "https://dev.meta.ai/models/muse-glimmer",
+"d": 1797629094,
+"to": "Muse Glimmer 1.5",
+"so": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 320 Comments: 100",
+"lang": "en",
+"seen": 1797647545,
+"ac": "modelli"
 },
 "c0e5bf0cc241": {
 "id": "c0e5bf0cc241",
@@ -14653,6 +14716,17 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"cca6f28a45f7": {
+"id": "cca6f28a45f7",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+"d": 1797476458,
+"to": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+"so": "",
+"lang": "en",
+"seen": 1797647545,
+"ac": "business"
+},
 "ccc157d90328": {
 "id": "ccc157d90328",
 "s": "wsj",
@@ -14853,6 +14927,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"cf550c5e0d81": {
+"id": "cf550c5e0d81",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZzRuRWJFdWNTZ1dMN2lhZXVFZDZBM3loWnRHcF9kV0ltRDljbHBUWUgxR1hCc0hsUUNRMjM0OHM4ano1UDFJRWFwNlhLZFkxcmpOcEhETFhiZUFNaDhXVnliWllGTHZhV3BCSUZQN0VmVkE3eHhkLWdGRzBEOU1YRmdIYnFGNkNsNXc?oc=5",
+"d": 1797644916,
+"to": "Gemini Helium vs. GPT-6.3 Astra: comparación de inteligencia, rendimiento y precio de los lanzamientos",
+"so": "",
+"lang": "en",
+"seen": 1797647545
 },
 "cf55e81e5da8": {
 "id": "cf55e81e5da8",
