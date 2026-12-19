@@ -19,6 +19,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"00365dbc2a0a": {
+"id": "00365dbc2a0a",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1E0d2N3dzd1T2Z2WC04RGItSklWbmRLaU9HbHBraVM4bjIzZzRZUTNZSlJVdVdXa3dPei1mODdjNzg4Uk1ZTFAtWHdxOW1abWdPZjNQeHduRTZyYThUbEF6RlJ6OFhzMlZ2Um5vRHZMXy1OMkZWRFFqc2tiM3NqLTlHaEhFZ0tBUFV2Z2RlMWlYbUxxWUZoLVpnT002blo5VWxSQ1JoNE9aSVNtVWc?oc=5",
+"d": 1797634149,
+"to": "Daily Briefing: EchoStar and Bondholders Clash Over Hughes Control",
+"so": "",
+"lang": "en",
+"seen": 1797640343
+},
 "005b59425d02": {
 "id": "005b59425d02",
 "s": "epoch",
@@ -838,6 +848,17 @@
 "lang": "en",
 "seen": 1797619671
 },
+"0ae0429261b7": {
+"id": "0ae0429261b7",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3h3clJ1WExaY01tdkE2c1hmN1E3SGp3Zm14UElFZHN2X3ZobjM2dXhOVUU0dk1reklsN0dFRzluZFpnYWtiZjEyMGZ5QlBmaDF6S3FSTkRuQjRzT2ZuSWIxTjBTVHowMy1MTlBlRFl5dVdCQkd0LUhMdVBXUndnZnR4dzVsWDlCT0RMZG91UFVFMjVBOVRyXzhVYXc0TXZOYjh1TlE4cGM2Wlhoa19ReUphOXItRGZS?oc=5",
+"d": 1797636240,
+"to": "The Latest Privacy Nightmare: AI Can Read Shredded Documents and Decode Passwords",
+"so": "",
+"lang": "en",
+"seen": 1797640343,
+"ac": "sicurezza"
+},
 "0aee02e94c3a": {
 "id": "0aee02e94c3a",
 "s": "epoch",
@@ -1121,6 +1142,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"0eb47b1b531a": {
+"id": "0eb47b1b531a",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
+"d": 1797629579,
+"to": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+"so": "",
+"lang": "en",
+"seen": 1797640343,
+"ac": "business"
 },
 "0eb91a608953": {
 "id": "0eb91a608953",
@@ -1861,6 +1893,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"189e4ee404da": {
+"id": "189e4ee404da",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-03956-6",
+"d": 1796774400,
+"to": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+"so": "",
+"lang": "en",
+"seen": 1797640343,
+"ac": "societa"
 },
 "191279130a30": {
 "id": "191279130a30",
@@ -2883,6 +2926,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"2756a78e5f7f": {
+"id": "2756a78e5f7f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+"d": 1797635692,
+"to": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+"so": "",
+"lang": "en",
+"seen": 1797640343
 },
 "2823d63cdd31": {
 "id": "2823d63cdd31",
@@ -8233,6 +8286,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"7156eba787a6": {
+"id": "7156eba787a6",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVh4QzRxekhXTmwydG04Z3lOa3ZUMnBfQUtsV3N6X19MRHpjMjBienlKR01USE9qU2R1T2Z2cUw3M0FNdk91emhXZWhfRTJLOUtyY19FSGs2NzZHOWM0aURfaXkwQkxHMGE3SDM5bUIwQlRub0hETXEzOThqWDlaSVptZw?oc=5",
+"d": 1797637680,
+"to": "U.S. Adds Dozens of Companies to Trade Blacklist",
+"so": "",
+"lang": "en",
+"seen": 1797640343
+},
 "71a8ffa87fbc": {
 "id": "71a8ffa87fbc",
 "s": "corriere",
@@ -9123,6 +9186,17 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"7db99705162a": {
+"id": "7db99705162a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSF90YjVKcVlCTy1BVmJVcDRIUUxQYXVGMXdWaFR3cUgtNmpaTnRRYU53UUlZcDZCTFBBWERIMzVrVHFjUUpQdTV4TnVrMDdZN2E3bWtJRDRzLVBBNi1yai1NNHJGRUwxTXplOVVvSzNmRTZiZGpaTy1QOU9vdlBTUlFQVndHNGxCd181Sg?oc=5",
+"d": 1797619130,
+"to": "Build a small benchmark from your own work · AI Fluency for Scientists (beta)",
+"so": "",
+"lang": "en",
+"seen": 1797640343,
+"ac": "strumenti"
+},
 "7dd67401155a": {
 "id": "7dd67401155a",
 "s": "corriere",
@@ -9519,6 +9593,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"82e2ef08ecd1": {
+"id": "82e2ef08ecd1",
+"s": "openai",
+"u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+"d": 1797552000,
+"to": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+"so": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+"lang": "en",
+"seen": 1797640343,
+"ac": "business"
 },
 "82e38e8de3c2": {
 "id": "82e38e8de3c2",
@@ -10254,6 +10339,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"92642746f4c0": {
+"id": "92642746f4c0",
+"s": "hackernews",
+"u": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+"d": 1797618059,
+"to": "British tax agency was hacked and never told 8.5M people their data was stolen",
+"so": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 336 Comments: 67",
+"lang": "en",
+"seen": 1797640343
 },
 "926ef7e1e573": {
 "id": "926ef7e1e573",
@@ -12207,6 +12302,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"ac6f16f527ae": {
+"id": "ac6f16f527ae",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-03786-6",
+"d": 1796774400,
+"to": "Humanoid robots have achieved a surgical first — what comes next?",
+"so": "",
+"lang": "en",
+"seen": 1797640343,
+"ac": "robotica"
+},
 "ac905af1b913": {
 "id": "ac905af1b913",
 "s": "nyt",
@@ -13407,6 +13513,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"bdce3d039b5a": {
+"id": "bdce3d039b5a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc242QTlNazdJcFdtWWlUS0kxaXVwa24wS20zRk9iMTktNDc5czBYSG5YOFhSVEhreGxGbEhicE1zeEVmVmh3dnloc05QQjFIUlVnMkRRZ2IxaHhQVmxNS3A3QTFOekN1WWxBa3F4TmRPUGFhMExja1BJRjhCMkxlRzRyUkl5RTJGbmtMSEZtaEtqQndZelp1bVVTLWk?oc=5",
+"d": 1797637386,
+"to": "Monthly API credits for Max, Ultra, and Team plans | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797640343
+},
 "bdd4d59a6959": {
 "id": "bdd4d59a6959",
 "s": "mistral",
@@ -13533,6 +13649,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"c012bfcdd354": {
+"id": "c012bfcdd354",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmFzS3Zfa3ZNUjFrNS12TDEyUkVHY2tMRTRibmdmbklONEpWWlFxUVVBc2ZqdG1ucmRqeW15NV93QkZraXcwSlBTN2NDVG85bXVOaEJKZ3FwLS14dnhQcUpCWVp4TzFXcTBDcDJPNlFIUmRpbTZhYWlQOWh6OGZSMjdsOFNDM0NibmdSb2tXcklqV2xzVENhNVhJd0phRkFScml1OA?oc=5",
+"d": 1797408000,
+"to": "The Dutch Are Mad at the U.S. for Policing Their China Chip Interests",
+"so": "",
+"lang": "en",
+"seen": 1797640343
 },
 "c01600d41603": {
 "id": "c01600d41603",
