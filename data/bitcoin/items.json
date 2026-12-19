@@ -840,6 +840,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"15f087c842ba": {
+"id": "15f087c842ba",
+"s": "stacker",
+"u": "https://www.dailymail.com/sciencetech/article-16380077/nasa-ufo-sun-soho-images.html",
+"d": 1797720473,
+"to": "Mysterious UFO spotted by NASA makes baffling maneuver near the sun",
+"so": "",
+"lang": "en",
+"seen": 1797723152,
+"ac": "altro"
+},
 "164868bf65a2": {
 "id": "164868bf65a2",
 "s": "coindesk",
@@ -7532,6 +7543,16 @@
 "lang": "en",
 "seen": 1797608841,
 "ac": "sicurezza"
+},
+"ccd3bcf86a44": {
+"id": "ccd3bcf86a44",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+"d": 1797721733,
+"to": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+"so": "",
+"lang": "en",
+"seen": 1797723152
 },
 "cd31145c0ba0": {
 "id": "cd31145c0ba0",
