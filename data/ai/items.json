@@ -717,6 +717,17 @@
 "seen": 1797685342,
 "ac": "societa"
 },
+"063c4b047a8d": {
+"id": "063c4b047a8d",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTkZXZ3lIeGptZEtrMmhKdkduOUN5Y19nLW5qdU02N253bnVsY3JreDIxSm90Tzd6ZktmVm1lRGJOanktZGthVkhhNl9nc0F4UEJzcXdwWHhHZi1Ya2pSOTFWeEZaTWlpNDhTTw?oc=5",
+"d": 1796221627,
+"to": "Content marking",
+"so": "",
+"lang": "en",
+"seen": 1797721339,
+"ac": "strumenti"
+},
 "065ec51bc109": {
 "id": "065ec51bc109",
 "s": "reuters",
@@ -3381,6 +3392,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"24a695083ba5": {
+"id": "24a695083ba5",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkNJdkxXZF81NXgyQmpRVlBUZjNpQzZZek9OeUZmM1RCQ3RqMkNzTjNsRHdHdjlmOENJSUhxdFhRZTRfcm5TRzAydUtwd19lcjVhSk5GenBpZXJ3Mi1GbVU5aVEwWHkzdkhydDlhRUNMTjFZZENxT09MNkV2TjhJVG40X0g3YWU1NXNYbw?oc=5",
+"d": 1797674512,
+"to": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+"so": "",
+"lang": "en",
+"seen": 1797721339
 },
 "250fe17bbcbb": {
 "id": "250fe17bbcbb",
@@ -6192,6 +6213,16 @@
 "lang": "it",
 "seen": 1797632238
 },
+"436c6bf2e2d0": {
+"id": "436c6bf2e2d0",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOG1kX2ZOcjY2Ylh4NV80b3luNk8wR2NOU2ZzcWEzaUNaQkoxWFFVSHZMb1lLOTI3ZS04TlJBSmZCYnctT3YwMzdZd2RtZ29MbElCLUkwVVExVnBBNURIMl9mdm9pclBKaUYzUXM0R2c4WTBpQjl1TmYtSUhycTJSc2NUemxGekYyMk43U3ZFOG9VOEU?oc=5",
+"d": 1797626485,
+"to": "The Lives They Lived: Remembering Those Who Died in 2026.",
+"so": "",
+"lang": "en",
+"seen": 1797721339
+},
 "439485f14ad6": {
 "id": "439485f14ad6",
 "s": "simonw",
@@ -8186,6 +8217,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598845
+},
+"58b5e8ae3c98": {
+"id": "58b5e8ae3c98",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd1gtWkt1bWROTjFTN1VGb3hWZzBudllPTjRHdlZLano3bU1aZHlWaHpqZE5BcnVzLU91UTdXUXN0NHRvRmYza19GbFByMDdEN1oybGQ3ZlNmSy05eVU3SlJ4aWUxMHd0MGFNdUJTUU1TVmpyM1lwSUdGTWVFRnhZclVkLU5RdFJyZTZHa2g5dlVvdkdmTVFwc2Rra3JBbURhRG1KWnQ4eUVIVDhPYmJ6Rk1LS2JnNjB0TWk3OEZ2NC1UQ1J3bWlUSWFHU1lMd2V2Z1N2eEw3aDJBVEE?oc=5",
+"d": 1797582154,
+"to": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say",
+"so": "",
+"lang": "en",
+"seen": 1797721339
 },
 "58b934a41ffd": {
 "id": "58b934a41ffd",
@@ -11668,6 +11709,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"7f632ad446ed": {
+"id": "7f632ad446ed",
+"s": "metr",
+"u": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+"d": 1797667200,
+"to": "Five Basic Questions About Reward Hacking on METR Tasks",
+"so": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself .",
+"lang": "en",
+"seen": 1797721339,
+"ac": "sicurezza"
 },
 "7f90a19dc9c3": {
 "id": "7f90a19dc9c3",
@@ -17784,6 +17836,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"c58567ef0f16": {
+"id": "c58567ef0f16",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdDV2WVlUQXZTTWh1V1F6a2JKRGQtY0lQa0ViTkNSbGtvZ0NlVUVIR3BxSWV5bkVhVWZMV3dGTGZNV285WW5ad0t3WEpVVWdENjJfMzh2Yl9pVjd4dW1fOGt4N1owUDY5NnpTdVh6VGd0NVVldnB4aXZmWU1iM1hsMkNUMjdmYUFXZFExMExINlF2MWdPX3drTEFoZmFTWlc5bGdkc2Z4azJxTUp4VUpVcWU0RW4tQUEtbGhLd1FGeHptX3FhTWhHbWFOOUg4bmNOd0U4bHV5bkxLcW9JYmgxa0k4QmVOT1A3ZlBySlg4a1pWbWhheW9DRmFGTHBkOFBqNjc1ZHQzQ3h1MkJQV0VxVWM5TlA3VEVRSWc?oc=5",
+"d": 1797616815,
+"to": "Fontana contro la norma in manovra sull'idroelettrico: «Il Nord è compatto e farà sentire in modo compatto la propria voce",
+"so": "",
+"lang": "it",
+"seen": 1797721339
+},
 "c5e2a5808b2a": {
 "id": "c5e2a5808b2a",
 "s": "axios",
@@ -18044,6 +18106,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"c90200ce61c7": {
+"id": "c90200ce61c7",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmZ1OTRQZlFoQ0U5NVc3cGw5MzJBX1MtdXRpUVJSSlI4MkVyR3czOXMzUlBFMG5xOElJd3Jud05UUG9qQWREaFhiaGF1RG95TkxtU0V6cmhfUzEtakNqSDdIenp5MlJlYnVGVWdHQXpiaUllOUJhX0swTEw1eXYxcWNybUxCM0k?oc=5",
+"d": 1797665778,
+"to": "Dolly Parton Took On the World Without Leaving Appalachia Behind",
+"so": "",
+"lang": "en",
+"seen": 1797721339
 },
 "c92d92b610f7": {
 "id": "c92d92b610f7",
@@ -20505,6 +20577,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"e39c2fb80e0d": {
+"id": "e39c2fb80e0d",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTVPSkM4NkZ6VXFEZkNQcUpzQTBWdDV4WjZHUkFxeEJtakNpV21ORXpfb25pSUFVSkpydG5tNGZOanZaVUdSX2N6Ry1KYnk3d28yUEgxamZvOVNwelRMaENEZjVmV185azMzYldnOVEza0pDcF9MQnRocGxidnNaLVRNWDIwd0VLR1o4TktzMWJjZTNpd1E?oc=5",
+"d": 1797626644,
+"to": "Judith Rapoport Helped the World Better Understand O.C.D.",
+"so": "",
+"lang": "en",
+"seen": 1797721339
+},
 "e3fb442fc4c4": {
 "id": "e3fb442fc4c4",
 "s": "wsj",
@@ -21365,6 +21447,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"ec1752e5d9a6": {
+"id": "ec1752e5d9a6",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkFTdTI2STBUYmFqeS1mUEpmZzNJa1Y3Q2dTSFpvbE1DcE9UTEhhYjNmajF1Mk0tY3JXZm5EZTdvdlBZYUNVZzV5MjZ1Q01BZGlyTnh6ZFNtakF6ZU12d1pyN2wyNTkwYXNoalU3Q3lWaDNLQWNzekx1Mmk2aXZ5cUxncGdjblZsUnc?oc=5",
+"d": 1796625355,
+"to": "Qwen4 35B A3B vs. GPT-6.1 Terra：发布智能、性能与价格对比",
+"so": "",
+"lang": "en",
+"seen": 1797721339
 },
 "ec20de4376ee": {
 "id": "ec20de4376ee",
@@ -22564,6 +22656,16 @@
 "lang": "it",
 "seen": 1797625938,
 "ac": "prodotti"
+},
+"f8ee8769e260": {
+"id": "f8ee8769e260",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0pfUzQyOFdPaC0tS3BxeHRjbVBjU09mdTg1N2pOVE1WT2w3VTZnTjdyOGxyNG1tOW1IQ3ZPVG1BOTFHNjJlRjdXeHpRbUxpaXFDaEJEdFVJOTFlN0w1bjg1WkxBR2otWFhTS3F4ZFNFWkowSWFOd1EzT3FXNExfTDl0UnM3UmRzYlpYdVVxS2l5ZHI2ajVwdlBmOUNobnpJV0tJUlJ0VGc5SURBNzE5MURScWktaTB4aUM3QVhueUJ2UQ?oc=5",
+"d": 1797638359,
+"to": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+"so": "",
+"lang": "en",
+"seen": 1797721339
 },
 "f9218ae1cd2a": {
 "id": "f9218ae1cd2a",
