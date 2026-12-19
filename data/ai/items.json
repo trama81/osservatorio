@@ -961,6 +961,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"0bdec04a0269": {
+"id": "0bdec04a0269",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVl2eHQ2Z29oMWx1aE5iVDBrcmlPY0lYT25NUmJBYTFhcmhleUQyNXRVSDNTV0pHYmxhRGI2UW1rR0xHVWtjakhSeDQ0R1ZrTWMtVzhrMG1HdFVGMXVQcGJEQlphSVhRYndZWEFiaEJQSnBpMXN6M2Y5NkFWLVplOE9ZVkt0V2drRTdHSnJjSkhQcENjVEF3el9lMmV0ODkzQzA0U1Yta21uRGhOQzJHM2Z4VHJQVEtzTnlnNmZBT3U?oc=5",
+"d": 1797633244,
+"to": "US Justice Department watchdog to probe whether it can police its lawyers",
+"so": "",
+"lang": "en",
+"seen": 1797654740
+},
 "0c408eb57745": {
 "id": "0c408eb57745",
 "s": "hackernews",
@@ -2173,6 +2183,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"1c5b32ffc327": {
+"id": "1c5b32ffc327",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
+"d": 1797543311,
+"to": "DOJ threatens to challenge Epstein files law, backing Trump",
+"so": "",
+"lang": "en",
+"seen": 1797654740
+},
 "1c80fffe25c3": {
 "id": "1c80fffe25c3",
 "s": "wsj",
@@ -2912,6 +2932,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"264f04dab12e": {
+"id": "264f04dab12e",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+"d": 1797647683,
+"to": "FAA imposes ground stop at Los Angeles airport over radar outage",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "265a605c6901": {
 "id": "265a605c6901",
@@ -4449,6 +4479,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3be9dcc59ffd": {
+"id": "3be9dcc59ffd",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX00yTWZiaGl5b053dWlPT0ZRODEyb1NBMkNwdUc2SjM1N2dydDNJWktZOWhVMEZUNnhISzlwcTdrT05lUEQ5NFVpWGZmZDdoVGFxdEZWR2NOM1gzbkFmMFpjY24zbDh5R0dqTWxWc1Q1MG5kcWx6WkxsOWtNNjl2eWZUVUMtckFWSkR5MGlxbnRMTzM3RHZUQUN2UnhPM0Jf?oc=5",
+"d": 1797597577,
+"to": "From airports to airlines, India's Adani eyes aviation empire",
+"so": "",
+"lang": "en",
+"seen": 1797654740
+},
 "3bf7f4bcfffb": {
 "id": "3bf7f4bcfffb",
 "s": "openai",
@@ -4545,6 +4585,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"3cb3ef82214d": {
+"id": "3cb3ef82214d",
+"s": "hackernews",
+"u": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+"d": 1797635844,
+"to": "Three bugs in Anthropic's verified Rattle parser",
+"so": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 348 Comments: 83",
+"lang": "en",
+"seen": 1797654740,
+"ac": "sicurezza"
 },
 "3cb99f5ebb76": {
 "id": "3cb99f5ebb76",
@@ -7254,6 +7305,16 @@
 "lang": "en",
 "seen": 1797635855
 },
+"5e14351b4d11": {
+"id": "5e14351b4d11",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTg1ZlZWTGdhYVhMNWYwSXhSZU9VY1JvUDRza0N2MkhHVTBXcVBTdGpLbGRMbWJzN2lSUkFrX2VkWHNmZnJKdmY4R3JLOE1kMWZ2MmpjUTk3VnR3eXB1Wk9TUF9oeEoxZ20xWjlUSHJKc3dlTjJ6YjBYa0U3RDdMU0o5S295WXAwTXR4TUdiUHdQQnp6LTl6cHFHcEN1dmdxSHZMYmJNcDZYb2FPTVE?oc=5",
+"d": 1797626495,
+"to": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra",
+"so": "",
+"lang": "en",
+"seen": 1797654740
+},
 "5e5c2394292f": {
 "id": "5e5c2394292f",
 "s": "mistral",
@@ -7483,6 +7544,16 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "policy"
+},
+"6276475ccf66": {
+"id": "6276475ccf66",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
+"d": 1797615403,
+"to": "Iran investigates shooting that killed four at Friday prayers",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "6276ecf02783": {
 "id": "6276ecf02783",
@@ -8328,6 +8399,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797631342
+},
+"6eb75b793d36": {
+"id": "6eb75b793d36",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNrNzlHcEtNczNLTklYNzl6SmRGZFNheEc1SnUyZHZmVDFSLTlMRksxYmI2UDVEUWM1clBBWlVvUzlMbWM5NF9CaFM0T1hwdmFRUXpfTUJ5UnV6d3FTTmEzOEdkVFhSYVVqVEFrVXR1SXlUcERHV0xUeUZrRDNwODhQdGplclRBdlN3dUtsaHBYVndaVFlfd3VwYnFMYTZIRUx3ZkR2Yl9GSnpCQ2lXY1ZYTmhkM2dy?oc=5",
+"d": 1797616303,
+"to": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "6eba32263a1c": {
 "id": "6eba32263a1c",
@@ -9286,6 +9367,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"7c3445573393": {
+"id": "7c3445573393",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+"d": 1797647772,
+"to": "Trump administration moved to send $7 billion in arms to Israel, NY Times reports",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "7c36cd12bcd2": {
 "id": "7c36cd12bcd2",
@@ -10806,6 +10897,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"94d178839795": {
+"id": "94d178839795",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5",
+"d": 1797645600,
+"to": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "94d9324fd8ad": {
 "id": "94d9324fd8ad",
@@ -13082,6 +13183,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"b312b4acc58f": {
+"id": "b312b4acc58f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYy1KektzQjEwSklFWVlCczE1dTNySDU4VVd0cEw0czhreU41eFlkLUhYZmwtOGlOSTJjYk9pNFlTMFRZSGk2S1JWd0RlTk11dTlWVXNnZnprMUh5TFFEYjlaNjh0V1VyZHFvckFPUDZwQWFDOTgwMEpEX3g3NWowOVMxT2kyOEl6ZDB2RGYtUU1TajBlNUYtZDlYNnBtelhnbFlSV0NtV2VoQjUzNFhTVWpGTHFIUjg?oc=5",
+"d": 1797586852,
+"to": "Japan unveils data centre action plan, activists stress follow-through",
+"so": "",
+"lang": "en",
+"seen": 1797654740,
+"ac": "policy"
+},
 "b329e075ed44": {
 "id": "b329e075ed44",
 "s": "googlecloud",
@@ -14764,6 +14876,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"cb4091445792": {
+"id": "cb4091445792",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWxYWnVhdEtkSkFpRjZ2XzRwRWd6TkUxckduT3laTVY1U3Q4c0J5S1Bja3RUYlVhNGdLbGxqZ25KQk1acmhtNDhDNk5ycXBoV2lNR25NSTYwUTFSc0x0SDNGY25YU05OcV9FZHVWWlJNVlJLb25GbkE5Q3VPUGU0QlN3ankyd05HNlo5eWdxMm1ZRFdYRDFQLXVBVjFKa0diRE9DOFZ4T01jV01kVlE?oc=5",
+"d": 1797584515,
+"to": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
+"so": "",
+"lang": "en",
+"seen": 1797654740
+},
 "cb4ba0f53226": {
 "id": "cb4ba0f53226",
 "s": "wsj",
@@ -16035,6 +16157,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"db1d58329726": {
+"id": "db1d58329726",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSXFickZUTWJoek8yT0RXVVJWZHZ4aFRYMnkwemhYU29KOHZNRWxCMjR6V19UZ21FemNLWVhMQjh0U1JPX19URlgyZEZjZHVlSXRYaVQ4Rm80cGZja1FMT0FPLTlJd1FycXNLWUNoOGxmMlFOX3pLdWJBOExNLTlLZTd6YXAwbVpLX3lGOWhYaDYwTVdyN0VlNjJkSmw5d09KOFREc1loQUF0WGhYbVBJR3c4U1V4U2VoNjlpUTliRzBZQUI4?oc=5",
+"d": 1797640014,
+"to": "DOJ lawyer who defended Trump policies wins Senate confirmation for judgeship",
+"so": "",
+"lang": "en",
+"seen": 1797654740
+},
 "db316279b185": {
 "id": "db316279b185",
 "s": "ilpost",
@@ -16055,6 +16187,16 @@
 "lang": "en",
 "seen": 1797598538,
 "ac": "ricerca"
+},
+"db7cf49bf0ae": {
+"id": "db7cf49bf0ae",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+"d": 1797640453,
+"to": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "db9a984065a8": {
 "id": "db9a984065a8",
@@ -16411,6 +16553,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"e174738d5c2a": {
+"id": "e174738d5c2a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+"d": 1797482736,
+"to": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
+"so": "",
+"lang": "en",
+"seen": 1797654740
 },
 "e18812d3797c": {
 "id": "e18812d3797c",

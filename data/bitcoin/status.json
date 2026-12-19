@@ -78,10 +78,10 @@
   "ok": true
  },
  "cryptonomist": {
-  "down": null,
-  "err": null,
-  "n": 10,
-  "ok": true
+  "down": 1797654740,
+  "err": "HTTPError: HTTP Error 415: Unsupported Media Type",
+  "n": 0,
+  "ok": false
  },
  "cryptoslate": {
   "down": null,
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 31,
+  "n": 32,
   "ok": true
  },
  "fidelity": {
@@ -126,10 +126,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1797651141,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,
