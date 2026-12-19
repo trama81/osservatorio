@@ -363,6 +363,16 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"03d8e1e5e662": {
+"id": "03d8e1e5e662",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05d211WWs2QVNHWmlINlVxWXlDS0FqWjNQNkc2TnloVXNidklHRmQ2Ym5RUGNXcF93QXozd2dzcUxzbUU3Wm11enRFN1JPaXJSLTdVWEdtRVdNdDVIa3ZLWkVObXJidldNaGlz?oc=5",
+"d": 1797546720,
+"to": "Opinion | Trump in the Back Seat",
+"so": "",
+"lang": "en",
+"seen": 1797670943
+},
 "03e45e3c38bc": {
 "id": "03e45e3c38bc",
 "s": "politico",
@@ -6570,6 +6580,16 @@
 "lang": "it",
 "seen": 1797616039
 },
+"53fc37bc7e08": {
+"id": "53fc37bc7e08",
+"s": "garante",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUWx2bk1LS0NBR2xKcVJFS0ZFM0tnX0dyVjJZQXlQN1hYemNCM1JUMTJOeG5WWjg5cFN6VUJVenByaTdRcTJBSVZTcnJPcXpua0dnbFdqa0pHY3EwcTJpN3V3WHpLNTcxa0lEUS1WR1ZVZlJRQ2NWUkJoYnpsM28?oc=5",
+"d": 1795424308,
+"to": "Black Friday, consigli del Garante Privacy per acquisti più sicuri",
+"so": "",
+"lang": "it",
+"seen": 1797670943
+},
 "540ecb219f2a": {
 "id": "540ecb219f2a",
 "s": "nyt",
@@ -8254,6 +8274,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797616942
+},
+"69808cb8148f": {
+"id": "69808cb8148f",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SZmcyMUN6RVZwTUp1anBnMVFwdmhtNlZaYkN3TjJpclFEbEQtOWV0QTk0X3pFTGtORE04b2JZTGdldGlvaWlpTFdnaDFoNzhoLWE2NjZsT01nbnJnZl91M1Z2eHh1ekxPVGY0SURnTThpS1VEQWRXZHI3aHpMdw?oc=5",
+"d": 1797494400,
+"to": "Claude can now translate conversations out loud",
+"so": "",
+"lang": "en",
+"seen": 1797670943,
+"ac": "prodotti"
 },
 "698b913d9ee9": {
 "id": "698b913d9ee9",
@@ -17204,6 +17235,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e2ac10136315": {
+"id": "e2ac10136315",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUC1mbXFfOHJNYWdkUEJqaF9jWlh2a2h1SXZ1U29EX29ybGVsYVhyck1uRnlyWmVwSG5VWUNYWTFRa01tcDlQekFVbDRKUl9zYlNrR244TDVBMjM0cWFUUk03c2VfdGNsQWJlZjVBd1JhVGxmM0h2YVNmQnNNMWZOcEJFMUhQYjA0RjR4TWpNRWVGSGNSTkhGQkw4LWhnanJxd3V1WW5nU2M3WFRuSGNrR1J4ZzkzRjZ6SEpv?oc=5",
+"d": 1797575401,
+"to": "India's Supreme Court sets January 28 for next hearing on Air India crash probe",
+"so": "",
+"lang": "en",
+"seen": 1797670943
+},
 "e2e2c938517a": {
 "id": "e2e2c938517a",
 "s": "mistral",
@@ -17256,6 +17297,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e461d84ee19b": {
+"id": "e461d84ee19b",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+"d": 1797646549,
+"to": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+"so": "",
+"lang": "en",
+"seen": 1797670943
 },
 "e4a12b92954e": {
 "id": "e4a12b92954e",
@@ -18184,6 +18235,16 @@
 "lang": "en",
 "seen": 1797625037
 },
+"eec78690485f": {
+"id": "eec78690485f",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWhSSGFEVEN3SHZYU2R2TzdRMHdVSkhCcmREOGhzZzFfMU9JVXEweXlNNnI1b2RyUzFZQ2ZFd1hteDQzU1o0QWhOSDFyZW1xMFVzSmNQNlladDRMT2ZtODdlcWdpckRHTnpYckZFcTVJeFNvSU5DSXBwTDhNamJCNnhDTUtxX1pkM1VCZDZRSzRTb2x2bXY1MU1PRkEzNEZNeXlsejE3SDlEb3dEdDFfbkhEamRCaFo2NVE?oc=5",
+"d": 1797670752,
+"to": "Trump: «Vado molto d’accordo con la Corea del Nord»",
+"so": "",
+"lang": "it",
+"seen": 1797670943
+},
 "eed15f560f36": {
 "id": "eed15f560f36",
 "s": "artificialanalysis",
@@ -18422,6 +18483,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"f1f15c5998c7": {
+"id": "f1f15c5998c7",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPa3gwb3UxNE1HUHlzWnJDQmRkS3JtTXNhdmY4N1Uzbk9JNVUzcDdCUlpLTVcwOXN2UWQ2LWJWMEdhQTFhNUxkYkFTX2poNEh3MC1ITmJQNTVXYW1YQzJXMVRrZWI2bFdHem9GLXhqTVNQc0tBOGFSM2FLVzJEOW9aVkhZN1J0R2FjWXBKelgzdkZYMFlWNGNqM09FS1pyS2FGSWpzeW4xNWx6Vm8tZ1FES1FvN0NnUkJuQzVwZGg5ZWJacGxMMF9nQXRCSDNKX2RqWlZYa3lQZWdMejFaaGIzaGRMaGl5OUNJMDdlWlJLTzNfR0tJMVhMbldmQ1gzUWdONkF5NTFVTWswSWZqVkl5Qi1TaG44VUU3cmZ4VjFlbU5ZYl9zb1hMTFhoampWUG0yWUdMc1FrSndqaW0yVlVPQtIBxgJBVV95cUxPVVBqSF82WTJQUVhrS0xvdTdpR3pSWDh2bnZHVGdxRkJZV0ZuWDJ4SVNYaUJmdU9qZmwzREZVWlNfMUY4ajM2UkRoMTFqWHI5blJFR3hPZmlDd1FXQ0xpaTlzT2c3RkJwXzRVYTkxRnVmYnNzRG96LVZGNzBTTEhBOFh3UWZEWnV6eUgzbHFIa3Z6UTJsSTRKWGxYSl9jZldpY0xVN1JSdnhCbldRNmV2Z1RfV2xGSEp0MjJEbzZlS0J4ZkZwM2NKcWZkSlNJVGNKNzJJeFdPOC1STGxwSHgyOGhRcjZhRXJQSW1aelFnLThMOTlqcERQNXFJeVVfcmZEekxxUzFaUFd5OXVVTkUtTThyanNIY1NZVF9URlJvYWFWWnNIMGUyZlNSOFFzZFJ2SW12OWo3dlE5WjJrNERHamh3Q2V1Zw?oc=5",
+"d": 1797657003,
+"to": "Wenhui Lim, l'artista che rende pop le donne anziane ribaltando gli stereotipi: «Così le \"zie\" non sono più creature invisibili»",
+"so": "",
+"lang": "it",
+"seen": 1797670943
 },
 "f1f71e3760ac": {
 "id": "f1f71e3760ac",
