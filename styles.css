@@ -75,7 +75,8 @@ a:hover { color: var(--accent-ink); }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px 10px; max-width: 1280px; margin: 0 auto; }
 .brand { display: flex; gap: 12px; align-items: center; }
 .brand h1 { margin: 0; font-size: 22px; letter-spacing: -.01em; }
-.tagline { margin: 0; color: var(--muted); font-size: 13px; }
+.tagline { margin: 0; color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 5px; }
+.tl-ico { width: 1em; height: 1em; flex: none; }
 .top-actions { display: flex; gap: 6px; }
 
 /* riquadri degli argomenti */
