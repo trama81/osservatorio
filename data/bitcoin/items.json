@@ -106,6 +106,17 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"05766215189a": {
+"id": "05766215189a",
+"s": "stacker",
+"u": "https://stacker.news/items/1633442",
+"d": 1797685026,
+"to": "Books & Articles Weekly, #140",
+"so": "",
+"lang": "en",
+"seen": 1797687139,
+"ac": "altro"
+},
 "05c266084c64": {
 "id": "05c266084c64",
 "s": "decrypt",
@@ -701,6 +712,17 @@
 "so": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications.",
 "lang": "en",
 "seen": 1797595023
+},
+"13f28588e6e8": {
+"id": "13f28588e6e8",
+"s": "stacker",
+"u": "https://stacker.news/items/1633458",
+"d": 1797687011,
+"to": "Research in Public #21: WISE 2026 Recap",
+"so": "",
+"lang": "en",
+"seen": 1797687139,
+"ac": "protocollo"
 },
 "13f75e277c3b": {
 "id": "13f75e277c3b",
@@ -3220,6 +3242,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"608be61934bb": {
+"id": "608be61934bb",
+"s": "stacker",
+"u": "https://www.youtube.com/live/AzNFq4Pjtok",
+"d": 1797681873,
+"to": "Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)",
+"so": "",
+"lang": "en",
+"seen": 1797687139,
+"ac": "protocollo"
+},
 "60fcd7f64405": {
 "id": "60fcd7f64405",
 "s": "decrypt",
@@ -3554,6 +3587,17 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"6c0ff38d8aac": {
+"id": "6c0ff38d8aac",
+"s": "stacker",
+"u": "https://thimbly.org/blog/big-picture/",
+"d": 1797685431,
+"to": "Lichen, the big picture (human explanation with animated diagrams and no math!)",
+"so": "",
+"lang": "en",
+"seen": 1797687139,
+"ac": "protocollo"
+},
 "6cecad700068": {
 "id": "6cecad700068",
 "s": "btcmag",
@@ -3843,6 +3887,16 @@
 "so": "The robotaxi company’s new comparisons extend beyond its established markets, while a few unresolved cases could double its pooled severe-crash rate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797624143
+},
+"72f0eb4dcba0": {
+"id": "72f0eb4dcba0",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196393/soldato-usa-condannato-maduro/",
+"d": 1797686820,
+"to": "Polymarket, condannato il soldato che aveva scommesso sulla destituzione di Maduro",
+"so": "Van Dyke colpevole di frode telematica, ma assolto dalle accuse di insider trading. Rischia fino a 20 anni di carcere. L'articolo Polymarket, condannato il soldato che aveva scommesso sulla destituzione di Maduro proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797687139
 },
 "73b3b35b5d00": {
 "id": "73b3b35b5d00",
@@ -5026,6 +5080,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "protocollo"
+},
+"98dac06c70d6": {
+"id": "98dac06c70d6",
+"s": "stacker",
+"u": "https://stacker.news/items/1633425",
+"d": 1797683250,
+"to": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training",
+"so": "",
+"lang": "en",
+"seen": 1797687139,
+"ac": "macro"
 },
 "98fc5a74d7e9": {
 "id": "98fc5a74d7e9",
@@ -7439,6 +7504,17 @@
 "so": "La stablecoin delle megabanche giapponesi in yen: Mizuho, SMBC e MUFG chiedono la registrazione per avviare le transazioni commerciali.",
 "lang": "it",
 "seen": 1797593707
+},
+"dc4eff85b5f4": {
+"id": "dc4eff85b5f4",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
+"d": 1797685200,
+"to": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
+"so": "",
+"lang": "en",
+"seen": 1797687139,
+"ac": "mercato"
 },
 "dc804eb1f524": {
 "id": "dc804eb1f524",

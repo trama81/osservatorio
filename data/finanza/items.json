@@ -84,6 +84,16 @@
 "seen": 1797683539,
 "ac": "investimenti"
 },
+"041e36ce14d5": {
+"id": "041e36ce14d5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/bonelli-635-milioni-in-piu-al-ponte-nel-2033-35-risorse-da-mobilita-sostenibile_e98e16ba-32e4-4d4b-a7f6-9bb43d7f6a6c.html",
+"d": 1797686028,
+"to": "Bonelli, 635 milioni in più al Ponte nel 2033-35, risorse da mobilità sostenibile",
+"so": "'Emendamento approvato con la manovra, paga anche l'Alta Velocità adriatica'",
+"lang": "it",
+"seen": 1797687139
+},
 "04b44131a868": {
 "id": "04b44131a868",
 "s": "milano_finanza",
@@ -408,6 +418,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"1517e5df0a31": {
+"id": "1517e5df0a31",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_3f5c5b3d-decd-44e4-bb6e-a1f9abfe02ae.html",
+"d": 1797686305,
+"to": "Manovra, via libera al taglio Irpef del 30% per under 30 al primo posto fisso",
+"so": "Nel 2027, per redditi fino a 40mila euro. Beneficio anche se si cambia azienda",
+"lang": "it",
+"seen": 1797687139
 },
 "155885fcc723": {
 "id": "155885fcc723",
@@ -1053,6 +1073,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"395a439aaa3f": {
+"id": "395a439aaa3f",
+"s": "milano_finanza",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTFpzek0tM09XVk1tRzA5c1ZTNUhGc3pQa0lYQWJGYndIaGhqSmRqSktiY04tOXZDeTNUN0FIVF9rSnFWbzhJWTU3QkFOQUxSSWdMeGxlNl85Q1ZmUUNUS2V0ZTQ0UTNqWVBFM1pMQnZ3ekR5UksxNFYzMUJYSzUySWtmdGxIaklsVkdhSVZIYTdxNlowTmZQTUJ1V3dSWlF3RUpJNE5HdUhrRkZ5N25QZjVYbG9xTkEtMDhV?oc=5",
+"d": 1797273281,
+"to": "Reddito fisso, materie prime e geopolitica: l'outlook del Gruppo BCC Iccrea",
+"so": "",
+"lang": "it",
+"seen": 1797687139
+},
 "39b5d6f78ada": {
 "id": "39b5d6f78ada",
 "s": "quifinanza",
@@ -1062,6 +1092,22 @@
 "so": "In Italia 3,8 milioni di persone convivono con una diagnosi di tumore. Nel 2026 le nuove diagnosi restano stabili, mentre cresce la sopravvivenza a cinque anni. Ma prevenzione e screening restano le principali sfide, con forti divari territoriali nell'accesso alla diagnosi precoce.",
 "lang": "it",
 "seen": 1797681748
+},
+"39f77d1cfaa2": {
+"id": "39f77d1cfaa2",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_f1f9ae1f-0108-45a8-9a46-67288224c1c9.html",
+"d": 1797686247,
+"to": "Manovra, ok alla riapertura della rottamazione quinquies per gli enti locali",
+"so": "Regioni e Comuni dovranno adottare la delibera entro il 31 marzo 2027",
+"lang": "it",
+"seen": 1797687139,
+"ac": "fisco",
+"ev": {
+"d": "2027-03-31",
+"t": "Delibera rottamazione quinquies enti locali",
+"k": "scadenza"
+}
 },
 "3bbb38544d51": {
 "id": "3bbb38544d51",
@@ -1262,6 +1308,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"45bfda401806": {
+"id": "45bfda401806",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html",
+"d": 1797686960,
+"to": "Tredicesime a rischio per i lavoratori in appalto dell'ex Ilva, sindacati in allarme",
+"so": "Fim, Fiom, Uilm e Usb chiedono il rispetto degli impegni assunti in Prefettura",
+"lang": "it",
+"seen": 1797687139
 },
 "45f828bd5b09": {
 "id": "45f828bd5b09",
@@ -1956,6 +2012,17 @@
 "seen": 1797681748,
 "ac": "pensioni"
 },
+"645306ed7c46": {
+"id": "645306ed7c46",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/pesce-a-natale-conto-da-165-euro-a-famiglia-e-lia-aiuta-a-risparmiare_75672d05-5516-419d-915d-00cc33288578.html",
+"d": 1797686873,
+"to": "Pesce a Natale, conto da 165 euro a famiglia e l'IA aiuta a risparmiare",
+"so": "Confcooperative, tradizione tiene ma consumatore più selettivo e attento a qualità-prezzo",
+"lang": "it",
+"seen": 1797687139,
+"ac": "risparmio"
+},
 "64da8f90053c": {
 "id": "64da8f90053c",
 "s": "milano_finanza",
@@ -2569,6 +2636,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "investimenti"
+},
+"8677299d9a29": {
+"id": "8677299d9a29",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/19/il-natalino-tra-colleghi-e-amici-conquista-litalia-spesa-a-16-miliardi_2814c3b8-8fc4-4c14-bee9-0cd07df8ca1e.html",
+"d": 1797685745,
+"to": "Il 'Natalino' tra colleghi e amici conquista l'Italia, spesa a 1,6 miliardi",
+"so": "Confcooperative, lo scambio di regali tra colleghi e amici per 9 milioni italiani",
+"lang": "it",
+"seen": 1797687139
 },
 "86e52d01d695": {
 "id": "86e52d01d695",
@@ -4577,6 +4654,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"e4ab1a199d29": {
+"id": "e4ab1a199d29",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGg2ZnlEQ2dma1FPOFVVQ19jZGNwSzJ0endTOUdMVjczdmVhMGh0cE9xa2tiOFBNOVltVXhyRmRrQlk3RUVmYVlqRi1jc2NlRXF1N0k4UmFBaXlqTjNZcnRfQk5QV1dvSXhhLVZVbXBFM2dvNmFNdEhNQnZ3Z2RlcXRrSWpRWUpTbmpTd244VUtNZU9ZYmc?oc=5",
+"d": 1797674872,
+"to": "Blog | Musica, Dark Side of the Moon in tre numeri - Info Data",
+"so": "",
+"lang": "it",
+"seen": 1797687139
 },
 "e517e45ec9e3": {
 "id": "e517e45ec9e3",
