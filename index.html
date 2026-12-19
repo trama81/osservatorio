@@ -13,7 +13,7 @@
 <meta property="og:title" content="Osservatorio: Bitcoin, intelligenza artificiale e finanza personale">
 <meta property="og:description" content="Le notizie su Bitcoin, intelligenza artificiale e finanza personale che contano.">
 <meta property="og:url" content="https://trama81.github.io/osservatorio-bitcoin/">
-<meta property="og:image" content="https://trama81.github.io/osservatorio-bitcoin/assets/og-image.png">
+<meta property="og:image" content="https://trama81.github.io/osservatorio-bitcoin/assets/og-image.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Osservatorio: notizie su Bitcoin, intelligenza artificiale e finanza personale in italiano">
@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7931a">
-<link rel="stylesheet" href="styles.css?v=39">
+<link rel="stylesheet" href="styles.css?v=40">
 <script>
   // tema prima del render per evitare il lampo
   try { var p = JSON.parse(localStorage.getItem("obtc.settings") || "{}"); if (p.dark) document.documentElement.dataset.theme = "dark"; } catch (e) {}
@@ -132,9 +132,10 @@
 <dialog id="dlg-how" class="dlg">
   <form method="dialog"><button class="dlg-x" aria-label="Chiudi">×</button></form>
   <h2>Come funziona</h2>
-  <p>L'osservatorio raccoglie, seleziona e traduce in italiano le notizie su più argomenti. Scegli l'argomento con i riquadri in alto: ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri, e un suo indirizzo (es. <code>#ai</code>) da salvare nei preferiti del browser. Puoi cambiare l'ordine dei riquadri trascinandoli (sul telefono tieni premuto un attimo, poi trascina): l'ordine resta solo in questo browser.</p>
+  <p>L'osservatorio raccoglie, seleziona e traduce in italiano le notizie su più argomenti. Scegli l'argomento con i riquadri in alto: ognuno ha fonti, categorie, filtri, viste salvate e preferiti propri, e un suo indirizzo (es. <code>#ai</code>) da salvare nei preferiti del browser. Sotto il titolo, accanto all'icona ↻, c'è la data e l'ora dell'ultimo aggiornamento. Puoi cambiare l'ordine dei riquadri trascinandoli (sul telefono tieni premuto un attimo, poi trascina): l'ordine resta solo in questo browser.</p>
   <h3>Da dove arrivano le notizie</h3>
-  <p>Per <b data-topic-name></b> ogni mezz'ora uno script legge <b id="how-nsrc"></b> fonti pubbliche (<span data-topic-about></span>), quasi tutte tramite feed RSS. Le notizie in inglese vengono tradotte automaticamente in italiano (Argos Translate, senza servizi esterni); il titolo porta sempre all'articolo originale. Se preferisci leggerle in inglese, togli la spunta "Traduci in italiano" nelle Impostazioni: titoli e sintesi cambiano lingua subito. Se il sito resta aperto, le notizie nuove compaiono da sole.</p>
+  <p>Per <b data-topic-name></b> ogni mezz'ora uno script legge <b id="how-nsrc"></b> fonti pubbliche (<span data-topic-about></span>), quasi tutte tramite feed RSS. Le notizie in inglese vengono tradotte automaticamente in italiano (Argos Translate, senza servizi esterni); il titolo porta sempre all'articolo originale. Se preferisci leggerle in inglese, togli la spunta "Traduci in italiano" nelle Impostazioni (icona ⚙): titoli e sintesi cambiano lingua subito. Se il sito resta aperto, le notizie nuove compaiono da sole.</p>
+  <p class="muted" id="how-ok"></p>
   <p class="ai-warn" id="how-dead" hidden></p>
   <details class="how-src"><summary>Elenco delle fonti di <span data-topic-name></span></summary><ul id="how-sources"></ul></details>
   <h3>Come vengono scelte</h3>
@@ -151,14 +152,22 @@
     <li><b>Breaking</b>: al massimo 3 notizie con punteggio molto alto nelle ultime 24 ore, in cima al feed.</li>
     <li><b>La vicenda</b>: notizie simili di fonti diverse vengono raggruppate; nel feed resta la principale, le altre si aprono come «correlate».</li>
   </ul>
+  <h3>Le schede</h3>
+  <ul>
+    <li><b>Notizie</b>: il feed, con i filtri a sinistra.</li>
+    <li><b>Report settimanale</b>: ogni lunedì mattina Gemini riassume la settimana appena passata.</li>
+    <li><b>Tendenze</b>: notizie al giorno, categorie in crescita o in calo, parole del momento, vicende più seguite e fonti più attive, calcolate nel tuo browser, senza AI.</li>
+    <li><b>Agenda</b>: eventi in arrivo che Gemini trova nelle notizie mentre le classifica, con il link alla notizia da cui arrivano. Se il giorno non è noto compare solo il mese; con «+ Calendario» li aggiungi al tuo calendario.</li>
+  </ul>
   <h3>Come usarlo</h3>
   <ul>
     <li><b>Vista</b>: combinazioni di filtri già pronte. Con «Salva vista» aggiungi le tue, che compaiono nello stesso riquadro.</li>
     <li><b>Periodo, Categoria e Fonte</b>: restringono il feed. Per essere veloce, all'apertura il sito scarica solo gli ultimi 7 giorni: i giorni precedenti arrivano da soli quando scegli «30 giorni», i preferiti o una vicenda più vecchia. Categoria e Fonte si comprimono cliccando sul titolo, e tutto il pannello si chiude con «Comprimi».</li>
     <li><b>Cerca</b>: premi <kbd>/</kbd> e scrivi; cerca in titoli, sintesi e fonti.</li>
     <li><b>Preferiti</b> (☆), <b>Solo da non perdere</b> e <b>Mostra scartate</b> per vedere anche quello che è stato escluso, con il motivo.</li>
-    <li><b>Impostazioni</b>: tema, apertura dei link, traduzione in italiano sì o no, titoli originali, segnalazione delle novità dall'ultima visita e notizie già aperte attenuate.</li>
+    <li><b>Impostazioni</b> (icona ⚙): tema, apertura dei link, traduzione in italiano sì o no, titoli originali, segnalazione delle novità dall'ultima visita e notizie già aperte attenuate.</li>
   </ul>
+  <p class="muted" data-topic-note="bitcoin finanza">Le notizie sono solo informazione: non è consulenza finanziaria.</p>
   <h3>Privacy</h3>
   <p>Nessun account e nessun tracciamento: preferenze, preferiti, notizie viste e notizie aperte restano nel tuo browser.</p>
 </dialog>
@@ -185,6 +194,6 @@
 </dialog>
 
 <script>document.write('<script src="data/topics.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-<script src="app.js?v=39"></script>
+<script src="app.js?v=40"></script>
 </body>
 </html>
