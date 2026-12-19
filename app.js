@@ -464,6 +464,7 @@
     });
     $("#v-news").addEventListener("click", function () { setView("news"); });
     $("#v-report").addEventListener("click", function () { setView("report"); });
+    $("#v-trends").addEventListener("click", function () { setView("trends"); });
     window.addEventListener("pagehide", function () { if (TOPIC) LS.tset("lastVisit", Date.now() / 1000); });
   }
   function setCollapsed(on) {
@@ -510,7 +511,7 @@
 
   // ---------------------------------------------------------------- report settimanale
   window.OBS_REPORTS_BY = window.OBS_REPORTS_BY || {};
-  var VIEW = LS.get("view", "news") === "report" ? "report" : "news";
+  var VIEW = ["report", "trends"].indexOf(LS.get("view", "news")) >= 0 ? LS.get("view", "news") : "news";
   var repSel = {};   // report scelto nell'archivio, per argomento
   function loadReports(id, cb) {
     if (window.OBS_REPORTS_BY[id]) return cb(window.OBS_REPORTS_BY[id]);
@@ -596,13 +597,141 @@
     });
   }
   function setView(v) {
-    VIEW = v === "report" ? "report" : "news";
+    VIEW = ["report", "trends"].indexOf(v) >= 0 ? v : "news";
     LS.set("view", VIEW);
     $("#v-news").setAttribute("aria-selected", VIEW === "news" ? "true" : "false");
     $("#v-report").setAttribute("aria-selected", VIEW === "report" ? "true" : "false");
+    $("#v-trends").setAttribute("aria-selected", VIEW === "trends" ? "true" : "false");
     $("#layout").hidden = VIEW !== "news";
     $("#report").hidden = VIEW !== "report";
+    $("#trends").hidden = VIEW !== "trends";
     if (VIEW === "report" && TOPIC) renderReport();
+    if (VIEW === "trends" && TOPIC) renderTrends();
+  }
+
+  // ---------------------------------------------------------------- tendenze (calcolate nel browser, nessun costo)
+  var STOP = new Set(("the a an and or of to in on at for with from by as is are was were be been it its this that these those " +
+    "into over after before about than more most new now how why what who when will can could would should may might not no but " +
+    "your our their his her they we you i us up out off just via vs amid says said say week year years day days first one two " +
+    "il lo la i gli le un una uno di da del della dei delle dello degli al alla ai alle nel nella nei nelle sul sulla su per con tra fra " +
+    "e ed o che non come più piu dopo prima sono è ha hanno anche ma se cosa perché quando dove nuovo nuova nuovi ecco oggi " +
+    "s t ll re ve d m 000 2025 2026 million billion milioni miliardi available model models proposal draft review update updates introducing announces launches report read full story").split(" "));
+  function dayKey(ts) { var d = new Date(ts * 1000); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  function pct(a, b) { return b ? Math.round((a - b) / b * 100) : null; }
+  function tCard(title, sub, body, cls) {
+    return h("section", { class: "tr-card" + (cls ? " " + cls : "") }, h("h3", { text: title }), sub ? h("p", { class: "tr-sub", text: sub }) : null, body);
+  }
+  function renderTrends() {
+    var box = $("#trends"), tid = TOPIC.id;
+    if (!window.OBS_OLD_BY[tid]) { box.textContent = ""; box.appendChild(h("p", { class: "rep-empty", text: "Calcolo delle tendenze…" })); return loadOld(tid, function () { if (TOPIC.id === tid && VIEW === "trends") renderTrends(); }); }
+    box.textContent = "";
+    var now = Date.now() / 1000, W = 7 * 86400;
+    var items = DATA.items.filter(function (it) { return !it.sc; });
+    var cur = items.filter(function (it) { return it.d > now - W; });
+    var prev = items.filter(function (it) { return it.d <= now - W && it.d > now - 2 * W; });
+
+    // 1. notizie al giorno (30 giorni)
+    var days = [], byDay = {}, t0 = new Date(); t0.setHours(12, 0, 0, 0);
+    for (var i = 29; i >= 0; i--) { var dd = new Date(t0.getTime() - i * 86400000); var k = dayKey(dd / 1000); days.push({ k: k, d: dd, n: 0, hot: 0 }); byDay[k] = days[days.length - 1]; }
+    items.forEach(function (it) { var b = byDay[dayKey(it.d)]; if (b) { b.n++; if (it.hot) b.hot++; } });
+    var max = Math.max.apply(null, days.map(function (x) { return x.n; })) || 1;
+    var peaks = days.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 3).filter(function (x) { return x.n; });
+    var tot30 = days.reduce(function (s, x) { return s + x.n; }, 0);
+    var chart = h("div", { class: "tr-days", role: "img", "aria-label": "Notizie al giorno negli ultimi 30 giorni" },
+      days.map(function (x, j) {
+        var pk = peaks.indexOf(x) >= 0, lbl = x.d.toLocaleDateString("it-IT", { weekday: "short", day: "numeric", month: "short" });
+        return h("div", { class: "tr-day" + (pk ? " peak" : "") + (x === peaks[0] ? " tr-top" : "") + (j === days.length - 1 ? " today" : ""), title: lbl + ": " + x.n + " notizie (" + x.hot + " da non perdere)" },
+          pk ? h("span", { class: "tr-val", text: String(x.n) }) : null,
+          (function () { var b = h("span", { class: "tr-bar" }); b.style.height = x.n ? "max(3px, calc((100% - 18px) * " + (x.n / max).toFixed(3) + "))" : "0"; return b; })(),
+          h("span", { class: "tr-x", text: (j % 7 === 1 || j === days.length - 1) ? (j === days.length - 1 ? "oggi" : x.d.toLocaleDateString("it-IT", { day: "numeric", month: "short" })) : "" }));
+      }));
+    var pkTxt = peaks.length ? "Picchi: " + peaks.map(function (x) { return x.d.toLocaleDateString("it-IT", { weekday: "long", day: "numeric" }) + " (" + x.n + ")"; }).join(", ") : "";
+    box.appendChild(tCard("Notizie al giorno", tot30 + " notizie negli ultimi 30 giorni, media " + Math.round(tot30 / 30) + " al giorno. " + pkTxt + ".", chart, "wide"));
+
+    // 2. categorie in crescita o in calo
+    var cc = {}, cp = {};
+    cur.forEach(function (it) { cc[it.c] = (cc[it.c] || 0) + 1; });
+    prev.forEach(function (it) { cp[it.c] = (cp[it.c] || 0) + 1; });
+    // la settimana prima del 18 dic ha solo le notizie recuperate a ritroso dai feed: il confronto e' falsato
+    var thin = prev.length < cur.length / 2;
+    var cats = DATA.categories.filter(function (c) { return cc[c.id] || cp[c.id] >= 3; }).map(function (c) {
+      return { c: c, n: cc[c.id] || 0, p: cp[c.id] || 0, v: pct(cc[c.id] || 0, cp[c.id] || 0) };
+    }).sort(function (a, b) { return b.n - a.n; });
+    var cmax = Math.max.apply(null, cats.map(function (x) { return Math.max(x.n, x.p); })) || 1;
+    var clist = h("ul", { class: "tr-cats" }, cats.map(function (x) {
+      var up = x.v === null ? x.n > 0 : x.v > 0, flat = x.v !== null && Math.abs(x.v) < 10;
+      var bar = h("span", { class: "tr-cbar" }), ghost = h("span", { class: "tr-cghost" });
+      bar.style.width = (x.n / cmax * 100) + "%"; ghost.style.width = (x.p / cmax * 100) + "%";
+      bar.style.setProperty("--c", "var(--c-" + x.c.id + ", var(--c-altro))");
+      return h("li", { title: x.c.label + ": " + x.n + " questa settimana, " + x.p + " la settimana prima" },
+        h("span", { class: "tr-cname", text: x.c.label }),
+        h("span", { class: "tr-ctrack" }, ghost, bar),
+        h("span", { class: "tr-cn", text: String(x.n) }),
+        h("span", { class: "tr-delta " + (flat ? "flat" : up ? "up" : "down"), text: x.v === null ? "nuova" : (flat ? "≈ " : up ? "▲ +" : "▼ ") + Math.min(x.v, 999) + "%" }));
+    }));
+    box.appendChild(tCard("Categorie in crescita o in calo", "Ultimi 7 giorni rispetto ai 7 precedenti (barra chiara)." +
+      (thin ? " Nota: la settimana precedente ha poche notizie (" + prev.length + " contro " + cur.length + "), le percentuali sono gonfiate." : ""), clist));
+
+    // 3. parole del momento
+    var skip = new Set([TOPIC.id, (TOPIC.name || "").toLowerCase(), "btc"]);
+    function words(list) {
+      var m = {}, shape = {};
+      list.forEach(function (it) {
+        var seen = new Set();
+        ((it.to || it.t) + "").replace(/[‘’`]/g, "'").split(/[^\p{L}\p{N}.\-+]+/u).forEach(function (w) {
+          w = w.replace(/^[.\-]+|[.\-]+$/g, "").replace(/'s$/i, "");
+          var k = w.toLowerCase();
+          if (k.length < 3 && !/^[A-Z0-9]{2}$/.test(w)) return;
+          if (STOP.has(k) || skip.has(k) || /^\d+$/.test(k) || seen.has(k)) return;
+          seen.add(k); m[k] = (m[k] || 0) + 1;
+          (shape[k] = shape[k] || {})[w] = (shape[k][w] || 0) + 1;
+        });
+      });
+      return { m: m, shape: shape };
+    }
+    var wc = words(cur), wp = words(prev);
+    var top = Object.keys(wc.m).filter(function (k) { return wc.m[k] >= 3; })
+      .sort(function (a, b) { return (wc.m[b] - (wp.m[b] || 0) / 2) - (wc.m[a] - (wp.m[a] || 0) / 2); }).slice(0, 18);
+    var wmax = top.length ? wc.m[top[0]] : 1;
+    var cloud = h("div", { class: "tr-words" }, top.map(function (k) {
+      var sh = wc.shape[k], disp = Object.keys(sh).sort(function (a, b) { return sh[b] - sh[a]; })[0];
+      disp = disp === disp.toLowerCase() ? disp.charAt(0).toUpperCase() + disp.slice(1) : disp;
+      var isNew = !thin && !wp.m[k];
+      var b = h("button", { type: "button", class: "tr-word" + (isNew ? " new" : ""), title: "Cerca \"" + disp + "\" nelle notizie",
+        onclick: function () { F = fromPreset("custom"); F.p = 7; F.q = disp; F.v = "custom"; $("#q").value = disp; setView("news"); render(); window.scrollTo({ top: 0 }); } },
+        disp, h("span", { class: "tr-wn", text: String(wc.m[k]) }), isNew ? h("span", { class: "tr-wnew", text: "nuova" }) : null);
+      b.style.fontSize = (13 + 7 * Math.sqrt(wc.m[k] / wmax)) + "px";
+      return b;
+    }));
+    box.appendChild(tCard("Parole del momento", "I termini più ricorrenti nei titoli degli ultimi 7 giorni. Tocca una parola per cercarla.", cloud));
+
+    // 4. vicende più seguite
+    var sts = DATA.stories.filter(function (s) { return s.d > now - W; })
+      .sort(function (a, b) { return b.sources - a.sources || b.items.length - a.items.length; }).slice(0, 6);
+    var slist = h("ol", { class: "tr-stories" }, sts.map(function (s) {
+      var main = itemById[s.main];
+      return h("li", null, h("button", { type: "button", onclick: function () { openStory(s.id); } },
+        h("span", { class: "tr-sn" }, h("b", { text: String(s.sources) }), " fonti"),
+        h("span", { class: "tr-st" }, h("span", { text: main ? itemTitle(main) : s.label }),
+          h("small", { text: s.items.length + " notizie · " + ago(s.d) + (s.hot ? " · da non perdere" : "") }))));
+    }));
+    box.appendChild(tCard("Vicende più seguite", "Le storie riprese da più fonti negli ultimi 7 giorni.", sts.length ? slist : h("p", { class: "tr-sub", text: "Nessuna vicenda ripresa da più fonti." })));
+
+    // 5. fonti più attive
+    var sc = {};
+    cur.forEach(function (it) { var o = sc[it.s] = sc[it.s] || { n: 0, hot: 0 }; o.n++; if (it.hot) o.hot++; });
+    var srcs = Object.keys(sc).sort(function (a, b) { return sc[b].n - sc[a].n || sc[b].hot - sc[a].hot; }).slice(0, 10);
+    var smax = srcs.length ? sc[srcs[0]].n : 1;
+    var flist = h("ul", { class: "tr-srcs" }, srcs.map(function (id) {
+      var o = sc[id], s = srcById[id], all = h("span", { class: "tr-sall" }), hot = h("span", { class: "tr-shot" });
+      all.style.width = (o.n / smax * 100) + "%"; hot.style.width = (o.hot / o.n * 100) + "%";
+      all.appendChild(hot);
+      return h("li", { title: (s ? s.name : id) + ": " + o.n + " notizie, " + o.hot + " da non perdere" },
+        h("span", { class: "tr-sname", text: s ? s.name : id }), h("span", { class: "tr-strack" }, all),
+        h("span", { class: "tr-cn", text: String(o.n) }), h("span", { class: "tr-shn", text: o.hot ? "★ " + o.hot : "" }));
+    }));
+    box.appendChild(tCard("Fonti più attive", "Notizie negli ultimi 7 giorni; in colore pieno quelle tra i \"da non perdere\" (★).", flist));
+    box.appendChild(h("p", { class: "tr-foot", text: "Statistiche calcolate dal tuo browser sulle notizie raccolte (escluse quelle scartate). Nessun modello AI." }));
   }
 
   // ---------------------------------------------------------------- argomenti
@@ -785,6 +914,7 @@
       $("#newbar").hidden = true;
       render(); genInfo();
       if (VIEW === "report") renderReport();
+      if (VIEW === "trends") renderTrends();
       // la visita corrente diventa "ultima visita" dopo 10 secondi
       setTimeout(function () { if (TOPIC.id === t.id) LS.tset("lastVisit", Date.now() / 1000); }, 10000);
     });
