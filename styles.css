@@ -233,7 +233,11 @@ a:hover { color: var(--accent-ink); }
   #btn-how { display: none; }
 }
 @media (max-width: 480px) { .filters { inset: 0; } }
-.mf-name { width: 100%; font: inherit; font-size: 14px; padding: 6px 8px; margin-bottom: 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.mf-row { display: flex; gap: 6px; align-items: flex-start; }
+.mf-row[hidden] { display: none; }
+.mf-close { flex: none; width: 32px; height: 32px; font-size: 20px; line-height: 1; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--muted, var(--ink)); cursor: pointer; }
+.mf-close:hover { color: var(--ink); }
+.mf-name { flex: 1; min-width: 0; width: 100%; font: inherit; font-size: 14px; padding: 6px 8px; margin-bottom: 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
 .small-note { font-size: 12.5px; margin: 0 0 6px; }
 .mine-chip { display: inline-flex; align-items: stretch; border: 1px solid var(--accent); border-radius: 999px; overflow: hidden; }
 .mine-chip button { font: inherit; font-size: 13px; border: 0; background: var(--panel); color: var(--ink); padding: 4px 10px; cursor: pointer; }
