@@ -535,16 +535,23 @@
   }
   // testo del modello -> nodi: "[3]" diventa un rimando alla fonte 3, il resto resta testo
   function withRefs(text, n) {
-    var out = [], re = /\[(\d+)\]/g, last = 0, m;
+    var out = [], re = /\[(\d+)\]/g, last = 0, m, prevRef = false;
     while ((m = re.exec(text))) {
-      if (m.index > last) out.push(text.slice(last, m.index));
-      var k = +m[1];
-      if (k >= 1 && k <= n) out.push(h("sup", null, h("a", { href: "#", "data-ref": k, title: "Fonte " + k, text: String(k) })));
+      var gap = text.slice(last, m.index), k = +m[1];
+      if (gap.trim()) prevRef = false;
+      if (gap) out.push(gap);
+      if (k < 1 || k > n) { last = re.lastIndex; continue; }
+      out.push(h("sup", prevRef ? { class: "rep-more" } : null, h("a", { href: "#", "data-ref": k, title: "Fonte " + k, text: String(k) })));
+      prevRef = true;
       last = re.lastIndex;
     }
     if (last < text.length) out.push(text.slice(last));
     return out;
   }
+  // in stampa l'elenco delle fonti va mostrato anche se compresso
+  window.addEventListener("beforeprint", function () {
+    document.querySelectorAll(".rep-srcbox").forEach(function (d) { d.open = true; });
+  });
   function renderReport() {
     var box = $("#report"), tid = TOPIC.id;
     box.textContent = "";
@@ -579,10 +586,10 @@
         }),
         (r.watch || []).length ? h("div", { class: "rep-watch" }, h("h3", { text: "Da seguire la prossima settimana" }),
           h("ul", null, r.watch.map(function (w) { return h("li", null, withRefs(w, ns)); }))) : null,
-        ns ? h("h3", { text: "Fonti" }) : null,
-        ns ? h("ol", { class: "rep-src" }, r.sources.map(function (s, i) {
-          return h("li", { id: "rep-s" + (i + 1) }, (s.s ? s.s + ": " : ""), h("a", linkAttrs(s.u), s.t));
-        })) : null,
+        ns ? h("details", { class: "rep-srcbox" }, h("summary", null, h("h3", { text: "Fonti (" + ns + ")" })),
+          h("ol", { class: "rep-src" }, r.sources.map(function (s, i) {
+            return h("li", { id: "rep-s" + (i + 1) }, (s.s ? s.s + ": " : ""), h("a", linkAttrs(s.u), s.t));
+          }))) : null,
         h("p", { class: "rep-foot", text: "Sintesi scritta automaticamente da un modello AI (" + (r.model || "Gemini") + ") il " +
           new Date(r.generatedAt).toLocaleString("it-IT", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +
           ", a partire da titoli e sintesi delle notizie raccolte. Può contenere imprecisioni: verifica sempre sulla fonte originale." })
@@ -592,7 +599,7 @@
         if (!a) return;
         e.preventDefault();
         var li = document.getElementById("rep-s" + a.dataset.ref);
-        if (li) { li.scrollIntoView({ block: "center" }); li.querySelector("a").focus(); }
+        if (li) { li.closest("details").open = true; li.scrollIntoView({ block: "center" }); li.querySelector("a").focus(); }
       });
       var side = h("aside", { class: "rep-side" }, h("h3", { text: "Archivio" }),
         h("ul", null, reps.map(function (x) {
@@ -747,7 +754,6 @@
 
   // ---------------------------------------------------------------- agenda (eventi letti nelle notizie da Gemini, nella stessa chiamata della classificazione)
   var AG_KIND = { rilascio: "Rilascio", aggiornamento: "Aggiornamento", lancio: "Lancio", conferenza: "Evento", scadenza: "Scadenza", legge: "Legge", udienza: "Tribunale", voto: "Decisione" };
-  var agKind = "all";
   function agDate(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, p[2] ? +p[2] : 1, 12); }
   function agIcs(e) {
     var f = function (x) { return x.getFullYear() + String(x.getMonth() + 1).padStart(2, "0") + String(x.getDate()).padStart(2, "0"); };
@@ -767,19 +773,13 @@
       return Object.assign({ dt: agDate(e.d), mo: e.d.length === 7, src: src ? src.name : e.s, news: settings.translate ? e.n : (e.no || e.n) }, e);
     }).filter(function (e) { return e.mo ? e.dt >= thisMonth : e.dt >= today; })
       .sort(function (a, b) { return a.dt - b.dt || a.mo - b.mo; });
-    var list = all.filter(function (e) { return agKind === "all" || e.k === agKind; });
+    var list = all;
     var inDays = function (e) {
       if (e.mo) return e.dt <= today ? "questo mese" : "nel corso del mese";
-      var n = Math.round((e.dt - today) / 86400000); return n <= 0 ? "oggi" : n === 1 ? "domani" : n < 60 ? "tra " + n + " giorni" : "tra " + Math.round(n / 30.4) + " mesi";
+      var n = Math.floor((e.dt - today) / 86400000); return n <= 0 ? "oggi" : n === 1 ? "domani" : n < 60 ? "tra " + n + " giorni" : "tra " + Math.round(n / 30.4) + " mesi";
     };
     var fmtWhen = function (e) { return e.mo ? "Nel corso di " + e.dt.toLocaleDateString("it-IT", { month: "long", year: "numeric" }) : e.dt.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); };
     var main = h("div", { class: "ag-main" });
-    var kinds = ["all"].concat(Object.keys(AG_KIND).filter(function (k) { return all.some(function (e) { return e.k === k; }); }));
-    main.appendChild(h("div", { class: "ag-chips", role: "group", "aria-label": "Tipo di evento" }, kinds.map(function (k) {
-      var n = k === "all" ? all.length : all.filter(function (e) { return e.k === k; }).length;
-      return h("button", { type: "button", class: "ag-chip", "aria-pressed": agKind === k ? "true" : "false", onclick: function () { agKind = k; renderAgenda(); } },
-        k === "all" ? "Tutti" : AG_KIND[k], h("span", { text: String(n) }));
-    })));
     var next = list.filter(function (e) { return !e.mo; })[0];
     if (next) main.appendChild(h("section", { class: "ag-next" },
       h("p", { class: "ag-kicker", text: "Prossimo evento · " + inDays(next) }),
