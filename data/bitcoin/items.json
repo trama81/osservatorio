@@ -150,6 +150,16 @@
 "seen": 1797628642,
 "ac": "mining"
 },
+"06c4ff78fbb8": {
+"id": "06c4ff78fbb8",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/coinbase-azioni-chiudono-9367-sotto-medie/",
+"d": 1797692851,
+"to": "Le azioni Coinbase chiudono in rialzo dello 0,86% ma restano sotto le tre EMA giornaliere",
+"so": "Le azioni Coinbase chiudono a 93,67 dollari, sotto le medie mobili EMA20 e EMA50. RSI14 giornaliero a 38,37 e MACD positivo a 1,12.",
+"lang": "it",
+"seen": 1797694351
+},
 "0717c9b2d2aa": {
 "id": "0717c9b2d2aa",
 "s": "bitcoindev",
@@ -1339,6 +1349,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": ""
+},
+"22e1685d860c": {
+"id": "22e1685d860c",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWxBU2FDSWNtc2dZb3M5bVhOUXAyNjN5OVlOaDZJaUxHcnJZSWcwQmtoMjBBOG9ZblF5OGVvOVhHbm5jS040MmxVektnNWlqZ0VVendTa0loRjcyQ3dESXRCRGpHYXJPWTRzSjdhWnRpVTZvb19IVEdyM3dpRThvZWZ3TmVoNTA0WVkwZENkcVlWOUV4SVE?oc=5",
+"d": 1796298017,
+"to": "Occhio alle truffe! Abusivismo finanziario: Consob oscura 4 siti internet",
+"so": "",
+"lang": "it",
+"seen": 1797694351
 },
 "230dba86038a": {
 "id": "230dba86038a",
@@ -3051,6 +3071,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"59dbd15a71bf": {
+"id": "59dbd15a71bf",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/circle-azioni-circle-chiudono-4558/",
+"d": 1797692606,
+"to": "Le azioni Circle salgono dell’1,6% a 45,58 dollari, ma restano sotto le medie mobili giornaliere chiave",
+"so": "Il titolo Circle ha una configurazione giornaliera ribassista.",
+"lang": "it",
+"seen": 1797694351
+},
 "59f071f9a9c0": {
 "id": "59f071f9a9c0",
 "s": "galaxy",
@@ -3993,6 +4023,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"7559e333d6f3": {
+"id": "7559e333d6f3",
+"s": "decrypt",
+"u": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+"d": 1797692463,
+"to": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+"so": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+"lang": "en",
+"seen": 1797694351
+},
 "75c5c71400eb": {
 "id": "75c5c71400eb",
 "s": "cryptonomist",
@@ -4217,6 +4257,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"7b529b686fe8": {
+"id": "7b529b686fe8",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/nbis-azioni-nebius-chiudono-ema20/",
+"d": 1797693021,
+"to": "Le azioni Nebius chiudono in rialzo del 3,74% a 106,17 dollari, ancora sotto le EMA50 e EMA200 giornaliere",
+"so": "Le azioni Nebius chiudono a 106,17 dollari sopra l'EMA20 a 100,77 dollari con RSI14 giornaliero a 49,7 e pivot a 104,37 dollari per la prossima seduta.",
+"lang": "it",
+"seen": 1797694351
 },
 "7b6dd58f2fba": {
 "id": "7b6dd58f2fba",
@@ -5534,6 +5584,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"a46f110a250f": {
+"id": "a46f110a250f",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KN1RIQ0VOZFd6THVnZEdnYjZJaktpZjk0a3EyMFRrTm9xbFVZdEdaTktwNVBxeTFrOEdORHFLY3o4WEppYnY5NkR6WHlZRFhvRUNaeFhpNzEwSEdDbFBvYl90b1l1c3IxTFRPVnV0eFhWZFhwWGJCYg?oc=5",
+"d": 1797452135,
+"to": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
+"so": "",
+"lang": "en",
+"seen": 1797694351,
+"ac": "policy"
 },
 "a4d02b18a0b2": {
 "id": "a4d02b18a0b2",
@@ -7761,6 +7822,22 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"df161646d2d7": {
+"id": "df161646d2d7",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196400/bitcoin-crypto-olanda-non-realizzati/",
+"d": 1797694200,
+"to": "Olanda, dal 2029 tasse su Bitcoin anche se non vendi: fino al 38,5% sui guadagni non realizzati",
+"so": "Il Senato olandese approva la riforma del Box 3, e per le crypto sarà un problema almeno per un anno. L'articolo Olanda, dal 2029 tasse su Bitcoin anche se non vendi: fino al 38,5% sui guadagni non realizzati proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797694351,
+"ac": "policy",
+"ev": {
+"d": "2029-01",
+"t": "Entrata in vigore tasse sui guadagni non realizzati in Olanda",
+"k": "legge"
+}
+},
 "dfcac6862754": {
 "id": "dfcac6862754",
 "s": "cryptoslate",
@@ -7791,6 +7868,16 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
+},
+"e0c1c452465e": {
+"id": "e0c1c452465e",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQODFEOFVSS1VrWGhFLU5HT0UwZ29QWE1wbGRmT21XZXdRWGdaUjBCTldUdkR3Uks3c3dtaHYtZDZxczNyZHBadmIwbGQzU1hudmZjRlJoTDlVQzUyTUw0V21FVXZPbzU4SkJ2SUxFUlBMZ2pXZjFTR09iLVp2T2RPVnNrblF5cHFGMTBYc0VnN2JCb1p1S2VtUGpST3AtUlRubVpyVTZCcllPV0JpdHRBTUt2VnBQQXFzeHdfV2dQM1lyRHVWTGk2bHdZdw?oc=5",
+"d": 1797692400,
+"to": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+"so": "",
+"lang": "en",
+"seen": 1797694351
 },
 "e0f31962dcc4": {
 "id": "e0f31962dcc4",

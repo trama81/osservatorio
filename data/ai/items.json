@@ -755,6 +755,22 @@
 "lang": "en",
 "seen": 1797598342
 },
+"07faf234f154": {
+"id": "07faf234f154",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVmdEa1p1cC05Z0hiNWVRWFd5NHZfeFEweGd0WGJIM0kwZWJOUWwwdnRsaXpxU0s1VDVBa2xBbmRIendQSUFKS0EwSkJVeHRMNDZSV21tWTZrZw?oc=5",
+"d": 1797494400,
+"to": "Mistral 5 Nano Preview",
+"so": "",
+"lang": "en",
+"seen": 1797694351,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-17",
+"t": "Rilascio Mistral 5 Nano Preview",
+"k": "rilascio"
+}
+},
 "07fc61cf5d9f": {
 "id": "07fc61cf5d9f",
 "s": "hackernews",
@@ -960,6 +976,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"0a087f5f6e09": {
+"id": "0a087f5f6e09",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWTlPZEdrS3ZLR1A1YW95VE5BSG5kR29vWTRJRWhjUE1QMVN3eUk4X2dRV01reGViYUphRFJwRm9zUC16cVJCbGNueWZsLXZNMm5LSXdabXU5b1pUNVBjZFhnaXJjeEE5LTc0RXdyMVNodTh6LUh4VFhaSUFsTUJjcVY0RHJHdVBoVnd6TlN6WUdrTUlSaEpUOExOcmwzN2d6U0d0U1Z3WEhrUllvLV9XaW5NVUxBTXdmdEE4MTRVeVBhSHQyVmM2cVhuM0x2OEdHb1dhOFUxSmNIekkxSXNMU1p4R2lLT2hnWm1rUjJn?oc=5",
+"d": 1797575015,
+"to": "Non solo numeri di Daniele Manca | Gli effetti nascosti dell’AI sul lavoro, meno assunzioni",
+"so": "",
+"lang": "it",
+"seen": 1797694351,
+"ac": "business"
 },
 "0a8ae484e6d4": {
 "id": "0a8ae484e6d4",
@@ -7297,6 +7324,16 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"555bda7e2f6b": {
+"id": "555bda7e2f6b",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYVB5Q0hENk9EMVB6VEM1THlXcFpGQVY5X1k3bHFZVEVlYm1HdGtxUThjR29CNHk2d0ZjX1B3V2gxSDdoRGFzeWRkTEFSamRueGphdFBWVHl3Zm9fbXhxSjZIaDBZbXZGTWFEcnlWUUdheks3ZlpFT3NRMUcwa0xZMUZmc092QkZFdFVJQkdRRDlIYldlWC1sRmx2ZXZ2WlQ5Q3lvUDYwZVk5UzEtWUJjZDBpVGZCRGlybHlGMFpWYXk4ZW1Bd2Y1N0FPRmFNZVR4Vm9peDNpVThlSXA0QzhzY0p4djZIWVRWd1NsTkhYRXlyNXE0ajBLUHVEVlowS2FyNzdxQjR2SDU4clFqX3fSAZMCQVVfeXFMTU9MTDhsaVNxZVRiMkRDUE9SeU5CRDA3RGhwSWY3dS00Q1lBVk5NYmhlVHpMNnVKX0ViTkZxTHhCM0RxWVlTU1R3d3RCVXFoaXlKbGtHdkhaWmMzamVFRHdrTTE4WFlkRlIzSDFzMXZFMjJ1QWNMSzRhYmNhR0EwZnpDN19kNXgtZ1N2Mzd1RzN1SWswZlJYc3BYWkJESktFZmhWekIybG9XbjRnSUY1dXg5VnpwbXV4anZ5cXRPV2c4TEpzeUhGbThzcTMxV05WUzQ4N3VDZWlKY0xJWmhuN2lDSzRMTXZzZF91QjhtU1g4S1RhUXlQV0tMMWVvY0oxS0tQa1BwOUJPRkMwOW5uTkh0Yms?oc=5",
+"d": 1797692253,
+"to": "Meloni rinnova il Comitato di bioetica, Vescovi confermato presidente, entra Tamaro",
+"so": "",
+"lang": "it",
+"seen": 1797694351
+},
 "5568840391b0": {
 "id": "5568840391b0",
 "s": "deepmind",
@@ -7888,6 +7925,22 @@
 "seen": 1797598342,
 "ac": "altro"
 },
+"5a82b60a9bf0": {
+"id": "5a82b60a9bf0",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54X1dwWmt2YWxzb1RlTW9wQzFuQ201bWc5MHZHZ1lrcllxQzQxUl8zWXJwMjdzZ0ZYS21wak5ab19zMjZaUmtQR2pxQ3N2cUxpZmozT2NzeXQzLTg?oc=5",
+"d": 1797692932,
+"to": "Mistral 5 Flash Preview",
+"so": "",
+"lang": "en",
+"seen": 1797694351,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-19",
+"t": "Rilascio Mistral 5 Flash Preview",
+"k": "rilascio"
+}
+},
 "5ac46e19f8fa": {
 "id": "5ac46e19f8fa",
 "s": "corriere",
@@ -8417,6 +8470,16 @@
 "lang": "en",
 "seen": 1797674551,
 "ac": "strumenti"
+},
+"61cfb4e58ee1": {
+"id": "61cfb4e58ee1",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02R0pnelNwTGRPdmxZdHl6SkFIMklCNlJRMWx1TjJwVjdwMTdoenFWM2hleTNzeEF3ME5MUHR1WUhfeXBaR1FwVmIweDMyTWFYWHl1M2xHVjItNktqWFMzNVdhRjEwT3lsM2dzbWh3aFRzTmNjY29HUXdjVVVNWjQ?oc=5",
+"d": 1797598800,
+"to": "Exclusive | Schumer Demands StubHub Reverse New Arbitration Rules",
+"so": "",
+"lang": "en",
+"seen": 1797694351
 },
 "61ec1f8f7e2a": {
 "id": "61ec1f8f7e2a",
@@ -13653,6 +13716,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"a2c576169723": {
+"id": "a2c576169723",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNzNmOFZhRzBmelQ3Mm54VjhEbURKZGNsZGp6anRGNDFCbHQ5ckJnY3ZIbHZmRnFGbzZmTlZiS2NORXY2SDRHZ3JVend3b3NndzNodnhZcVZjaGs0LTE0aXZ4TjlPU25mQ1RLajNGb3RGUGF3U0YyeFlpMm1FcGhwYlhmRmRiMHBIYVczeFpPTVp1ZkhaOThrdjc1bGFaeDVaRVZRZVVtaFhaQ2hDREtwcFNCdmhBcUNXcE9pbGYtb3RORTR2Y2poMDFUMUlXM3JpdkxWUGNva3FKeFdEdEE?oc=5",
+"d": 1797671531,
+"to": "Babbo Natale nuota con gli squali nell'acquario di Rio de Janeiro: il video",
+"so": "",
+"lang": "it",
+"seen": 1797694351
+},
 "a2fc921d6399": {
 "id": "a2fc921d6399",
 "s": "anthropic",
@@ -14765,6 +14838,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b0fe1d7f278d": {
+"id": "b0fe1d7f278d",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+"d": 1797692846,
+"to": "The security nightmare hiding inside OpenAI's Skydive",
+"so": "",
+"lang": "en",
+"seen": 1797694351,
+"ac": "sicurezza"
+},
 "b108af2f509b": {
 "id": "b108af2f509b",
 "s": "anthropic",
@@ -15742,6 +15826,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797651141
+},
+"bc59079e3c9c": {
+"id": "bc59079e3c9c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2s5ak1sYzA2Q0FwNFk5d2hlclBzTmZjc3RsNU9XelJ2UzJ5OWdzNnREbkZLa2h6VFFHUjQ2ZUVaTjVzSzFXWFBBWjh1RHVqYnJjbi1TZTRISnlXTTVETTlyeVhSamdrWkJvWHJtYVUwOFZ6MFlqUEVKTFJHRlRFWmNaV0c0cG5QZ3V5UkpLVGtWYlhkVGpBRURqRkwyRndKS0swWHdhWHFxUmM?oc=5",
+"d": 1797529804,
+"to": "Rare BP disclosure highlights importance of BP trading arm",
+"so": "",
+"lang": "en",
+"seen": 1797694351
 },
 "bc702a59b544": {
 "id": "bc702a59b544",
@@ -16782,6 +16876,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"ca95d28e9853": {
+"id": "ca95d28e9853",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+"d": 1797692731,
+"to": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+"so": "",
+"lang": "en",
+"seen": 1797694351,
+"ac": "sicurezza"
 },
 "cacbcdade3e5": {
 "id": "cacbcdade3e5",
@@ -18878,6 +18983,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"e3fb442fc4c4": {
+"id": "e3fb442fc4c4",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkZYaXZ5VVdGTjZIWkFhZUdDLWpjblJlWDNNcW1fRGxhT1dKeHZJMUhRUVhTSlV4NWZFbDdSNkV1c3VxVm42c0czUnMtcDdBUDdUeXJ5OFNPdzNHakxEZmdlQjV6YzRxQUFDSWNzMTNKcTliTVByRlZkbUhpb1pOMHd1bnNzU243UXVacGl0WlhSdjFxSlBLOWNMcTZ4Ui04TG1OTjRYemdWcGNVNWhCTmRNbw?oc=5",
+"d": 1797547800,
+"to": "The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis",
+"so": "",
+"lang": "en",
+"seen": 1797694351
 },
 "e4204aac6d9a": {
 "id": "e4204aac6d9a",
