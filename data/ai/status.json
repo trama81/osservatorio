@@ -8,7 +8,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 97,
+  "n": 98,
   "ok": true
  },
  "artificialanalysis": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 34,
+  "n": 33,
   "ok": true
  },
  "github": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 90,
+  "n": 89,
   "ok": true
  },
  "mitnews": {
@@ -182,7 +182,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "politico": {
@@ -210,10 +210,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1797658360,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
   "down": null,
@@ -224,7 +224,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

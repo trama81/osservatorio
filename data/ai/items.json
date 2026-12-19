@@ -1553,6 +1553,16 @@
 "seen": 1797605239,
 "ac": "sicurezza"
 },
+"14bc051401fb": {
+"id": "14bc051401fb",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdTE3eDQzZ1luT2dZX1RWdm1zVnNaSDZYSGtObWdteHREcGtibHZLSmxKX294TmpWY1pNYVI0d1Rac28tanZaUzVQdXIwbjVDcFh3NFpJZHNTX242NXhUYWd0dk9uNkU3d3dOc25yZGhaZ2F1NTZXZ2JTdldrbmNQWDNiSHg2WC15eDNVNzYzRHFhVVc4?oc=5",
+"d": 1797457687,
+"to": "RA Capital's Peter Kolchinsky sees upside in China's biotech boom",
+"so": "",
+"lang": "en",
+"seen": 1797663741
+},
 "14f96194c0e1": {
 "id": "14f96194c0e1",
 "s": "axios",
@@ -2036,6 +2046,16 @@
 "lang": "en",
 "seen": 1797616942
 },
+"1a489e95acda": {
+"id": "1a489e95acda",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN3hyTFJHOFhCckgwWm5PYW1qT1RwRVZwS0hxTnhtZDNTaV93eEhkeldzZndLU0tIWVJzaklpLVVncmhCZy1TS1BKR1JORzgxUVllMWRIMnBaRnZZa0NwNExmeUpEUXRXc1F0eDBhX0pYNFBqbFpwWHY1ZV92SVlDdkxnRTRib3FsNDJVRHV4ZTB6djJtU3JiWjhFcTRYMDA0OEljQVQ0eFg?oc=5",
+"d": 1797504118,
+"to": "What next for Le Pen's legal woes ahead of French presidential election",
+"so": "",
+"lang": "en",
+"seen": 1797663741
+},
 "1a65e2d4b37b": {
 "id": "1a65e2d4b37b",
 "s": "artificialanalysis",
@@ -2411,6 +2431,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1e81f7a864f1": {
+"id": "1e81f7a864f1",
+"s": "hackernews",
+"u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+"d": 1797644719,
+"to": "Expanding our safeguards on AI research",
+"so": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 400 Comments: 380",
+"lang": "en",
+"seen": 1797663741,
+"ac": "sicurezza"
 },
 "1e859d8d29b0": {
 "id": "1e859d8d29b0",
@@ -8567,6 +8598,16 @@
 "lang": "en",
 "seen": 1797631342
 },
+"6eae93e2adea": {
+"id": "6eae93e2adea",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCelI2RXVtaVd5S0FBQmlXN1pPNXFFYlpWRWFCRDg4dldiV0NLRXpOTENYLUlMckRoMFB0VUVxamRneVBqY2tIa0UzN3VvVmFCZTZMVWNMLWo2UlFyLXc?oc=5",
+"d": 1797354764,
+"to": "Manage SSH sessions for your organization",
+"so": "",
+"lang": "en",
+"seen": 1797663741
+},
 "6eb75b793d36": {
 "id": "6eb75b793d36",
 "s": "reuters",
@@ -10794,6 +10835,16 @@
 "seen": 1797598342,
 "ac": "media"
 },
+"8f3279a53fc2": {
+"id": "8f3279a53fc2",
+"s": "pagellapolitica",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWFiSXQyUHZ4VXBWT3NGcTdmU2FsaVJIUGtxZHBMOVhSblpSQVBiZkdJNGFLOFJQdWNWXzR4aU5BQXpJcjdvT2E3Zm5rMzM5U2hVbTRidXJwaUJoM3pSOUtLU3piM1Mwd1hscEExMUR0VWJrVGFtUXBreUxPcERqeWpJOFN2c1F6bXFnUG5fc0FVc0FYeG1JT3dIeTctOXRydzVEaEFYNkU0VUE?oc=5",
+"d": 1795161600,
+"to": "Gli italiani che si sentono in difficoltà economica sono in calo",
+"so": "",
+"lang": "it",
+"seen": 1797663741
+},
 "8f5d51a24701": {
 "id": "8f5d51a24701",
 "s": "epoch",
@@ -12404,6 +12455,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"a49986d64f68": {
+"id": "a49986d64f68",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSHRLTktGM21xQ3hJQ3A1RVZONV93ZFlSMk95aVh6aTZ3NzhjMTJNd0hXT21BQnNGeGEwMHZPc25NTTFMenRXT2EwdzNtSG53eWF5b0hlM21XdUVxLThWQTVjcGVGYXB4V29qYjZLMGJBUE9ZMlU4NjdhSHpCWkllSXpkaVZIMkJNajBCRktzSFVEcFZyejVEMFNTYi1xYjkzREowdWotWVVUNzk2NU1KRUtLQzVjbEpORDRYZ3phejdLM3plUVo2bzFVUTBaUzZxb0I1OU5wdXZKT040MkdWMFprWU1YSGcwT1k5VVprLUpKeEZLcVRCTWxCUGhGV0FyMjRlNm8zNWxaZjZ3NEUxajlVSlRjWEFZV05xTjZwdFRGdFHSAagCQVVfeXFMUEVJenBLMk15Q1RCbEc0TnlveXFkcG5JOTg2SG5sSV9HeTFqR2VuemU5UkhNY3Rkckl1VU92Y2NEODRKVVV4V2tRcWIzN0tnTkN6UDY5emh1U1ZCbGJreWdJRm1ZU19BQXZkUGp2TF94LWZ2WWZBcW1oTmdFOExtd1BXYWExZ0JwdFBRTk1wd2pXR2I5UTJSWjJVTWk5TXFRWklNRHZoekJsWU9SQ1Z6Ulc4UkJzYXU2NF9hdm15TDFpOTNsX3VnLUN1c0lNUmcyMnVJd09OcFdQd3BTNHFKeG1nUWhaOGVxNklsMS1HUXhnLXY2Y0tPMjR4a0k0RG9OQUMyYUxEZWZjRG5JdEU4NTNVVUZ3M1BCWWRGNElmZnNmLUt5cVNFSlY?oc=5",
+"d": 1797661740,
+"to": "Roma, un tappeto di foglie da Prati a Testaccio fino sul lungotevere: squadre Ama «liberano» 50 strade",
+"so": "",
+"lang": "it",
+"seen": 1797663741
 },
 "a4a14df1a2bd": {
 "id": "a4a14df1a2bd",
@@ -18518,6 +18579,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "robotica"
+},
+"f51189499a1d": {
+"id": "f51189499a1d",
+"s": "hackernews",
+"u": "https://chalmovsky.com/posts/contabo",
+"d": 1797603045,
+"to": "Contabo got pwned. How bad is it? They'd like to know too",
+"so": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 314 Comments: 81",
+"lang": "en",
+"seen": 1797663741
 },
 "f54128ca3bfc": {
 "id": "f54128ca3bfc",
