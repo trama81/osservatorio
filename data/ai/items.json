@@ -1022,6 +1022,16 @@
 "lang": "en",
 "seen": 1797654740
 },
+"0c19861d7e33": {
+"id": "0c19861d7e33",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEU1RmRkVU1ITUJwSk5FRjR4emxRR2p4dVh1UzN1S2xBckU3Nkp4NUdBQVlOT2NNQ2tzaENySGYtY3NrZEtPcWlKSGRVZW1LY0NEaVNHWlFYLVBfQXhXWU9FZ1daNkxjdWQxTGNhd3hGN05YWjBkYzhCZnFyWV9xQ0Q0S0NsTFFPVGw0?oc=5",
+"d": 1797447406,
+"to": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "0c408eb57745": {
 "id": "0c408eb57745",
 "s": "hackernews",
@@ -3098,6 +3108,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"26cad9538363": {
+"id": "26cad9538363",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMllOY1pUdWc3eFdhRnh6eklEZmZIQ2xqQ1BVY3ZBaVZnVlhMTi1GOFdkcHo0dUY4SDJFZ0FFYWVDRENCZzJBajB2MnlScGNZcmhnUUFzVnRKN1hKczBhTnBhLWVZdmNSVVNKdHcxa1FKZVJ4T1p1bGItaXE4QmNVajJvQjlZR09neDlyTDFIZW03WGsxaXpySlZDdzU5ZmdBMUh6ZnhtMVBBdw?oc=5",
+"d": 1797442666,
+"to": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "26ffa5fc38c9": {
 "id": "26ffa5fc38c9",
 "s": "anthropic",
@@ -3179,6 +3199,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797667361
+},
+"27fc3a1ac77b": {
+"id": "27fc3a1ac77b",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PeHAxNnhCREJ3aHh4LXlidk9QVFRjUXZFRDNHbGZDb0xRSEdnQVg1Zkxoa3JoQWxYU3dzMkYteTBaUHoxbHN4Sms1a25ocVp4TjZ4VVRvWWdCSHczemoyeHI1SDBKQQ?oc=5",
+"d": 1797674897,
+"to": "AI Data Centers in the US",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "business"
 },
 "2823d63cdd31": {
 "id": "2823d63cdd31",
@@ -3491,6 +3522,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2c22115a6f49": {
+"id": "2c22115a6f49",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlM3TlduTWIwRUFvN0VxUkRvX3E4eXpmdnBLcjJ0UGpkdmFFNnVROWxQZFpRLVJybjVtWlJyOWtYM2E4QVJISlh1T2UycEFoeGRoNThaYVFwazBGNGowS0ZBQkZDSHY3TFQyRWw1WVpEREk0dm53bGQ1T2trV0xYN3VGX3JKa3ZUa2ItclgzOUlkN2tVbGpPLVEwTmpzLVEwMDlVNzdHOWU0ZTRndF9MbF9hdThvRmFIZklj?oc=5",
+"d": 1797597469,
+"to": "EXCLUSIVE: India weighs $3.6 billion plan to get airlines buy locally made smaller jets",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "2c22c277e804": {
 "id": "2c22c277e804",
 "s": "mitnews",
@@ -3700,6 +3741,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"2e8dba6c68a8": {
+"id": "2e8dba6c68a8",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDB2VDFURk81dU1fWTdaRkJNU21NdXkwSUdPTXA2LUFoQUFybDhfRC12Tm90RlFpNUFDd251ZnZIOHF0Nk42cTFJejhrU1VkVzAtLUtQaWdBay1ZYkJ2MTZpM1RxNnlORTFkZzZtN0VhNFk4bXNvdVhnOTNzS0xVRkdiVUNDcGFyQ3VpMEZvZU16dUY1RF83T1FlNXNYSUlsZWdueU11S1JZdjNqVFVaaQ?oc=5",
+"d": 1797590803,
+"to": "Catalan separatist leader Puigdemont quits regional parliament",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "2ec418bebd5f": {
 "id": "2ec418bebd5f",
@@ -4340,6 +4391,17 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"36b92f5bd8c6": {
+"id": "36b92f5bd8c6",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vQ090N3NTV0t6MlhBMFh6WTU1c25TcWhJUGU1Y09zeUIweElTSFkxMjlrYzRBT2VHWW5CMENkbnRNUjdsZzZBT1hPTG4yV09SWU9XX2dyODNlR1k?oc=5",
+"d": 1796198400,
+"to": "RoboDojo-Sim (LLM + harness) – Benchmark review",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "evaluation"
+},
 "36cfbbb79406": {
 "id": "36cfbbb79406",
 "s": "wsj",
@@ -4390,6 +4452,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "altro"
+},
+"379bbc2d9269": {
+"id": "379bbc2d9269",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13MWF2NGlvc1ZTcWhxb1NybDgtaHNCT2ZaamFyREdyeUM1Qk16eUtfRzdTc3NtS3VJck41TUxSLVRNWTJqTXpaZl96QjBZWkRUZDg4VnNma25HZENOUjRPTVlSa1FkbVdDMEJ5b1lyS2FkV1RTcGd2QTFpWDc?oc=5",
+"d": 1796828817,
+"to": "Can I turn off output marking?",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "37e2b0d2c2bf": {
 "id": "37e2b0d2c2bf",
@@ -6388,6 +6460,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"500226d16cd6": {
+"id": "500226d16cd6",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFdINEhYU0l4c0lEM2hmX0FxYVVLTXNSSkhFaXJLdThScUtzUWhwNUVtYzRJZFNzZ3pjUTlDR1A3SzhmX1lDRmpOTW1ZbDZUaTVGLVM3ajBvNm41Q2MwSlMyb3c1eWg2bGNFczZETkVEdkFNa3c1aVk5LUJkMUpfaVkyVlhyVl9FYjRmbHU3d1V5X1dZbXVV?oc=5",
+"d": 1797443129,
+"to": "Thousands Flee by Sea as Anti-Gang Assault Compounds Crisis in Haitian City",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "500581e8b250": {
 "id": "500581e8b250",
@@ -9836,6 +9918,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"7c2ad8303832": {
+"id": "7c2ad8303832",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkxTMS14OGIyMmpBdGJrMmtwWDZ2QVVKa3lBX3FLZF9iOGtNZ3p6d3RXN2RSbXBuZkt2V3JhN0k4bExZYjhQX0xuNmxxNDdldWFvTjNkcGx4RDdvNUtYUTdDX0Rsc2pwVlJ5TlZEUXFRZG9UOFFtNXlXeXd5Nk9xSTBqRllGaU9weFlYaWtySDZlcEdVMDRKZmx2cVZlZGRWUGFtVzlJS1pOcThtOWlPUw?oc=5",
+"d": 1797506040,
+"to": "Republicans confront their Gen Z problem at conservative youth summit",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "7c3445573393": {
 "id": "7c3445573393",
 "s": "reuters",
@@ -10191,6 +10283,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"80be1636b9a5": {
+"id": "80be1636b9a5",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDB5RmNNMkdfYlBmbEh3MzZoclNCZ2FIUlZ6QUpwVl9UZFNzRGVERXVVU0tqSWlrZFd2Q0lTWDA5MU1kQ1ByZzE0OGVoZjRUQ3RIbmpOZGtGVlN6T0NKbVBFeXdKcENMU21hZjlMcnBQQllMdE1yazVicmZFejRfM2tSZXRiVkxweWc?oc=5",
+"d": 1797627088,
+"to": "Feeling Trapped by a Hit Record, Duncan Sheik Found a Home on Broadway",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "80cef108160e": {
 "id": "80cef108160e",
 "s": "axios",
@@ -10284,6 +10386,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"819cb09b5dba": {
+"id": "819cb09b5dba",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KT0R1RmVxOUxoNktaenlBX3NwbFZGRk5paTMyQXV3XzZmcS0tUXRoY3dEZWtVZXFMX3JNUnZ2cjN5X2tTVHVkbmhkSHBQazA2MUxuZU1PYXV5V0k?oc=5",
+"d": 1797674898,
+"to": "AI Data Centers in China",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "business"
 },
 "819f28e69b8a": {
 "id": "819f28e69b8a",
@@ -10923,6 +11036,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8cec9bc07dfa": {
+"id": "8cec9bc07dfa",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00U3hWZlF0YmswZGtlTVJndk0xQmJTMjlGRC1QaGtnZ0dVY0ZRTVdlNEYzeUpaUjlXdFF6SlphSHpYendyZHlsd0FaVEpKa3pvSE1pdVZ3OEd2VndxNEpraF9iRDVKTlB5VHlGUmNfdFkzNmQyRmg3cmF0MA?oc=5",
+"d": 1797501665,
+"to": "The Books Times Readers Were Most Excited About This Year",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "8ced7af171d7": {
 "id": "8ced7af171d7",
@@ -11724,6 +11847,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"97b9b8ee7ccf": {
+"id": "97b9b8ee7ccf",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUhmVVUycDhWMm5VdlA0ZkNjYnp0VUFaZHV5TWxsZGRpamNITmdXd2Vac2ptblZ0TnhnbFlNOG9WRmVnR2RxVW9HTmVHTXNVSnE3RnJEaHJSaGphZkduVk92YkY2dXk1bmpRQ2ExSk4ycnJyNzVFZnFUNGdhZE1HYnZVcUdBQzlzSHZUbmtEMUZQWUMyS0E?oc=5",
+"d": 1797506100,
+"to": "Opinion | America Needs a New Return to Normalcy",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "97ba8ca4feab": {
 "id": "97ba8ca4feab",
 "s": "anthropic",
@@ -12340,6 +12473,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"9dd092ee7a09": {
+"id": "9dd092ee7a09",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkhUWXJsVjl5endybkpubW5OVjM4R090R1RWTzFGcFJSTG4wR2ZZYlhpRW05MnV0VTExS3B6OTFWcG9iNzRPNG41N0xUX2hjelJTRjBwQk9RSUZUN0dvb2F2dXBUd3ZVbFVLXzJ6VnZUbnlSa05qZ1NPbzBjVENhaGdqVUpNT041LW1nYVVXaw?oc=5",
+"d": 1797438926,
+"to": "Set up and publish your sign-in app",
+"so": "",
+"lang": "en",
+"seen": 1797676337
+},
 "9dddeb89e408": {
 "id": "9dddeb89e408",
 "s": "deepmind",
@@ -12735,6 +12878,17 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"a41f538b7eca": {
+"id": "a41f538b7eca",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMWVmLWFWa1hlSWxJaGtWVlMwMGtGR2Rsb04wLWx5SjJ3WERfUmR2SnJNUGFFNUVpTjhRYVIwbUVJZ0ZQVWFSbEJsWU1yNzdCSnNVSjB3U1ZaSzJ0NmVBcUdGbHBPUDgxTG1fU056cDk?oc=5",
+"d": 1797674898,
+"to": "Model similarity documentation – Appendices",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "ricerca"
+},
 "a436e4c384e3": {
 "id": "a436e4c384e3",
 "s": "importai",
@@ -12830,6 +12984,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797608841
+},
+"a573ccd8cee7": {
+"id": "a573ccd8cee7",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OEg3UkpfMmlELUFHNFF0Y21uVHQwMEdtNWF6WlB5eVRUR0RicTBzU1lrWjg0d1ptb0FGQXhvOUpnY29SQmxScnpJeTZhYUNwN3VUSlNSX0pCdzlYb2hv?oc=5",
+"d": 1796025600,
+"to": "APEX-Agents v1.1.3 – Benchmark review",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "evaluation"
 },
 "a5ca2d94d740": {
 "id": "a5ca2d94d740",
@@ -13019,6 +13184,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"a7f53bc493df": {
+"id": "a7f53bc493df",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE42d2YyVkVXTV9IYldYdzd2VnZCcUcxNHJKUHk0alN6Ylo1Y0lzdnd5ZVZRRUhmajlVRXpveGQyN0VITC1ZRk9LMHdHR05OZUZuU2xYcFBxMHFuMXU4MU5sdlBHdWxITUhrQ1MybktiTEJ3QQ?oc=5",
+"d": 1797632673,
+"to": "Model similarity documentation – Methodology",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "ricerca"
 },
 "a86a87e2bac1": {
 "id": "a86a87e2bac1",
@@ -14327,6 +14503,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b956f0276bef": {
+"id": "b956f0276bef",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Za0txT2tycUxzeXNCazlXcnA4dTMweDRMRDVpeGpiZmZwNk9OSFhMbkVCTTdxZDlIWF9UUWptcUxiZUxSME1JODFHa3Q0T0xJb0Y1WjlTN3BUXzJpMldiQnk0SW1vSlVqQVFMYjJ1U3YtT1BiR0Mydkhn?oc=5",
+"d": 1797390116,
+"to": "Benchmark Reviews documentation – Methodology (rubric v1.0)",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "evaluation"
+},
 "b987c4ef1e3e": {
 "id": "b987c4ef1e3e",
 "s": "garante",
@@ -15028,6 +15215,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"c32107bf63ba": {
+"id": "c32107bf63ba",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTZtd01iaVZhZ2FtS1hjRHRwb3l1QzVoQ0liRFBiSUtHVlBBamxodUxhMTFHeWhyRnNDTkxaMVBuZU9QMFN2NFlwQW0yQmF0QjRodU1WZEZCekRBbEhSY01YdlZjQlJEX3F4RU4yQ3NETTlQUTBxVGJhY1BRRUc1eWRtMEthTWV3YVBwOWtNV1c0NGU1VE9teHlSb0t5dmhQNnVudnR5ZVl6QkxYTVg5OG4yM2FGd1JBZVE?oc=5",
+"d": 1797534576,
+"to": "US records first net migration loss in more than 70 years, Census Bureau says",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "c33dcce604fb": {
 "id": "c33dcce604fb",
@@ -15874,6 +16071,17 @@
 "lang": "en",
 "seen": 1797598538
 },
+"cf1cc1eadb3d": {
+"id": "cf1cc1eadb3d",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWlBydWZ0cXN3dGV1TGxreWtoMnFHQmZqckFSanJaRjhlZU1ZN3BFOUgtWFBsNjl6cEZyRnNoeVBsaEdwN0VuWkhEbmI5dUY4X1dlQmZmUXVLdw?oc=5",
+"d": 1795420800,
+"to": "HLE-Diamond – Benchmark review",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "evaluation"
+},
 "cf2726bcb266": {
 "id": "cf2726bcb266",
 "s": "mistral",
@@ -16042,6 +16250,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d08c0f2825ce": {
+"id": "d08c0f2825ce",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yTDJvZWFVZk5ZNVZoVk0wWVBkUXQ1NkVGbzRCeXFjTzF1Q19ncC1UM0d5cTBWRDctcDgzT055ODZ2aTFOYnJLMmNsMkk5clNON2c?oc=5",
+"d": 1797674897,
+"to": "Filip Trhlík",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "d0b03db72369": {
 "id": "d0b03db72369",
@@ -17178,6 +17396,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"dee91d399ba0": {
+"id": "dee91d399ba0",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmE0eG5Bb0RoQUhVNThZWnNTcjZiSEpuNlpHUXc3cWVCSnotSlJ1WmtXSGM0ZTdselBLMG5yc3ZzVlZZQlA3X0J4NHpNckVwbG1ack43c0dsUXJmMS1DZkpzUmZrOTk1NVVRcGlCdk5ETzJ6VGU2U0pLbFI1MU5sQ1VsU0dJQ19r?oc=5",
+"d": 1797537604,
+"to": "Opinion | If Scaring People on Climate Change Didn’t Work, What Will?",
+"so": "",
+"lang": "en",
+"seen": 1797676337
 },
 "df185622f887": {
 "id": "df185622f887",

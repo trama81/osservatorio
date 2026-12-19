@@ -7852,6 +7852,17 @@
 "seen": 1797593707,
 "ac": "policy"
 },
+"f10f7ac18e96": {
+"id": "f10f7ac18e96",
+"s": "stacker",
+"u": "https://github.com/r3drun3/loop",
+"d": 1797675821,
+"to": "loop: an agentic offensive framework running on kubernetes",
+"so": "",
+"lang": "en",
+"seen": 1797676337,
+"ac": "altro"
+},
 "f1469dc3e23d": {
 "id": "f1469dc3e23d",
 "s": "coindesk",
