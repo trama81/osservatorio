@@ -698,7 +698,7 @@
         onclick: function (e) { if (dragJustEnded) { e.preventDefault(); return; } if (!on) switchTopic(t.id); } },
         h("img", { src: t.icon || "assets/icon.svg", alt: "", width: 28, height: 28, draggable: "false" }),
         h("span", { class: "topic-txt" },
-          h("span", { class: "topic-head" }, t.br ? h("span", { class: "topic-br", text: "breaking" }) : null, h("span", { class: "topic-name", text: t.name })),
+          h("span", { class: "topic-head" }, h("span", { class: "topic-name", text: t.name }), t.br ? h("span", { class: "topic-br", text: "breaking" }) : null),
           h("span", { class: "topic-sub", text: sub || "\u00a0" })));
       b.style.setProperty("--t-accent", t.accent || "var(--accent)");
       box.appendChild(b);
