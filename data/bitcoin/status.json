@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 66,
   "ok": true
  },
  "cftc": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": 1797706945,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 40,
+  "ok": true
  },
  "cryptonomist": {
   "down": null,
@@ -116,7 +116,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 21,
+  "n": 22,
   "ok": true
  },
  "glassnode": {
@@ -126,10 +126,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1797708744,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,

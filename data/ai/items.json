@@ -351,6 +351,16 @@
 "lang": "en",
 "seen": 1797634943
 },
+"034e4b296140": {
+"id": "034e4b296140",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+"d": 1797685932,
+"to": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+"so": "",
+"lang": "en",
+"seen": 1797708744
+},
 "036a5d8cffea": {
 "id": "036a5d8cffea",
 "s": "artificialanalysis",
@@ -1238,6 +1248,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"0d2d2094a35b": {
+"id": "0d2d2094a35b",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RQXA2REFNSDNnVm41S3BVYk1zOUdkRHZ0ZTNrMFpmNDd2b2hYNzJaR256Wmo4eEFYRWxjMGVTU2dmdlNMaVZrWDZNSWhrVTNEZVlaTmdZVTBpYm1oUmdkTmFIM2VVSEh4cnRWOE5lN1lXbVhpSVFuM19xOFpmUQ?oc=5",
+"d": 1797687507,
+"to": "AssemblyAI-TTS-1.1 API Provider Benchmarking and Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797708744,
+"ac": "evaluation"
 },
 "0d434d957786": {
 "id": "0d434d957786",
@@ -7375,6 +7396,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"507792b0f491": {
+"id": "507792b0f491",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOY2pjYzB0eVlSNG5YNU1yUVZ3ejk3Q0ItRGt1RjdlZ3RvMHBUZWM3dm9YTWVfYXJGY3ZCbGZuOVNBLVJjNWhBdlI4ZUczTWVGcERvSWl1U0JjNmQ1cHN4TDI0VzIwN3VhLWY2cXAtWXdNSVRUYUoxUUFkWEZROXpWR1E4VWRfZ1JsZGFQQzNGWi1lY0JkcEFBbkllNzB3Ql9XckdHYWFFazVXdVlRblJqbTcwQ1h2S292RGJfZzRENlJUY19KWjV6RER4QTRRZVpDTFJiLW82NW9sV2l1bV84cERlVjVScFpKQXF6R3A0YktDbWtpSVFHcHIwQXl5N2JIRllNOENlMUtGT0swTW1wWQ?oc=5",
+"d": 1797665014,
+"to": "Gromo, i vigili del fuoco imbragati e sospesi alla fune per liberare i passeggeri della seggiovia: l'esercitazione",
+"so": "",
+"lang": "it",
+"seen": 1797708744
+},
 "509e8f1de219": {
 "id": "509e8f1de219",
 "s": "reuters",
@@ -12109,6 +12140,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"87c17ee81ac2": {
+"id": "87c17ee81ac2",
+"s": "hackernews",
+"u": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+"d": 1797687002,
+"to": "The Wastefulness of Tech",
+"so": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 349 Comments: 227",
+"lang": "en",
+"seen": 1797708744
+},
 "87d8a7c08845": {
 "id": "87d8a7c08845",
 "s": "nyt",
@@ -12773,6 +12814,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"91160995abbe": {
+"id": "91160995abbe",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0TFRZdnJfSGpkbmtZM1JfYVhsMHEwVmZEVXhzaWhiVEVTNnR0R25hYlN2TmhTQnlWSmtGcDlYVHd1cDdoYzlZYVllN2NKd1psOE51WmpCbWxERHRDSFJ0LWRPRl9XcklNSXc?oc=5",
+"d": 1797658560,
+"to": "Privacy mode for Personal Finance is now available",
+"so": "",
+"lang": "en",
+"seen": 1797708744,
+"ac": "prodotti"
 },
 "911a516d8834": {
 "id": "911a516d8834",
@@ -14459,6 +14511,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"a3677fe8d3c1": {
+"id": "a3677fe8d3c1",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3loMGZXWFJQVkxadmxvcGU0NGFnTzNGUTliYThrbHpXVktUbzNLYnM5dGwtS2hIS25zUHVIV1FLUGRfYjAyQy1nNE1ZVUduOGpBM0N3ZVRMZ3pQanpGUFBwU2pwQmJEVjlXS3NhdkxEOVNtSGNqQ0NBYjAwQVdMTDQ5T1M2WlYyYzZhVkhUQ1ZpVTJDN3k5cjJ3TQ?oc=5",
+"d": 1797707833,
+"to": "All roads lead to Austin in the country's driverless era",
+"so": "",
+"lang": "en",
+"seen": 1797708744
 },
 "a38d88ad29fd": {
 "id": "a38d88ad29fd",
@@ -16499,6 +16561,16 @@
 "k": "aggiornamento"
 }
 },
+"ba02f5283459": {
+"id": "ba02f5283459",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR01iSk1tNEZDNGFmV1hVNnBNRlJtV29ZV2hiY0N1Wjg5cGtuLVRTalc2LWtmR2hvaHN0MWVpaHRDQ2xZZmZYS2hSM2Q3ZjRrbzlwX1ptZjFZN0FERTU2RGt2Wmd4MWR5UXV4a25Ia0VCbXdGWGhwbUlycXZfQWVWSjVubXlFZw?oc=5",
+"d": 1797637626,
+"to": "Gemini Helium vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797708744
+},
 "ba2aeecae33d": {
 "id": "ba2aeecae33d",
 "s": "hfblog",
@@ -17381,6 +17453,16 @@
 "lang": "en",
 "seen": 1797656539
 },
+"c4f76054863a": {
+"id": "c4f76054863a",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTM0TlhmeGxodFk1UTFFY0Ryd0RBTmlETGlndmsyNGw0bWpfV0EwcVlEZUFqZXlQbGxXMElYZkZyOWRLd3JuTlo4VEJTNXRzZFJKRnNrNG1MX2pady1QX0g4YkdGMGR3VUc5Yk1oZFN6NnpXZkdIZWlmbU5ibjhlaHJDS2VOUnBrLVBj?oc=5",
+"d": 1797701186,
+"to": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+"so": "",
+"lang": "en",
+"seen": 1797708744
+},
 "c53532ae1573": {
 "id": "c53532ae1573",
 "s": "politico",
@@ -17651,6 +17733,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"c92d92b610f7": {
+"id": "c92d92b610f7",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
+"d": 1797707702,
+"to": "How TSMC is turning Phoenix into nation's microchip capital",
+"so": "",
+"lang": "en",
+"seen": 1797708744
 },
 "c93139ec5934": {
 "id": "c93139ec5934",
@@ -18028,6 +18120,16 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "societa"
+},
+"cd2dd866f261": {
+"id": "cd2dd866f261",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5",
+"d": 1797674550,
+"to": "Australian retailers Kmart, Aldi disclose cyberattacks",
+"so": "",
+"lang": "en",
+"seen": 1797708744
 },
 "cd490a068df6": {
 "id": "cd490a068df6",
@@ -19737,6 +19839,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797612445
+},
+"dfa0c51f79ed": {
+"id": "dfa0c51f79ed",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnNvSDFGNXRjOW1WOTBIQ2htLUg1cDBjdlcwWTM3WTlDdXFsUmJkQ2VSLVpXY1Q3eUZ4QUI0cmhNX0tMdm9TUEZzWmNtUWpETmozaTZwdjZKZUR5cDV2R0k3V2c5RF9YYkgtUDB5QWdUMlI4Y1doX0dPRHllNUF1dUdIMFZnRU1FaVZvNjA0emdzaWRvSWhHVHFmdldRSGY4bk1JRV9SeU13WHRwMlpta2hubjZfRFU4ZmhCYVJqZHpDdGo5?oc=5",
+"d": 1797645317,
+"to": "Set up and manage the new unified Claude experience for your Team organization | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797708744
 },
 "dfe824cb8f89": {
 "id": "dfe824cb8f89",

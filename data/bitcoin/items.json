@@ -1967,6 +1967,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"33e18e3aebcb": {
+"id": "33e18e3aebcb",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+"d": 1797708612,
+"to": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+"so": "The coalition’s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797708744,
+"ac": "etf"
+},
 "33e5222c5100": {
 "id": "33e5222c5100",
 "s": "theblock",
@@ -3191,6 +3202,17 @@
 "seen": 1797606164,
 "ac": "sicurezza"
 },
+"5a4d2ffe3811": {
+"id": "5a4d2ffe3811",
+"s": "stacker",
+"u": "https://stacker.news/items/1633614",
+"d": 1797707481,
+"to": "My NBA 2K25 Team",
+"so": "",
+"lang": "en",
+"seen": 1797708744,
+"ac": "altro"
+},
 "5a6c9976d2b2": {
 "id": "5a6c9976d2b2",
 "s": "galaxy",
@@ -3560,6 +3582,17 @@
 "seen": 1797598342,
 "ac": "altro"
 },
+"63738e125434": {
+"id": "63738e125434",
+"s": "stacker",
+"u": "https://stacker.news/items/1633567",
+"d": 1797702525,
+"to": "Secret to success in life- Just lose your phone",
+"so": "",
+"lang": "en",
+"seen": 1797708744,
+"ac": "altro"
+},
 "639be42d4add": {
 "id": "639be42d4add",
 "s": "stacker",
@@ -3610,6 +3643,17 @@
 "so": "Per Forbes è ancora una volta Giancarlo Devasini il più ricco d'Italia, per Bloomberg no. L'articolo Chi è il più ricco d’Italia? Per Forbes è Devasini, Bloomberg gli attribuisce 40 miliardi in meno proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797701541
+},
+"65050b67350c": {
+"id": "65050b67350c",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkpzdGMxZk5LNW5XVTJkR29xNUNCX0pXcHJ4aHFfdlNPUnd5MGEzNG54c1Ztamx1ekJFZWJGQ3NZbFh1NnBPR0dERTh1eEdOV1RRN0Q5LWQ5RE01dmdNNlE2M012MUFqRDExekVxSEc5Vl92UmlGcTJRNTBOSFFJaWt2cW10bWdjQ1N1REJza1UzMFJsRjVDWDBn?oc=5",
+"d": 1797705004,
+"to": "America’s Energy Bottleneck Is Forcing A Race For The Arctic",
+"so": "",
+"lang": "en",
+"seen": 1797708744,
+"ac": "mining"
 },
 "657cbfc1ea4b": {
 "id": "657cbfc1ea4b",
@@ -5759,6 +5803,17 @@
 "lang": "en",
 "seen": 1797685342,
 "ac": "altro"
+},
+"a60b1911d180": {
+"id": "a60b1911d180",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833",
+"d": 1797708534,
+"to": "SoK: Waystone, Hashcover, and HSM support",
+"so": "Hello all, In July of 2025, James O’Bierne and Sjors Provoost had the following exchange on the bitcoin-dev mailing list (retrievable at https://groups.google.com/g/bitcoindev/c/5wLThgegha4/m/HnH4UL9-AQAJ ) : jamesob: One concrete impediment to Taproot adoption among custodians is the lack of native HSM support for the Schnorr signature…",
+"lang": "en",
+"seen": 1797708744,
+"ac": "protocollo"
 },
 "a6575c5bdac7": {
 "id": "a6575c5bdac7",
@@ -8738,6 +8793,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "governance"
+},
+"f447a71664f1": {
+"id": "f447a71664f1",
+"s": "galaxy",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3BKZl94cGNza1JCOEtuWlRIZ0dEOW5pbVJseUo4d1pZei16MkFxX0JGcVRWcFEwYlFlY05HOW5aVFpCSXZMR1dfUWxzREpWb2pfYllPQ1dxMUlaLUVkbUVPX0hhbk4tZzFLdGtvTDZpc2xYNmFSN2d3OGpwS0NpZzhrN0g1VFRuLW85a1ZFMnJtSlVlR0VIV3lLQnJwdXU1NUxyNUI4MF8xd3dYMk9hTTNRNmtVWjF0bkE?oc=5",
+"d": 1797015132,
+"to": "Inference Market Structure – Part 2: Compute Commitments and Serving Margins",
+"so": "",
+"lang": "en",
+"seen": 1797708744
 },
 "f477f8502d44": {
 "id": "f477f8502d44",
