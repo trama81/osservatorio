@@ -1361,6 +1361,22 @@
 "seen": 1797685342,
 "ac": "altro"
 },
+"223d3acd6029": {
+"id": "223d3acd6029",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+"d": 1797705043,
+"to": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+"so": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797705161,
+"ac": "mercato",
+"ev": {
+"d": "2026-12-24",
+"t": "Scadenza opzioni Bitcoin su CME e Deribit",
+"k": "scadenza"
+}
+},
 "22887545355e": {
 "id": "22887545355e",
 "s": "theblock",
@@ -6923,6 +6939,16 @@
 "seen": 1797629542,
 "ac": "etf"
 },
+"c5122c5d5b5e": {
+"id": "c5122c5d5b5e",
+"s": "theblock",
+"u": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+"d": 1797705141,
+"to": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+"so": "",
+"lang": "en",
+"seen": 1797705161
+},
 "c53b9be48fd8": {
 "id": "c53b9be48fd8",
 "s": "ldk_rel",
@@ -7071,6 +7097,17 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "macro"
+},
+"c8674f293dc3": {
+"id": "c8674f293dc3",
+"s": "stacker",
+"u": "https://twitter.com/mark_k/status/2134189805395120497",
+"d": 1797701755,
+"to": "Anthropic is becoming one of the greatest threats to scientific freedom",
+"so": "",
+"lang": "en",
+"seen": 1797705161,
+"ac": "altro"
 },
 "c87ffcecf7e7": {
 "id": "c87ffcecf7e7",

@@ -3834,6 +3834,16 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"2c2da416149c": {
+"id": "2c2da416149c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEZ3X0tPRXBkejh0UEZxUWE3TXp0SVJBMXhxVWFLR0ljcDJsZ3NRbW9FelZlakZBbHdISmdJUW1vUkR4a3NkUVdkTVl5U0t1X3JYbWtaOEJxOVNQb2MwQUxFQi1QQnZlQThDTFRsYWRxWVZQLWNscW1oLUV2ZjdjSUtGOG42NlZGZG4xRHpMUXN4RlQ2UFV0QlFDM3RkcWgtbHdhVzNnVDZGTDVKU0pkWkpsa3VMbHc?oc=5",
+"d": 1797664893,
+"to": "China summons city officials over alleged sale of sick pig meat",
+"so": "",
+"lang": "en",
+"seen": 1797705161
+},
 "2c3f6a79abfb": {
 "id": "2c3f6a79abfb",
 "s": "mistral",
@@ -4919,6 +4929,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"3962ca7fd16c": {
+"id": "3962ca7fd16c",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTVVY3lQdk1ubVdjTUI3bjUtdVFOLTRQemRnWXlXQ0R2N3NwekpuZzQxR28xWFA5eDRfTVNBUWNteW0ydHd0bG93cW1SVElTNGVqRDM1cWhoNkFMUnVxdFRBQUZmVzVuVXJDMUozWlVBcDI2WlFfQWpmbHdNMlpIYXBEVzVZTi1obTZwZi1GNmVVcloybVdJZjJHVWhKcFhfUnBJ?oc=5",
+"d": 1797626788,
+"to": "Frederick Wiseman Captured How Absurd and Beautiful the World Can Be",
+"so": "",
+"lang": "en",
+"seen": 1797705161
 },
 "39921a2b8546": {
 "id": "39921a2b8546",
@@ -13872,6 +13892,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"a123c3cfef34": {
+"id": "a123c3cfef34",
+"s": "hackernews",
+"u": "https://opendingo.com/research/2026-11-popular-websites",
+"d": 1797657430,
+"to": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+"so": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 344 Comments: 176",
+"lang": "en",
+"seen": 1797705161
+},
 "a12fdc745bb1": {
 "id": "a12fdc745bb1",
 "s": "reuters",
@@ -14251,6 +14281,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797631342
+},
+"a659ddd90cbc": {
+"id": "a659ddd90cbc",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+"d": 1797698057,
+"to": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+"so": "",
+"lang": "en",
+"seen": 1797705161
 },
 "a66e2caba297": {
 "id": "a66e2caba297",
@@ -18222,6 +18262,16 @@
 "seen": 1797598342,
 "ac": "media"
 },
+"d56016fc7156": {
+"id": "d56016fc7156",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjQ4b21ja2pHbXhUZ0lweFZ3aGJMczZVY0pic2hGdUpmUm9wNUdYOGRWaW1HNmxVMU5PVHozZ3lWMlFYcUs2bnFjYTRHNWp6b1pldUtIY0M5enQ0UXBtSUhQNkIySzFVWlJtd0lCR3owSU1GVTJZR1JCNmkwbjVwVm5uM1lMRl9GUGNLdWJaRQ?oc=5",
+"d": 1797634481,
+"to": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+"so": "",
+"lang": "en",
+"seen": 1797705161
+},
 "d5647c7ed4db": {
 "id": "d5647c7ed4db",
 "s": "reuters",
@@ -18284,6 +18334,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797703348
+},
+"d608a5b0482f": {
+"id": "d608a5b0482f",
+"s": "hackernews",
+"u": "https://github.com/the-shop/mitnc",
+"d": 1797696891,
+"to": "Mitnc – MIT for everyone except Anthropic license",
+"so": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 537 Comments: 179",
+"lang": "en",
+"seen": 1797705161,
+"ac": "business"
 },
 "d60c1e1db558": {
 "id": "d60c1e1db558",
@@ -21907,6 +21968,17 @@
 "lang": "en",
 "seen": 1797638541,
 "ac": "business"
+},
+"ffc77e563fa0": {
+"id": "ffc77e563fa0",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTmpqYzdvbUw0bG5ONnVYZlRpalNxeTNHand2QkcyUDNqbkZqSzRiaThtR0JOTmlzOUszakozRThuRzBvYkhSSjZUQklGa1ZQVkVRTTFyS2dnU3d4MEU1dURZb3A4ZzZlNThscEQ0VER0VmhvR0xITkpVX1BNVEpGMGVyUVo1X2dVSUoyUEx2VzVDUmI5OHNibGVpYjcyVkhhbmNBODFRcHhUekdLd1VCbmFxUU1XT2N4Q3lDU3lXYnNnYklpY2JGVlIzR2Z0Ui1mZFBnSXhreGhCN2VfRFFQWngwR1BDZHpxT3JQZkk5bkNNdUZrUnBsa0ZhUnYzdEZhRWU0ekJPX1AtWGFtWFNUaHdSbWRteVFxYnVXazE1c3p0a2dxNXJrU1RQdVotdVF6aS1Ea3dER2thaUlLVnJrQ2tGY0ZKSmY5NU15UlNn0gHTAkFVX3lxTE90TU00d2VabjdiWlFaVkVEVzZSSWpiQkhsOTd5MWUtWFp2TTBUTFhFbldzZDZXN0pvSFh3Mlo0NDhTa29DWldhU3JvN0lXWHhlQUZmS2tUdjk3VUd2UklSbHJGYkZXdWo0TWpHME1oa0VrSlN3a1drM01qblZUNUFjOGt1eGZJdGtOcmFFdTRJWTFGT3A2TXBXaF82UktmMzBZTE5wWjlrUGV1d2c2Q2FrVzdJUC14NllCd2d0bnJvWkJsZ05WZGNueGpCU3pHZGttS210MHNjRUd0R09Bd252QklYa3VTQ2RUT1pYcUMwRzg3dFNUTjVWamhiT2RKS2E1a0R2WEplQ0xNSHJoOTY3TUpuaWNDYzdGc19VR3E4eXM1SDgyWkROdWpXVkRreXo3Z2dxVHpINDFYMnVEeWxNWG94NXF6WTRGUGRHejFiX21vQQ?oc=5",
+"d": 1797699578,
+"to": "Francesco Piccolo, chi è il giornalista di Salerno arrestato per l'omicidio di Walter Avallone: il web, la tv, la passione per l'AI",
+"so": "",
+"lang": "it",
+"seen": 1797705161,
+"ac": "societa"
 },
 "ffda3fa6bfe6": {
 "id": "ffda3fa6bfe6",

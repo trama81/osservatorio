@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 5,
+  "n": 6,
   "ok": true
  },
  "core_rel": {
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 33,
   "ok": true
  },
  "fidelity": {
@@ -180,10 +180,10 @@
   "ok": true
  },
  "theblock": {
-  "down": 1797703348,
-  "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "thn": {
   "down": null,
