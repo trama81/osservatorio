@@ -70,8 +70,8 @@ Business & Economia, Società. Una regola di scarto può valere solo per alcune 
 
 Solo chi ha accesso in scrittura al repository può farlo (i visitatori del sito no).
 
-1. Apri il `sources.json` dell'argomento, es. [Bitcoin](https://github.com/trama81/osservatorio-bitcoin/edit/main/config/topics/bitcoin/sources.json)
-   o [AI](https://github.com/trama81/osservatorio-bitcoin/edit/main/config/topics/ai/sources.json), direttamente nell'editor di GitHub (anche da telefono).
+1. Apri il `sources.json` dell'argomento, es. [Bitcoin](https://github.com/trama81/osservatorio/edit/main/config/topics/bitcoin/sources.json)
+   o [AI](https://github.com/trama81/osservatorio/edit/main/config/topics/ai/sources.json), direttamente nell'editor di GitHub (anche da telefono).
 2. Ogni riga è una fonte. Per aggiungerne una, copia una riga simile e cambia `id`, `name`, `badge`,
    `site` e `url`; per toglierne una, cancella la riga. Il significato di ogni campo è in cima al file.
 3. Premi **Commit changes**. Il workflow parte da solo: controlla il file (se c'è un errore, ad esempio
