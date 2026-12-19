@@ -167,12 +167,12 @@
     var markRead = function () { if (readSet.has(it.id)) return; readSet.add(it.id); LS.tset("read", Array.from(readSet).slice(-3000)); if (settings.dimRead) { el.classList.add("read"); } };
     var dot = h("span", { class: "dot" }); dot.style.background = "var(--c-" + c.id + ", var(--c-altro))";
     var story = it.st && storyById[it.st];
-    var favBtn = h("button", { type: "button", class: "fav", "aria-pressed": favs.has(it.id) ? "true" : "false", "aria-label": "Preferito", title: "Preferito", text: favs.has(it.id) ? "♥" : "♡" });
+    var favBtn = h("button", { type: "button", class: "fav", "aria-pressed": favs.has(it.id) ? "true" : "false", "aria-label": "Preferito", title: "Preferito", text: favs.has(it.id) ? "★" : "☆" });
     favBtn.addEventListener("click", function () {
       if (favs.has(it.id)) favs.delete(it.id); else favs.add(it.id);
       LS.tset("favs", Array.from(favs));
       favBtn.setAttribute("aria-pressed", favs.has(it.id) ? "true" : "false");
-      favBtn.textContent = favs.has(it.id) ? "♥" : "♡";
+      favBtn.textContent = favs.has(it.id) ? "★" : "☆";
       if (F.fav) render();
     });
     var el = h("article", { class: "card" + (it.hot ? " hot" : "") + (it.sc ? " disc" : "") + (isRead ? " read" : "") + (isNew ? " is-new" : ""), id: "n-" + it.id },
