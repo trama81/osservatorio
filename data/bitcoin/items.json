@@ -664,6 +664,16 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"150fcfb68558": {
+"id": "150fcfb68558",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-zcash-dollari-fatica-confermare-rimbalzo-19-dicembre-2026/",
+"d": 1797660991,
+"to": "A 685,80 dollari, il prezzo di Zcash fatica a confermare il rimbalzo",
+"so": "Prezzo di Zcash stabile sotto le medie giornaliere con segnali divergenti tra grafici brevi e lunghi.",
+"lang": "it",
+"seen": 1797661952
+},
 "154effde1e5b": {
 "id": "154effde1e5b",
 "s": "criptovaluta",
@@ -1015,6 +1025,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"1f5ccdfcb746": {
+"id": "1f5ccdfcb746",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-hyperliquid-recupera-ema50-dollari-frena-19-dicembre-2026/",
+"d": 1797660848,
+"to": "Il prezzo di Hyperliquid recupera, ma la EMA50 a 67,61 dollari frena",
+"so": "Scopri il prezzo di Hyperliquid, con analisi tecnica e livelli di pivot a dicembre per capire il possibile scenario di recupero nel mercato.",
+"lang": "it",
+"seen": 1797661952
 },
 "1f668e9aff70": {
 "id": "1f668e9aff70",
@@ -1506,6 +1526,17 @@
 "so": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
 "lang": "en",
 "seen": 1797593707
+},
+"2d2eaa65f804": {
+"id": "2d2eaa65f804",
+"s": "stacker",
+"u": "https://www.cockroachlabs.com/blog/source-code-protection/",
+"d": 1797648963,
+"to": "CockroachDB Moves to Private Source Code Development",
+"so": "",
+"lang": "en",
+"seen": 1797661952,
+"ac": "altro"
 },
 "2d4643e743a6": {
 "id": "2d4643e743a6",
@@ -6165,6 +6196,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c3c407ff5fe0": {
+"id": "c3c407ff5fe0",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-dogecoin-rimbalza-trend-resta-neutrale-19-dicembre-2026/",
+"d": 1797661264,
+"to": "Il prezzo di Dogecoin rimbalza, ma il trend resta neutrale",
+"so": "Il prezzo di Dogecoin segna un rialzo con una resistenza chiave a 0,04990 dollari. Scopri le prospettive e i fattori tecnici del mercato.",
+"lang": "it",
+"seen": 1797661952
+},
 "c3e0dfbe613e": {
 "id": "c3e0dfbe613e",
 "s": "btcmag",
@@ -7126,6 +7167,16 @@
 "t": "Rilascio LND kvdb v1.7.2",
 "k": "rilascio"
 }
+},
+"ddd25d62105c": {
+"id": "ddd25d62105c",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-chainlink-dollari-ema50-prossima-barriera-19-dicembre-2026/",
+"d": 1797661771,
+"to": "Prezzo di Chainlink a 8 dollari: la EMA50 a 8,85 è la prossima barriera",
+"so": "Prezzo di Chainlink stabile intorno a 8,00 dollari con un quadro tecnico neutrale e segnali di recupero nel breve periodo.",
+"lang": "it",
+"seen": 1797661952
 },
 "de13069b75dc": {
 "id": "de13069b75dc",
