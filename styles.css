@@ -423,10 +423,6 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
 .agenda { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; }
 .ag-main { max-width: 900px; }
 .ag-main { min-width: 0; }
-.ag-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-.ag-chip { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; min-height: 36px; cursor: pointer; }
-.ag-chip span { color: var(--muted); font-size: 12px; margin-left: 6px; }
-.ag-chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); font-weight: 650; }
 .ag-next { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 16px 20px; box-shadow: var(--shadow); margin-bottom: 8px; }
 .ag-kicker { margin: 0 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; color: var(--accent-ink); }
 .ag-next h3 { margin: 0 0 4px; font-size: 22px; line-height: 1.25; overflow-wrap: anywhere; }

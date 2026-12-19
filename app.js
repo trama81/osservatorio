@@ -754,7 +754,6 @@
 
   // ---------------------------------------------------------------- agenda (eventi letti nelle notizie da Gemini, nella stessa chiamata della classificazione)
   var AG_KIND = { rilascio: "Rilascio", aggiornamento: "Aggiornamento", lancio: "Lancio", conferenza: "Evento", scadenza: "Scadenza", legge: "Legge", udienza: "Tribunale", voto: "Decisione" };
-  var agKind = "all";
   function agDate(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, p[2] ? +p[2] : 1, 12); }
   function agIcs(e) {
     var f = function (x) { return x.getFullYear() + String(x.getMonth() + 1).padStart(2, "0") + String(x.getDate()).padStart(2, "0"); };
@@ -774,19 +773,13 @@
       return Object.assign({ dt: agDate(e.d), mo: e.d.length === 7, src: src ? src.name : e.s, news: settings.translate ? e.n : (e.no || e.n) }, e);
     }).filter(function (e) { return e.mo ? e.dt >= thisMonth : e.dt >= today; })
       .sort(function (a, b) { return a.dt - b.dt || a.mo - b.mo; });
-    var list = all.filter(function (e) { return agKind === "all" || e.k === agKind; });
+    var list = all;
     var inDays = function (e) {
       if (e.mo) return e.dt <= today ? "questo mese" : "nel corso del mese";
-      var n = Math.round((e.dt - today) / 86400000); return n <= 0 ? "oggi" : n === 1 ? "domani" : n < 60 ? "tra " + n + " giorni" : "tra " + Math.round(n / 30.4) + " mesi";
+      var n = Math.floor((e.dt - today) / 86400000); return n <= 0 ? "oggi" : n === 1 ? "domani" : n < 60 ? "tra " + n + " giorni" : "tra " + Math.round(n / 30.4) + " mesi";
     };
     var fmtWhen = function (e) { return e.mo ? "Nel corso di " + e.dt.toLocaleDateString("it-IT", { month: "long", year: "numeric" }) : e.dt.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); };
     var main = h("div", { class: "ag-main" });
-    var kinds = ["all"].concat(Object.keys(AG_KIND).filter(function (k) { return all.some(function (e) { return e.k === k; }); }));
-    main.appendChild(h("div", { class: "ag-chips", role: "group", "aria-label": "Tipo di evento" }, kinds.map(function (k) {
-      var n = k === "all" ? all.length : all.filter(function (e) { return e.k === k; }).length;
-      return h("button", { type: "button", class: "ag-chip", "aria-pressed": agKind === k ? "true" : "false", onclick: function () { agKind = k; renderAgenda(); } },
-        k === "all" ? "Tutti" : AG_KIND[k], h("span", { text: String(n) }));
-    })));
     var next = list.filter(function (e) { return !e.mo; })[0];
     if (next) main.appendChild(h("section", { class: "ag-next" },
       h("p", { class: "ag-kicker", text: "Prossimo evento · " + inDays(next) }),
