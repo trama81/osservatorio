@@ -409,10 +409,10 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
 [data-theme="dark"] .how-src .dead { color: #fca5a5; }
 #how-dead[hidden] { display: none; }
 
-/* Agenda (ANTEPRIMA) */
-.agenda { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; align-items: start; }
+/* Agenda */
+.agenda { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; }
+.ag-main { max-width: 900px; }
 .ag-main { min-width: 0; }
-.ag-aside { display: grid; gap: 18px; min-width: 0; }
 .ag-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .ag-chip { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; min-height: 36px; cursor: pointer; }
 .ag-chip span { color: var(--muted); font-size: 12px; margin-left: 6px; }
@@ -443,13 +443,8 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
 .ag-in { font-size: 13px; font-weight: 650; white-space: nowrap; }
 .ag-ics { font: inherit; font-size: 12px; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; min-height: 30px; cursor: pointer; white-space: nowrap; }
 .ag-ics:hover { border-color: var(--accent); color: var(--ink); }
-.ag-news { list-style: none; margin: 0; padding: 0; }
-.ag-news li { display: grid; grid-template-columns: 3.6em minmax(0, 1fr); gap: 8px; padding: 7px 0; font-size: 14px; border-top: 1px solid var(--line); }
-.ag-news b { color: var(--accent-ink); }
-.ag-news a { color: inherit; overflow-wrap: anywhere; }
-.ag-how ul { margin: 0; padding-left: 18px; font-size: 14px; } .ag-how li + li { margin-top: 6px; }
 @media (max-width: 820px) {
-  .agenda { grid-template-columns: minmax(0, 1fr); padding: 12px 14px 30px; gap: 12px; }
+  .agenda { padding: 12px 14px 30px; }
   .ag-ev { grid-template-columns: 54px minmax(0, 1fr); gap: 10px; padding: 10px 12px; }
   .ag-side { grid-column: 2; flex-direction: row; align-items: center; justify-content: space-between; }
   .ag-next h3 { font-size: 19px; }

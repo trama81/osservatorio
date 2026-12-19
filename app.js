@@ -755,10 +755,10 @@
     var box = $("#agenda"); box.textContent = "";
     var today = new Date(); today.setHours(0, 0, 0, 0);
     var thisMonth = new Date(today.getFullYear(), today.getMonth(), 1);
-    var byUrl = {}; DATA.items.forEach(function (it) { byUrl[it.u] = it; });
-    var all = ((window.OBS_EVENTS_BY || {})[TOPIC.id] || []).map(function (e) {
-      return Object.assign({ dt: agDate(e.d), mo: e.d.length === 7, it: byUrl[e.u] }, e);
-    }).filter(function (e) { return (!e.it || !e.it.sc || /quota/.test(e.it.why || "")) && (e.mo ? e.dt >= thisMonth : e.dt >= today); })
+    var all = (DATA.events || []).map(function (e) {
+      var src = srcById[e.s];
+      return Object.assign({ dt: agDate(e.d), mo: e.d.length === 7, src: src ? src.name : e.s, news: settings.translate ? e.n : (e.no || e.n) }, e);
+    }).filter(function (e) { return e.mo ? e.dt >= thisMonth : e.dt >= today; })
       .sort(function (a, b) { return a.dt - b.dt || a.mo - b.mo; });
     var list = all.filter(function (e) { return agKind === "all" || e.k === agKind; });
     var inDays = function (e) {
@@ -778,7 +778,7 @@
       h("p", { class: "ag-kicker", text: "Prossimo evento · " + inDays(next) }),
       h("h3", { text: next.t }),
       h("p", { class: "ag-when", text: fmtWhen(next) }),
-      h("p", { class: "ag-note" }, "Dalla notizia: ", h("a", { href: next.u, target: "_blank", rel: "noopener", text: next.it ? itemTitle(next.it) : next.news }), " · " + next.src)));
+      h("p", { class: "ag-note" }, "Dalla notizia: ", h("a", { href: next.u, target: "_blank", rel: "noopener", text: next.news }), " · " + next.src)));
     var month = "", ol = h("ol", { class: "ag-list" });
     list.filter(function (e) { return e !== next; }).forEach(function (e) {
       var m = e.dt.toLocaleDateString("it-IT", { month: "long", year: "numeric" });
@@ -789,19 +789,13 @@
         h("div", { class: "ag-body" },
           h("p", { class: "ag-meta" }, h("span", { class: "ag-kind", text: AG_KIND[e.k] || e.k })),
           h("p", { class: "ag-title", text: e.t }),
-          h("p", { class: "ag-src" }, "Dalla notizia: ", h("a", { href: e.u, target: "_blank", rel: "noopener", text: e.it ? itemTitle(e.it) : e.news }), " · " + e.src)),
+          h("p", { class: "ag-src" }, "Dalla notizia: ", h("a", { href: e.u, target: "_blank", rel: "noopener", text: e.news }), " · " + e.src)),
         h("div", { class: "ag-side" }, h("span", { class: "ag-in", text: inDays(e) }),
           e.mo ? null : h("button", { type: "button", class: "ag-ics", title: "Aggiungi al calendario (.ics)", "aria-label": "Aggiungi " + e.t + " al calendario", onclick: function () { agIcs(e); } }, "+ Calendario"))));
     });
     main.appendChild(ol);
-    if (!list.length) main.appendChild(h("p", { class: "rep-empty", text: "Nessun evento in arrivo citato nelle notizie." }));
+    if (!list.length) main.appendChild(h("p", { class: "rep-empty", text: "Nessun evento in arrivo citato nelle notizie. Gli eventi compaiono man mano che arrivano notizie che li annunciano." }));
     box.appendChild(main);
-    box.appendChild(h("aside", { class: "ag-aside" }, h("section", { class: "tr-card ag-how" }, h("h3", { text: "Da dove arrivano" }),
-      h("ul", null,
-        h("li", { text: "Gemini legge ogni notizia mentre la classifica e segna gli eventi con una data futura. Nessuna chiamata in più." }),
-        h("li", { text: "Ogni evento porta alla notizia da cui è stato letto." }),
-        h("li", { text: "Se la notizia dice solo il mese, l'evento compare senza giorno." }),
-        h("li", { text: "Quando la data passa, l'evento sparisce da solo." })))));
   }
 
   // ---------------------------------------------------------------- argomenti

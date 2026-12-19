@@ -1,0 +1,152 @@
+{
+"https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": {
+"data": "2026-09",
+"titolo": "Entrata in vigore esenzione fiscale USDT in Russia",
+"tipo": "legge"
+},
+"https://github.com/ACINQ/phoenix/releases/tag/android-v2.9.0": {
+"data": "2026-12-18",
+"titolo": "Rilascio Phoenix 2.9.0",
+"tipo": "rilascio"
+},
+"https://cryptonomist.ch/2026/12/18/crittografia-post-quantum-di-binance/": {
+"data": "2027-01",
+"titolo": "Completamento aggiornamenti post-quantum Binance",
+"tipo": "aggiornamento"
+},
+"https://www.criptovaluta.it/196213/ubs-tokenizzazione-fondi-ethereum/": {
+"data": "2027-01",
+"titolo": "Debutto tokenizzazione fondo UBS",
+"tipo": "lancio"
+},
+"https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/": {
+"data": "2027-01-07",
+"titolo": "Scadenza prelievi KuCoin",
+"tipo": "scadenza"
+},
+"https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/": {
+"data": "2027-01-26",
+"titolo": "Aggiornamento Ethereum Glamsterdam",
+"tipo": "aggiornamento"
+},
+"https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/": {
+"data": "2027-01",
+"titolo": "Sblocco escrow XRP",
+"tipo": "scadenza"
+},
+"https://stacker.news/items/1632506": {
+"data": "2026-12",
+"titolo": "Voto assemblea azionisti Metaplanet",
+"tipo": "voto"
+},
+"https://github.com/ElementsProject/lightning/releases/tag/v26.12.1": {
+"data": "2026-12",
+"titolo": "Rilascio Core Lightning v26.12.1",
+"tipo": "rilascio"
+},
+"https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo": {
+"data": "2027-01",
+"titolo": "Offerte token pre-IPO",
+"tipo": "lancio"
+},
+"https://www.criptovaluta.it/196049/layer-2-kraken-lancio-token-ink-airdrop/": {
+"data": "2027-03",
+"titolo": "Lancio token INK",
+"tipo": "lancio"
+},
+"https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
+"data": "2026-12-17",
+"titolo": "Rilascio patch sicurezza PHP",
+"tipo": "rilascio"
+},
+"https://www.criptovaluta.it/195935/token-treasury-15-miliardi-ondo/": {
+"data": "2026-12-17",
+"titolo": "Decisione tassi BCE",
+"tipo": "voto"
+},
+"https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound": {
+"data": "2026-12",
+"titolo": "Decisioni tassi UK e Giappone",
+"tipo": "voto"
+},
+"https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725": {
+"data": "2027-01-08",
+"titolo": "Udienza per Roman Storm",
+"tipo": "udienza"
+},
+"https://www.criptovaluta.it/195853/opzioni-bitcoin-scadenza-natale-wall-street/": {
+"data": "2026-12-25",
+"titolo": "Scadenza opzioni Bitcoin su Deribit",
+"tipo": "scadenza"
+},
+"https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet": {
+"data": "2026-12-17",
+"titolo": "Aggiornamento rete Zcash",
+"tipo": "aggiornamento"
+},
+"https://www.criptovaluta.it/195771/bitcoin-euro-dollaro-bce-rialzo-tassi/": {
+"data": "2026-12-17",
+"titolo": "Decisione tassi BCE",
+"tipo": "voto"
+},
+"https://github.com/lightningnetwork/lnd/releases/tag/sqldb%2Fv1.1.3": {
+"data": "2026-12-15",
+"titolo": "Rilascio LND sqldb v1.1.3",
+"tipo": "rilascio"
+},
+"https://github.com/lightningnetwork/lnd/releases/tag/kvdb%2Fv1.7.2": {
+"data": "2026-12-15",
+"titolo": "Rilascio LND kvdb v1.7.2",
+"tipo": "rilascio"
+},
+"https://github.com/lightningnetwork/lnd/releases/tag/sqldb%2Fv1.1.2": {
+"data": "2026-12-15",
+"titolo": "Rilascio LND sqldb v1.1.2",
+"tipo": "rilascio"
+},
+"https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors": {
+"data": "2027-01-18",
+"titolo": "Scadenza conformità GENIUS Act",
+"tipo": "scadenza"
+},
+"https://news.google.com/rss/articles/CBMid0FVX3lxTE5Vck82ZkhGMDAzV2h1eEtiQXF6eG1RWkdNLTgtN0JVZ3FrUEgwX21vUlh2Z2s5Vnp2cGZNMDFtZExTWHR2MHJRbm9mbzE3eDNIVzZ1QjBVNUN6dWpYRXFFZmNrQmYtSFotcmFQQ0RXMFBWbDhVa1Br?oc=5": {
+"data": "2026-12",
+"titolo": "Roadmap post-quantistica Bitget",
+"tipo": "rilascio"
+},
+"https://www.cftc.gov/PressRoom/PressReleases/9336-26": {
+"data": "2026-12-16",
+"titolo": "Pubblicazione report COT",
+"tipo": "lancio"
+},
+"https://mailing-list.bitcoindevs.xyz/bitcoindev/8e25530c-78c4-4b8a-9b21-9b313d773fa0n@googlegroups.com/": {
+"data": "2026-12-14",
+"titolo": "Rilascio Bitcoin Core 32.2rc1",
+"tipo": "rilascio"
+},
+"https://github.com/lightningnetwork/lnd/releases/tag/kvdb%2Fv1.7.1": {
+"data": "2026-12-11",
+"titolo": "Rilascio LND kvdb v1.7.1",
+"tipo": "rilascio"
+},
+"https://github.com/lightningnetwork/lnd/releases/tag/sqldb%2Fv1.1.1": {
+"data": "2026-12-11",
+"titolo": "Rilascio LND sqldb v1.1.1",
+"tipo": "rilascio"
+},
+"https://github.com/ElementsProject/lightning/releases/tag/v26.12rc3": {
+"data": "2026-12",
+"titolo": "Rilascio Core Lightning v26.12",
+"tipo": "rilascio"
+},
+"https://github.com/ElementsProject/lightning/releases/tag/v26.12rc2": {
+"data": "2026-12",
+"titolo": "Rilascio Core Lightning v26.12",
+"tipo": "rilascio"
+},
+"https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": {
+"data": "2026-12-03",
+"titolo": "Riunione virtuale del SEC Investor Advisory Committee",
+"tipo": "conferenza"
+}
+}

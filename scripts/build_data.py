@@ -462,6 +462,20 @@ def merge(T, fetched):
     return archive, status
 
 
+def seed_events(T, archive):
+    """Una tantum: eventi letti da Gemini nella prova del 19 dic 2026 sulle notizie gia' classificate
+    (data/<id>/events_seed.json, per URL). Il file si puo' cancellare dopo il 20 gennaio 2027."""
+    seed = load_json(os.path.join(T.dir, "events_seed.json"), {})
+    if not seed:
+        return
+    import ai_classify
+    for it in archive.values():
+        if "ev" not in it and it["u"] in seed:
+            e = ai_classify.valid_event(seed[it["u"]], it)
+            if e:
+                it["ev"] = e
+
+
 def ai_candidates(T, archive):
     """Notizie da proporre a Gemini: mai viste da Gemini, non scartate, fonte senza categoria fissa."""
     out = []
@@ -525,6 +539,26 @@ def process(T, archive, status):
     return {"archive": archive, "status": status, "items": items, "stories": stories}
 
 
+def agenda(items):
+    """Tab Agenda: eventi futuri citati nelle notizie (letti da Gemini durante la classificazione).
+    Esclusi quelli di notizie scartate come fuori tema; restano quelli scartati solo per la quota della fonte."""
+    today = NOW.strftime("%Y-%m-%d")
+    out, seen = [], set()
+    for it in sorted(items, key=lambda x: -x["d"]):
+        ev = it.get("ev")
+        if not ev or (it["sc"] and it["why"] != "Oltre la quota giornaliera della fonte"):
+            continue
+        if ev["d"] < today[:len(ev["d"])]:
+            continue  # passato (un evento con solo il mese resta fino a fine mese)
+        key = (ev["d"], ev["t"].lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({"d": ev["d"], "t": ev["t"], "k": ev["k"], "id": it["id"], "u": it["u"], "s": it["s"],
+                    "n": it.get("t") or it["to"], "no": it["to"]})
+    return sorted(out, key=lambda e: e["d"])
+
+
 def write_topic(T, res, tr_state):
     items, stories = res["items"], res["stories"]
     by_id = {it["id"]: it for it in items}
@@ -577,6 +611,7 @@ def write_topic(T, res, tr_state):
                      "n": counts.get(s["id"], 0)} for s in T.sources],
         "stories": sorted(stories, key=lambda s: -s["d"]),
         "items": [it for it in out_items if now_ts - it["d"] <= RECENT_DAYS * 86400],
+        "events": agenda(items),
     }
     # i giorni precedenti in un file a parte, scaricato dal sito solo quando servono
     # (periodo "30 giorni", preferiti, vicende); un giorno di sovrapposizione copre lo scarto tra i due file
@@ -593,7 +628,7 @@ def write_topic(T, res, tr_state):
     with open(os.path.join(T.dir, "data-old.js"), "w", encoding="utf-8") as f:
         f.write(js)
 
-    keep = ("id", "s", "u", "d", "to", "so", "lang", "seen", "ac")
+    keep = ("id", "s", "u", "d", "to", "so", "lang", "seen", "ac", "ev")
     with open(T.archive_path, "w", encoding="utf-8") as f:
         json.dump({k: {f2: v[f2] for f2 in keep if f2 in v} for k, v in sorted(res["archive"].items())}, f, ensure_ascii=False, indent=0)
     with open(T.status_path, "w", encoding="utf-8") as f:
@@ -635,6 +670,8 @@ def build(args):
     fetched = fetch_all(topics)
     print(f"  download: {time.time() - t0:.0f}s", file=sys.stderr)
     merged = {T.id: merge(T, fetched) for T in topics}
+    for T in topics:
+        seed_events(T, merged[T.id][0])
     # categoria con Gemini dove possibile; senza chiave, con errori o a quota finita restano le parole chiave
     import ai_classify
     cands = [c for T in topics for c in ai_candidates(T, merged[T.id][0])]
