@@ -6176,6 +6176,16 @@
 "seen": 1797613342,
 "ac": "societa"
 },
+"52f99c4e7327": {
+"id": "52f99c4e7327",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3RkaXpWUnNNaGk4Qm4wTXF0dW9Ydlh0ZjBLaHdEaldUQ3BJaF9ZdmNjdmdoM0RmOExHZGEya2JhUEdGZXd5cHJXaFdfajI1YlVGV2EzZEZGTUVYZ3Y0U2J5czdXV0JHWUFFQ1RwZE9jbEptZ0x5bXd1TnBLUmxRMHR2NXVFWFFKVVcxU1U2MHBpQ2Vp?oc=5",
+"d": 1797643580,
+"to": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+"so": "",
+"lang": "en",
+"seen": 1797651141
+},
 "5305cc29dec7": {
 "id": "5305cc29dec7",
 "s": "hackernews",
@@ -10129,6 +10139,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8a6377b6dc0f": {
+"id": "8a6377b6dc0f",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSlRYcVFVYmNzeEx4bVlvWHZPaDdjcGl3YXZNM1FrcG0tZVpsdmVCbmR4UWc5QkNmQ3dveDFaeGVTOFJXV25VZWJCVXhIbGs2YzNPTlhiOXBXWVVTb2t4NF91clJDS0FJakI4TlZUOUp2ZGVSYld2azFrNXpWUWdCdVlvaUM3MzRBU2o3dUVVLU9vLXg0MjEtWkpjUk5pN00?oc=5",
+"d": 1797641280,
+"to": "Soldier Who Bet on Maduro Capture Convicted of Wire Fraud",
+"so": "",
+"lang": "en",
+"seen": 1797651141
+},
 "8a7cb7eb660b": {
 "id": "8a7cb7eb660b",
 "s": "axios",
@@ -13612,6 +13632,16 @@
 "lang": "en",
 "seen": 1797616942
 },
+"bbdea4a84e88": {
+"id": "bbdea4a84e88",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1VUODhleC13NTAwb1dmTXhNT3dOWG91VGl2TTlhSnlCdkhnd0Z5VWlZX0dDY0VSN3pCR3FDaFUwcEJZemd1cmZ6RHVlT1RUWWZQYUxtX1Z5OXBjeFhWQkVMcF9hN1RaZGJtOG9qWEh2NGVXY3ZmaW5sazQyVG1rZXZ6WGNORTNlSmNqSHB3cEVXZmMyX0YtZXdVdXNGNlU?oc=5",
+"d": 1797592665,
+"to": "Philadelphia finally gets first freeze of the season",
+"so": "",
+"lang": "en",
+"seen": 1797651141
+},
 "bbf41e89f437": {
 "id": "bbf41e89f437",
 "s": "mistral",
@@ -13643,6 +13673,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"bc4e0e278853": {
+"id": "bc4e0e278853",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlFHVFctalMycTI2Q2xJTlRLanhzbjJpRXp2YkZLSk9Yci1XcUNJclc2VEkxdHNWdy1YZmU0NC1lcHhiVi1qZjZpaHl1alVUQWxQMUVTdXhqZlhyWjVYYVdoRi1yaGN2aWJfdGJwY1hBNVYtSTlRMWNUbnhxN2NtckR6bnNnSDcwdVNuUDFZQWw3RlZIaDRaNjFub3MtTVIweS03cGJvR3RobGJ2OWhUMXdfUVdzQQ?oc=5",
+"d": 1797537314,
+"to": "Video: Opinion | If Scaring People on Climate Change Didn’t Work, What Will?",
+"so": "",
+"lang": "en",
+"seen": 1797651141
 },
 "bc702a59b544": {
 "id": "bc702a59b544",
@@ -16058,6 +16098,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"de53a013ee44": {
+"id": "de53a013ee44",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWdnNfdEl6UFUyMHQ3REJoSE54R1JQOG1oN29wVkV3SkdMOFZtaGNkcFFLc3Nqa1A2SWNHM1RZLWlKWEl1QnRPZ3BpX01la0Y0T1lNV01sVlUyc0FsQWhLcHRYRkM1dw?oc=5",
+"d": 1796221554,
+"to": "Output marking and detection",
+"so": "",
+"lang": "en",
+"seen": 1797651141,
+"ac": "strumenti"
+},
 "de5cd1a6d51d": {
 "id": "de5cd1a6d51d",
 "s": "openai",
@@ -16160,6 +16211,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"e07380bdc53b": {
+"id": "e07380bdc53b",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFA3WjZLVkVPRHR3QmJkTGxQVWs2WE1EUkNrNlJacDdtd01rTjFzTUllN2hENXAyUU5JX05YbXJGQWs5NkdRT3pLSFNMdjViSHJRdndDZm9jbGdMQ0tHN2N3elJOaC1kRmFERC12NWI5TFhFZ2U1OFBQUGdBQkJERw?oc=5",
+"d": 1797641890,
+"to": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
+"so": "",
+"lang": "en",
+"seen": 1797651141
 },
 "e07e6364180a": {
 "id": "e07e6364180a",
