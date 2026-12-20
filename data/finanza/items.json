@@ -2874,6 +2874,17 @@
 "lang": "it",
 "seen": 1797681748
 },
+"7b6d5462ad97": {
+"id": "7b6d5462ad97",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYXZQNzlRUlZRTUJQX0doN0ZtV0dkSDlEdFl4RlpFUFdJN0lhYU1jQ2NuSUlpdmFLVVJ0bWpXY0NGY0UxMVZsM0I3NUw4Tk9VdHJ0cW1MdFd1Z1g0T05pRUo1UUZhY0xFcmRwVGl1NXczQ3d3VE5ZbnZMSnVjNVd5RkJwR3R6TXduR1lwSE84VVdCaTZObWFXWW8yUE9TLUxSLWhpTDh0OEo1aEpENlVydEFUQ2c0aWZUaE4ycHhoWWowaHRiVUJBanUwX01KQQ?oc=5",
+"d": 1797345744,
+"to": "Budget: fewer funds for the healthcare card for the elderly. The youth bonus is set to be reduced to 30 per cent",
+"so": "",
+"lang": "it",
+"seen": 1797775340,
+"ac": "fisco"
+},
 "7b92df83ef41": {
 "id": "7b92df83ef41",
 "s": "inps",
@@ -5938,6 +5949,22 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "tutela"
+},
+"fabef71f9afe": {
+"id": "fabef71f9afe",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/stop-stipendio-conto-cointestato-cosa-cambia/1028719/",
+"d": 1797774960,
+"to": "Stop allo stipendio su conto cointestato in Manovra: da quando scatta il divieto e quali sono le alternative",
+"so": "Un emendamento alla Manovra 2027 vieta lo stipendio sul conto cointestato: da quando scatta l'obbligo e quali sono le alternative ammesse.",
+"lang": "it",
+"seen": 1797775340,
+"ac": "banche",
+"ev": {
+"d": "2027-01",
+"t": "Divieto stipendio su conto cointestato in Manovra",
+"k": "legge"
+}
 },
 "fb03289ea49a": {
 "id": "fb03289ea49a",
