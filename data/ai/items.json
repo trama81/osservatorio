@@ -5377,6 +5377,17 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"329594a6c6d9": {
+"id": "329594a6c6d9",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTnRLTVFsT1YwOHBhN0pUanE0bndrUEhRTDdlZWdsaDY4Rm9kQUpMZmNkRi1LSDloSVI3dnYzNlVlMkhYSUlwb0QxT0gzSWZsbkxqajJXb1dZUWlYellEU0VBQjN4RDJCQzBLcHdwMzBlX2FrTUxpRHBnMm5yLVRZdlg0b3p0RkFZRWx5NnFLX0dsSTRHM3JqbU8xRk1MZXl5Y1VsT0xYZk1rbDNVWF9RXzRLd25xemFVdTNiQ1hQcGRaOGpNQjVTYURWOUVmeS05QWVWTWM1YXZEVzN0RTk2amo2SlNhbzZVU2s2dHBlRS0zbk1DNVgxVkw3S0R4c1BWMXVzelZVdzV5NEdUS2J3VjVkbloybVJNYjN2eHNSemdod3pTUXpF?oc=5",
+"d": 1797798963,
+"to": "Surreale partita di badminton in Cina: il campione in carne e ossa batte a fatica il robot dotato di intelligenza artificiale",
+"so": "",
+"lang": "it",
+"seen": 1797800540,
+"ac": "robotica"
+},
 "32a73805d662": {
 "id": "32a73805d662",
 "s": "openai",
@@ -5490,17 +5501,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "media"
-},
-"33a61caea8aa": {
-"id": "33a61caea8aa",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-"d": 1795208400,
-"to": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-"so": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "ricerca"
 },
 "33a8c18ce53a": {
 "id": "33a8c18ce53a",
@@ -9623,6 +9623,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"59e93486966c": {
+"id": "59e93486966c",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORU1PN1lBT1JnWkZHS01DdTlrNlV3UmVXbGVCYjd5REVWaVdDdFduOVdEVS13QU1fdi1QYXMyRWVDOHpXY25EWE5TbEo3VWtka195Y1EyRzBzUWpZWGk5by1mRThjQlRYa1ZkeEVxWG9oaXJZVktpWmRHa21GNWJDUDdSSGlFOUZDeFNjVTFVRW1aUjQ?oc=5",
+"d": 1797622102,
+"to": "A Prominent Doctor, State Troopers and an Arrest Caught on Camera",
+"so": "",
+"lang": "en",
+"seen": 1797800540
+},
 "5a267cb3d077": {
 "id": "5a267cb3d077",
 "s": "corriere",
@@ -10072,6 +10082,17 @@
 "so": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 328 Comments: 61",
 "lang": "en",
 "seen": 1797687139
+},
+"5e44d2bec8fd": {
+"id": "5e44d2bec8fd",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+"d": 1797796679,
+"to": "US Senate passes export-control legislation amid Nvidia concerns",
+"so": "",
+"lang": "en",
+"seen": 1797800540,
+"ac": "policy"
 },
 "5e55de47e218": {
 "id": "5e55de47e218",
@@ -10957,6 +10978,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797624143
+},
+"6839e72f6983": {
+"id": "6839e72f6983",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1N4eUlkMUpGNW5kSmtaamVXdjFvaGVsZGlYVGw5V3pvVFFNUzNVNGhXZ1lyay1PWnJieldGTEtPRTREYzZMTk1QVXFoUUNaUEpKT0V6cDkyc1BpamVFOVU0WGpHSzZsYW9SYndMZjZNWlFjbkpDRFpLaW80Z29fWUtVcGVRX2V3aWhzTlQ4eUE?oc=5",
+"d": 1797611859,
+"to": "La scadenza per il voto fuori sede sta creando problemi",
+"so": "",
+"lang": "it",
+"seen": 1797800540
 },
 "683f39f269be": {
 "id": "683f39f269be",
@@ -19873,6 +19904,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"c213da002c97": {
+"id": "c213da002c97",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc0wzWFhLSEoxcm9CQjU0VGRHa2JOdDhadG1kc18taVlvUHVFOERUa2R1MmVOZGtCanNOSHMtOXNpRHRnQlpFTXVheDFVU3Q0YmdNUmtERzEtektGbkJ1dWU5LXRkOFZVN2VRUjFsODBqR05FTllJellRZzZjQ3N4OGZiS3FhSGhVcmpGbUFQZDRQVDFBR0FXQWlpbzJWOUlnOW5RbU5nLTRqcU1DSUVsUElESGxHTkhuRVFiVlFPZ2F1OVhkeDR2eTVveU40VjNqMXN1VkoyUU11UWpERTlkaGdkeld2bEVsREpJQk9vWGZsV0lUM3pOUHh3?oc=5",
+"d": 1797799795,
+"to": "Migliaia di Babbi Natale invadono le strade: il video della tradizionale corsa solidale in Kosovo",
+"so": "",
+"lang": "it",
+"seen": 1797800540
+},
 "c226ed6d151d": {
 "id": "c226ed6d151d",
 "s": "hackernews",
@@ -20131,6 +20172,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797656539
+},
+"c4e356220cfd": {
+"id": "c4e356220cfd",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzNzLUw4MHFxUFpZNDNFTnpiNWEyNjNfWnNQYUxaVjYzaXZRc0NiOEJlT0ZBeEFJY2h0QTg1d0pjelJ6bHhmSUgtVWZoc2RzcFJJZUZ0UmpXdUhCYnFfRUxybGhiMzh4amc1ejktX2NXNGZNaHRrQ0NUM2xvbzFZc3VuUmJOTTZHanA0X0JDZjk2VHF2LUZOZA?oc=5",
+"d": 1797495300,
+"to": "Hype or hope? Burnham’s 10-year plan",
+"so": "",
+"lang": "en",
+"seen": 1797800540
 },
 "c4f76054863a": {
 "id": "c4f76054863a",

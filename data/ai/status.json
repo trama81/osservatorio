@@ -20,13 +20,13 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 50,
+  "n": 49,
   "ok": true
  },
  "corriere": {
   "down": null,
   "err": null,
-  "n": 93,
+  "n": 92,
   "ok": true
  },
  "darioamodei": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 66,
+  "n": 65,
   "ok": true
  },
  "filippo": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 38,
+  "n": 39,
   "ok": true
  },
  "github": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 90,
+  "n": 88,
   "ok": true
  },
  "mitnews": {
@@ -182,7 +182,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 21,
+  "n": 22,
   "ok": true
  },
  "politico": {

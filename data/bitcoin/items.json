@@ -609,6 +609,17 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"0e1f6cd7dc7c": {
+"id": "0e1f6cd7dc7c",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1/3862",
+"d": 1797799685,
+"to": "A cryptographic bill of materials (CBOM) for Bitcoin Core v32.1",
+"so": "There are a lot of topics on migrating cryptography. The NSA recommended migration plan, including in the Dec. 2 advisory starts with “1) Inventory where cryptography is currently used”. I created such an inventory, a cryptographic bill of materials (CBOM) for the v32.1 release.",
+"lang": "en",
+"seen": 1797800540,
+"ac": "protocollo"
+},
 "0ea7c791c69a": {
 "id": "0ea7c791c69a",
 "s": "stacker",
@@ -4828,6 +4839,17 @@
 "k": "rilascio"
 }
 },
+"7899d1c18992": {
+"id": "7899d1c18992",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196468/satoshi-nakamoto-adam-back/",
+"d": 1797799020,
+"to": "Adam Back: “Satoshi Nakamoto sposterà i suoi Bitcoin” | L’idea che sia morto è “pura speculazione”",
+"so": "Uno dei personaggi più importanti della storia di Bitcoin ipotizza il ritorno in scena di Satoshi Nakamoto. L'articolo Adam Back: “Satoshi Nakamoto sposterà i suoi Bitcoin” | L’idea che sia morto è “pura speculazione” proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797800540,
+"ac": ""
+},
 "78ccfd4e14e2": {
 "id": "78ccfd4e14e2",
 "s": "btcmag",
@@ -7847,6 +7869,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"c3e7bbda1a16": {
+"id": "c3e7bbda1a16",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork/3863",
+"d": 1797800196,
+"to": "[BIP drafts] Opcode-free hash locks + Trifold hash-based signatures — running on a live fork",
+"so": "Hello — I have submitted two draft BIPs to bitcoin-dev (awaiting first-post moderation) and would value technical review here.",
+"lang": "en",
+"seen": 1797800540,
+"ac": "protocollo"
 },
 "c495e9f0f3a5": {
 "id": "c495e9f0f3a5",
