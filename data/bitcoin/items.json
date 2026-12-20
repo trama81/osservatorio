@@ -1426,6 +1426,17 @@
 "seen": 1797598845,
 "ac": "altro"
 },
+"219c07b85003": {
+"id": "219c07b85003",
+"s": "stacker",
+"u": "https://stacker.news/items/1633870",
+"d": 1797763701,
+"to": "Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️",
+"so": "",
+"lang": "en",
+"seen": 1797777646,
+"ac": "mercato"
+},
 "21b38c3eb015": {
 "id": "21b38c3eb015",
 "s": "stacker",
@@ -3897,6 +3908,17 @@
 "seen": 1797688941,
 "ac": "altro"
 },
+"65dfc4bab9d3": {
+"id": "65dfc4bab9d3",
+"s": "stacker",
+"u": "https://github.com/NicolasDorier/bitcoin-ecc",
+"d": 1797776162,
+"to": "Bitcoin cryptography update wiki - NicolasDorier",
+"so": "",
+"lang": "en",
+"seen": 1797777646,
+"ac": "protocollo"
+},
 "65e8f8440926": {
 "id": "65e8f8440926",
 "s": "cryptonomist",
@@ -5230,16 +5252,6 @@
 "t": "Scadenza prelievi KuCoin",
 "k": "scadenza"
 }
-},
-"8cf63b9f3cc1": {
-"id": "8cf63b9f3cc1",
-"s": "sec",
-"u": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
-"d": 1795184908,
-"to": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
-"so": "The Securities and Exchange Commission today announced that it has obtained a temporary restraining order, asset freeze, expedited discovery, and other relief against Indianapolis-based Backward Hat Capital, its co-founders Phillip Williams and Devin…",
-"lang": "en",
-"seen": 1797593707
 },
 "8d4b20375aac": {
 "id": "8d4b20375aac",
@@ -7110,6 +7122,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"bbaa128e8b40": {
+"id": "bbaa128e8b40",
+"s": "stacker",
+"u": "https://stacker.news/items/1633914",
+"d": 1797775045,
+"to": "MLB Commissioner Rob Manfred sends memo to clubs, Pride uniforms not allowed",
+"so": "",
+"lang": "en",
+"seen": 1797777646,
+"ac": "altro"
+},
 "bbf2bb77ac4f": {
 "id": "bbf2bb77ac4f",
 "s": "criptovaluta",
@@ -7693,6 +7716,17 @@
 "so": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.",
 "lang": "en",
 "seen": 1797595023
+},
+"c9099d959d79": {
+"id": "c9099d959d79",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196450/saylor-acquisti-bitcoin-annuncio/",
+"d": 1797775020,
+"to": "Strategy ha comprato ancora Bitcoin, nonostante perdite superiori ai 24 miliardi",
+"so": "L'azienda di Michael Saylor non sembra avere alcuna intenzione di fermarsi, almeno per ora. L'articolo Strategy ha comprato ancora Bitcoin, nonostante perdite superiori ai 24 miliardi proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797777646,
+"ac": "etf"
 },
 "c957448a4fa8": {
 "id": "c957448a4fa8",
@@ -9007,6 +9041,17 @@
 "so": "Crypto in rosso su 12 mesi con Bitcoin ed Ethereum dimezzati. NEAR resta positivo, mentre Polkadot scivola su nuovi minimi. L'articolo Crypto in rosso su 12 mesi, NEAR resiste in verde mentre Polkadot tocca nuovi minimi storici proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797610636
+},
+"e7d3ab9c7f4a": {
+"id": "e7d3ab9c7f4a",
+"s": "stacker",
+"u": "https://stacker.news/items/1633868",
+"d": 1797763331,
+"to": "The SN Daily Putt #222: Play, Putt, Score, ZAP!⚡️⛳️",
+"so": "",
+"lang": "en",
+"seen": 1797777646,
+"ac": "adozione"
 },
 "e7f577dd36b8": {
 "id": "e7f577dd36b8",
