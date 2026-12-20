@@ -7181,6 +7181,16 @@
 "lang": "en",
 "seen": 1797652946
 },
+"446ec20471af": {
+"id": "446ec20471af",
+"s": "hackernews",
+"u": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+"d": 1797763451,
+"to": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+"so": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 321 Comments: 180",
+"lang": "en",
+"seen": 1797804146
+},
 "4474ad40f155": {
 "id": "4474ad40f155",
 "s": "openai",
@@ -7774,6 +7784,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"4980d15ecb35": {
+"id": "4980d15ecb35",
+"s": "hackernews",
+"u": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+"d": 1797687562,
+"to": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+"so": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 347 Comments: 218",
+"lang": "en",
+"seen": 1797804146,
+"ac": "sicurezza"
 },
 "4990d8d06407": {
 "id": "4990d8d06407",
@@ -11296,6 +11317,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6bdb4d750191": {
+"id": "6bdb4d750191",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUE80N3F4YVM0THJITUJGemJaTmIzOXBLbnVVLWJKLWxyOC12WGNUOXhBTW1iSVNqZXNhNmJfMGhTVWU1M1JJVlAyOXIydUR5aExNNWlMcjk1YTd0VjlnbDNYWjh4VUxpbzE2WGRvd0pGYld1TUxpRnN6bFQ2cHd3UzBYSFpIcTg?oc=5",
+"d": 1797803880,
+"to": "Why we can’t stop watching Vance 2.0",
+"so": "",
+"lang": "en",
+"seen": 1797804146
+},
 "6beea8712156": {
 "id": "6beea8712156",
 "s": "googleai",
@@ -12909,6 +12940,16 @@
 "lang": "en",
 "seen": 1797603434
 },
+"7b5a7ee21ade": {
+"id": "7b5a7ee21ade",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXNfUldGUl9xSkN4MVBwT1pPa2F0b202U0hVODhVOTRSbFczeVpyWGZzQXJZeWZZTDZOM0hjSGloNS1PUlNWeFJ4QzliSG1haF9xMUhiNUY0d0Y0UlotRUE3bUNXVXF4SFlTSEd4YWZDNnRkRVRYeVF5Y1VJZjVKbWtNN0J1X3l0WU1GQ05GMF9yVGppelIySFhjZGw3WkZWbDFTTm9hbktOTWJXbkNSaVF3SFk1bjQ?oc=5",
+"d": 1797760800,
+"to": "Arts Calendar: Happenings for the Week of December 20",
+"so": "",
+"lang": "en",
+"seen": 1797804146
+},
 "7b5fabd6aff5": {
 "id": "7b5fabd6aff5",
 "s": "hfpapers",
@@ -12919,6 +12960,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "media"
+},
+"7b7ee142a0b6": {
+"id": "7b7ee142a0b6",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObEtIaGt1UllodERhVjlxZ3FQYXF4dm1KdDBQZEZmMGl0aXZRb1NtTk1JWnp3Z0Q3cUgtcXRXN1IyMnRwdmJtcExyS1RiQ3IyRzNCUjgteGhLdXl3MEpycjN6Ylp1dXJSV1pERGt6UnF4dk9aOUp2bjgzcDhOU2VDbkxWQUVzdjJDeDRDMFhERUJOdG00SUtpSFhhLWZuc0QtTVNQS2hYUHd1Z1VmTy1yM3h4c0V1NXNfaGJyMHg1REZ6aEYyZjMxVEJUMERaaG53Ylg0UXN4RThnaFVXNEpvaUhqNVBISTAxUXpUWFY3VUJBNTZsRXI0cDczaW4wcVAxSjdFVFBHRS1ES1JZRTV0alpZeUM4VWtGS3Yxc0dmZ3dYQVJNUEZ0aGQ2QQ?oc=5",
+"d": 1797756314,
+"to": "Mauro Bonazzi: «Domande più che risposte: ecco perché la filosofia degli antichi greci ci serve ancora per orientarci nelle nostre vite",
+"so": "",
+"lang": "it",
+"seen": 1797804146
 },
 "7b83453e119b": {
 "id": "7b83453e119b",
@@ -15131,6 +15182,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"93a0df5d6838": {
+"id": "93a0df5d6838",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVFM1TXg3eTZlLU9jRUd5Rl92UWJGLTdvWUduc3gzX0FTWU83b0FicWxJRTZVazNvN3ZQOUtrcFF5WTRlTEV6VVQtT0stY01QU3BlTEZpUnRtcmhJRzk3SXREY3I1dWhPMHNaVUFQTk9nVzVFcG9vUm1aZHk2UlRrUlVQaUhwREdaUjJDOXZWM2QwcVNXZmRwbU9ZSVpJV0RkV0ZBVGFacFVISTJ2ZnNYY29rUHF3V0ZYOHQwVHdTWFkyMGk4WUIzYy1ZRjdlSXoyNUhuVFp3b0d5MFJ4R212aWRMYnh0MzlWcnhwSE5SOHZBaGtXZDUw?oc=5",
+"d": 1797765864,
+"to": "La diretta video da Vallerotonda (Frosinone) dove c'è stata la frana del muro che ha ucciso due ragazze",
+"so": "",
+"lang": "it",
+"seen": 1797804146
 },
 "93e4bada043a": {
 "id": "93e4bada043a",
@@ -20088,6 +20149,16 @@
 "lang": "it",
 "seen": 1797802357
 },
+"c30f331e4c43": {
+"id": "c30f331e4c43",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5",
+"d": 1797693637,
+"to": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls",
+"so": "",
+"lang": "en",
+"seen": 1797804146
+},
 "c3196b8e53fa": {
 "id": "c3196b8e53fa",
 "s": "reuters",
@@ -21155,6 +21226,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797760950
+},
+"cd8dcf1dd685": {
+"id": "cd8dcf1dd685",
+"s": "hackernews",
+"u": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+"d": 1797695913,
+"to": "Self-hosting your own media considered harmful according to YouTube (2025)",
+"so": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 338 Comments: 106",
+"lang": "en",
+"seen": 1797804146
 },
 "cdb6f5676bf4": {
 "id": "cdb6f5676bf4",

@@ -20,7 +20,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 46,
+  "n": 45,
   "ok": true
  },
  "corriere": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -224,7 +224,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

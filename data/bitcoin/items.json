@@ -946,6 +946,17 @@
 "seen": 1797723152,
 "ac": "altro"
 },
+"16063bbb5ad3": {
+"id": "16063bbb5ad3",
+"s": "stacker",
+"u": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
+"d": 1797802639,
+"to": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros",
+"so": "",
+"lang": "en",
+"seen": 1797804146,
+"ac": "altro"
+},
 "164868bf65a2": {
 "id": "164868bf65a2",
 "s": "coindesk",
@@ -1620,6 +1631,16 @@
 "so": "La scheda previsionale su LayerZero analizza gli scenari di prezzo dei prossimi anni, tra sblocchi del token, buyback e lancio della blockchain Zero. L'articolo Previsioni LayerZero (ZRO): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797753762
+},
+"2397d92c9b6b": {
+"id": "2397d92c9b6b",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+"d": 1797803301,
+"to": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+"so": "",
+"lang": "en",
+"seen": 1797804146
 },
 "239d0b3e5978": {
 "id": "239d0b3e5978",
@@ -4000,6 +4021,17 @@
 "seen": 1797615142,
 "ac": "altro"
 },
+"627583d201b8": {
+"id": "627583d201b8",
+"s": "stacker",
+"u": "https://stacker.news/items/1634026",
+"d": 1797789826,
+"to": "How many times can a clown fail to fail? | The Silk Star outtakes",
+"so": "",
+"lang": "en",
+"seen": 1797804146,
+"ac": "altro"
+},
 "62a49de440a9": {
 "id": "62a49de440a9",
 "s": "thn",
@@ -5933,6 +5965,17 @@
 "lang": "en",
 "seen": 1797703348,
 "ac": "mercato"
+},
+"968f09849140": {
+"id": "968f09849140",
+"s": "stacker",
+"u": "https://stacker.news/items/1634143",
+"d": 1797801773,
+"to": "Paolo 6 months in our family",
+"so": "",
+"lang": "en",
+"seen": 1797804146,
+"ac": "altro"
 },
 "969c9a9b7f3b": {
 "id": "969c9a9b7f3b",
@@ -8922,6 +8965,17 @@
 "so": "Le vendite al dettaglio in Uk aumentano dello 0,3% a novembre 2026 grazie a GTA VI e Black Friday, oltrepassando le attese.",
 "lang": "it",
 "seen": 1797594246
+},
+"d90b1e7175d9": {
+"id": "d90b1e7175d9",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bip-draft-psbt-sign-all-methods-or-none/3864",
+"d": 1797803120,
+"to": "[BIP Draft] PSBT: sign all methods or none",
+"so": "I drafted a short BIP for PSBT signing when one device is asked for more than one signature method: File oren-z0/bips bip-psbt-sign-all-methods-or-none.mediawiki This file has been truncated. show original The motivation is the user who signs with a single device. Today, a P2WPKH spend asks that device for one secp256k1 signature.",
+"lang": "en",
+"seen": 1797804146,
+"ac": "protocollo"
 },
 "d950124f2560": {
 "id": "d950124f2560",
