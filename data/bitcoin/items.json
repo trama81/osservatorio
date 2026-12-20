@@ -21,6 +21,16 @@
 "seen": 1797629542,
 "ac": "altro"
 },
+"017426f6f748": {
+"id": "017426f6f748",
+"s": "stacker",
+"u": "https://fountain.fm/episode/mhSUdpTkQWSvC38vlQoo",
+"d": 1797788519,
+"to": "Stacker Sports Pod • Episode 114: December Football and NBA Trade Season begins",
+"so": "",
+"lang": "en",
+"seen": 1797789741
+},
 "018dffd95b3e": {
 "id": "018dffd95b3e",
 "s": "decrypt",
@@ -1046,6 +1056,16 @@
 "seen": 1797726754,
 "ac": "protocollo"
 },
+"19bec707b8d4": {
+"id": "19bec707b8d4",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTJNNm9DN2tPZnRrZWZjemtIekt4RVBfejdXQVNubDRPZ1dpcDNvZE81bkVEemhYN0gxLXFuWTdkeC1vVGFQeE9mQkd0SHpXWTBNQlp1QUVkRzdQVzJaMWZ4bHNHeWgzNmdZVTVkaU1yQlRBSnR3THFXcl9pNjBKUDN2LXlOQmpwWVdrSXZzZmcxVnpEQVlN?oc=5",
+"d": 1797446780,
+"to": "Warren accuses regulator of corruption over Trump crypto bank | CoinDesk Videos",
+"so": "",
+"lang": "en",
+"seen": 1797789741
+},
 "19cf29834785": {
 "id": "19cf29834785",
 "s": "stacker",
@@ -1179,6 +1199,17 @@
 "so": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.",
 "lang": "en",
 "seen": 1797595023
+},
+"1d13e41af0e3": {
+"id": "1d13e41af0e3",
+"s": "stacker",
+"u": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+"d": 1797789262,
+"to": "AI Is Both Smart and Stupid, & It Won't Fix/Build What Matters (NYT, Ezra Klein)",
+"so": "",
+"lang": "en",
+"seen": 1797789741,
+"ac": "altro"
 },
 "1d17b7cfa878": {
 "id": "1d17b7cfa878",
@@ -4158,6 +4189,16 @@
 "seen": 1797714141,
 "ac": "protocollo"
 },
+"6b74d05672bd": {
+"id": "6b74d05672bd",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VT1FKY2pvZHlxYXM5aDNJQ0ZKd1dwZHhiZlR0eVptb2ZDXzBjWm9meXlKMnVNVDVRaURwalNDN3JfV04tWjY2UTExdEtTd1BNbFZsLUFn?oc=5",
+"d": 1797553793,
+"to": "Staked USDai price today, SUSDAI to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1797789741
+},
 "6b891f842127": {
 "id": "6b891f842127",
 "s": "criptovaluta",
@@ -6242,6 +6283,17 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"a2f174b945a4": {
+"id": "a2f174b945a4",
+"s": "stacker",
+"u": "https://stacker.news/items/1634005",
+"d": 1797788532,
+"to": "Tell me you don't understand Bitcoin without saying you don't understand Bitcoin",
+"so": "",
+"lang": "en",
+"seen": 1797789741,
+"ac": "altro"
+},
 "a325a7c33da2": {
 "id": "a325a7c33da2",
 "s": "thn",
@@ -7130,6 +7182,16 @@
 "so": "Il rischio DeFi di Ethereum nei prestiti è il più basso fra quattro blockchain secondo S&P: punteggio 1 su 6, davanti a Solana, Arbitrum e Base.",
 "lang": "it",
 "seen": 1797593707
+},
+"b7d60e631e42": {
+"id": "b7d60e631e42",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196453/tether-20-miliardi-riserve-aggiuntive/",
+"d": 1797788211,
+"to": "Tether: 20 miliardi di investimenti privati possono coprire le riserve",
+"so": "Tether afferma di avere un cuscinetto... del cuscinetto, mentre in settimana erano montate polemiche, principalmente sui social. L'articolo Tether: 20 miliardi di investimenti privati possono coprire le riserve proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797789741
 },
 "b7fffa0a5fba": {
 "id": "b7fffa0a5fba",
@@ -9083,6 +9145,17 @@
 "lang": "en",
 "seen": 1797685342,
 "ac": "altro"
+},
+"e5566846bad2": {
+"id": "e5566846bad2",
+"s": "stacker",
+"u": "https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html",
+"d": 1797787819,
+"to": "Nvidia Eroding Our Faith in Capitalism (NYT, Suzanne Nossel)",
+"so": "",
+"lang": "en",
+"seen": 1797789741,
+"ac": "macro"
 },
 "e5adae28d471": {
 "id": "e5adae28d471",
