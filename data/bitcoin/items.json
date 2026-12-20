@@ -392,6 +392,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"0adc52ca7449": {
+"id": "0adc52ca7449",
+"s": "stacker",
+"u": "https://shrincs.review/",
+"d": 1797733080,
+"to": "Any open source project with as many contributions in its first week as shrincs?",
+"so": "",
+"lang": "en",
+"seen": 1797737541,
+"ac": "protocollo"
+},
 "0b1dcc0c961e": {
 "id": "0b1dcc0c961e",
 "s": "optech",
@@ -6086,6 +6097,17 @@
 "seen": 1797690737,
 "ac": "mining"
 },
+"a75c867081d2": {
+"id": "a75c867081d2",
+"s": "stacker",
+"u": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+"d": 1797734729,
+"to": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+"so": "",
+"lang": "en",
+"seen": 1797737541,
+"ac": "adozione"
+},
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
 "s": "coindesk",
@@ -7761,6 +7783,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797593960
+},
+"cea15ec2c561": {
+"id": "cea15ec2c561",
+"s": "stacker",
+"u": "https://x.com/i/spaces/1OdNAdpYaRBYqy",
+"d": 1797735740,
+"to": "X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone",
+"so": "",
+"lang": "en",
+"seen": 1797737541,
+"ac": "protocollo"
 },
 "cec5620997db": {
 "id": "cec5620997db",
