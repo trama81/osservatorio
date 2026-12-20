@@ -102,6 +102,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"00d2f1b69a69": {
+"id": "00d2f1b69a69",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRVk3UW5scDM1SVAtRXM2NUc4TXBrQzBhQWtyR0dBYm5VNG12UlIybXAyQTBrVl9DcjFubm1oLW4xVkxBNGJXLTV3bi1STENSQ1h4UEJZSGtKbW1KT0pFREVHUFQ?oc=5",
+"d": 1797444069,
+"to": "Claude for Word now lists its redlines in one place",
+"so": "",
+"lang": "en",
+"seen": 1797753762,
+"ac": "prodotti"
+},
 "00e8920eed20": {
 "id": "00e8920eed20",
 "s": "deepmind",
@@ -6672,6 +6683,16 @@
 "seen": 1797748345,
 "ac": "strumenti"
 },
+"459e8ca4d614": {
+"id": "459e8ca4d614",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzU3ZV9GaFltVy1UMU9Od1M0Q25yS3F2WEFpMzdPLV83S1dBS1BPZkh5Z1JrQ20tYWswdE5IcXJEQ2t0Q0kzX1JnY0syS0EydWRnRHU0WEx0QlhoYXItU3dxOUJOSjVWX0hkekZ1Y1NoelQtT3NCZEVGWU5aaWhPVHFfakVxYTdSM0pYTjlRR0J0Mko5eno5M0k1M3NUSkVpY0xQZTlJbVk0ZW5Id3N2ZXRnYWtDeDdPWFHSAb8BQVVfeXFMTVFNdldkNzNfZlJvaUVVYjZGTHg2bWFtNEtrYVE1TWsyYUdOejNnRllVLThWb2VyWjRkN3dzT3FlelBBdmdDWmlmNTc3WDVPdzE3UjlKRkNZTkNodXlnLXBjcURtTXpTRmJGd05QMXh5SHVIaTZGWE40YUtkM1Z5TmZOODZvM2dNbXp3amFyTUZtME9GLXVwTHByeUVGdTJ5Z096VDdKYy15enJTZUh0dTd4MHBGTDlyeWNSYXlGV2s?oc=5",
+"d": 1797751860,
+"to": "La posta di Gramellini: «30 anni fa feci l'amore con una ragazza polacca. Ora sui social scopro che ha un figlio di quell'età e rivedo i miei lineamenti: come posso ignorare la scoperta?»",
+"so": "",
+"lang": "it",
+"seen": 1797753762
+},
 "45a01f6d7fdc": {
 "id": "45a01f6d7fdc",
 "s": "reuters",
@@ -9315,17 +9336,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"5fc49c0ebd94": {
-"id": "5fc49c0ebd94",
-"s": "metr",
-"u": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-"d": 1795161600,
-"to": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
-"so": "Contents Overview 1 Background 2 Methodology 3 Results 4 Robustness Checks 5 Discussion 6 Acknowledgments Appendices A Difficulty Estimation and Baselining B Time Horizon Diagnostics C MCI Modelling Methodology D Limitations of IRT E MCI Robustness Checks F Estimating Lifecycle Cost for Tasks G Data Integrity and Reward Hacking H Changes…",
-"lang": "en",
-"seen": 1797605239,
-"ac": "evaluation"
-},
 "5ff450e9cacf": {
 "id": "5ff450e9cacf",
 "s": "nyt",
@@ -10864,6 +10874,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"724dc440b0a2": {
+"id": "724dc440b0a2",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdGZkRDMUgwakxGSTAyYWRNSzFlZjI4YmxqVVRmUHpVdklhQUJHdjA1a0hxeUZ4alk2dUtsb21FVzNjTUdHNEFVUlh5UFU3bGh3ZWE5b1NhSkZLNWJKVDN6OXU4czZoYTYwa29YTGlPYndJVHJnbG41Y2FsSGhwRjAydzJCX3ZQNzBRcEFYZ3RSOEd3VmVPYlAyNU8wbExmLWN5YzFLa2tXMWFvc20yVDEzS3RuTFR1Q1NLOG9zMXBJTmYyNGItYll3?oc=5",
+"d": 1797634148,
+"to": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+"so": "",
+"lang": "en",
+"seen": 1797753762,
+"ac": "business"
 },
 "7269235ed2cd": {
 "id": "7269235ed2cd",
@@ -12661,16 +12682,6 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
-"862be2fabc7b": {
-"id": "862be2fabc7b",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuX2NDcC0wVExFV3JENmJsc1JWX2doN21nSnNOYmlJZG1tV0x6MTB5N01qc3pSVHNRaHdtc09EMFUyMzlwc0oyZndMSEFYMWc?oc=5",
-"d": 1795161600,
-"to": "ProofBench",
-"so": "",
-"lang": "en",
-"seen": 1797643948
-},
 "866a634da0d6": {
 "id": "866a634da0d6",
 "s": "anthropic",
@@ -12976,6 +12987,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"8ae1912815b7": {
+"id": "8ae1912815b7",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHk0OUprMTVhekpkMHBPV2Y3X3NVMGJmNllJdi1PdnlRRWtFM1Q3ak5BcGc3MmJyU1pHbmFYVl83amRiQUc1M01SdnNGa3BZbUxHV21nd0xtTlRvYzhPRGQ0SElRd0hiV0ZHVHhobTZ1TVpfSjNrenVuNVp0SkFzSlotby1hSFAwRUlEcQ?oc=5",
+"d": 1797111140,
+"to": "GPT-6.3 Astra vs. Claude Opus 5.5：リリースの知能・性能・料金の比較",
+"so": "",
+"lang": "en",
+"seen": 1797753762
 },
 "8bc0ebf6c41e": {
 "id": "8bc0ebf6c41e",
@@ -13333,16 +13354,6 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "sicurezza"
-},
-"8f3279a53fc2": {
-"id": "8f3279a53fc2",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWFiSXQyUHZ4VXBWT3NGcTdmU2FsaVJIUGtxZHBMOVhSblpSQVBiZkdJNGFLOFJQdWNWXzR4aU5BQXpJcjdvT2E3Zm5rMzM5U2hVbTRidXJwaUJoM3pSOUtLU3piM1Mwd1hscEExMUR0VWJrVGFtUXBreUxPcERqeWpJOFN2c1F6bXFnUG5fc0FVc0FYeG1JT3dIeTctOXRydzVEaEFYNkU0VUE?oc=5",
-"d": 1795161600,
-"to": "Gli italiani che si sentono in difficoltà economica sono in calo",
-"so": "",
-"lang": "it",
-"seen": 1797663741
 },
 "8f5d51a24701": {
 "id": "8f5d51a24701",
@@ -16872,6 +16883,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"b518ab46742d": {
+"id": "b518ab46742d",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlh1T2RYc3VsTzdIVTkwbnF4anItelhMSjQ4cjhRTjBoanFLS2poY0daY3lkbVppQ0tKWjdxWDdaUHVsZm1TS2J3LU9yZnRkczNvZkNEM3BDVnVrTllMTFJIY2hXdG44eWhiOEVianJiYU9pOUgyNE9zU1hma2tMVWJaLWN3U0s0c1p5RGRhNDc2NlhxLXQ0c2Q0STg3U3c4U0lxd0FneWF5UUM0U3l5NDhMV3JwZGsxWXgwQg?oc=5",
+"d": 1797711826,
+"to": "PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young workers",
+"so": "",
+"lang": "en",
+"seen": 1797753762,
+"ac": "societa"
+},
 "b51fd63f27f1": {
 "id": "b51fd63f27f1",
 "s": "hfpapers",
@@ -17814,16 +17836,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
-},
-"be6d9df2de5e": {
-"id": "be6d9df2de5e",
-"s": "artificialanalysis",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94bTFqaGliWnExSUEwcTlQZlExeFJqV2RlYWZCT2UtYVJvdEFMSldTdjd2YnB1SHpvN29xYVYxYVRpdFZaYldQMEthUXB3bl85RXBLdk01RVFTcmdBTlhHNA?oc=5",
-"d": 1795161600,
-"to": "Inkling 2 Mini - Intelligence, Performance & Price Analysis",
-"so": "",
-"lang": "en",
-"seen": 1797598342
 },
 "be9f7ee81b20": {
 "id": "be9f7ee81b20",
@@ -20467,6 +20479,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"da66b74e0db2": {
+"id": "da66b74e0db2",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUVhQk8xOVVBS1lEbGZDNUxnaDExMVFJYk5ZR25reFE2eUhydXZGbDd1eEhIZklHcTk0WjdET0YtSHhEeUtQc3RsR0pGRUJtcjBIcy1tbzcxbk5DTFk1dnl5blRacTNIRU1tWFNUazczUXVVNVhDb29SeTVMcDh0aUlmTW1DcmRyZG5yR3BwR3Npb1Y4ZEtkZEhHODRzZw?oc=5",
+"d": 1797603660,
+"to": "More EU countries in talks to join UK defense procurement scheme",
+"so": "",
+"lang": "en",
+"seen": 1797753762
+},
 "da7b0417f06d": {
 "id": "da7b0417f06d",
 "s": "corriere",
@@ -21057,17 +21079,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
-},
-"e0e44b428c68": {
-"id": "e0e44b428c68",
-"s": "artificialanalysis",
-"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWODNnT2VYcHBEVHhCZGszR3FiZkpGVUVoVmJBeU9ld2xGNVY1MDhLSko4cURfQUpvX2tNc1g2NjZUY2lPN2RlUnMwZVQ2QnRvTkd3M01RNnkwWkhnc3pMbl9WWQ?oc=5",
-"d": 1795161600,
-"to": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "modelli"
 },
 "e141c222dd5c": {
 "id": "e141c222dd5c",
@@ -23645,6 +23656,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fc8ed2310ef8": {
+"id": "fc8ed2310ef8",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
+"d": 1797748328,
+"to": "Senate confirms Trump's CFPB choice Johnson and other nominees",
+"so": "",
+"lang": "en",
+"seen": 1797753762
 },
 "fccdd9a430a3": {
 "id": "fccdd9a430a3",
