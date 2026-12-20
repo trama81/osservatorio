@@ -20,7 +20,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 78,
+  "n": 77,
   "ok": true
  },
  "corriere": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 87,
+  "n": 85,
   "ok": true
  },
  "mitnews": {
@@ -210,10 +210,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1797751947,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "yt_karpathy": {
   "down": 1797750144,

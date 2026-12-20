@@ -1614,6 +1614,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"0f49f6b62704": {
+"id": "0f49f6b62704",
+"s": "hackernews",
+"u": "https://immich.app/blog/v4.0.0-release",
+"d": 1797630706,
+"to": "Immich v4.0",
+"so": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 348 Comments: 158",
+"lang": "en",
+"seen": 1797751947
+},
 "0fc499208ca3": {
 "id": "0fc499208ca3",
 "s": "nyt",
@@ -3710,6 +3720,16 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"268a11bf26d0": {
+"id": "268a11bf26d0",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS21VclNFcjg3ZWh5M21yYi05akFpd3c5YnNDX1dvY3AxaktmRmtockxPRHktUlZtT0lfSzRMb0NEbllnVy1OR3VzaEZfN1BveF9BZ01RWjdGelN4WWpUS25WUlI5Z0VqbENlZ3BfQ0lVTnotMjlSWlRETGR4NUxHV0wzMHF1YWdWLTFJc1BHUlRaMFJmQmdJYWhRSjhQNzBOSVJTd2ExcEZpcFpaazNPZ0tEeFVTRTVlNGc0?oc=5",
+"d": 1797704270,
+"to": "Haaland equals Shearer record with double as Man City survive Hull scare",
+"so": "",
+"lang": "en",
+"seen": 1797751947
+},
 "26a9b16c2c1f": {
 "id": "26a9b16c2c1f",
 "s": "anthropic",
@@ -4082,6 +4102,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"2abeec216803": {
+"id": "2abeec216803",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5",
+"d": 1797736011,
+"to": "Jordan executes perpetrators of deadly church attack, state TV says",
+"so": "",
+"lang": "en",
+"seen": 1797751947
 },
 "2adff7311043": {
 "id": "2adff7311043",
@@ -13657,6 +13687,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"9366e8700c76": {
+"id": "9366e8700c76",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05cFZpUXRZMGVTcXZFcWJhQWY0dzFuTGIwRjBHal9QR2dHY2c2TDNnZ2tKNEJPRGZlczRrTnZxTXNSX1FOX2lxQ0RXRlg3T2FEb0hvdXpvaFhJTGsycWQtd1JieHhrWDJQSkV1VmlmVXlwM0JBcWctZw?oc=5",
+"d": 1797592032,
+"to": "Mapping the Market: Ray of hope for S&P 500 recovery",
+"so": "",
+"lang": "en",
+"seen": 1797751947
+},
 "937cd747c8ca": {
 "id": "937cd747c8ca",
 "s": "artificialanalysis",
@@ -15792,6 +15832,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"aa0d81f00cf0": {
+"id": "aa0d81f00cf0",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnFqNkVVdHJNODlORXNfOFRTOWJmZkwzZzRhVXh2Q3NDaTZCcmtkMk1lMXlOcGJqaDllOHNDZndEdTVPcV9BcWV2SXd6VnFZZEx2N1VBQ19rTHhMTHh0OVpaYUdlYzk5WVdQdk1admlQVnc5LUF3N3BKVkpGM0w5OUQ2V0hnalZqQVJBM1pNdi1iVWloY29OenZlazZYYndlS254SUE1ZHltSW9mX1JocXZYcEJUSEc5UmpfV2Rfdw?oc=5",
+"d": 1797649200,
+"to": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
+"so": "",
+"lang": "en",
+"seen": 1797751947,
+"ac": "robotica"
 },
 "aa1a2d588239": {
 "id": "aa1a2d588239",
