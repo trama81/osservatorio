@@ -3744,6 +3744,17 @@
 "lang": "it",
 "seen": 1797593707
 },
+"5c51c42002a3": {
+"id": "5c51c42002a3",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
+"d": 1797809200,
+"to": "Bitcoin quantum upgrade",
+"so": "Stricter key type restrictions for P2MR I’d like to propose a more constrained set of allowed public key types in P2MR (BIP-360) leaves than currently defined in Waystone or Hashstone. Proposed allowed key types: (standalone) Explicitly disallowed: Standalone Standalone (P-521) Rationale 1.",
+"lang": "en",
+"seen": 1797809540,
+"ac": "protocollo"
+},
 "5c6bd7243f72": {
 "id": "5c6bd7243f72",
 "s": "coindesk",
