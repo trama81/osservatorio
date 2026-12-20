@@ -14912,6 +14912,22 @@
 "lang": "en",
 "seen": 1797598342
 },
+"a276a987e5ab": {
+"id": "a276a987e5ab",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaEU3amQ2UF9wai1ZWXIzTFp0NnI2U2tSQ3BHTjNzUjgwdzZKTFRTTEY5aDVZMWlDbVd0c25jakpGdTF6TUpHZTRMWHZsdDlzWmJRVVhoUEtoQW5kRUozWHFIenZPRVpBSFktZUNnNENjdUl6eGxuU0xkLVVCOEZhb2RwMA?oc=5",
+"d": 1797398004,
+"to": "Design and Slides are now generally available in Claude Desktop on 3P",
+"so": "",
+"lang": "en",
+"seen": 1797733939,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12-16",
+"t": "Rilascio Design e Slides su Claude Desktop",
+"k": "rilascio"
+}
+},
 "a2b49ca85add": {
 "id": "a2b49ca85add",
 "s": "mistral",

@@ -4629,6 +4629,17 @@
 "seen": 1797685342,
 "ac": "mercato"
 },
+"7d2cd47eddb0": {
+"id": "7d2cd47eddb0",
+"s": "stacker",
+"u": "https://x.com/stacker_sports/status/2134454222124925151",
+"d": 1797732542,
+"to": "Scared @Grayruby?",
+"so": "",
+"lang": "en",
+"seen": 1797733939,
+"ac": "altro"
+},
 "7d5ffa44af35": {
 "id": "7d5ffa44af35",
 "s": "stacker",
@@ -6783,6 +6794,17 @@
 "lang": "en",
 "seen": 1797669143,
 "ac": "adozione"
+},
+"b9de0febe137": {
+"id": "b9de0febe137",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
+"d": 1797732720,
+"to": "Goldilocks Proposal for Post Quantum",
+"so": "The Goldilocks Proposal for BTC Quantum Proof SHRINCS required (all bc1z are “safe” on Q-day) (hashed) p256k1 standalone - 18 years battle-tested, cubic reduction is still a century per key cost No shady seed constants (ed448 > 521r1) No edge cases using Decaf448, easy to implement! 1 post - 1 participant Read full topic",
+"lang": "en",
+"seen": 1797733939,
+"ac": "sicurezza"
 },
 "b9e3ba4701ca": {
 "id": "b9e3ba4701ca",
