@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 66,
   "ok": true
  },
  "filippo": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 33,
+  "n": 36,
   "ok": true
  },
  "github": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "googlecloud": {
-  "down": 1797748345,
-  "err": "feed vuoto",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hackernews": {
   "down": null,
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 85,
+  "n": 87,
   "ok": true
  },
  "mitnews": {
@@ -216,10 +216,10 @@
   "ok": true
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1797750144,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,

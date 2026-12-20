@@ -1257,6 +1257,22 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"3d705c6275ac": {
+"id": "3d705c6275ac",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhUMC1vN2lnNmpCTVJQNVVVNjVZWW94d1gwLXVhTWFQa2pHSmNnVFV0TGRQYmVNRmRxUUtZUEotd1hyenFrT3VEblpXbmNhV0hVRVVpSWpjbGl6WGplMmI4SUdZMXhvNkYzbHZDam5tR3lHcmU3d01HT3JMS2tseXhVdFFfa1cwWU9oZ19jT3lxV3lydVpB?oc=5",
+"d": 1797677031,
+"to": "Tasse e multe, riscossione a rischio stop dal 1° gennaio",
+"so": "",
+"lang": "it",
+"seen": 1797750144,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Rischio stop riscossione tasse e multe",
+"k": "scadenza"
+}
+},
 "3e506ced2293": {
 "id": "3e506ced2293",
 "s": "milano_finanza",
@@ -2859,6 +2875,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "fisco"
+},
+"82b9b0c431dc": {
+"id": "82b9b0c431dc",
+"s": "altroconsumo",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUExmcVBWSWtiNFItNVFzUTZuRllsVkFEOXVkS1AtcmhsdVBuTkxsODNBa3gxblFnTDlkcl9lNDdaWWF0dWQwM1NJendvcU1YZGR6cWg4MHRoSnR4QW1hSzlIdEZfMXpuZGR3azE3ZnFJeEZyZ3FsaE5QM0Nlamtrd3ZMLVdaM0QxY1RrZTV6eGhSVUVFQ1JzejZZZHY3Zw?oc=5",
+"d": 1797332859,
+"to": "Repubblica Italiana BoT EUR 0% 14/07/2027",
+"so": "",
+"lang": "it",
+"seen": 1797750144
 },
 "82c0227460fc": {
 "id": "82c0227460fc",
