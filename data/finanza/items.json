@@ -200,6 +200,17 @@
 "seen": 1797681748,
 "ac": "macro"
 },
+"0a8c983c2b61": {
+"id": "0a8c983c2b61",
+"s": "ivass",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0J2bGtLak1YcWFWZXVGTzdsbjE3Wm1kbW1sOUVYS0JWLXVMY0NlWldYUzFvSzhEOXhFQnJ5ZHhXOWJOZXJJQWxjSEtfZHZxUHF2NXUzcXBIcUVyZmZUTXJ3dHZoLWludFQ0Z1JOMDFoX2pzS1BzZU0xcHhlaXVTbWxxUUpEWVVHT20yY2gtODVtWVN5LUtFaTZ3Slc5bU1TalpsSGlRWTE4WFNQS3c5amR5NW8?oc=5",
+"d": 1797302523,
+"to": "2026 - IVASS",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "assicurazioni"
+},
 "0ab9f0b5d411": {
 "id": "0ab9f0b5d411",
 "s": "fiscooggi",
@@ -890,6 +901,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"2bb2a1ba92eb": {
+"id": "2bb2a1ba92eb",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWTFubDRfdV9JY3NvX3A1UFp0bjVMeC1ZaHF4OElacVFSR0c0Qm0xQmFjWVlKUURwNUlzZ01GYmhzVkRSMGd1UFNuNF9xRjEzRFlxWHc2R1J5NWJ0aXhkOVM4a1lxWVFfQzBvZWJ3eXBlZ01PVTZ6a3dfRFlyNmhHbGdSUEFSdnM?oc=5",
+"d": 1797725164,
+"to": "InfoKit",
+"so": "",
+"lang": "it",
+"seen": 1797746560
+},
 "2bb93afe021f": {
 "id": "2bb93afe021f",
 "s": "sole",
@@ -1043,6 +1064,17 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "reddito"
+},
+"340777758ede": {
+"id": "340777758ede",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBia0tVLXRrbnJwSmxGNUJHT2VRVDJNVkNySThjV0h6N2JhZTFvZWJINUd6X01QWDR6QXhkZGZHbVl4dDkxVHFN?oc=5",
+"d": 1797708545,
+"to": "Banca d'Italia",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "macro"
 },
 "34869a1d963b": {
 "id": "34869a1d963b",
@@ -1291,6 +1323,16 @@
 "t": "Rimborso 730 senza sostituto d'imposta",
 "k": "scadenza"
 }
+},
+"40eac43ae1b0": {
+"id": "40eac43ae1b0",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0xEclVLYjR0ZkVMRGhPa2JFLVJ5ZThlNXdYN3EwTTZMRkJHQ0NWbHZZY21LckhGRWVreDIwQ2xOYjYzRjIzcHpLTWNJMkE5SjYzakpXRnJfQmdNclRjVDBFU0dVLWRVbUQ1cmxqeGticE1WUlh5aVlHZHg2TFdTUXJPYXlaYjJhek1kcDNfcHFYZTJtdDB6UEg5Zndwdw?oc=5",
+"d": 1797668199,
+"to": "ecb-mp261217-en.pdf",
+"so": "",
+"lang": "it",
+"seen": 1797746560
 },
 "41691b6c8cbd": {
 "id": "41691b6c8cbd",
@@ -2462,6 +2504,17 @@
 "seen": 1797683539,
 "ac": "casa"
 },
+"7323de56ee30": {
+"id": "7323de56ee30",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU29Kdmp2ZUJiUVJxMm1fR3RUdnh4eVAySWpnakpqV2hkWHR1WmZJZlNfRUJBOUZlY1hJT0hkVlVoZ2l0SlUwZWFpX0JSUWtjVnpaX0JOWHdmc1drOWs5YjdobE9rM1BQYzkzUWJicEhoLWszNGhIOVhRR1l5WFU4YzZCMWYzVTFNQV8tOV9mVHozdkpCMDFTamlZM293QWRzeEllc0Q2REJ0VTVOc0dIMWYyWFlCaHdVVU53SlZn?oc=5",
+"d": 1797593818,
+"to": "Le garanzie sui prestiti bancari",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "credito"
+},
 "7409836b9d31": {
 "id": "7409836b9d31",
 "s": "milano_finanza",
@@ -2608,6 +2661,17 @@
 "lang": "it",
 "seen": 1797683539
 },
+"7808e081fbcb": {
+"id": "7808e081fbcb",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEk3RDRtamNkM3A4RlBUWnF3UzU4TGZSX1pkaDctV3dkb3ZKMFM4YV9ycGJEdU0xakgxaUdsc1dvSV80S2g4bDcxMEJuSDBoZnFHN0RidERDYlNLRXlpVW5ONzEwYjZsSVhRV2UwUzhhaEtvRnZwU1NrR0dCQ3MxTGR0dERyQkU0T1A2T0h6OW1GQWVN?oc=5",
+"d": 1797629194,
+"to": "Alert sanzioni finanziarie mirate UE - listing",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": ""
+},
 "792b91c422c9": {
 "id": "792b91c422c9",
 "s": "quifinanza",
@@ -2713,6 +2777,16 @@
 "seen": 1797683539,
 "ac": "investimenti"
 },
+"7da0234ad22a": {
+"id": "7da0234ad22a",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1Q0dEZjenhOb0x2VGNRV282bzVkcnpzNmdkeHBZNnQ3MExSMGxKY0VYMGJKY3YwcTR6alY3OTdQbEczUlYzY1VydTRLaEhRdXNHXy1sTmhqaVdvM2ZzdnFrNVN0bjhVN1lqUWJyczd1ZG1SUjhDbHQzTlc3YmlBM2RkQl9ER0hyMGV0ZlpGVlBSZTMxazAwNi11MVRPY18zVGhaMXVmcllTX0FwMmc?oc=5",
+"d": 1797514572,
+"to": "Come creare password robuste e ricordarle",
+"so": "",
+"lang": "it",
+"seen": 1797746560
+},
 "7f704a1aea68": {
 "id": "7f704a1aea68",
 "s": "sole",
@@ -2765,6 +2839,16 @@
 "seen": 1797681748,
 "ac": "casa"
 },
+"824794613253": {
+"id": "824794613253",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5neTlfSWVBOFJLUHhyZTQwejJGZ0E3U04yNHNGNWNlNjgtVHhSTHk4bDhmQjFwS2ZoVzdfUVp2NXk5ckIxUFQ4QVE2cUJyNW13MlpudVdwbktabU85c0NJMkN6QW1lcXhjRlo4UXVYaXRpc1JvRkpUNnowbw?oc=5",
+"d": 1797575934,
+"to": "Calendario delle diffusioni statistiche",
+"so": "",
+"lang": "it",
+"seen": 1797746560
+},
 "82ac1e00afd9": {
 "id": "82ac1e00afd9",
 "s": "sole",
@@ -2795,6 +2879,17 @@
 "so": "(aggiornato al 17.12.2026)",
 "lang": "it",
 "seen": 1797681748
+},
+"82f5c7cc5d8f": {
+"id": "82f5c7cc5d8f",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaDRVQWZxWG01ekJkOHdnVVh5MGhRMWwzVmdFMGNQTmJpRVg2R1U5NF9lRlJ0dEY0UW1rM2FFbjdlX185ZFphUzFHZ3htaVRPd25LMGRmUmtLd1NHYzR6czFyeHpnZjNTT3VNczVoOUNKZGJlYmsyMW1WWExZM3ZNOGVuTm9xWXpkQ1d1Vk45VEg4bGliR1pOdXUxampxaU9rUTFWSWtEb3lKOUJmd2dROGVNd0dOa3RNNktDVzlNamg1dWFEUXNCRnRsejNkcWt6Tm0zUEFmaVZtRmlXOHJ6SE1Edw?oc=5",
+"d": 1797267148,
+"to": "Parola di finanza: le carte da gioco per capire la finanza personale divertendosi",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "tutela"
 },
 "8366ec75b923": {
 "id": "8366ec75b923",
@@ -3062,6 +3157,16 @@
 "t": "Chiusura consultazione nuovo codice tributario",
 "k": "scadenza"
 }
+},
+"8ce3a4752727": {
+"id": "8ce3a4752727",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0dOemVRRUREQlJJenBSck9JdWNpQ3l1eWhzNlR0R29ZdllpQzFqREE0bWdTNzRIeEJ4WGROZ1BVUDQ0bVQ1aXVXTU5GZFlVT2VqcWJHMXFmVWRJZW5EYjQ5TXVjWGhHcGo2aGFwVmtEQnYzc1A5UzdiaWl1dFFDUy1nMjJ3Q3ZNRldPOTRBeTQwWmlHelRiRVQ0UE5qU0JPQkRKV0FyOA?oc=5",
+"d": 1797718861,
+"to": "Pr-OeD-Regulation-amendment-14122026.pdf",
+"so": "",
+"lang": "it",
+"seen": 1797746560
 },
 "8dc21e99cd73": {
 "id": "8dc21e99cd73",
@@ -3766,6 +3871,16 @@
 "seen": 1797683539,
 "ac": "casa"
 },
+"aaf56a7cf6f9": {
+"id": "aaf56a7cf6f9",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVdGUzg5dDAxbnBIa0xwZzBDX3BHb252eDdqbVhCdmVjMjBKMFV2NTlJbzBQdFBwOHlmaU5jVTJ2dzlJOFcydmljcW5FV1NWNjBQMU1kQmpMRDJFTVk4WXZLb2NhQ3ozcWZWT0MwU2xPSzR2bjRyWG1wRTRQaUYzNFNqNTB0MkdZZWR0aVJoWTJndGtP?oc=5",
+"d": 1797161267,
+"to": "L'economia italiana in breve, n. 12 - dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1797746560
+},
 "ab38777b1579": {
 "id": "ab38777b1579",
 "s": "ansa_economia",
@@ -4210,6 +4325,16 @@
 "seen": 1797683539,
 "ac": "pensioni"
 },
+"bf5eb8de444a": {
+"id": "bf5eb8de444a",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNanV4aU1sMzk1aWROUG5jZEE5eU9EMFA2cHRSaTVBNDRhY0pwSW0zeUVUVW1LTnczNW1VZHZOanBVakZtTVhaUWdMMzFPaVZKWEVvYmIyZFBvTkpwY3VVSlR6Q1ZucWcweG1CWlV3YmRia3Mzd2ZUcFlCT3Y1M0hENDVPbkN4WlNtTGx1R0RVNWUxY01IbHdodWlQMkFQSXlwci15alYxNVRfcjRERE1HbmY3dU5Sal9MTnJIaXJMNGpzbkV3Tm5DaXNfdw?oc=5",
+"d": 1797597352,
+"to": "Violenza Economica",
+"so": "",
+"lang": "it",
+"seen": 1797746560
+},
 "c0c78fcb8a11": {
 "id": "c0c78fcb8a11",
 "s": "quifinanza",
@@ -4457,6 +4582,17 @@
 "lang": "it",
 "seen": 1797683539
 },
+"ca647c26412c": {
+"id": "ca647c26412c",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZm9ueHI1TnJkMWxaV003R0FhN3FVRkdfeGtPSG9VMkpPUDdwaHBNUzdPZWVNc2lrN2owSVBYMU9XbXNBYUtlV2oyM1BtNXVRbHd4TTJTemN5RkpzNlh3d3h0SzJvYjNxbUplV2xoNHlhQWZaR3NNOXUtRnVWa2FJYmJKNlpTcnpSZXkzay0yYzhvdl9yVGlGMk1hT2ZkT3NzamQ5Sy15Q2J5S013bFV2dkF1X1llcC1LMFNnY0pqNlNiRGRZYUNz?oc=5",
+"d": 1797216641,
+"to": "La facilitazione dell'innovazione fintech nelle banche centrali: il caso di Milano Hub",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "banche"
+},
 "cb1e97cb8199": {
 "id": "cb1e97cb8199",
 "s": "fiscooggi",
@@ -4528,6 +4664,17 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "pensioni"
+},
+"ce04cc79b93a": {
+"id": "ce04cc79b93a",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnUyOFdPb0hEQUduQzRBQkdoTTZ2Zm16a0Y5YS1TdF9ydzZoTUpHek40V0ZfWFB6VHlObGFVTTg1SkxBb1RkRXhiVDZWN196SmhPd1VhVFlhT1kycmgyUlVlLVZrV2RIUjlsdVVQNXZOdkNBdDZsS1FQaUpfVENnSmEwbVlCbER1VU5OUA?oc=5",
+"d": 1797221549,
+"to": "Operazione di rifinanziamento principale n. 0061 del 2026",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "macro"
 },
 "ce875ebd7798": {
 "id": "ce875ebd7798",
@@ -5478,6 +5625,17 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "fisco"
+},
+"fbc48648334f": {
+"id": "fbc48648334f",
+"s": "ivass",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb25qOXpRWmFpSlhESlNjZ0RkQmdieTh5azZEaDhMSjV1c19GcmRsblozVnRLMU9RX044TFZOSDRDdC1mWHFpMHM1ZUNITFdSZ01KVnFSczRQZGs3bjVzYVVUQWFNbGtlQXBnVXBrdzRIdk9veWJYeFNmVmdnbjZScXc3V3pPQ0FmMUsyWlpJT2x6WVlMRkktZXhoUEw3c3B0?oc=5",
+"d": 1797331864,
+"to": "Provvedimento IVASS n. 179 dell'11 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1797746560,
+"ac": "assicurazioni"
 },
 "fc003526f654": {
 "id": "fc003526f654",

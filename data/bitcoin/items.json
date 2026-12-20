@@ -1753,6 +1753,22 @@
 "lang": "en",
 "seen": 1797606164
 },
+"2ae4277b430a": {
+"id": "2ae4277b430a",
+"s": "stacker",
+"u": "https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
+"d": 1797745523,
+"to": "Automatic draft registration is set to begin Friday. The rollout remains unclear",
+"so": "",
+"lang": "en",
+"seen": 1797746560,
+"ac": "adozione",
+"ev": {
+"d": "2026-12-25",
+"t": "Inizio registrazione automatica della leva",
+"k": "lancio"
+}
+},
 "2baf7a3d7c80": {
 "id": "2baf7a3d7c80",
 "s": "coindesk",

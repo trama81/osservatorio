@@ -78,10 +78,10 @@
   "ok": true
  },
  "cryptonomist": {
-  "down": null,
-  "err": null,
-  "n": 10,
-  "ok": true
+  "down": 1797746560,
+  "err": "HTTPError: HTTP Error 415: Unsupported Media Type",
+  "n": 0,
+  "ok": false
  },
  "cryptoslate": {
   "down": null,
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 30,
+  "n": 31,
   "ok": true
  },
  "fidelity": {
@@ -116,7 +116,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 25,
+  "n": 23,
   "ok": true
  },
  "glassnode": {
