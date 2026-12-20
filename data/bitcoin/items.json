@@ -6610,6 +6610,17 @@
 "seen": 1797593707,
 "ac": "governance"
 },
+"a6d1a7582e28": {
+"id": "a6d1a7582e28",
+"s": "stacker",
+"u": "https://stacker.news/items/1634162",
+"d": 1797806479,
+"to": "What happens when you do a kernel release during the weekend?",
+"so": "",
+"lang": "en",
+"seen": 1797808215,
+"ac": "protocollo"
+},
 "a6da54f3ba2d": {
 "id": "a6da54f3ba2d",
 "s": "stacker",
@@ -6777,6 +6788,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707,
+"ac": "altro"
+},
+"aa2f281893c4": {
+"id": "aa2f281893c4",
+"s": "stacker",
+"u": "https://stacker.news/items/1634160",
+"d": 1797806347,
+"to": "The Jets cause me pain even when they win",
+"so": "",
+"lang": "en",
+"seen": 1797808215,
 "ac": "altro"
 },
 "aa3eaa68b399": {
@@ -10083,6 +10105,16 @@
 "so": "Quasi 300.000$ di profitti illeciti per l'influencer e i suoi due complici. Circa 200 le vittime. L'articolo Corea del Sud: carcere per un influencer crypto | Ha guadagnato da un “rug pull” proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"f6e67e128789": {
+"id": "f6e67e128789",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMwSEptMkNZWWJKaEl6SzVfX3RGLUNwbFhDSXl5MkREdUZKTHN2QWhOZk5wVmxidmdZdkdmdkJlbm5GY1FidFI1TkRrV2R0VW95TTd2VlBSdnJEWk5SVnJqR0d4bkc4N1A3RVJoTXNId3lBZUNiazZNMTZ5VVBjOXJTMGJRMkc5VUdPQ2tjanZWQ3kwcHpCVHZVd3czYVpOM05nNklUeklFSkFJVzhrSkRsdjNhaTQ?oc=5",
+"d": 1797805287,
+"to": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "f6f608890897": {
 "id": "f6f608890897",

@@ -3628,6 +3628,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"206c8ed05dcb": {
+"id": "206c8ed05dcb",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPT2lSeERkb0xaNVNLdk1pYk9MeTZla2NOdUVnVEdta1hxUUJyMEpTalJpLUFTYjNEV1gwRV9Vdkx5LXhjYWRqZndPTy1qcnJSRDMzX2xCdXNvZHhnM2l3bGlJTTZLXzhkb1daRUdHTy1QX3QwaW5uS2d3RkNDbXBjRzR0cldlNWNyR09RNVhJanpKdUU1ZUNVcVlud1U5TjhaZXNhNVByMkJPRk5BM3RlakxUYTRPdE1zcG84SUxlVGdlVEhRQ01mVjFmVnNpYVNQSlV4VHNKRDNvYUZYWk1scGZSTXdLbm1md3p4TkJMdExPTF9MMkZDSmlMR0wwbDhDRFE?oc=5",
+"d": 1797763703,
+"to": "«Si chiude qua un cerchio, quello del giudice non è il mio ruolo», lo sfogo notturno di Barbara d'Urso",
+"so": "",
+"lang": "it",
+"seen": 1797808215
+},
 "20a923da5f83": {
 "id": "20a923da5f83",
 "s": "simonw",
@@ -3805,6 +3815,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"23904829fbf7": {
+"id": "23904829fbf7",
+"s": "hackernews",
+"u": "https://dumpclaude.com/",
+"d": 1797715761,
+"to": "Cancel Claude and Keep AI Research Open",
+"so": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 275 Comments: 63",
+"lang": "en",
+"seen": 1797808215,
+"ac": "societa"
+},
 "23994a8e8acd": {
 "id": "23994a8e8acd",
 "s": "wsj",
@@ -3877,6 +3898,16 @@
 "so": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
 "lang": "en",
 "seen": 1797638541
+},
+"244265254c84": {
+"id": "244265254c84",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkgzYk9KMXRkY1hoVzZ3MkUyU1lPX0MxeldlRHBaSno4S1U2VUFBVnpRZGpMbmZfWk45THVTMzBLdlhhRmhSdEE5UjJGUzgxRXVOcVVCRTM0aWc1NGJSVWMwV24wMUtnTVcwZ0tETUtPUlItN0hHZVRYVWY3NThIbTNrcndEU1pYZFJwVFJiV0p3RTh0dGU5SXR5b3ZtU2lzczdmcGJEQURQSUUzRGRQdHQySXlNVzZS?oc=5",
+"d": 1797612480,
+"to": "Burnham’s Plan to Abolish the House of Lords Has Run Into a Problem: King Charles",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "2443fe47d4ad": {
 "id": "2443fe47d4ad",
@@ -4356,6 +4387,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"28ee82204518": {
+"id": "28ee82204518",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVUazlScmtNV1VyeU8yeWw5WVJBUVZYVGZ5am9zaUY4WFpLb3k2bkNXM09CaTI2MmRiQzQwdElJdHAyYXRRN1VPblZDR1RWWXROQUJTRTROVVh3MUlTX0F4WjM3dlp4dnFvNjhLc0d0cjVlU3l1UDd5WHNIX2p4YzdaU3JycnA4?oc=5",
+"d": 1797618780,
+"to": "Amazon Picks Startup Zipline for Drone Delivery",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "28faf9e580a5": {
 "id": "28faf9e580a5",
@@ -5366,6 +5407,16 @@
 "lang": "en",
 "seen": 1797621439
 },
+"326a2d7e5c76": {
+"id": "326a2d7e5c76",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kdklGZ19VNkNGeDFLeFg3NWFkMEdkZG1ic2xiMXlOaVRSTGVCVDhXb2MzTDhmMnhMbXlDUVBhUnRFeFNBZ1NkS1RJUmJvaE9OUDFRSmdMS1ozUVhyWFlYcEZINUR4VTVrUnAyRm5NVUxmdw?oc=5",
+"d": 1797437704,
+"to": "L’Iran cerca nuovi alleati in Africa",
+"so": "",
+"lang": "it",
+"seen": 1797808215
+},
 "32840cc4b5ae": {
 "id": "32840cc4b5ae",
 "s": "nature",
@@ -6276,6 +6327,16 @@
 "lang": "en",
 "seen": 1797726754
 },
+"3bdcc6833f21": {
+"id": "3bdcc6833f21",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaN2R6THRaMDJJcmRWVnkwUlByR1JwbWFENkhqczJCZkRWZXFkY0otWmJTNFhYYjlWN09tMWVlUDZXUDVZWl9SMXNIWG5LM2J3Mnp2LUJSLWlyNW1IamVQRzF0N1J6b1JhUjdSeFFUU1ZWaE1rMDFrSWhkTkFtUQ?oc=5",
+"d": 1797787382,
+"to": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "3be9dcc59ffd": {
 "id": "3be9dcc59ffd",
 "s": "reuters",
@@ -6549,6 +6610,16 @@
 "so": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 Comments: 251",
 "lang": "en",
 "seen": 1797643948
+},
+"3e77c0287412": {
+"id": "3e77c0287412",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXdvYnZRajZ6ZExJdUdFTEE0QXc1ZGZ0UnlsVjRvMlFTdTRsbVphendxQ1ZESmU4V0lXZEV6NW81MVR4QnIycWxEQ1pXZGF0bmVjNDloSFNfT2RvYXhtTGxBeGppNkktRHFtWEprcHhOMURPYjBRM3ZuZERfQ3VzZnRMV2lmLUl6ZVZ0OU1yNA?oc=5",
+"d": 1797775200,
+"to": "A Double-Overtime Miracle Just Decided the College Football Game of the Year",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "3eee911a2187": {
 "id": "3eee911a2187",
@@ -7222,6 +7293,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"44bc5c0f24b1": {
+"id": "44bc5c0f24b1",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZF8xbEZWbnZMVWdvTHF2REt1YXNuOFJhQ3YxTExkZk5uU1VqVGRjYkZ2SlFES0lxWVl0cTl0WGhuTXdpbWF6SUVqTDFZMC0zTXNyRU1KX0ZRaVZVM0pBNTR0aEY4aDY5bVJlZUZsZzI2UkJnU2phLUF2UTVmdW5LNWpXQ29hODZ0WlNsN2I3cDZaZw?oc=5",
+"d": 1797612600,
+"to": "The Farm Bill Just Passed. Here’s What’s in It.",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "44c207096b14": {
 "id": "44c207096b14",
@@ -8266,6 +8347,16 @@
 "seen": 1797681748,
 "ac": "strumenti"
 },
+"4e0efa91cc00": {
+"id": "4e0efa91cc00",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+"d": 1797802617,
+"to": "SpaceX postpones Starship test flight over launchpad glitch",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "4e11c935bbb3": {
 "id": "4e11c935bbb3",
 "s": "artificialanalysis",
@@ -9257,6 +9348,16 @@
 "seen": 1797681748,
 "ac": "strumenti"
 },
+"577d67695263": {
+"id": "577d67695263",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWC1PTmpmRVIxNjFaYTg4ZG5lZlhRdXlNVU5RSGoyNC1xVU5zbUhnX0ZqNS1UVlFfeW1jbk1hR3RTRlhVdDl4aWMtUy1STk1BeXdaRnYyZDdNSkxyTVo2WktOMEhTYW4teUdRV1NXemZRZ3piZ3Z2Si1mRzJITkFtUmFvcTY2UkNYdTltTEJzbXZqRDFGUDF3Q1hQV3Q3eXlDRFlRZmI5RS1NLU5tT3FDRUZQdk9vOFhTZ09lZ05VSUx1YmY1bXlvNjE1bVJldXhYQTVnNU1JTVpHbHhNSE5Cd3Z3TWNBMGV6ZXhKMEpXdDRtV0ZJSmtV?oc=5",
+"d": 1797666776,
+"to": "A 75 anni Wisdom non smette di stupire: l’albatros più longevo al mondo ha un nuovo amore",
+"so": "",
+"lang": "it",
+"seen": 1797808215
+},
 "57868856da74": {
 "id": "57868856da74",
 "s": "hfpapers",
@@ -9663,6 +9764,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797800540
+},
+"5a2241aed3a3": {
+"id": "5a2241aed3a3",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Q0pSYzItbUNDckNndUkxTG82cXJ2Z3luY1VDcHpWMU5wVXBMYjA3b1BsZ040SVhOaktsN0MzeFNLSTZrR1ZhRHg0ZDJRbE1LQlg5M1JNaklLdDE4Q1Q5OGlHRTZLYms?oc=5",
+"d": 1797638833,
+"to": "Muse Glimmer 1.5の知能、性能、料金の分析",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "5a267cb3d077": {
 "id": "5a267cb3d077",
@@ -12557,6 +12668,16 @@
 "lang": "en",
 "seen": 1797764560
 },
+"77b29d4cb375": {
+"id": "77b29d4cb375",
+"s": "hackernews",
+"u": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+"d": 1797651147,
+"to": "Gitlab.com now supports post-quantum SSH keys",
+"so": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 312 Comments: 45",
+"lang": "en",
+"seen": 1797808215
+},
 "77ed80f7ef22": {
 "id": "77ed80f7ef22",
 "s": "googleai",
@@ -15193,6 +15314,16 @@
 "lang": "it",
 "seen": 1797804146
 },
+"93e0dbfb7cce": {
+"id": "93e0dbfb7cce",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXA1YU5lc0RBR0Q2RXpJQ0N2Yl90TnpoSGdTSFBEeEFIbG9EZGpBc0xMNlBjQnhwaVZIaVJZaWF4aVdwNFRWd2JmWWpaQWprMGM2Qy1DaTM1dWU1UTZxYWlyLTY4Rk9wcnBlYi1PaHMtbXJVc2ZxZXBMeXZlWHpka0VIbFJsQ00tdTZkeHN0ZGlndll6M3NnZ2luOGp6VHZrb0Npb29na0c0RjRQREZ0SDNn?oc=5",
+"d": 1797559200,
+"to": "Ambiguous Retirement Rule Clouds New York Fed Chief’s Future",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "93e4bada043a": {
 "id": "93e4bada043a",
 "s": "hfpapers",
@@ -15956,6 +16087,16 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"9af3532c1072": {
+"id": "9af3532c1072",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWRWSFhLUjFIR3ZOUkc0NjFVY3VvRGVjVVBZenM2bE1nVTVRSURGSXBxdUNnX2E2ZHZxS05nbVZoVTdYekROd1FnRkVuZExNeTZnay1Cc2VzZUhsMW5GWDlPRTc3ME5BTmppNEVWYWpEWWZNQjAxRTlHaFJiNlV3QW16ZnhFTVFlUlE?oc=5",
+"d": 1797803023,
+"to": "Il bizzarro volo gratis da Bergamo a Palermo",
+"so": "",
+"lang": "it",
+"seen": 1797808215
+},
 "9b28a10f1060": {
 "id": "9b28a10f1060",
 "s": "nyt",
@@ -16608,6 +16749,16 @@
 "lang": "en",
 "seen": 1797739337
 },
+"a0e30212a076": {
+"id": "a0e30212a076",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYlRYNlFjcXlVNTBJaV9EN3J3WjBnOWUycC1fMEt5OEV0TTNsV2F6VHNlbFhuSnZQMDlDTUQ3c0FJT0l6VVMwY2l3TnBlXzdRTTE1Wjh1NF9hTDJ0SHo5UWt0ejhtb190eDIyYktyTEdXeUVkVkNqa2plRUhTQTg?oc=5",
+"d": 1797554820,
+"to": "GOP-Led House and Senate Override Trump’s Veto of Epstein Files Bill",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "a0e40231c57d": {
 "id": "a0e40231c57d",
 "s": "corriere",
@@ -16720,6 +16871,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"a243a391e0d3": {
+"id": "a243a391e0d3",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbEMtdWNMNV9KbzhhZ2pYVTBvYm9FeHZRZndkSzItemUxbElWVVRHWVJlSlVvYV83a20yaDNkeXE0dzRmaXNUd2VQOWh0THA4NVF4VGNyN2V2X0EyQWM5TkhVbGNfYU5ZX2dXWW5HdU9KUEdsUTNkWk9aZnZhbDJveUxCQy0tbElFQVBiaG9Db0NvRE5EcjFteGo2WHI1X0NBd1JZUktsWWNlY1lMTlRMX2o4NlRhYnZFcnBYbFVzVE5kVEVqSGE1Z29TLV9BMHo2ZWZ3WEhpbl9CR0JwRGtTeGZQS1pKS3AxQlBwdGU4aFBqTXlFZGExMlIzeHVUaDFiNWd3M2s1Mm5VQUR3ODRjQi0tVWpQdlJZVE1Jd2hkQ18?oc=5",
+"d": 1797805246,
+"to": "L'omelia del prete-tifoso della Lazio è virale sui social: dall'inno a \"Christos\" Mandas per la parata su Malen al \"bestemmiometro\"",
+"so": "",
+"lang": "it",
+"seen": 1797808215
 },
 "a250d7a903c2": {
 "id": "a250d7a903c2",
@@ -18096,6 +18257,16 @@
 "lang": "en",
 "seen": 1797696138
 },
+"b010328f35a8": {
+"id": "b010328f35a8",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3J4RFNkcXNBNG5kUm9qV0VWSTBWcmNmTlA3dVlSTWJzWlIwQ2dVelJab1pSSTNYa0ZISVczVUQySnp2ejNfekt5TGdJSUduUFBSaFNuWXVldjBram1zaDFoc1Jzd1Z1Z2NFRXVJU3ZHejM5NVB4STdUdncxaXJKOGgwR2NMOTJXX0tUeFhMRDZ4WF85bWJQbVpyT1NLUktIblJMek9n?oc=5",
+"d": 1797777660,
+"to": "The Mad Dash to Confirm Judges Before Trump’s Window Closes",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "b01f4b548a3d": {
 "id": "b01f4b548a3d",
 "s": "hfpapers",
@@ -18752,6 +18923,16 @@
 "lang": "en",
 "seen": 1797628642
 },
+"b5b926d563b8": {
+"id": "b5b926d563b8",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3pmZTN4OEp4Nmo1TGhMOXE3V19FQmJFa3UtMW9CWVdfWkY0T2ZJeHE2VDlkLWxfME9QRFdMbUEyb0RXdUd1RWpWeDdXTzYwUmdac1J2aHJZclZFUU1VUS12SXd3NFM3d0wwTWdWVmVHdzNNYjlLeWsxamJ5MjIzR3BtNl9uRVh4dkJEU2swNl9vT0xyRktKbEdjWEVNcTg4a3NuMTNWc2hucFNJSFFRUmZGb3o1NUk?oc=5",
+"d": 1797559200,
+"to": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "b5bd8a025f35": {
 "id": "b5bd8a025f35",
 "s": "hackernews",
@@ -19238,6 +19419,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"baa0372a9dc7": {
+"id": "baa0372a9dc7",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVEwX21EbDBVN0p5RlhmZVlIUHVuSWZUY0pjcGFqaWNBTjBpUWtqdHdZd0RvXzYzdi1VSHdLVk53ZkswZ0NlNERqdTZmX0UtdjVIWkI0UzZOeEpLX2REcGRKbVhTWlAyRERseHNjYXN1VG8weXpaN2xoTmVZWTdiUHR3TFlJM2t6UkQtVTVxTm5GOFZaZWVfSVhNVVRsUTZ3Q3VJQjF5VQ?oc=5",
+"d": 1797802138,
+"to": "He Ended 139 Years of White Mayors by 37 Votes. Governing Is Even Harder.",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "bab42aca1526": {
 "id": "bab42aca1526",
@@ -20189,6 +20380,16 @@
 "lang": "en",
 "seen": 1797676337
 },
+"c33326a820a1": {
+"id": "c33326a820a1",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclJETmlQVUFXZUFpN0xvUzRFZUQ5SXVNVTcwVnhaYjRxaUFhXzNqTnUtMEc1RTZmQlZfR1NYSldyU3B2OWU2OGFkbEYzTllLNC1Qb0l0clFZcUd0MlpiNmVwcGd4dUJHdGNIM29XWUs4czV2b2c3bzVkc2VqczdiQmpka1dSd1NDdExpNnBGNWIwSTZSS2FlV2tnOGJ6cXVOYjZNSDN4U3ZQWUV4c1VNQWJXNDdQUU5hRW40?oc=5",
+"d": 1797617820,
+"to": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
+"so": "",
+"lang": "en",
+"seen": 1797808215
+},
 "c33dcce604fb": {
 "id": "c33dcce604fb",
 "s": "ilpost",
@@ -20292,6 +20493,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "evaluation"
+},
+"c4771b65c28d": {
+"id": "c4771b65c28d",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWXVDbkpndkZQZExQalprOFhNa0Q3bmVhYkJ3Sm1PZnZiZVA1MjJJc1RLZWkyUlBSZWFVVzhyWFFyOVhQVFNYUUtyVTQtYWM?oc=5",
+"d": 1797153643,
+"to": "Muse Ember 1.1",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "c4c452aa1e6d": {
 "id": "c4c452aa1e6d",
@@ -20674,6 +20885,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797796947
+},
+"c8f82caec708": {
+"id": "c8f82caec708",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+"d": 1797807017,
+"to": "The  Web Component (Datasette Advent Day 20)",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "c90200ce61c7": {
 "id": "c90200ce61c7",
@@ -24421,6 +24642,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"ea9b65c77c6b": {
+"id": "ea9b65c77c6b",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=50977627",
+"d": 1797779161,
+"to": "Ask HN: What are your predictions for 2027?",
+"so": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022:…",
+"lang": "en",
+"seen": 1797808215
+},
 "eaa43865d462": {
 "id": "eaa43865d462",
 "s": "nyt",
@@ -25023,6 +25254,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797724942
+},
+"f060627025b0": {
+"id": "f060627025b0",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDRXZUpHS3cxc2Qyb1ZkUXhkbENTeDlJZkQ4Qzh6SzdYUk9vN3BjNnY2Mk15OTdJMTdUeG1zUllqOGNjV3d5RDRGRFpPTjNGMXkydHB0TkJmTWRUTkk3QlM1eFVQcUxDVDNBUzVyd1QzWXB3M1RVRVR6X28yLWQwTS04ak8yLTBOOWJVTnkxQXFIM1J0TWNDbXUyVEtVZzZVeXRwalVwZ2poQ0FnRTVweXUtb1hEcGJCcGpzeWtPSFhzakZLRlpV?oc=5",
+"d": 1797599520,
+"to": "Week Ahead for FX, Bonds: Low Liquidity Over Festive Period Could Bring Increased Volatility",
+"so": "",
+"lang": "en",
+"seen": 1797808215
 },
 "f0851c48d275": {
 "id": "f0851c48d275",

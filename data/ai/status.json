@@ -20,13 +20,13 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 45,
+  "n": 44,
   "ok": true
  },
  "corriere": {
   "down": null,
   "err": null,
-  "n": 92,
+  "n": 93,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 24,
+  "n": 25,
   "ok": true
  },
  "importai": {
