@@ -1947,6 +1947,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2c666a181c77": {
+"id": "2c666a181c77",
+"s": "stacker",
+"u": "https://www.cnn.com/2026/12/20/business/speedx-shipping-deliveries",
+"d": 1797796294,
+"to": "The little-known shippers behind your late packages",
+"so": "",
+"lang": "en",
+"seen": 1797798739,
+"ac": "altro"
+},
 "2d2a14fdf71b": {
 "id": "2d2a14fdf71b",
 "s": "sec",
@@ -8072,6 +8083,17 @@
 "lang": "en",
 "seen": 1797632238
 },
+"c96ad703718e": {
+"id": "c96ad703718e",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
+"d": 1797798691,
+"to": "Private proofs of P2MR spending rules before the first deposit",
+"so": "Suppose an insurer wants to know whether every withdrawal from a Bitcoin vault requires a signature designed to resist quantum computers. Can the custodian prove that before anyone deposits bitcoin, while revealing little about who can spend it or how recovery works?",
+"lang": "en",
+"seen": 1797798739,
+"ac": "protocollo"
+},
 "c9aef2424b97": {
 "id": "c9aef2424b97",
 "s": "delving",
@@ -9659,6 +9681,16 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
+},
+"effa00be0d35": {
+"id": "effa00be0d35",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+"d": 1797797926,
+"to": "Franklin Templeton’s BENJI can move on Christmas Day. Can investors cash out?",
+"so": "tZERO’s deal would expand access for eligible partner clients, while cash redemptions follow fund hours and intermediary cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797798739
 },
 "f0a4309c33aa": {
 "id": "f0a4309c33aa",

@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 12,
+  "n": 11,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 61,
+  "n": 60,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 99,
+  "n": 100,
   "ok": true
  },
  "cointelegraph": {
@@ -126,10 +126,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1797798739,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,
