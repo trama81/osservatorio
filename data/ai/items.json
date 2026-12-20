@@ -1183,6 +1183,22 @@
 "lang": "en",
 "seen": 1797652946
 },
+"0acec6a15712": {
+"id": "0acec6a15712",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxajJVWk9NTU5TbDFEdzNUUDB3eTNVU1dtX1V2anBvOFd6a1ZpaUV6WDZlbHgyaFZHQUlLNHdST3hzWUx4UHhFZUNBeS1DX29yV1BHaG5HN1FXaGswVGxaYjhPUkkxbWFLOHg1SFlMSTVCNUtBY1Vr?oc=5",
+"d": 1797615263,
+"to": "Project tags is now generally available",
+"so": "",
+"lang": "en",
+"seen": 1797764560,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12-18",
+"t": "Project tags disponibile in generale",
+"k": "rilascio"
+}
+},
 "0ae0429261b7": {
 "id": "0ae0429261b7",
 "s": "wsj",
@@ -8304,6 +8320,16 @@
 "lang": "en",
 "seen": 1797706945
 },
+"54cb234d96d5": {
+"id": "54cb234d96d5",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUDc4UmdDTklxSHAycTZWdHBPWl9QdFN0eDdUOXRrbVVhcWRSRS1ZcGQxaHpUZ29sQk9fS0s0Y1pNeU1OMUYtUmNLTXg1dmhjQ25qZUNSb01LVmRYbmVtWVJ1WlR6ZEJTZ3J1MzRPUUR2RjJfRkFkWlFXQndWR3JpSlhpdmlhZw?oc=5",
+"d": 1797505620,
+"to": "Sleigh-ing sleaze",
+"so": "",
+"lang": "en",
+"seen": 1797764560
+},
 "54e5371ad475": {
 "id": "54e5371ad475",
 "s": "anthropic",
@@ -11541,6 +11567,16 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "strumenti"
+},
+"77a043200fbe": {
+"id": "77a043200fbe",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5",
+"d": 1797613440,
+"to": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
+"so": "",
+"lang": "en",
+"seen": 1797764560
 },
 "77ed80f7ef22": {
 "id": "77ed80f7ef22",
@@ -16700,6 +16736,16 @@
 "lang": "it",
 "seen": 1797715941
 },
+"b0f389a7373e": {
+"id": "b0f389a7373e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmNqVWdqZ3lwNDdUaU9UV0tuN1NVS0VZQnROZDBGbFQ4LTJLWHhIQVhHaU5yaTF6NXVFTGV6SzM2NXZPQ3doX1FDbmNkellyUUhoS0hUeHJvQU0wN1d2c2V2Tnd2T00xX2t5ZDZzRUJFd3laQVItZmFLRDFxMHIzQg?oc=5",
+"d": 1797633914,
+"to": "Use Claude in Chrome safely | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797764560
+},
 "b0f88416912e": {
 "id": "b0f88416912e",
 "s": "axios",
@@ -19297,6 +19343,16 @@
 "lang": "en",
 "seen": 1797732139
 },
+"cc7449d5f992": {
+"id": "cc7449d5f992",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBleWxkeUV0S0wzY1hNcHd6SkhrZTQ1eThXR0J1cmw0MDNSV21TcFREekVyblh1a3BoRW5kZ0drTmRGaTN3d0htRy1xWGF1RW9RbUQ2V0MwLVpUYjB5aGlISkptUXNwYVFwYXZkaFhWaDc?oc=5",
+"d": 1795680000,
+"to": "Claude Fable 5.2: API Provider Performance Benchmarking & Price Analysis",
+"so": "",
+"lang": "en",
+"seen": 1797764560
+},
 "cc77db612fc3": {
 "id": "cc77db612fc3",
 "s": "deepmind",
@@ -21169,6 +21225,16 @@
 "lang": "it",
 "seen": 1797714141
 },
+"ded037db3688": {
+"id": "ded037db3688",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTMyUFJseUpwTTZYbllQY1FuT1FJU3J1VnF1aHE4S3FXdVE5VEpmVXZyRk1lV1lkQUsxUVBudURIbFhNVUhsZktoVDhINkxZVi1FejFGRkJWT0NlT2IwRHBHNjlyVEJubWhCbXhnYndFOGZmc1NwT2pPMkRUSGN4RHpMVTdrNFFBYi1LYnhnT1FXMlQwWjlfVDlCV0xOc3Qz?oc=5",
+"d": 1797681323,
+"to": "Video: Opinion | A Lame-Duck Trump Faces a Changing World",
+"so": "",
+"lang": "en",
+"seen": 1797764560
+},
 "dee12882e789": {
 "id": "dee12882e789",
 "s": "reuters",
@@ -21362,6 +21428,16 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"e08ee90c0075": {
+"id": "e08ee90c0075",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqTnViQ2JiTTVyMFA4aUc0R2JzNDJjRGVuSE43eUVFQTVPcjU3RHU0WmVIXzVvN0p5VlJZREhVd2VGVHRLNkZhcy1mNkx1dWFyLWxUX1BxUnVaelZnQVl4VGstbnlYV2trVUx0cDRBUl9xdHc4ZXVRNg?oc=5",
+"d": 1797636930,
+"to": "Paid plan billing FAQs | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797764560
 },
 "e093bb0035b6": {
 "id": "e093bb0035b6",
@@ -21796,6 +21872,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e69618b43579": {
+"id": "e69618b43579",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTcnc1UEtLUlhEdExmTE1XdGNmMnBKb3h6N0tzZTR0ckh2UXpwZEg4cmRwLTFncmtqS1UzQWJrTjBqVVExYTBScmx3YWNuUHFLcGx4NWFyYWdGVmI3UGw1QUxMSnN0ZEJGQmVnaWNaVTNVZ1lCUTRydDhRc2g?oc=5",
+"d": 1797678008,
+"to": "The Canadian Books We Loved in 2026",
+"so": "",
+"lang": "en",
+"seen": 1797764560
 },
 "e69e8db85745": {
 "id": "e69e8db85745",
@@ -22775,6 +22861,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"efba5ad878b2": {
+"id": "efba5ad878b2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VVjFqeTRLaGstM3d6aTJmU2VGVHFYSW9TQ2dBQUt2NXJ4Q3pvVFVMQ3h1eDExVjVuVWRVRVpFRkZfTGx4MVdRVm9aRzZuYVNEU3VfaUhWYW9IQmV1QjNpNUsyTGNpNXhSZnlUZ0RYYy1uUQ?oc=5",
+"d": 1797658560,
+"to": "Claude can now see images returned through the MCP connector",
+"so": "",
+"lang": "en",
+"seen": 1797764560,
+"ac": "prodotti"
 },
 "eff079ded6a3": {
 "id": "eff079ded6a3",
