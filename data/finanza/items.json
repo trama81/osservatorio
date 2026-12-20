@@ -3466,6 +3466,16 @@
 "seen": 1797685342,
 "ac": "investimenti"
 },
+"91165bce6182": {
+"id": "91165bce6182",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_a783d4aa-e114-4a42-b5ac-9c2d5ac3c5b8.html",
+"d": 1797764667,
+"to": "Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice",
+"so": "Inaccettabile il furto di identità e di valore a vantaggio delle multinazionali",
+"lang": "it",
+"seen": 1797766399
+},
 "91b77083c463": {
 "id": "91b77083c463",
 "s": "fiscooggi",
@@ -4356,6 +4366,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"b3ce7fc67128": {
+"id": "b3ce7fc67128",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/autovelox-multe-stradali-incassi-2026/1028709/",
+"d": 1797764927,
+"to": "Autovelox e multe stradali, gli incassi crollano del -11%: pesano le nuove regole",
+"so": "I Comuni hanno incassato 1,77 miliardi di euro contro i 2 miliardi del 2025. Per il Codacons pesano le nuove regole sugli autovelox",
+"lang": "it",
+"seen": 1797766399
 },
 "b4b63d6eeae3": {
 "id": "b4b63d6eeae3",
@@ -5681,6 +5701,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"f06ac434d2f7": {
+"id": "f06ac434d2f7",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_783d76c2-39ee-4f91-9465-4a5e67aba7a6.html",
+"d": 1797766150,
+"to": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
+"so": "E' una questione commerciale europea. Già scritto ad Hansen",
+"lang": "it",
+"seen": 1797766399,
+"ac": "altro"
 },
 "f2c4581048ff": {
 "id": "f2c4581048ff",

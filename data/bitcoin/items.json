@@ -3988,6 +3988,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"69fc90d25d53": {
+"id": "69fc90d25d53",
+"s": "stacker",
+"u": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+"d": 1797765240,
+"to": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+"so": "",
+"lang": "en",
+"seen": 1797766399,
+"ac": "altro"
+},
 "6a9b673ee35e": {
 "id": "6a9b673ee35e",
 "s": "stacker",
@@ -6553,6 +6564,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"b0ee361c8908": {
+"id": "b0ee361c8908",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+"d": 1797765129,
+"to": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+"so": "The group recorded a $12.6 million net inflow Friday, with BlackRock leading the four funds that posted net inflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797766399,
+"ac": "etf"
+},
 "b112c292f171": {
 "id": "b112c292f171",
 "s": "stacker",
@@ -7237,16 +7259,6 @@
 "seen": 1797593707,
 "ac": "altro"
 },
-"bf577beb388c": {
-"id": "bf577beb388c",
-"s": "core_rel",
-"u": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
-"d": 1795174183,
-"to": "Bitcoin Core 31.3",
-"so": "Bitcoin Core version 31.3 is now available from: https://bitcoincore.org/bin/bitcoin-core-31.3/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.3.md Do not use the links provided by GitHub.",
-"lang": "en",
-"seen": 1797593707
-},
 "bf8300ac1eca": {
 "id": "bf8300ac1eca",
 "s": "btcmag",
@@ -7519,16 +7531,6 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "sicurezza"
-},
-"c768e9827250": {
-"id": "c768e9827250",
-"s": "core_rel",
-"u": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
-"d": 1795174235,
-"to": "Bitcoin Core 30.5",
-"so": "Bitcoin Core version 30.5 is now available from: https://bitcoincore.org/bin/bitcoin-core-30.5/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.5.md Do not use the links provided by GitHub.",
-"lang": "en",
-"seen": 1797593707
 },
 "c799e0e48c80": {
 "id": "c799e0e48c80",
