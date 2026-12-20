@@ -2605,6 +2605,16 @@
 "lang": "en",
 "seen": 1797616942
 },
+"19fb1dd89a0f": {
+"id": "19fb1dd89a0f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+"d": 1797758237,
+"to": "US Senate blocks defense policy bill; approves FISA renewal",
+"so": "",
+"lang": "en",
+"seen": 1797762738
+},
 "1a489e95acda": {
 "id": "1a489e95acda",
 "s": "reuters",
@@ -8005,6 +8015,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"5290cfaefbac": {
+"id": "5290cfaefbac",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3pLbi1uLUNmdzN3cFB4amNLQ2FoNmlhSmsteE4wZU5QODduXzBlN3k1b1FVMUk0Y2dXNS1NMHFqSjluWnd2YWFNcm9RUmtwc3QyNkNMQUMtLTJDVDA0eldXZ0tsbG9FNk1TcHE2RW9KRDhseEFkeXd4LUctZDBFUjlEVHVqMTZDeUloWHRTcG91N0dCSGc?oc=5",
+"d": 1797588016,
+"to": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+"so": "",
+"lang": "en",
+"seen": 1797762738
+},
 "52a7c720c41c": {
 "id": "52a7c720c41c",
 "s": "reuters",
@@ -9626,6 +9646,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"628cd599b3cb": {
+"id": "628cd599b3cb",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQcHRoWllzZTdQbGlmY2ZXYnhIaEhUWTJSdG5kd2NZWkllM3ZLbG1UaEliTWh1QlhPR0Fud29TY3F3UzZqVVFKTzN0OEQxSWRFLTJoaC16Zi0tWEwweEpLQ2ZKTEkxOXBndUlQTmFYYm4zRnVRS0lpUDM3a0k1MXViSzIxZ2tISzVCelg3eFdBcmNRelVrLTVvWWNBbUkwaEgtdHc0eDZoUXBjT3ZCMjBmNHdBa2RqZmp1MTZhcFJlUEZkRDI4ekF5UTM0dE1HbmVmUW92QmVMUEg0c1BCMThzNDY4dXJLZ1JKVmtZcWNFb0VJTmZpZjVUa3l5QWN5Z29vbjVJck96TmR1ZUFlRzRKdzNCZFYyS2ZEVFdxbzVSS25GdEs2X3c?oc=5",
+"d": 1797717920,
+"to": "Koundé del Barcellona scopre dalla tv che i ladri gli stanno svaligiando casa (ma trova comunque il modo di ridere)",
+"so": "",
+"lang": "it",
+"seen": 1797762738
 },
 "628fc355ad64": {
 "id": "628fc355ad64",
@@ -11939,6 +11969,16 @@
 "lang": "en",
 "seen": 1797603434
 },
+"7be0c4a36725": {
+"id": "7be0c4a36725",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1jb1pyazVUODItMU1penRyRGJIZmNaWThIU1M0c3c1Yi1CZHlSb3E0bUp3bUVBZFdtZkxNVw?oc=5",
+"d": 1797729805,
+"to": "Technology",
+"so": "",
+"lang": "en",
+"seen": 1797762738
+},
 "7bfc4981d70f": {
 "id": "7bfc4981d70f",
 "s": "corriere",
@@ -12803,6 +12843,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"862a06f41a9f": {
+"id": "862a06f41a9f",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ29WMGdwM3lsc1RhMGVmNk1JM0VwQ2pGVUMyaGcyVHhJWEJTZlhXR0h6S3FPTGFoR3V5QXZmbW1lN3dVZTVGVUIwTy1QZGtqbUZVbFRDUndKVkZ5VTdXQV92STlkQ3VFV2tKODg5Y3FGZjlqMjRrd0phWDNSRWhJMkx0UWNpTGlTVWdv?oc=5",
+"d": 1797627926,
+"to": "Lindsey Graham Wanted to Be Relevant at All Costs",
+"so": "",
+"lang": "en",
+"seen": 1797762738
 },
 "866a634da0d6": {
 "id": "866a634da0d6",
@@ -16132,6 +16182,16 @@
 "so": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.",
 "lang": "en",
 "seen": 1797598342
+},
+"ab14e0e1d212": {
+"id": "ab14e0e1d212",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yMm1mS1VPRHpfNlBBTENnckI1ZDlYYXczTHV3OHNkaXQ3emdNU1JuU0U5UzNQZDZKTS16M2FOdl90eHVDdV96OVBYU1J3Umo5RzhYZkhxNGtFZFhNd1UxNEstcUxRS05LdXVDYw?oc=5",
+"d": 1797679018,
+"to": "Short Story",
+"so": "",
+"lang": "en",
+"seen": 1797762738
 },
 "ab16509184e0": {
 "id": "ab16509184e0",
@@ -20537,6 +20597,16 @@
 "seen": 1797621439,
 "ac": "modelli"
 },
+"d8d1fa2e30da": {
+"id": "d8d1fa2e30da",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVpRbFJaOHpZdHpTeUdTc0Z3X0JQRWJ3U0x1Q3d5NE1kbHJtLVV3RHgtbjgzMEJ6UGZDQlU0QmVZUVV3NHZXVS1xdEl1RmRmS1ZjQ1VyaGp4N0NJX3IwOTNSMndZYjhVSmpuNTNuU0tJTUVoY3c0Umt2dmJQNG0tM2FNX25rNjNKdk5tLWdjZWdpTmQ5c2swMHlYWUhKV21GMTFwN0hYaHo?oc=5",
+"d": 1797630060,
+"to": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
+"so": "",
+"lang": "en",
+"seen": 1797762738
+},
 "d8d6777ecf09": {
 "id": "d8d6777ecf09",
 "s": "hfblog",
@@ -21685,6 +21755,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797634943
+},
+"e614b9fbe309": {
+"id": "e614b9fbe309",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPREpXNlRxSXNrRS16TXVyWWY0RXg4XzBwTl9zbTMwaVBsQVNuN0E4eGJ4VTJ6STZtbWk0aFdXZkdrZW5KNGlJNGs1YzFZZllYUUZ4X3Ryd29OVmZLRkpXX3JScE5iRW9uZkU1OXFoQ3Bka3pmTzNpWmR4SG5ZaHlScVdrQW4yRXZDT1pqdXZZTUtJRkxFUFZLa3Vsb21JNDR5MUFVQ055Zk9kVkVKRDc4T2pnWEtwenh1TVJJdllPS3d6alJRcF9YNmhaSTA0bzV2aDhjd3R5YVVyZVFxQkhxbUF5c2MtZVJPaFM0d1Y1R1Z1d0V1cGs2Ykp4LTExdVhSSk9yY2Z3?oc=5",
+"d": 1797718221,
+"to": "In Cina un cane resta intrappolato in un fiume ghiacciato e i vigili del fuoco lo salvano",
+"so": "",
+"lang": "it",
+"seen": 1797762738
 },
 "e66472f0bca4": {
 "id": "e66472f0bca4",
@@ -23217,6 +23297,16 @@
 "so": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 314 Comments: 81",
 "lang": "en",
 "seen": 1797663741
+},
+"f53c88935a66": {
+"id": "f53c88935a66",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
+"d": 1797631889,
+"to": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn",
+"so": "",
+"lang": "en",
+"seen": 1797762738
 },
 "f54128ca3bfc": {
 "id": "f54128ca3bfc",

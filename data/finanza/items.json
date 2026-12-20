@@ -1319,6 +1319,16 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"3d54e4549216": {
+"id": "3d54e4549216",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/20/dallattacco-allucraina-i-cibi-e-le-bevande-costano-il-27-in-piu_b3f03de0-9bdf-4944-be56-b2702921b045.html",
+"d": 1797761920,
+"to": "Dall'attacco all'Ucraina i cibi e le bevande costano il 27% in più",
+"so": "Crc, +1.550 euro all'anno in più per il carrello della spesa",
+"lang": "it",
+"seen": 1797762738
+},
 "3d705c6275ac": {
 "id": "3d705c6275ac",
 "s": "sole",
@@ -3115,6 +3125,22 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "reddito"
+},
+"87a589ea780b": {
+"id": "87a589ea780b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/rottamazione-quinquies-regioni-comuni-nuove-scadenze-2027/1028694/",
+"d": 1797762350,
+"to": "Rottamazione quinquies, riaprono i termini per Regioni e Comuni: le nuove scadenze del 2027",
+"so": "Approvato l'emendamento: Regioni ed enti locali rimasti esclusi potranno deliberare l'adesione alla nuova rottamazione quinquies",
+"lang": "it",
+"seen": 1797762738,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Riapertura termini rottamazione quinquies per Regioni e Comuni",
+"k": "scadenza"
+}
 },
 "87e0f8e83196": {
 "id": "87e0f8e83196",
