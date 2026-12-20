@@ -1,14 +1,14 @@
 {
  "altroconsumo": {
-  "down": null,
-  "err": null,
-  "n": 16,
-  "ok": true
+  "down": 1797778967,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 14,
+  "n": 13,
   "ok": true
  },
  "bancaditalia": {
@@ -18,16 +18,16 @@
   "ok": true
  },
  "consob": {
-  "down": null,
-  "err": null,
-  "n": 22,
-  "ok": true
+  "down": 1797778967,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "covip": {
-  "down": null,
-  "err": null,
-  "n": 2,
-  "ok": true
+  "down": 1797778967,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "ecb": {
   "down": null,
@@ -36,10 +36,10 @@
   "ok": true
  },
  "fiscooggi": {
-  "down": null,
-  "err": null,
-  "n": 52,
-  "ok": true
+  "down": 1797778967,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "inps": {
   "down": null,
@@ -56,14 +56,14 @@
  "mef": {
   "down": null,
   "err": null,
-  "n": 60,
+  "n": 10,
   "ok": true
  },
  "milano_finanza": {
-  "down": null,
-  "err": null,
-  "n": 100,
-  "ok": true
+  "down": 1797778967,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "quifinanza": {
   "down": null,
@@ -72,9 +72,9 @@
   "ok": true
  },
  "sole": {
-  "down": null,
-  "err": null,
-  "n": 100,
-  "ok": true
+  "down": 1797778967,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  }
 }
