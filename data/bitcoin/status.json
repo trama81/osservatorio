@@ -127,7 +127,7 @@
  },
  "hackernews": {
   "down": 1797724942,
-  "err": "URLError: <urlopen error timed out>",
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
   "n": 0,
   "ok": false
  },

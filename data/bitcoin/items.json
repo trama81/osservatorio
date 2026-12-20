@@ -297,6 +297,17 @@
 "lang": "it",
 "seen": 1797605239
 },
+"09a670a06242": {
+"id": "09a670a06242",
+"s": "stacker",
+"u": "https://stacker.news/items/1633716",
+"d": 1797724789,
+"to": "Endogenizing Reward Category Weights",
+"so": "",
+"lang": "en",
+"seen": 1797726754,
+"ac": "mining"
+},
 "09a92b02333a": {
 "id": "09a92b02333a",
 "s": "galaxy",
@@ -982,6 +993,28 @@
 "so": "",
 "lang": "en",
 "seen": 1797595023
+},
+"194cf5c9f8a5": {
+"id": "194cf5c9f8a5",
+"s": "stacker",
+"u": "https://stacker.news/items/1633662",
+"d": 1797715689,
+"to": "UTXO Managment",
+"so": "",
+"lang": "en",
+"seen": 1797726754,
+"ac": "protocollo"
+},
+"19cf29834785": {
+"id": "19cf29834785",
+"s": "stacker",
+"u": "https://stacker.news/items/1633700",
+"d": 1797722608,
+"to": "Connor McDavid reaches 1300 points in 832 games",
+"so": "",
+"lang": "en",
+"seen": 1797726754,
+"ac": "altro"
 },
 "1a038a765c08": {
 "id": "1a038a765c08",
@@ -5728,6 +5761,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"9f37fb7f5708": {
+"id": "9f37fb7f5708",
+"s": "stacker",
+"u": "https://hashstone.org/",
+"d": 1797725269,
+"to": "Hashstone: just put the opcodes in the bag",
+"so": "",
+"lang": "en",
+"seen": 1797726754,
+"ac": "protocollo"
+},
 "9f7e388d0b48": {
 "id": "9f7e388d0b48",
 "s": "btcmag",
@@ -6880,6 +6924,22 @@
 "lang": "en",
 "seen": 1797618775,
 "ac": "mining"
+},
+"bdedafbef320": {
+"id": "bdedafbef320",
+"s": "stacker",
+"u": "https://youtube.com/live/8G-x8um4Am4",
+"d": 1797703071,
+"to": "Libbitcoin v4 RC1 Launch: Eric Voskuil & Max Hillebrand (S17 E58)",
+"so": "",
+"lang": "en",
+"seen": 1797726754,
+"ac": "protocollo",
+"ev": {
+"d": "2026-12-19",
+"t": "Rilascio Libbitcoin v4 RC1",
+"k": "rilascio"
+}
 },
 "be06ad90b514": {
 "id": "be06ad90b514",
