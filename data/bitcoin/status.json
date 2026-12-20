@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 63,
+  "n": 60,
   "ok": true
  },
  "cftc": {
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 34,
   "ok": true
  },
  "fidelity": {
@@ -116,7 +116,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 21,
+  "n": 22,
   "ok": true
  },
  "glassnode": {

@@ -508,6 +508,17 @@
 "seen": 1797593707,
 "ac": "governance"
 },
+"0d126e2e64ac": {
+"id": "0d126e2e64ac",
+"s": "stacker",
+"u": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+"d": 1797749202,
+"to": "AmericaFest divided on Vance as he lays groundwork for possible presidential run",
+"so": "",
+"lang": "en",
+"seen": 1797782546,
+"ac": "altro"
+},
 "0d1c5e48a83a": {
 "id": "0d1c5e48a83a",
 "s": "coindesk",
@@ -4375,6 +4386,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"715c07967115": {
+"id": "715c07967115",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKVlRJUzVuSHhfYnBweTFJVXRJTVpUMjBJZ2ZWaEpuOUZFVWR1UFVSMk1Ibi1sa1RLOENEa19GNklkbDJBRXk3Y25qVDlFdTBFWlZQbmZsS3lIZWNUT0Vxek5GLUJscFE4X3BVVU5MUV9odkVMREE?oc=5",
+"d": 1797408000,
+"to": "ESMA_QA_3107 -",
+"so": "",
+"lang": "en",
+"seen": 1797782546
+},
 "716e2d3ff7d1": {
 "id": "716e2d3ff7d1",
 "s": "btcmag",
@@ -4827,6 +4848,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "policy"
+},
+"7bbd39d1de25": {
+"id": "7bbd39d1de25",
+"s": "stacker",
+"u": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+"d": 1797757675,
+"to": "Don’t Pay Claude API Rates",
+"so": "",
+"lang": "en",
+"seen": 1797782546,
+"ac": "altro"
 },
 "7c671f720882": {
 "id": "7c671f720882",
@@ -9344,6 +9376,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"ee5107cda553": {
+"id": "ee5107cda553",
+"s": "stacker",
+"u": "https://stacker.news/items/1633917",
+"d": 1797775739,
+"to": "Ercot Fuel Mix - Where Texas gets its power (2007 - 2026)",
+"so": "",
+"lang": "en",
+"seen": 1797782546,
+"ac": "mining"
+},
 "eefb6340e29d": {
 "id": "eefb6340e29d",
 "s": "btcmag",
@@ -9817,6 +9860,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797594588
+},
+"fb200442fdd1": {
+"id": "fb200442fdd1",
+"s": "stacker",
+"u": "https://sports.yahoo.com/nhl/articles/antti-niemi-goalie-chicago-blackhawks-144600952.html",
+"d": 1797780993,
+"to": "Antti Niemi,  Chicago Blackhawks’ 2010 Stanley Cup goalie, dies at 43",
+"so": "",
+"lang": "en",
+"seen": 1797782546,
+"ac": "altro"
 },
 "fb2428570d5c": {
 "id": "fb2428570d5c",
