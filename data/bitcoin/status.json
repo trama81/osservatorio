@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 60,
+  "n": 61,
   "ok": true
  },
  "cftc": {
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 34,
+  "n": 33,
   "ok": true
  },
  "fidelity": {

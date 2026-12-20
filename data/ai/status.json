@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 63,
   "ok": true
  },
  "filippo": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 89,
+  "n": 88,
   "ok": true
  },
  "mitnews": {
