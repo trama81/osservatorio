@@ -26,7 +26,7 @@
  "corriere": {
   "down": null,
   "err": null,
-  "n": 92,
+  "n": 93,
   "ok": true
  },
  "darioamodei": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 33,
+  "n": 32,
   "ok": true
  },
  "github": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 87,
+  "n": 85,
   "ok": true
  },
  "mitnews": {
