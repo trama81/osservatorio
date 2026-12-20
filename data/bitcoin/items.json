@@ -391,6 +391,16 @@
 "seen": 1797605239,
 "ac": "altro"
 },
+"0a17889ddcaa": {
+"id": "0a17889ddcaa",
+"s": "core_rel",
+"u": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
+"d": 1797780556,
+"to": "Bitcoin Core: v31.4: Bitcoin Core 31.4 final",
+"so": "Tree-SHA512: a768325d7a7a824fb5b6a74ad7175b500e5cb3b172fd89ad5cb5a1e76318bdf53d71bed128b552ada3fd95a75e241c2e649601347a650d69b8206d0d6fffaa5a",
+"lang": "en",
+"seen": 1797780746
+},
 "0a455d000dbe": {
 "id": "0a455d000dbe",
 "s": "coindesk",
@@ -3527,6 +3537,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5c23c34e3191": {
+"id": "5c23c34e3191",
+"s": "decrypt",
+"u": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+"d": 1797778864,
+"to": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+"so": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+"lang": "en",
+"seen": 1797780746
+},
 "5c48e6e6cde7": {
 "id": "5c48e6e6cde7",
 "s": "cryptonomist",
@@ -3632,6 +3652,16 @@
 "so": "Le azioni Winnebago hanno un orientamento ribassista sul grafico giornaliero.",
 "lang": "it",
 "seen": 1797606164
+},
+"5f9b44b80ce3": {
+"id": "5f9b44b80ce3",
+"s": "core_rel",
+"u": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+"d": 1797780012,
+"to": "Bitcoin Core: v32.2: Bitcoin Core 32.2 final",
+"so": "Tree-SHA512: f00e81550d86775321d45ac101ee6512ad7211f8a07a952b97d7bdc182942218a28c5b476ed4f5d8325c493a7249913a062dbdec3262846313ca95732aed7997",
+"lang": "en",
+"seen": 1797780746
 },
 "5fa540d5fd63": {
 "id": "5fa540d5fd63",
@@ -4586,6 +4616,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797593960
+},
+"77e687429966": {
+"id": "77e687429966",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IQUwzSUZSNTJMcFc2eldLRFFXVlk5Z1lmU1VETFJObmM4RTBrRVlfR2FLZlZQRHpsYlNTMTFaZVZXZHFDN0lDM1B1a1RVcTJSaUNnMnZuZWhmdTg0LUdmRDhoZjd2bU5POVp0SEtYdGFCR0w0SHEtQw?oc=5",
+"d": 1797776877,
+"to": "10th Anniversary Cover Tee",
+"so": "",
+"lang": "en",
+"seen": 1797780746,
+"ac": "adozione"
 },
 "781ce9e05573": {
 "id": "781ce9e05573",
