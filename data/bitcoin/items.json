@@ -8112,6 +8112,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"d608a5b0482f": {
+"id": "d608a5b0482f",
+"s": "stacker",
+"u": "https://github.com/the-shop/mitnc",
+"d": 1797736058,
+"to": "MIT + NO CLAUDE: A permissive license for everyone except Anthropic",
+"so": "",
+"lang": "en",
+"seen": 1797741142,
+"ac": "governance"
+},
 "d684604c9c04": {
 "id": "d684604c9c04",
 "s": "delving",
