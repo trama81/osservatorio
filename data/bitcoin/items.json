@@ -2118,6 +2118,17 @@
 "seen": 1797714141,
 "ac": "adozione"
 },
+"3723009f50ce": {
+"id": "3723009f50ce",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzNVNE1PYnNvOFg2Z3lKWWYwODFVWW9NNmMxVWxBdDUxaHJ5Z1VQeVo0NnZvVkNLcGkwcXhBRmRZVXJIT0ZaNC1jaTVRZVE2Q3U1NlZIdE1YWWdWbUotZGZXTjZ3Qk5xRXhVU3JodWZTLTI0RXdwd2lRMEtDRUhJY2dqbDJ2V2doUi1UN3ExYWhSc2ZvNXBfajRkYmktVFRFanVEUWhQa082ZkRkSnYtSnZPLVh4ZXNfN1BoUzVYNzRrTVph?oc=5",
+"d": 1796216379,
+"to": "Article 80 Reception and transmission of orders for crypto-assets on behalf of clients -",
+"so": "",
+"lang": "en",
+"seen": 1797732139,
+"ac": "policy"
+},
 "3758063fe95f": {
 "id": "3758063fe95f",
 "s": "btcmag",
@@ -7635,6 +7646,17 @@
 "lang": "en",
 "seen": 1797608841,
 "ac": "sicurezza"
+},
+"cc4ae38858a9": {
+"id": "cc4ae38858a9",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
+"d": 1797732060,
+"to": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+"so": "Here is a quick draft of a proposal that I would like to post for comments and discussion. The current Waystone proposal omits standalone option, as part of its goal is to migrate away from .",
+"lang": "en",
+"seen": 1797732139,
+"ac": "protocollo"
 },
 "ccd3bcf86a44": {
 "id": "ccd3bcf86a44",
