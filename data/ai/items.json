@@ -422,6 +422,16 @@
 "lang": "en",
 "seen": 1797708744
 },
+"0352afef03f7": {
+"id": "0352afef03f7",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYW5qWHoxVThrRjRSdGxHZWpVOEN0TWE1c1gxckpSUndNeFdwYVBaTUZsZVlHaGlRQklRSDlYZ2ZxVFNBbzVlbGFxbTNOaWNjeHJHd1VkbVNRR25FTEYzYU15cFExVkV4OTZVN2NqMFVadnVJX1N6RG5UUDNWb0JaOVV1RnJUcEc5VW9uMk96MlctY191UklaekJKOHVoZw?oc=5",
+"d": 1797581340,
+"to": "U.K. Consumer Confidence Stalls Amid Holiday Season",
+"so": "",
+"lang": "en",
+"seen": 1797793360
+},
 "0357a14ff510": {
 "id": "0357a14ff510",
 "s": "anthropic",
@@ -596,6 +606,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"044bc2535148": {
+"id": "044bc2535148",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40azZUcV9XWUxsX21XQmpzMllDV2NKTzVJam9OVVQ4SU1RZ19nUXJrTEFRa3dYU1NXVE1tVy1EQjNMdEtCVnc2UkpEMDU1ZUhqSmxEajJBT29PSGE1N0ZEbE1KV1k?oc=5",
+"d": 1797787251,
+"to": "Business / Sales Essentials Accreditation issued by Mistral AI to Maria Pisman",
+"so": "",
+"lang": "en",
+"seen": 1797793360,
+"ac": "business"
 },
 "04823947f48a": {
 "id": "04823947f48a",
@@ -11912,6 +11933,16 @@
 "lang": "en",
 "seen": 1797638541
 },
+"7346bbdc3c9f": {
+"id": "7346bbdc3c9f",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aRmZ3ZmV1Z282WG9tRkdLUUFjaWdfNE9mVVJqM0xwNkVGYzNkRnlENXc2YTRKNXZYWGdyMDllbzZ1RWlILTF2bkxQZ18tWk9UVW5zdGpVcU1OMW5LRUJ6VlpLTXpnTWg0Ymkw?oc=5",
+"d": 1797769838,
+"to": "Dream Jobs",
+"so": "",
+"lang": "en",
+"seen": 1797793360
+},
 "73470957e4b2": {
 "id": "73470957e4b2",
 "s": "hfpapers",
@@ -19462,6 +19493,16 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"bfaf5a732397": {
+"id": "bfaf5a732397",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGZsYURzaG41bGZfYlU2RkpCWFRyaHdBQ3BiYjdFN2RPc2ZuTVdGdDVKc0VSUjE2WjZTYkRQRmdSU1NWekZsWWx5QXU2Ny05ZFQwbDk3VW1oaDJGR0R4QXgzcXBISnJZSkFwM3pBLS1jYjhBQVZtVXUwOHJEVEZlQ1lDb2s?oc=5",
+"d": 1797591619,
+"to": "2026: The Most Surprising Year Ever in Tech",
+"so": "",
+"lang": "en",
+"seen": 1797793360
+},
 "bff3d0bec490": {
 "id": "bff3d0bec490",
 "s": "reuters",
@@ -23728,6 +23769,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"e8fe470faa1e": {
+"id": "e8fe470faa1e",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZFFubklDX0ZHS2Qzdm53Z0oxYnlLemgtZlM0SG1aakIzakdpS0R3VEQxMGlFajI2TUZhTllseEdna09Hcl9DOUkyZU1XM21SYmZzV2QtNFJsa1V5LUpBLW04ckNLSi1RVU1pZDV1TnlWaFdlczhxWG12cmxidjltYU9pVFhkdFJhWVE2VkZGakNWMmhESTNkM3VBcV9HMkQ4dkhvU2JsUGxWVEpfeE0xUV8xbFVwWkRrUmVQS2pwdzdwZWNYRGx0UFJ4QkdnX1NIYkV1V1pFYzBzSnNjQXE2bXQyOVB4STJTN0kyRFRYZ2xBMnlqNTdraUFVSUJhM2NiZkNweVp3?oc=5",
+"d": 1797544056,
+"to": "Pablito, il cucciolo di scimmia messicano che, come Punch, ha trovato conforto in un peluche",
+"so": "",
+"lang": "it",
+"seen": 1797793360
 },
 "e8feab080203": {
 "id": "e8feab080203",

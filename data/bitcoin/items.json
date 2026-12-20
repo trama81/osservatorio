@@ -6513,6 +6513,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"a7ddcbeaafa0": {
+"id": "a7ddcbeaafa0",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
+"d": 1797791553,
+"to": "Querying For Balances Without Public Keys",
+"so": "The security risks of leaking public keys to third parties has been repeatedly used as a counter-argument for including secp256k1 as a standalone option in the new output type proposed by Waystone.",
+"lang": "en",
+"seen": 1797793360,
+"ac": "protocollo"
+},
 "a7f05acde71f": {
 "id": "a7f05acde71f",
 "s": "criptovaluta",
@@ -9859,6 +9870,17 @@
 "k": "rilascio"
 }
 },
+"f6b39336837d": {
+"id": "f6b39336837d",
+"s": "stacker",
+"u": "https://stacker.news/items/1634053",
+"d": 1797792712,
+"to": "Will Manchester United tumble out of the Premier League—or survive? New PREDYX",
+"so": "",
+"lang": "en",
+"seen": 1797793360,
+"ac": "mercato"
+},
 "f6c7f3062396": {
 "id": "f6c7f3062396",
 "s": "criptovaluta",
@@ -10195,6 +10217,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"fe412a089f5f": {
+"id": "fe412a089f5f",
+"s": "stacker",
+"u": "https://stacker.news/items/1634047",
+"d": 1797792112,
+"to": "SN BETS: Sabres vs Los Angeles Kings. Five Straight? Game #36 of 84!",
+"so": "",
+"lang": "en",
+"seen": 1797793360,
+"ac": "mercato"
 },
 "fe6515cf2211": {
 "id": "fe6515cf2211",
