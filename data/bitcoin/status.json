@@ -126,10 +126,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1797724942,
+  "err": "URLError: <urlopen error timed out>",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,

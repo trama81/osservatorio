@@ -557,6 +557,17 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"0ea7c791c69a": {
+"id": "0ea7c791c69a",
+"s": "stacker",
+"u": "https://www.chess.com/news/view/2026-chesscom-awards-vote",
+"d": 1797704766,
+"to": "Vote For The 2026 Chess.com Awards And Celebrate Another Great Year Of Chess",
+"so": "",
+"lang": "en",
+"seen": 1797724942,
+"ac": "altro"
+},
 "0ea8565d557e": {
 "id": "0ea8565d557e",
 "s": "stacker",
@@ -5187,17 +5198,6 @@
 "lang": "en",
 "seen": 1797594588
 },
-"90f9bd5b6112": {
-"id": "90f9bd5b6112",
-"s": "optech",
-"u": "https://bitcoinops.org/en/newsletters/2026/11/20/",
-"d": 1795132800,
-"to": "Bitcoin Optech Newsletter #432",
-"so": "This week’s newsletter summarizes an analysis of decentralized mining pool payouts, describes the disclosure of a fixed denial-of-service vulnerability in Eclair, and links to continued discussion about whether stale tip relay should include block data.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "protocollo"
-},
 "917a705a1808": {
 "id": "917a705a1808",
 "s": "coindesk",
@@ -7082,6 +7082,16 @@
 "so": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
 "lang": "en",
 "seen": 1797593707
+},
+"c32aaa7f097b": {
+"id": "c32aaa7f097b",
+"s": "stacker",
+"u": "https://getfountainofyouth.net",
+"d": 1797723808,
+"to": "[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve",
+"so": "",
+"lang": "en",
+"seen": 1797724942
 },
 "c345e473fdca": {
 "id": "c345e473fdca",

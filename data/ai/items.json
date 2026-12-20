@@ -1384,6 +1384,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0de52da1414a": {
+"id": "0de52da1414a",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnVlN1NqY0E5N1F2ZkpDQ19IYWxMdVFpTmNXRmJwMGpjWkt5c3dOTDRRWUZubGdKUURScmRlMi0zNlI4b3ZfTXk2MjMzQWJEUTJ1WVNNMDRwSlZUanhXVWplT3pvd0ROUnVhSGVzdXMxZ2lmMFJmbGV1Qk1PRVpxYlZlc3JFOVdHUHk2VEh3bHNNMzdNVk5oUExyT3pXZnhtbDNHajBCMlY4UE9ZMy1kQkF6b0NMMXdqSGc4a1Z4Q1JhM0ZK?oc=5",
+"d": 1797586395,
+"to": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
+"so": "",
+"lang": "en",
+"seen": 1797724942
+},
 "0deced105bc8": {
 "id": "0deced105bc8",
 "s": "yt_aiexplained",
@@ -3202,17 +3212,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797613342
-},
-"211fbe8009a4": {
-"id": "211fbe8009a4",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/harness-adapters-at-scale",
-"d": 1795132800,
-"to": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
 },
 "2173406c5ba1": {
 "id": "2173406c5ba1",
@@ -5788,6 +5787,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"3f03d1e5509f": {
+"id": "3f03d1e5509f",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU81d01zbVVOQ0lXYUNuZzlDT19HeEZEeWtySFJBdTE4YS1tZHVyZHJVeUtfRE1PX2x1WE00aFN2cENnVzVUQ0ZmR25xVHpIZmRVOEdERmV2OUhDY1ZUaTNibnVpQTRydDZFdUZ4OVk2MTVHSlF3aFFaLTdiVzRsc05VeWNXNnlFZ3c?oc=5",
+"d": 1797541510,
+"to": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
+"so": "",
+"lang": "en",
+"seen": 1797724942
 },
 "3f095e39711b": {
 "id": "3f095e39711b",
@@ -11881,17 +11890,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
-},
-"80d31a6dee29": {
-"id": "80d31a6dee29",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/inkling2mini",
-"d": 1795132800,
-"to": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "modelli"
 },
 "80d63c8fa2f4": {
 "id": "80d63c8fa2f4",
@@ -19045,17 +19043,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"d15c45643214": {
-"id": "d15c45643214",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/hebbia",
-"d": 1795132800,
-"to": "Hebbia sees improvements in financial research with GPT-6 Astra",
-"so": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
-},
 "d186c83ee2e1": {
 "id": "d186c83ee2e1",
 "s": "wsj",
@@ -21872,6 +21859,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"f0450f699dc3": {
+"id": "f0450f699dc3",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQck4tRFE2bVdtdkFpc3dFUHkzd1I1RUkyUDVOdHZSWnlnUXhwT25vRGdubnJLUXhjS0NVLWRET0I1ZVAyX2dMXzFtVElnN0haSnBqVkdaWEo3MllVckl2V1hrU0RtSlBqV0lzNHU3bVRXWkF6MnA3cHpnLUxaejFQNEpsSmlJdVl5NzdYODhET3dQZw?oc=5",
+"d": 1797627544,
+"to": "Robert Mueller Wanted to Stay Out of the Spotlight. He Couldn’t Escape It.",
+"so": "",
+"lang": "en",
+"seen": 1797724942
+},
 "f0851c48d275": {
 "id": "f0851c48d275",
 "s": "mistral",
@@ -22267,17 +22264,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
-},
-"f4784c304003": {
-"id": "f4784c304003",
-"s": "openai",
-"u": "https://openai.com/index/introducing-medchembench",
-"d": 1795132800,
-"to": "Can AI help scientists identify promising drug candidates?",
-"so": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "bio"
 },
 "f4791f0dccca": {
 "id": "f4791f0dccca",
