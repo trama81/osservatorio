@@ -352,6 +352,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0346fd268292": {
+"id": "0346fd268292",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0hqRGQ2OTJtYVNxaXpKZGFDN0YwLTVSYy03ckd2NllHdWhMTUtDRjR1M0pPeGhUN0ZneUlMdUthX21rakJtTGlGZmQteWRWYlJ1VGJCTDIwMlJsT28tRmkxT3pIU3J5eTB3MWZqUHE5c3dDcVZEeWVJWGZuVGh0cTFZYkU0R0FCcFhLSXRIWHlPUjZVVXJYMVJPeEx2dGt0QTl0RC1SQUk?oc=5",
+"d": 1797623143,
+"to": "US retailers must identify origins of some beef under farm bill",
+"so": "",
+"lang": "en",
+"seen": 1797755543
+},
 "034993212e8d": {
 "id": "034993212e8d",
 "s": "reuters",
@@ -3335,6 +3345,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797613342
+},
+"2161ea3d7257": {
+"id": "2161ea3d7257",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2w1RklJZUlpZUJDR2N1SnV2dEhKTS1ycGxndzh3anJFN1BqX1FSVllBZXMtdW51aHdsTk5wcHUyWHFtMy1sQTZQeGpNVEs2bVo5UXZHelZSbzFLQTVoQ0RPT0hZaGR3b1BxdjAzS0psLURLVXFKREtfY2NlLVg1RW8tTjRaWVRxTkhZbjBvaEpQRm42dEtaWXBmRQ?oc=5",
+"d": 1797636825,
+"to": "Use Claude Code with your Pro, Max, or Ultra plan | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797755543
 },
 "2173406c5ba1": {
 "id": "2173406c5ba1",
@@ -18782,6 +18802,17 @@
 "lang": "en",
 "seen": 1797616039
 },
+"c9c9b792838e": {
+"id": "c9c9b792838e",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkI4Y2hmMkVMODBwMGVya2VpQ3NEZk1ka0VtQzlvcTd3SVdwTDI2a1hCekVKM2dYYnV0QWRSSnZTUmthdWZ3RlkzR0ZEOU5ybl9Wbm5yRk8wS3dkaXAxVUNFc3NtX3dtX0NtbHg1QVZYSUtLM29VUTF2dzBTRnkzTVpPU0xwWmF5SUhPaU9rSmZlV0tVWXdrZGROU0wwM21qSlh6TA?oc=5",
+"d": 1796453112,
+"to": "Quickstart: create your first API key",
+"so": "",
+"lang": "en",
+"seen": 1797755543,
+"ac": "strumenti"
+},
 "c9db9385ff1f": {
 "id": "c9db9385ff1f",
 "s": "hackernews",
@@ -22763,6 +22794,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797696138
+},
+"f31e2320303d": {
+"id": "f31e2320303d",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OcUozMFhUQlhoel9aclFEOTdwNXdFcFJWeFplWGYxem1UMlRCb0RWX1dacDFDUngxc0N3VTA5bkNEd2VHcVR4X2NCa2c1SXByM0VzWWt4UVZrV215QUVoRnlxWGMyODN6SEZPNA?oc=5",
+"d": 1797615264,
+"to": "Have Claude find verification codes on Team plans",
+"so": "",
+"lang": "en",
+"seen": 1797755543,
+"ac": "prodotti"
 },
 "f350a2817ec2": {
 "id": "f350a2817ec2",

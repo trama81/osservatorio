@@ -4557,6 +4557,22 @@
 "lang": "en",
 "seen": 1797593707
 },
+"795b3d225634": {
+"id": "795b3d225634",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+"d": 1797755431,
+"to": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+"so": "Selling Bitcoin on Coinbase could become much more complicated for some Americans next year, even those who've used the exchange for years. Starting Jan.",
+"lang": "en",
+"seen": 1797755543,
+"ac": "adozione",
+"ev": {
+"d": "2027-01",
+"t": "Nuove regole fiscali Coinbase",
+"k": "scadenza"
+}
+},
 "796138a8bb38": {
 "id": "796138a8bb38",
 "s": "btcmag",
@@ -5692,6 +5708,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "altro"
+},
+"999f6f38611c": {
+"id": "999f6f38611c",
+"s": "stacker",
+"u": "https://stacker.news/items/1633851",
+"d": 1797754284,
+"to": "Muse Glimmer 1.5 now available in Psionic Code v0.4",
+"so": "",
+"lang": "en",
+"seen": 1797755543,
+"ac": "protocollo"
 },
 "99bafdcbcc2d": {
 "id": "99bafdcbcc2d",
