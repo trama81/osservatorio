@@ -1382,6 +1382,17 @@
 "k": "scadenza"
 }
 },
+"40c87012092a": {
+"id": "40c87012092a",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/truffa-pagopa-sms-1400-euro/1028562/",
+"d": 1797757275,
+"to": "PagoPA, finto addebito da 1.400 euro via SMS: la truffa del falso numero antifrode",
+"so": "Un finto SMS a nome PagoPA segnala una spesa di 1.400 euro e invita a chiamare: come funziona la trappola del falso operatore antifrode.",
+"lang": "it",
+"seen": 1797757342,
+"ac": "tutela"
+},
 "40eac43ae1b0": {
 "id": "40eac43ae1b0",
 "s": "bancaditalia",
@@ -5234,6 +5245,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "macro"
+},
+"e41a03d4f0a5": {
+"id": "e41a03d4f0a5",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/ballando-con-le-stelle-2026-montepremi-vincitori-cachet-ballerini/1028676/",
+"d": 1797757276,
+"to": "Ballando con le stelle, il montepremi dei vincitori e il cachet dei ballerini: quanto si guadagna",
+"so": "Quanto guadagna chi vince Ballando con le stelle 2026? La verità sul montepremi di Noemi Bocchi e Giovanni Pernice ma anche sui cachet dei ballerini",
+"lang": "it",
+"seen": 1797757342
 },
 "e45bb62e2d25": {
 "id": "e45bb62e2d25",

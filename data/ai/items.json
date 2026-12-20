@@ -82,6 +82,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"009bef5771ae": {
+"id": "009bef5771ae",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+"d": 1797754492,
+"to": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+"so": "",
+"lang": "en",
+"seen": 1797757342
+},
 "00b893b3f92c": {
 "id": "00b893b3f92c",
 "s": "reuters",
@@ -1424,6 +1434,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"0d805816815f": {
+"id": "0d805816815f",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzaVpoZmpCQnZrWjNFbWFUd25INHFQS2NjUVAteU9GQ05xamdyZVlJeGhrVjY0eVBNRUtTLVZ6S3U3NG01VWU4aDJZR2NETm1pX3pSek81ZEM3QWp6QWNEN3cxV1hLX0drRjNQR2tucFNkSG4yNEE?oc=5",
+"d": 1797624820,
+"to": "What is the Pro plan? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797757342
 },
 "0d9e5ec1d307": {
 "id": "0d9e5ec1d307",
@@ -3835,6 +3855,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"272d29009b65": {
+"id": "272d29009b65",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YM25HenpnN1VUeXJsblVEdFpGMXpIZVdHcUhQcXJfQk1RVVB6ZUNmOEZaWWJWTmtTazhFeVpZTU8tLVhXWm1sZGpB?oc=5",
+"d": 1795593600,
+"to": "Cumulative humanoid robots built",
+"so": "",
+"lang": "en",
+"seen": 1797757342,
+"ac": "robotica"
+},
 "27490cdb7819": {
 "id": "27490cdb7819",
 "s": "wsj",
@@ -4759,6 +4790,16 @@
 "lang": "en",
 "seen": 1797626841,
 "ac": "modelli"
+},
+"30f79ca76153": {
+"id": "30f79ca76153",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+"d": 1797749704,
+"to": "US Senate sends college sports overhaul to Trump",
+"so": "",
+"lang": "en",
+"seen": 1797757342
 },
 "3120537bb3c8": {
 "id": "3120537bb3c8",
@@ -9622,6 +9663,17 @@
 "seen": 1797681748,
 "ac": "scienza"
 },
+"63cf05c9cb3f": {
+"id": "63cf05c9cb3f",
+"s": "hackernews",
+"u": "https://compute.cheap/models/deepseek-v4-1-flash",
+"d": 1797734661,
+"to": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+"so": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 359 Comments: 144",
+"lang": "en",
+"seen": 1797757342,
+"ac": "modelli"
+},
 "63f00b623647": {
 "id": "63f00b623647",
 "s": "wsj",
@@ -11010,6 +11062,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "robotica"
+},
+"73562f1d93a2": {
+"id": "73562f1d93a2",
+"s": "hackernews",
+"u": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+"d": 1797693345,
+"to": "1Password to stop using Linux devices after fake job interview led to breach",
+"so": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 353 Comments: 317",
+"lang": "en",
+"seen": 1797757342
 },
 "7379159793ef": {
 "id": "7379159793ef",
@@ -13405,6 +13467,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797656539
+},
+"8fae7c03aaab": {
+"id": "8fae7c03aaab",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnpIOW5oU2VKTE9wZTRwY0VtblBVUGFIbTJCUEZ6YUdLVlk1WkJnT2drVjFRMDdVZHBjbDRfZTdvQ1RfUDFEQ056Z2Q5bE5rVFAxdVJiWkR3ZGd5VW93S24wWTdtTmVWUkEzM3JwMjFndVJPaXhTak1MMXE0aEh0UmF6RXBYNVkwS3VTR2pFU2E?oc=5",
+"d": 1797693396,
+"to": "Claude Fable 5.2 vs. Beam 1.0: comparação de inteligência, desempenho e preço dos lançamentos",
+"so": "",
+"lang": "en",
+"seen": 1797757342
 },
 "8fd31263b035": {
 "id": "8fd31263b035",
@@ -16106,6 +16178,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"abea7d33e7ff": {
+"id": "abea7d33e7ff",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXp6eUd1VHczbWlQMjIyV0pvY3ctUnNNelEtbVJaM3NvSzdUdVlLUUFZenVsZEM5N3FYRU1nQXZmQnNncGczSDNBLTBoVDdrNEM3eW1lMS1XemowNEc3LUlwdE9PWGs2WFR5ZGZNVDd4X0JncktKVWhzUUppdUZQYVBDZUNPbzE4TDhSZTU1TGVOZw?oc=5",
+"d": 1797637461,
+"to": "Gemini Helium vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797757342
 },
 "ac0170149149": {
 "id": "ac0170149149",
