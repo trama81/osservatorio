@@ -2632,6 +2632,16 @@
 "lang": "en",
 "seen": 1797768140
 },
+"1863fede5667": {
+"id": "1863fede5667",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XNmpBYzV5U0psVzFnamtzNWhFazlyVEZ1eUxlQlIzbzRUSFR2Tnl6b2tzTWZnLWdpZTFTeG9GSDUzdkRTSWhzVDdYWm1NMFRGY3JPcEtkUE9CLVRvdXJldGNfQmN4c2NkcTFHeEgtMy12RGM0TENocEFtRVVsQQ?oc=5",
+"d": 1796624501,
+"to": "MiniMax-M4 vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797771741
+},
 "1892b127ca8e": {
 "id": "1892b127ca8e",
 "s": "hfblog",
@@ -5311,6 +5321,16 @@
 "lang": "en",
 "seen": 1797678138
 },
+"343fba944a43": {
+"id": "343fba944a43",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWFFNnotUC01VlB6VDhBSlFtR3hxM2x6bjQxRnRFdHFQVDFYZWFGV0JmUFdNUmdLQ2h3dE9NLUJaNTJfOW1Ib2hrTlJCdTIwbDRZZ0Q2a056bjV2LWFLVlVyRmVYQjUtZHhSUFVDak9VUUNKRzV2dnFtaVgzNEhzTjdaTlNjLW94aUE1VktGbw?oc=5",
+"d": 1797562860,
+"to": "2027: The year ahead in 45 minutes",
+"so": "",
+"lang": "en",
+"seen": 1797771741
+},
 "3477993a179d": {
 "id": "3477993a179d",
 "s": "politico",
@@ -7235,6 +7255,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"47b934861fb3": {
+"id": "47b934861fb3",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGtSQkJveWtId2gxVUxxZFQ3aS1Ga3V3elVxSTVRdWxjenlkMDRyNGRyR0pucHl5SExVeU03R1puWXU3aERSNHJwaFB4MVZMRFE5ZzM4NGp1SkFzalNuMFlTMDBablZ1R01VNE5IZjB4OGpDdzVxcTRVbmZuRWFwc1BxSlhxc1l2dkRuRURQNkxIRjNXQjFXakIySWhzRFBpYWJfcmVwcEFkdDVMR1JHY2x5eHJqUWc?oc=5",
+"d": 1797768120,
+"to": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | The 10-Point for Dec. 20",
+"so": "",
+"lang": "en",
+"seen": 1797771741
 },
 "47d5908534b8": {
 "id": "47d5908534b8",
@@ -11105,6 +11135,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"6ef56e4d176b": {
+"id": "6ef56e4d176b",
+"s": "hackernews",
+"u": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+"d": 1797652115,
+"to": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+"so": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 361 Comments: 188",
+"lang": "en",
+"seen": 1797771741
 },
 "6ef81beef915": {
 "id": "6ef81beef915",
@@ -19087,6 +19127,16 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"c3196b8e53fa": {
+"id": "c3196b8e53fa",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
+"d": 1797770270,
+"to": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough",
+"so": "",
+"lang": "en",
+"seen": 1797771741
+},
 "c3205f713a91": {
 "id": "c3205f713a91",
 "s": "corriere",
@@ -20211,6 +20261,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598538
+},
+"cf007d0be2d6": {
+"id": "cf007d0be2d6",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0lydTZYd1JnOGJXWXl1YXBDNEhFOTJpN3pLMW45cE02YjBCWlNzOWRSRGV5Q2o5UjhRTVY5Vm91Vm5jX2pPbzlhV2htSHpqRC00R1hrRjZhdngxazVIQWRpWmxNZGc2ZFhULUFXZTZCbkEwdUthWTBRdF9JZzFfb2FNc2Zsa0VwdVU4QUJzMDRUaDhVZWdXbnVWb1k?oc=5",
+"d": 1797589800,
+"to": "The Year That AI Tanked the Corporate Bond Market",
+"so": "",
+"lang": "en",
+"seen": 1797771741,
+"ac": "business"
 },
 "cf1cc1eadb3d": {
 "id": "cf1cc1eadb3d",
@@ -24523,6 +24584,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797721339
+},
+"f8f408f763e5": {
+"id": "f8f408f763e5",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5",
+"d": 1797759680,
+"to": "French prosecutors put Credit Mutuel Arkea cyber heist at €220 million, Les Echos reports",
+"so": "",
+"lang": "en",
+"seen": 1797771741
 },
 "f9218ae1cd2a": {
 "id": "f9218ae1cd2a",

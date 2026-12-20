@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1797771741,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptonomist": {
   "down": null,
@@ -104,7 +104,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 33,
+  "n": 34,
   "ok": true
  },
  "fidelity": {
