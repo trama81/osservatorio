@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 11,
+  "n": 12,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 60,
+  "n": 59,
   "ok": true
  },
  "cftc": {
@@ -72,16 +72,16 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": 1797786140,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 40,
+  "ok": true
  },
  "cryptonomist": {
-  "down": 1797786140,
-  "err": "HTTPError: HTTP Error 415: Unsupported Media Type",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 10,
+  "ok": true
  },
  "cryptoslate": {
   "down": null,
@@ -116,7 +116,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "glassnode": {
