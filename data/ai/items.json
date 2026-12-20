@@ -1630,6 +1630,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"0ea4c7ed54a2": {
+"id": "0ea4c7ed54a2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLU1DdDVveUMtZ0FNTjB3QlFVamNySE1yNEt6WG9BWjViSUQ1QjljSEYweS00ZDFCLTB1RVpiek5wYjJQT1JTVThOaUdvRG1RUmFOVERjamNMb1lHVk9pSzJPQlpwTks0bTRiLTlIeXRlVHlrU2RqNFdLaTZDSE14bFFR?oc=5",
+"d": 1797580800,
+"to": "Skills from MCP servers are now generally available",
+"so": "",
+"lang": "en",
+"seen": 1797768140,
+"ac": "strumenti"
+},
 "0eb1dbeeb24b": {
 "id": "0eb1dbeeb24b",
 "s": "nyt",
@@ -2055,6 +2066,16 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "evaluation"
+},
+"1437cfc063dc": {
+"id": "1437cfc063dc",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
+"d": 1797596974,
+"to": "Yellow Cake and SPUT in talks to create $10 billion uranium fund",
+"so": "",
+"lang": "en",
+"seen": 1797768140
 },
 "143f786bba67": {
 "id": "143f786bba67",
@@ -2567,6 +2588,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"1857fde800ed": {
+"id": "1857fde800ed",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTFUZTFTVW9UUGQxZldodkVnV0VrQVpPTHlsYkxOTXF5TUF5OXQ3Z0E4cGZkdFJMNEZnb0Y2bVZkX1d3a1NLZjNmMUxwakE0NWk5WS11MjRaeEdLaE5WWmdnVHBaOHA5bW1JTXFHdUgwdGdsaENGQXlQUUM4QXJ4eDRIWlAteVRGbnl3Sl95Vk5ZeXJlYm9SNndGbEw4VEtrUzJKcmttbjBNZ0JwSzdrNUdsUmxrMHV0T3ltRA?oc=5",
+"d": 1797692445,
+"to": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+"so": "",
+"lang": "en",
+"seen": 1797768140
 },
 "1892b127ca8e": {
 "id": "1892b127ca8e",
@@ -6901,6 +6932,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"4675af5d5766": {
+"id": "4675af5d5766",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDBzX3NsRWR6SEpTZEpNZXFaYVc2Yi13elluOVBHa2F0VXFqejg4VE55YkZNeFkwQ1dpb05xanFIN0RNUUJrMHYyN3hubUtaN25ZajJfSkdUa3YtNFJLenZ2RHF1dnUxakNwdm9NeU9qMGNqcllQTTVnMU1kand1aVdPUTFqRGY1TnFVc05JQXNYeDhGQTJHRUZiNGFuMjR5TXJDSkVqY2xWdw?oc=5",
+"d": 1797602400,
+"to": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
+"so": "",
+"lang": "en",
+"seen": 1797768140
 },
 "467bbcd8f35e": {
 "id": "467bbcd8f35e",
@@ -18179,6 +18220,16 @@
 "seen": 1797706945,
 "ac": "evaluation"
 },
+"be28abaa7e60": {
+"id": "be28abaa7e60",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkpjS1k3QS14dXdwdnVUVWwzaDNQSldHTUV6VC1lVWd4M2RVUHNPMWVDUk9OdTZVT0xKMEI0aHNJMGV2RU43eEpja0x3MW04dnVadVBISmN2ZFlnT28ydGx4eDBWTi1XTXhQQU0yUjlDUG9fc1ZEVG9DdS1GWlA3OFJFaFduR2xra05ENlF4LTVnR0NhTVJtZWFuYzhMTDlmVlJOTXJwaFA4VUVTcXAtR3VlOGM?oc=5",
+"d": 1797636420,
+"to": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
+"so": "",
+"lang": "en",
+"seen": 1797768140
+},
 "be3af8cbf9e1": {
 "id": "be3af8cbf9e1",
 "s": "hfpapers",
@@ -19724,6 +19775,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"cec9f80483b2": {
+"id": "cec9f80483b2",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQclRCVEpUQVVrTTR1aDcxWTNKWk56OEp2ZHM1VE9BWXU3clNtS1NkSy1tdE5NeDJRTTVpQ1BTRE9aR2ItUzZMV0RGVXBOakk3aWVwbDZNRmJvTVRYYlo5d0xJazFVY0liNzQ5VXhianE4cGdYcWlJRWNxclRjcmhuWWUweDlDQTZNLVoyMzFfSjktcXdHLUlBbkYtZWRUam1WVnpYcDBTNC11Z1lXZ0FEVDFvWnRSZlZiTHdRQV9pQjI3M2VzWkU3TmJULW4zZ3J5QktuZC1qbDR6Ym5kdWNYcEtKakRBcXRRWEFBQTcxUkRNM3h0cG5wbTNDeXpnRjAxOUFzUnBwajJXQ0pSczFRSE15eklhU2lhWnhKYXQzcF82N1E5U3ZYTzlhbXVxb29sY1BHOWl5TG1hQkVSeUHSAcMCQVVfeXFMTjdCZkdDUUtoblFFMU9lNU92ZWRRY0tuODRqSWVHaERUdWZoM0tqbHEtejEzWFNZaW9iSUNvUTNRbE9yckpQWmNNNkZ0ZFZ3UTBaMGlLTWdqZUJRZkp6NkVBMDMxdEZUQ1hLZHZZdGtnanRqOU1OQzltRUZucE9NUlJDNlFVZ3dudzU0U2xHaVZ0VGx4RnFUNnFJZ0FJNlVKZ1Q1Q3RPSU5HaVBVNFNsR0xXTml5V2RWZWplc28wS0tSWGdJdUFNem5neGsyV3ZucDVOT1JYQUxoUmtNZ0RUcXkyZklMUC1XN0JJREtUZEFZUGhtbEN1cXpGLTVoR2txUHpYOVl1Qy1VVTdtVV9SV3g5ZDNWSk8waHZLR1p6ZVhNVjFfbEZnS3hsYzE5X1FGR3NSaG5YVHZXWjRyZThoeS1Xczg?oc=5",
+"d": 1797766478,
+"to": "Così la Russia recluta stranieri con l'inganno per mandarli in prima linea in Ucraina: la scoperte di Meta, Anthropic e OpenAI",
+"so": "",
+"lang": "it",
+"seen": 1797768140,
+"ac": "sicurezza"
 },
 "cee340d3f89d": {
 "id": "cee340d3f89d",
@@ -21780,6 +21842,16 @@
 "lang": "en",
 "seen": 1797670943
 },
+"e4980a30ddc3": {
+"id": "e4980a30ddc3",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUW5xcVV3THY0dG9xLVZwR0ZQaXBlV0U1Mm1wY2VVaHBYQktNU2xHdzhWRWpKZ0I3dXFNMHFFX3UtRDBDTmhJc1dTM1VwTFRsLU1OelFKcElpbjAzdXhJZndNSC1OZmxMc3J6SHkta29nZw?oc=5",
+"d": 1797614141,
+"to": "Notable deaths of 2026",
+"so": "",
+"lang": "en",
+"seen": 1797768140
+},
 "e4a12b92954e": {
 "id": "e4a12b92954e",
 "s": "anthropic",
@@ -22342,6 +22414,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e99cb56c3d4a": {
+"id": "e99cb56c3d4a",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZjZBS29UVEpCUERrSTJ0NEdLLXo4bmhtc3pPTWJmeDR2NXQybG9wLVp1TXYzajJPTkFIOFdpSDYxZHgyS1UtMjBnbWZBX3NpQkJOY0stYVphcl81THc2cjdQZVphVy1XeTNjR3BoNGt4T2VlOHpIVmRpT0JwRWhfUHFic253SGs?oc=5",
+"d": 1797555600,
+"to": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
+"so": "",
+"lang": "en",
+"seen": 1797768140
+},
 "e9cbbc6f0e96": {
 "id": "e9cbbc6f0e96",
 "s": "corriere",
@@ -22557,6 +22639,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797674551
+},
+"ebad056eb6a0": {
+"id": "ebad056eb6a0",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFpLV2gxN0pjRWJOTDR2Zm92eWp3bXNWUGRvaWxkeWJyQnlINlBhT0RiT0hKcVkwVlJuRElnbGVmMWVjTXhCWE83YnJVMFNxQ0hVeXVzUjU2SzFPVlZDRTBpaGtmMTB5em15aHhRMVBGOTF6bHVBcmRwNi1Eb0FneWtpY1JfRGpxWS0tSnRNcWp1YnJkSVVQVXROWExfTnV2Z3ROV3pLTjU4WHhnUEh2NE1GMHhDU2U20gG-AUFVX3lxTE9sMXBPdkF6SGxkWDYyd05uWkZabFlLUXdqMFNXUS0xeUhPYWVKeHNzMWJoU0Y0c20yZktiQnZyVG9laW8wV1dISUlWZlVxaXlHQW4xSWhHVnZnV3BCRVhWY1NPWjE4QTBSNnpsVnBUcl9mYWFieDdrWVhXTE5DS0YxZ1F5QlNyN3pjMjJEVlRLTlJNeFA5cC1TdFp0SkNBZnpjcnZ4TXRLdUxSSFdSQjc0bF9wMnVQZVdLc1E2RXc?oc=5",
+"d": 1797765413,
+"to": "Israele, la vita delle donne nelle comunità ultraortodosse e il prezzo della libertà: Sara Kop ora dirige un'azienda tech, Anna ha paura di perdere i figli",
+"so": "",
+"lang": "it",
+"seen": 1797768140
 },
 "ebaf1bc6c31b": {
 "id": "ebaf1bc6c31b",
