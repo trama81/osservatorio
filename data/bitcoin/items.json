@@ -715,6 +715,17 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"1014b2d6fc06": {
+"id": "1014b2d6fc06",
+"s": "stacker",
+"u": "https://video.nostr.build/1e83d149b9b5650605532699e8d488ae40ad3658e2c6e27ba2ddd96bd136216e.mp4",
+"d": 1797799722,
+"to": "America's factory jobs (1969-2022)",
+"so": "",
+"lang": "en",
+"seen": 1797802357,
+"ac": "macro"
+},
 "102c1df53d96": {
 "id": "102c1df53d96",
 "s": "coindesk",
@@ -1879,6 +1890,16 @@
 "so": "Ethena può allocare fino a 1 miliardo di dollari a sostegno della stablecoin USDe di Ethena; l'uscita sotto stress potrebbe richiedere 21 giorni lavorativi.",
 "lang": "it",
 "seen": 1797678138
+},
+"2a229334319e": {
+"id": "2a229334319e",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2xsZ1RacHFwOE5JSGNmVklUYWhUcm1vb2MzM2Y2N0ZudGdKTGZJcTNzM0JpS2dYQVliZW43RmpMLXcyTEQzanhEaWxQVlh1Mm5OMXZ1TXNPWnBvQ0FBMDhFMWpsQ2ZFRjRGd3d5WmY2QTFBcjZxNE9MSDlRb0YzQUt2VVAzX3JUS2ZWLWljVUZoNFV4NXJOZUFBdw?oc=5",
+"d": 1797792537,
+"to": "Article 110a -",
+"so": "",
+"lang": "en",
+"seen": 1797802357
 },
 "2a34c54eb604": {
 "id": "2a34c54eb604",
@@ -8157,6 +8178,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"ca04c7890e8a": {
+"id": "ca04c7890e8a",
+"s": "theblock",
+"u": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+"d": 1797801190,
+"to": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+"so": "",
+"lang": "en",
+"seen": 1797802357
 },
 "ca068ede649c": {
 "id": "ca068ede649c",
