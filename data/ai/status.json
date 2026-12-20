@@ -20,13 +20,13 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 53,
+  "n": 50,
   "ok": true
  },
  "corriere": {
   "down": null,
   "err": null,
-  "n": 92,
+  "n": 93,
   "ok": true
  },
  "darioamodei": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 6,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 65,
   "ok": true
  },
  "filippo": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 88,
+  "n": 90,
   "ok": true
  },
  "mitnews": {
@@ -224,7 +224,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

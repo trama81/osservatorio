@@ -8766,6 +8766,17 @@
 "lang": "en",
 "seen": 1797645741
 },
+"53b2031ed341": {
+"id": "53b2031ed341",
+"s": "hackernews",
+"u": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+"d": 1797728355,
+"to": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+"so": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 353 Comments: 269",
+"lang": "en",
+"seen": 1797795140,
+"ac": "matematica"
+},
 "53b204447d12": {
 "id": "53b204447d12",
 "s": "wsj",
@@ -17452,6 +17463,16 @@
 "lang": "en",
 "seen": 1797607047
 },
+"abcc08cba2d1": {
+"id": "abcc08cba2d1",
+"s": "hackernews",
+"u": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+"d": 1797619630,
+"to": "City Wikis could make the internet kinda fun again",
+"so": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 357 Comments: 118",
+"lang": "en",
+"seen": 1797795140
+},
 "abd862efcc81": {
 "id": "abd862efcc81",
 "s": "reuters",
@@ -21315,6 +21336,16 @@
 "lang": "en",
 "seen": 1797656539
 },
+"d0bb6710183f": {
+"id": "d0bb6710183f",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+"d": 1797792816,
+"to": "'Dunesday' movie battle sets Hollywood record",
+"so": "",
+"lang": "en",
+"seen": 1797795140
+},
 "d0c14dbf5a76": {
 "id": "d0c14dbf5a76",
 "s": "openai",
@@ -22015,6 +22046,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797703348
+},
+"d742e308beaf": {
+"id": "d742e308beaf",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVRoM2VjS3RMRFlfaml1WjRxeEsyREpLMXJ5cGJQWUl4VDBLU2M1R252RlkwNkVuQU0zWGt3YURLZjBSY2xyblJhYmVZQzdzQ0owMW42ZF8tbkpDX3RIMTUxMmhBeXNlNVNWcVQxQTdILUtVOVFLeUpVcFRNRW9pcDZwSEZuU2RhdVlyeHp1WHlILXhXczhEbzRxMFR4S2E1RjZEaThpVjVmRHdaQk5R?oc=5",
+"d": 1797504532,
+"to": "Uno sport olimpico che non lo è più",
+"so": "",
+"lang": "it",
+"seen": 1797795140
 },
 "d748d4b86a2f": {
 "id": "d748d4b86a2f",
@@ -24692,6 +24733,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"f174ff94f0f4": {
+"id": "f174ff94f0f4",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjdxLWhVZHk1QWk5QmQtVGlsVUgxTVEtU0FPZzVhem1lQW9UTkVSdUIwNC1JLTRnVGJLM2I3THBMTVo0MkFBaFI0M1ExdDUxdlNHMXEtLVZ2YXJjcGhRVGhPOWNXWU1EVlk1UTBWSXB6dTJZU3RyTE9GQUQyRXVjeVd2NzlQSDU4ekE?oc=5",
+"d": 1797595200,
+"to": "He Was Barred From College Football on Tuesday. Now He’ll Play on Saturday.",
+"so": "",
+"lang": "en",
+"seen": 1797795140
 },
 "f1a0f0cd5d43": {
 "id": "f1a0f0cd5d43",
