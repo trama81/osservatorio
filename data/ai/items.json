@@ -4460,6 +4460,16 @@
 "lang": "en",
 "seen": 1797642141
 },
+"2a8905520cab": {
+"id": "2a8905520cab",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aRnM4dDRCY3VnNU1neVV4YUg5dUFpU0twbFdOYW5yMGdmMXJvXzd5a1d4bW9LNF9xM1B1NG1XWDNnUW5JNVREYlNqM3FQZw?oc=5",
+"d": 1797155932,
+"to": "Qwen4-35B-A3B",
+"so": "",
+"lang": "en",
+"seen": 1797786140
+},
 "2a959c336399": {
 "id": "2a959c336399",
 "s": "wsj",
@@ -7011,6 +7021,16 @@
 "t": "Rilascio plugin datasette-secrets 0.3a1",
 "k": "rilascio"
 }
+},
+"43c6e0061589": {
+"id": "43c6e0061589",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRUZ1VEFqdmFDUlNhYkVQZy10UTV0UzYxbHhDaTR5dFhmUXd0OU9EOVRQVjdZMi12bjMwWTdFNHBtbTBBajVNc005TkNwYzYxOGJCbk9LYXYyM0JFeFpVeWNnU2hPSHdndWt6cXJzR0ZOWlZ1RFFMUXlUanN5NkxwWkpMTkZ4VVZHOGEtdnN6Q3QtdVlRd2FyRUhubTFMaEhtYm9pcF9VVjFoa0JlWWVXelBQQjZMQTlSZ2J1ZmF6d2RYTmNOMi1WUWJGTnZsay1WRU00Y3QzY3F0UlhfZTROaFpDSWhDRTBHVmhUTWY2MEY5QjNLZmU2MjJ3VEdFZw?oc=5",
+"d": 1797689409,
+"to": "Meloni: «Nessun condono per nuovi abusi, assurdo che ci siano 4 milioni di pratiche ferme da 40 anni",
+"so": "",
+"lang": "it",
+"seen": 1797786140
 },
 "43cdbefbd1f5": {
 "id": "43cdbefbd1f5",

@@ -8025,6 +8025,17 @@
 "lang": "en",
 "seen": 1797606164
 },
+"cb68b2ae5c8f": {
+"id": "cb68b2ae5c8f",
+"s": "stacker",
+"u": "https://bitcoin.stackexchange.com/questions/133258/could-shrincs-signature-sizes-affect-lightning-transaction-fees",
+"d": 1797784928,
+"to": "Could SHRINCS signature sizes affect Lightning transaction fees?",
+"so": "",
+"lang": "en",
+"seen": 1797786140,
+"ac": "lightning"
+},
 "cb9dbf64d622": {
 "id": "cb9dbf64d622",
 "s": "btcmag",
@@ -9568,6 +9579,17 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
+},
+"f355000cb8d7": {
+"id": "f355000cb8d7",
+"s": "stacker",
+"u": "https://finito.fit/en",
+"d": 1797786019,
+"to": "Finito – free payment terminal on your phone, QR code payments costs nothing.",
+"so": "",
+"lang": "en",
+"seen": 1797786140,
+"ac": "adozione"
 },
 "f3b1addaa9c4": {
 "id": "f3b1addaa9c4",
