@@ -434,17 +434,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"0c4927c2b765": {
-"id": "0c4927c2b765",
-"s": "corenews",
-"u": "https://bitcoincore.org/en/2026/11/20/release-30.5/",
-"d": 1795150800,
-"to": "Bitcoin Core 30.5 released",
-"so": "Bitcoin Core version 30.5 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "protocollo"
-},
 "0c62fb6aedea": {
 "id": "0c62fb6aedea",
 "s": "btcmag",
@@ -3176,17 +3165,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"5307fa7400b2": {
-"id": "5307fa7400b2",
-"s": "corenews",
-"u": "https://bitcoincore.org/en/2026/11/20/release-31.3/",
-"d": 1795150800,
-"to": "Bitcoin Core 31.3 released",
-"so": "Bitcoin Core version 31.3 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "protocollo"
-},
 "534818e3f8d0": {
 "id": "534818e3f8d0",
 "s": "criptovaluta",
@@ -5903,17 +5881,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797640343
-},
-"a1fdab0b1b6d": {
-"id": "a1fdab0b1b6d",
-"s": "corenews",
-"u": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
-"d": 1795150800,
-"to": "CVE-2026-117348 - Node stall through duplicate orphan announcements",
-"so": "A peer could stop a node from processing blocks and transactions temporarily by repeatedly announcing an orphan transaction with many missing parents. A fix was released in Bitcoin Core versions 30.5, 31.3 and 32.1. Affected versions are 29.0 to 29.5, 30.0 to 30.4 and 31.0 to 31.2.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "sicurezza"
 },
 "a28b7d2ef05b": {
 "id": "a28b7d2ef05b",

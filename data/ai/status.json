@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 33,
+  "n": 32,
   "ok": true
  },
  "github": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 85,
+  "n": 86,
   "ok": true
  },
  "mitnews": {
@@ -210,16 +210,16 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1797742941,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1797742941,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,
