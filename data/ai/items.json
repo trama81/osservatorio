@@ -4990,6 +4990,16 @@
 "seen": 1797605239,
 "ac": "business"
 },
+"3300a57e195b": {
+"id": "3300a57e195b",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPTkltWUFWVUxPYVJIbEMycm1iWjB6d3g0d25zQVRUYzVCOXp5V1Q2RjgzeTZicjg0SXdEOTBNaGFaQ01SaDVjMWJab1lkSHpwQXJRNDU1MnJ0bzdiTXBvV2lUTk9IUEFvdGJGQzk4ajY3a1h2UUJzYk54NjZxclAydzRvSUtjYmQ0QWF6NzdPdU55SXk5NzVUcm4wdF92aXluNUpxaDhiOXpTS24xVnJaRkFibzEzQ0U4X0UzemtlRXI5V0VPS0hjT1RpWTAwbnpfbnJGdkl0Sm8zZnZwazMxUDV1T0EtVndGOWpLZUN0QTNxLXBsTHNsQ3lWWHE3S19sTGlPblRzV0NDU2ZKc0xhbGR0OWlyRDdkR245YTEtdVN0d2NzOE5uRmpZcmczZWZma0hXVnNnM3dYckh0?oc=5",
+"d": 1797760533,
+"to": "La visita di Pizzaballa nel campo profughi allagato di Gaza: «È un disastro, qui vive una comunità trascurata che ha bisogno di tutto",
+"so": "",
+"lang": "it",
+"seen": 1797760950
+},
 "3305bf5ffaa4": {
 "id": "3305bf5ffaa4",
 "s": "corriere",
@@ -5756,6 +5766,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3b62c653306d": {
+"id": "3b62c653306d",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRlJXSzQ4OGdVTlZuU1UxTkg0QzhVSUVWcmxwb1VmcGVOREdlVFRjSjRnS1lWN05EVHJ4N3kzUF90bVRJVDM3cEI2N2lwcUJ2UVZWZzBLc2ZxVkFiZldROGpuQndDLVNDbHdlbVQ2UUw2bndSZk5BUldTVmhpOTBKcFlwdi14UEJqdjJfYWNmNS1RZEduTkYtZXVQZ2RZd2tuc3o1S2g5SDBzUHNlTzZ1N1FjZ1NCMzlER2stSGNydGZEaWFud0I5U2NJZWFFT1B6OHBpN2J3NNIB1wFBVV95cUxQRlJXSzQ4OGdVTlZuU1UxTkg0QzhVSUVWcmxwb1VmcGVOREdlVFRjSjRnS1lWN05EVHJ4N3kzUF90bVRJVDM3cEI2N2lwcUJ2UVZWZzBLc2ZxVkFiZldROGpuQndDLVNDbHdlbVQ2UUw2bndSZk5BUldTVmhpOTBKcFlwdi14UEJqdjJfYWNmNS1RZEduTkYtZXVQZ2RZd2tuc3o1S2g5SDBzUHNlTzZ1N1FjZ1NCMzlER2stSGNydGZEaWFud0I5U2NJZWFFT1B6OHBpN2J3NA?oc=5",
+"d": 1797756891,
+"to": "Donnarumma, nuova clamorosa papera: il Manchester City vince ma Maresca deve difenderlo",
+"so": "",
+"lang": "it",
+"seen": 1797760950
+},
 "3bb4c9fc4d48": {
 "id": "3bb4c9fc4d48",
 "s": "politico",
@@ -6049,17 +6069,6 @@
 "so": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 Comments: 251",
 "lang": "en",
 "seen": 1797643948
-},
-"3ea993db7e3c": {
-"id": "3ea993db7e3c",
-"s": "openai",
-"u": "https://openai.com/index/combatting-adversarial-distillation",
-"d": 1795168800,
-"to": "Combatting adversarial distillation",
-"so": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
 },
 "3eee911a2187": {
 "id": "3eee911a2187",
@@ -9172,6 +9181,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"5d2209092211": {
+"id": "5d2209092211",
+"s": "hackernews",
+"u": "https://quin.fyi/posts/what-code-looks-like.html",
+"d": 1797689405,
+"to": "What code looks like when you're blind",
+"so": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 365 Comments: 42",
+"lang": "en",
+"seen": 1797760950
 },
 "5d240ca05369": {
 "id": "5d240ca05369",
@@ -19351,6 +19370,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"cd7eb0e2976f": {
+"id": "cd7eb0e2976f",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblotLThlLXFfY18yRVA4TjN4akFKZjFlbzhndTFUY1RjcFBLcVFQWjEtaHdNRjE4bzU5d2FHLTRYaFluU2hpN2JfVm5FdF9qb1QyNkhfdmpwM0xRbU5SeGdjM2lnSkJfb3JMcWxkd1d1V1M0S3ZELU9IRXpmcE80d1p3a1F5Yk42Y2IyVw?oc=5",
+"d": 1797627340,
+"to": "Shirley Raines Helped the Homeless of Skid Row Feel Beautiful",
+"so": "",
+"lang": "en",
+"seen": 1797760950
+},
 "cdb6f5676bf4": {
 "id": "cdb6f5676bf4",
 "s": "hfpapers",
@@ -21170,6 +21199,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797612445
+},
+"df853915a56d": {
+"id": "df853915a56d",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcTF4WWdpa0U4YkJHX3R1bWJQX2RRTHNfenRJQ1l4am1nNkVRbVB4Y3Q2amJfYmlTQmFRZ0poUG1HY0RCeklEOWUyU2VCd0dhN2NNaHlNc3VVSmFnRzl3RnZEdWNaUGxrZmRkQVdKYVkzVURjUjdmYmozUllnVXlqTWZGZEROZnA1Wi1uLV9scmxBRkU?oc=5",
+"d": 1797665778,
+"to": "Virginia Oliver Fished Lobster Past the Age of 100",
+"so": "",
+"lang": "en",
+"seen": 1797760950
 },
 "dfa0c51f79ed": {
 "id": "dfa0c51f79ed",

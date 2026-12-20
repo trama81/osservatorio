@@ -20,7 +20,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 72,
+  "n": 69,
   "ok": true
  },
  "corriere": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 100,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 67,
   "ok": true
  },
  "filippo": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 34,
+  "n": 36,
   "ok": true
  },
  "github": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 86,
+  "n": 85,
   "ok": true
  },
  "mitnews": {
