@@ -3,7 +3,7 @@
   "_focus": "Finanza personale: notizie, analisi e novita' normative con impatto concreto sulle decisioni finanziarie quotidiane di una persona o di una famiglia (risparmio, investimenti, previdenza, fisco, credito, economia familiare). Regole e fonti proposte da Mattia (19 dic 2026).",
   "window_days": 30,
   "title_weight": 3,
-  "topic_rx": "finanz[ai]|risparm|investiment|investitor|portafoglio|patrimoni|conto corrente|conti correnti|conto deposito|conti deposito|cointestat|\\bmutu[oi]\\b|pension|previdenz|\\bfisc|\\btasse\\b|tassazion|tribut|imposta|assicura|polizz|prestit|finanziament[oi] (personal|auto|finalizzat|rateal)|stipend|busta paga|salari|inflazion|\\btassi\\b|\\bbanc(a|he)\\b|bancari|pagament|bonific|(?-i:\\bETF|\\bETP\\b|\\bBTP|\\bBOT\\b|\\bPAC\\b|\\bTFR\\b|\\bISEE\\b|\\bIRPEF\\b|\\bIMU\\b|\\bINPS\\b|\\bNASpI\\b|\\bBCE\\b|\\bTAEG\\b|\\bCONSOB\\b|\\bIVASS\\b|\\bCOVIP\\b)|fondi comuni|fondi? pension|obbligazion|\\bazioni\\b|titoli di stato|detrazion|deduzion|\\bbonus\\b|\\b730\\b|assegno unico|card anziani|carta (di credito|di debito|prepagata|dedicata)|rottamazione|cartell(a|e) esattorial|riscossione|consumator|truff|\\bfrod[ei]\\b|phishing|abusivism|educazione finanziaria|financial literacy|personal finance|savings|investing|investors?\\b|retirement|pensions?\\b|mortgage|insurance|interest rates?|monetary policy|politica monetaria|tax relief|household|consumer|assegn[oi] (sociale|unico|di inclusione|pensionistic)|cedolino|invalidit|caregiver|congedo|indennit|naspi|proiezioni macroeconomiche|crescita economica|(?-i:\\bPIL\\b)|digital wallet|debito pubblico|aste (dei |di )?(titoli|btp|bot)|calendario delle aste|economic outlook|economy",
+  "topic_rx": "finanz[ai]|risparm|investiment|investitor|portafoglio|patrimoni|conto corrente|conti correnti|conto deposito|conti deposito|cointestat|\\bmutu[oi]\\b|pension|previdenz|\\bfisc|\\btasse\\b|tassazion|tribut|imposta|assicura|polizz|prestit|finanziament[oi] (personal|auto|finalizzat|rateal)|stipend|busta paga|salari|inflazion|\\btassi\\b|\\bbanc(a|he)\\b|bancari|pagament|bonific|(?-i:\\bETF|\\bETP\\b|\\bBTP|\\bBOT\\b|\\bPAC\\b|\\bTFR\\b|\\bISEE\\b|\\bIRPEF\\b|\\bIMU\\b|\\bINPS\\b|\\bNASpI\\b|\\bBCE\\b|\\bTAEG\\b|\\bCONSOB\\b|\\bIVASS\\b|\\bCOVIP\\b)|fondi comuni|fondi? pension|obbligazion|\\bazioni\\b|titoli di stato|detrazion|deduzion|\\bbonus\\b|\\b730\\b|assegno unico|card anziani|carta (di credito|di debito|prepagata|dedicata)|rottamazione|cartell(a|e) esattorial|riscossione|tutela dei consumatori|associazioni dei consumatori|truff|\\bfrod[ei]\\b|phishing|abusivism|educazione finanziaria|financial literacy|personal finance|savings|investing|investors?\\b|retirement|pensions?\\b|mortgage|insurance|interest rates?|monetary policy|politica monetaria|tax relief|household|consumer|assegn[oi] (sociale|unico|di inclusione|pensionistic)|cedolino|invalidit|caregiver|congedo|indennit|naspi|proiezioni macroeconomiche|crescita economica|(?-i:\\bPIL\\b)|digital wallet|debito pubblico|aste (dei |di )?(titoli|btp|bot)|calendario delle aste|economic outlook|economy",
   "broad_rx": "finanz[ae]|personal finance|risparm|investiment|banking|\\bbanc(a|he)\\b|mercati finanziari|financial markets|(?-i:\\bETF)|\\bfondi\\b|pension|previdenz|\\bmutu[oi]\\b|credito|prestiti|assicura|\\bfisc|tassazion|inflazion|\\btassi\\b|pagamenti|borsa|consumer finance|household finance|financial education|economia|economy",
   "offtopic_rx": "bitcoin|criptovalut|\\bcrypto|blockchain|(?-i:\\bNFT)|\\btokens?\\b|memecoin|forex signals|segnali forex|scommess|\\bcasin[oò]\\b|trading bot|copy trading|leva 100x",
   "offtopic_label": "Fuori perimetro",
@@ -21,7 +21,7 @@
       "why": "Promessa di rendimento o invito promozionale"
     },
     {
-      "rx": "price prediction|previsioni? di prezzo|target price|prezzo obiettivo|titolo da comprare|azioni da comprare|what to buy now|best stocks to buy|su cui puntare|idea di investimento",
+      "rx": "price prediction|previsioni? di prezzo|target price|prezzo obiettivo|titolo da comprare|azioni da comprare|what to buy now|best stocks to buy|su cui puntare|idea di investimento|conviene (acquistare|comprare)",
       "why": "Previsione speculativa o consiglio d'acquisto"
     },
     {
@@ -67,6 +67,20 @@
       "src": [
         "mef",
         "fiscooggi"
+      ]
+    },
+    {
+      "rx": "24 ore mutui online|^indici .{0,60}\\bETF\\b|^mutui casa \\d{4}",
+      "why": "Scheda prodotto o pagina di servizio",
+      "src": [
+        "sole"
+      ]
+    },
+    {
+      "rx": "^operazione di rifinanziamento|^alert sanzioni|^banca d'italia$",
+      "why": "Ricerca o statistica di routine",
+      "src": [
+        "bancaditalia"
       ]
     }
   ],
@@ -217,8 +231,8 @@
         "w": 4
       },
       {
-        "rx": "taglia i tassi|rialza i tassi|alza i tassi|decisione (della )?BCE|decisione (della )?FED|interest rate decision|monetary policy decisions|rate cut|rate hike",
-        "w": 3
+        "rx": "(alza|rialza|aumenta|taglia|abbassa)( i| dei)? tassi|tassi (bce|fed)?,? ?(nuovo )?(aumento|rialzo|taglio)|nuovo (rialzo|aumento|taglio) dei tassi|(rialz[oi]|stretta|taglio) (della |di )?(bce|fed)|decisione (della )?(bce|fed)|interest rate decision|monetary policy decisions|rate cut|rate hike",
+        "w": 4
       },
       {
         "rx": "truff|\\bfrod[ei]\\b|phishing|allerta|avviso ai risparmiatori|abusivismo finanziario|fallimento (della )?banca|bail-in",
@@ -229,7 +243,7 @@
         "w": 3
       },
       {
-        "rx": "pensione|(?-i:\\bINPS\\b|\\bTFR\\b)|fondo pensione|contributi|riscatto (della )?laurea",
+        "rx": "\\bpensioni\\b|pensione (anticipata|di vecchiaia)|uscita anticipata|in pensione a \\d\\d anni|quota \\d\\d\\d?\\b|cedolino|rivalutazion|(?-i:\\bINPS\\b|\\bTFR\\b)|fondo pensione|contributi (volontari|previdenziali)|riscatto (della )?laurea",
         "w": 2
       },
       {
@@ -247,17 +261,19 @@
       {
         "rx": "sospende i prelievi|blocco dei conti|insolvenza|\\bdefault\\b|bancarotta",
         "w": 4
+      },
+      {
+        "rx": "legge di bilancio|manovra( 20\\d\\d)?\\b.{0,40}(cambia|novità|approvat|ok)",
+        "w": 2
       }
     ],
     "primary_source_bonus": 2,
     "per_extra_source": 2,
     "max_coverage_bonus": 6,
     "category_bonus": {
-      "tutela": 3,
-      "fisco": 2,
-      "pensioni": 2,
-      "credito": 1,
-      "casa": 1
+      "tutela": 1,
+      "fisco": 1,
+      "pensioni": 1
     },
     "hot_threshold": 5,
     "breaking_threshold": 8,
