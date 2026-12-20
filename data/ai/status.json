@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 100,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 68,
+  "n": 65,
   "ok": true
  },
  "filippo": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 35,
+  "n": 33,
   "ok": true
  },
  "github": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "googlecloud": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1797748345,
+  "err": "feed vuoto",
+  "n": 0,
+  "ok": false
  },
  "hackernews": {
   "down": null,
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -224,7 +224,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

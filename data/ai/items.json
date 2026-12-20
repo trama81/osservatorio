@@ -2492,6 +2492,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"197efc3dafff": {
+"id": "197efc3dafff",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdDdCeG96WW15OWZKb1VBY1BNOTJsajdxNjkzaV8yZ0tyd2d5a0pFbWhETmdDZWhONEVMMHRLYzVhZ0VOWlkxZVhsNU5PZC14a04xbTQ1OEFOZHBTeGc1RzZadnNvRnRSV19TTzl1czV1UW8xZzVNUXdmaGU?oc=5",
+"d": 1797577200,
+"to": "You come at the king …",
+"so": "",
+"lang": "en",
+"seen": 1797748345
+},
 "19e31c1d63ba": {
 "id": "19e31c1d63ba",
 "s": "hfblog",
@@ -4399,6 +4409,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2e41ae21d23f": {
+"id": "2e41ae21d23f",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaEhqY0dJS1QwMExjbXRNTGQxWXNBREV6WkdtVDU4SGR2YjRHbzZVQU5yWV9vTlVhWlF6ZXpUZ25YMEJTTHZnUW55MmRlaldBNXYxbXRnYnRMUFpPRDIzajdBaGNkT2xWWllCMHFpc2xtV21kODRRSXZFY1NCbmstU1dKTVR2UzEyc0xz?oc=5",
+"d": 1797606000,
+"to": "Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95",
+"so": "",
+"lang": "en",
+"seen": 1797748345
+},
 "2e561eebb5cf": {
 "id": "2e561eebb5cf",
 "s": "reuters",
@@ -4722,6 +4742,26 @@
 "so": "",
 "lang": "en",
 "seen": 1797688941
+},
+"31f42265f313": {
+"id": "31f42265f313",
+"s": "corriere",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWFJveC05VUJ4SW9FUUNIYW5iRXluZ1FoQ2l0Y2RBcnFwWmxCWHpIT0JvaktYVGs5YzFOXzVhM0lrcFpZYXZuVmxpRndXcV9WbUZRV2Rtc0hzZ29pZnM2THlXMUVoSWZSaDU4cWpCU2NpU2lzbFBLQk9qTC1pUm5KNHVxaDk1a1dZcU15aFlXRHJkbm1sNnJfZURzQk5DWVR2TjNkeUFFRlc4d3pkLU5zREtIa18wUmd4YlNmSzBwQ0xQaDJ4bWJPNHEyMU14YVJL?oc=5",
+"d": 1797521867,
+"to": "«No, però c’ho la maglietta»: sul Web il nuovo singolo di Lillo Petrolo",
+"so": "",
+"lang": "it",
+"seen": 1797748345
+},
+"320043013ef7": {
+"id": "320043013ef7",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW5MZTVmaTVVbDhmMm5XVXFsaU5fUXliRjZZdWktWDFYazl2RnNLVXhvbDdLVkt5V2pVa3ZqR3lLU2FKTlRuRTY1akxQejQ2M1B5cE1GYkVLbDJYbkV4RWZKaVg5ZVhRdzVfNkVQRW82WWgzX1lQY2xHQTI2d2V2SjdFUUFjSG45RGljQ0NlQWJDc3M3Y081d2RiWHd4THRkS3FBcEpSdGRZdkZN?oc=5",
+"d": 1797595200,
+"to": "What Tucker Carlson’s Absence From This Event Says About MAGA’s Problems",
+"so": "",
+"lang": "en",
+"seen": 1797748345
 },
 "322dfad37011": {
 "id": "322dfad37011",
@@ -6570,6 +6610,17 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "societa"
+},
+"459de5324493": {
+"id": "459de5324493",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBRkZPVlIxU0FsWVFYeVZxWHBmMzdxb0NoRU9UM2NVellORkg4anVXdUQ1aHo0QmZYWUFzV0dNRXU4bktRY2JDN3lkSm1xczlORmVKUENlalJMd1FvdjZSYmF2ZmQyUU9xMk44dw?oc=5",
+"d": 1797659141,
+"to": "What the self-hosted Agent Proxy sends to Anthropic",
+"so": "",
+"lang": "en",
+"seen": 1797748345,
+"ac": "strumenti"
 },
 "45a01f6d7fdc": {
 "id": "45a01f6d7fdc",
@@ -19254,6 +19305,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"cfde6f940a08": {
+"id": "cfde6f940a08",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
+"d": 1797746412,
+"to": "Opinion | The Jagged Consequences of Artificial Intelligence",
+"so": "",
+"lang": "en",
+"seen": 1797748345,
+"ac": "societa"
 },
 "cfe25b998ced": {
 "id": "cfe25b998ced",
