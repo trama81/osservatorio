@@ -1510,6 +1510,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"21f06156fbe9": {
+"id": "21f06156fbe9",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmplR2VybVFQQ00xeGNIWjNGdk5DT1FRUmxrOXk5Z00yNzQ1NzdOdjlseW1Qd0VwVlBjRC1wTWpOZ29nV0w2MTV5QUFuakJXMHk3a0hQOHZ3WTNZT2pRQjdINmh5MWstRDkzVl9jT08wNXR6MXRuN2l5SEJwaEZRYzcxUVRyUEZaa2VDcHR5TFpkWmFXRkg0M2Nya3Z5VW5fbzNjU29KUFY?oc=5",
+"d": 1797580800,
+"to": "Bitcoin Nearing $17K Despite BlockFi Bankruptcy Filing | Recent Videos | CoinDesk Videos",
+"so": "",
+"lang": "en",
+"seen": 1797791545,
+"ac": "mercato"
+},
 "223864660bd3": {
 "id": "223864660bd3",
 "s": "stacker",
@@ -2121,16 +2132,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
-},
-"31dfa678a4d1": {
-"id": "31dfa678a4d1",
-"s": "sec",
-"u": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
-"d": 1795197804,
-"to": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
-"so": "The Securities and Exchange Commission today issued a proposal to address the inefficiencies in the current governance and funding model of the Consolidated Audit Trail (CAT). The Commission is proposing to rescind Rule 613 of Regulation NMS, which…",
-"lang": "en",
-"seen": 1797593707
 },
 "324e6842f838": {
 "id": "324e6842f838",
@@ -2851,6 +2852,22 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"46a30c954b92": {
+"id": "46a30c954b92",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+"d": 1797790702,
+"to": "When can France’s tax rules block a Bitcoin withdrawal?",
+"so": "A Jan. 1 deadline applies to existing customers’ declarations, while two reminders and a 60-day period determine when a covered provider must block transactions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797791545,
+"ac": "policy",
+"ev": {
+"d": "2027-01-01",
+"t": "Scadenza dichiarazioni clienti esistenti",
+"k": "scadenza"
+}
 },
 "46b4e0862c4e": {
 "id": "46b4e0862c4e",
@@ -4510,6 +4527,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "protocollo"
+},
+"722b21cd1120": {
+"id": "722b21cd1120",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+"d": 1797790328,
+"to": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+"so": "",
+"lang": "en",
+"seen": 1797791545,
+"ac": "governance"
 },
 "723d927bb550": {
 "id": "723d927bb550",
@@ -7341,6 +7369,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"bb7fdb0f8c13": {
+"id": "bb7fdb0f8c13",
+"s": "stacker",
+"u": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+"d": 1797783188,
+"to": "Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug",
+"so": "",
+"lang": "en",
+"seen": 1797791545,
+"ac": "sicurezza"
+},
 "bbaa128e8b40": {
 "id": "bbaa128e8b40",
 "s": "stacker",
@@ -7596,6 +7635,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"c1233fcba86a": {
+"id": "c1233fcba86a",
+"s": "stacker",
+"u": "https://stacker.news/items/1634028",
+"d": 1797790009,
+"to": "Sunday NFL Discussion Thread",
+"so": "",
+"lang": "en",
+"seen": 1797791545,
+"ac": "altro"
 },
 "c12dd6dba4f8": {
 "id": "c12dd6dba4f8",

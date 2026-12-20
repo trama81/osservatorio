@@ -2626,6 +2626,16 @@
 "seen": 1797681748,
 "ac": "macro"
 },
+"63f58575797c": {
+"id": "63f58575797c",
+"s": "milano_finanza",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMURSSnpPdlhza2laakdlNS1qSXhPWE9LbVNzSWItbWR1LV9PMWd3aXp2U2lPbGozeEhxTmRWY0hDRlpTdFhOQjRmMW5PZ3hSS09vUDRXaHd1NFFIaXQ5RzNLeWlHeHVTbUVTM0VvWE44dks3U0Vfd0U5QlpnNnFrbE1YZ25hRUNa?oc=5",
+"d": 1797784920,
+"to": "Ultim'ora news 20 dicembre ore 17.00",
+"so": "",
+"lang": "it",
+"seen": 1797791545
+},
 "63f69abb4b9f": {
 "id": "63f69abb4b9f",
 "s": "inps",
@@ -5694,6 +5704,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"d527b49e9721": {
+"id": "d527b49e9721",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qazFWYXB6X0RyYk5PU2tnNTFIM1VBZmx1ZzFkbVZvZzdJTTdkRjNRNW9Jc2kzWUNzNEhPU25ZeWxzdEtQMDRwV29BX2hLSHFWNk9hRFoxWDVlS0k?oc=5",
+"d": 1797610615,
+"to": "Fondi pensione, solo il 19,3% delle risorse investito in Italia",
+"so": "",
+"lang": "it",
+"seen": 1797791545,
+"ac": "pensioni"
 },
 "d5febda13e58": {
 "id": "d5febda13e58",
