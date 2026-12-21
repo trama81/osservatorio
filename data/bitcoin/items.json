@@ -2886,6 +2886,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5d21b2cf1a70": {
+"id": "5d21b2cf1a70",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+"d": 1797852600,
+"to": "Your Post-Quantum Migration Needs Five Deadlines",
+"so": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA.",
+"lang": "en",
+"seen": 1797854540
+},
 "5d337c48d529": {
 "id": "5d337c48d529",
 "s": "delving",
@@ -4745,6 +4755,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"993e626fc65e": {
+"id": "993e626fc65e",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+"d": 1797852625,
+"to": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+"so": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET.",
+"lang": "en",
+"seen": 1797854540
 },
 "9944a21e3edd": {
 "id": "9944a21e3edd",
@@ -6731,6 +6751,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797595023
+},
+"d1f7354bedb2": {
+"id": "d1f7354bedb2",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/cardano-committee-blocks-developer-funding-backed-by-nearly-3-billion-ada-in-voting-power/",
+"d": 1797853231,
+"to": "Cardano committee blocks developer funding backed by nearly 3 billion ADA in voting power",
+"so": "Three committee members cite a missing audit allocation, while Tingvard says the evidence meets the rule for this specific request. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797854540
 },
 "d1fe99877d8e": {
 "id": "d1fe99877d8e",

@@ -323,6 +323,17 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"0528a4108aad": {
+"id": "0528a4108aad",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.29625",
+"d": 1797538855,
+"to": "Energy--reliability tradeoffs at the limits of CMOS voltage scaling",
+"so": "AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \\emph{reliably unreliable} digital processors: this work develops a complete physical theory of the \\emph{energy-reliability tradeoffs} inherent to this new type of hardware, opening the door to system design.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "054d200bc30c": {
 "id": "054d200bc30c",
 "s": "metr",
@@ -520,6 +531,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"096b746555a2": {
+"id": "096b746555a2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26658",
+"d": 1797431406,
+"to": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+"so": "The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainable AI (XAI). In this Perspective, we connect the technical capabilities and validation requirements of XAI methods with the clinical and socio-technical contexts in which explanations are interpreted and used.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
+},
 "09f904365f3f": {
 "id": "09f904365f3f",
 "s": "ilpost",
@@ -540,6 +562,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "sicurezza"
+},
+"0aa0e4f7f512": {
+"id": "0aa0e4f7f512",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26727",
+"d": 1797433210,
+"to": "An Email-Based Marine Data-Science Agent",
+"so": "Agents built on large language models (LLMs) can find data, write and run code, and produce figures and reports, but there are concerns about data security, intellectual property, and the correctness of the results. Open marine data avoid some of these concerns and hence may offer a low-risk testbed.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "strumenti"
 },
 "0aa26f00cd53": {
 "id": "0aa26f00cd53",
@@ -927,6 +960,17 @@
 "lang": "en",
 "seen": 1797751947
 },
+"0f849701a7f1": {
+"id": "0f849701a7f1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27765",
+"d": 1797473836,
+"to": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+"so": "Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "strumenti"
+},
 "0ff7ebd8b2ab": {
 "id": "0ff7ebd8b2ab",
 "s": "politico",
@@ -1290,6 +1334,17 @@
 "lang": "en",
 "seen": 1797603434
 },
+"165a8b0fb604": {
+"id": "165a8b0fb604",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28171",
+"d": 1797496107,
+"to": "Trail Detection in night sky images on HPC",
+"so": "Smartphone photography has advanced considerably over the years, particularly in low-light conditions. With improved sensors, advanced noise reduction and night modes, smartphones can now capture detailed widefield astronomical images, from the Moon to deep sky objects.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "scienza"
+},
 "1671aa9739a9": {
 "id": "1671aa9739a9",
 "s": "techcrunch",
@@ -1483,6 +1538,17 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"185f41ea3699": {
+"id": "185f41ea3699",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.24377",
+"d": 1797337595,
+"to": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+"so": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 448x448 resolution on Qwen3-VL-8B, whose weights take about 17.5 GB.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "1892b127ca8e": {
 "id": "1892b127ca8e",
 "s": "hfblog",
@@ -1535,6 +1601,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797748345
+},
+"19cfa6fc8449": {
+"id": "19cfa6fc8449",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28765",
+"d": 1797517203,
+"to": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+"so": "Interactive agents need environment models that predict how actions change a partially observed world, infer the rule governing each object, and reuse those rules in new layouts. A program can explain interactions in one layout without separating each object's rule from its connections to other objects.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "19e31c1d63ba": {
 "id": "19e31c1d63ba",
@@ -2023,6 +2100,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"215df29c3838": {
+"id": "215df29c3838",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNV1M3VXNtd29scVNmaU1jMmVwRUttXzBPNldpdl95dy1wYV9OY0d4UGhSWlhqWW55WldpSjlyMlJBc2drNmpZYUFiMzN4cnd0VmtqVEF2c3hQVHBZRkdrSURUWTlIXzhoSVRTaTEwaU16anNWZU9tbEdadGNNN2UzTEY3ZWxPTDlVZERDTWtLUTlMV0EzeVljZFEwak1vSVJSMlBYRUVCWGtoRGxLdHFzdEFjNU4tS1VJVkRaOGVqZFl0aTZhSktUR1p2cTFoeTB0eGx3OFkyWV8xN2RONzZoVTVvcGVMTm44VGhlWm5aUGFIZktkQTYtVUVPMXBabE00b0RuWll0Sm1Sc016Y2NmNG1R0gGXAkFVX3lxTFAwVm8xUmVRVkplZUZUUmg4QWl4T3hGcXF4cXNLQy1UenlVd19WVEpnSnZUMmNLbHIwS1U2NVB5N3N4eUhrcS1JR05mOUJxTUdKWFJ5RUJuY2xtSXRCU29OMHRQTU9TdHlpYURacUlqZHozUjZmVVQ5Mk54bEplblg1WU56TUFsdTRBMVJhQ0UydjZMVHZMLS1SNE5Ga2ZhcFB2TGQ3MmpjSDFZa29FLVNxRTdoRkVadTlmd0FJbVlBX013dnJfV2xSOUh0SDN0cHA1VnNMa24tbDlJY0tCRDRpVTNBbWVTWFJza1R6c19tLTZWTEZmaVpZY1FqVWkwLUZ2OEZXa1ZpX3RPNDBZSTBlTmMtTlJiYw?oc=5",
+"d": 1797597060,
+"to": "Gadget e videogame sotto l'albero, ma seguendo l'IA si rischia l'omologazione",
+"so": "",
+"lang": "it",
+"seen": 1797854540,
+"ac": "societa"
+},
 "2161dd935b8d": {
 "id": "2161dd935b8d",
 "s": "ilpost",
@@ -2064,6 +2152,28 @@
 "seen": 1797612445,
 "ac": "strumenti"
 },
+"223b1a977569": {
+"id": "223b1a977569",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26759",
+"d": 1797434150,
+"to": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
+"so": "Event cameras capture visual changes with high temporal resolution and dynamic range, but understanding event observations requires more than recognizing objects or describing scenes.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
+"224cc965f7eb": {
+"id": "224cc965f7eb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.25804",
+"d": 1797390527,
+"to": "A stable algorithm for smoothness-regularized non-parametric regression",
+"so": "Smoothing splines are a natural and convenient method for nonparametric regression. Using the representer theorem, the infinite-dimensional optimization problem that penalizes smoothness with respect to integrated squared derivatives, can be reduced to a finite-dimensional problem.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "2274eb344008": {
 "id": "2274eb344008",
 "s": "politico",
@@ -2073,6 +2183,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"22a3d5d31836": {
+"id": "22a3d5d31836",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26618",
+"d": 1797429994,
+"to": "Multimodal Learning Analytics in Open-Ended Learning Environments",
+"so": "This chapter provides an overview of Multimodal Learning Analytics (MMLA) and introduces a Human-AI framework for implementing MMLA in K-12 open-ended learning environments.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "22aacbed71b9": {
 "id": "22aacbed71b9",
@@ -2126,6 +2247,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"236da059a9eb": {
+"id": "236da059a9eb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.30016",
+"d": 1797567717,
+"to": "StreamRefine: Learning When to Stop by Occasionally Continuing in Medical Image Translation",
+"so": "3D medical image translation synthesizes a target modality while preserving patient anatomy. Iterative refinement can improve predictions, but useful refinement varies across modality pairs and cases, motivating learned stopping.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
 },
 "23904829fbf7": {
 "id": "23904829fbf7",
@@ -2636,6 +2768,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"2b049fe5f6df": {
+"id": "2b049fe5f6df",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28305",
+"d": 1797501723,
+"to": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
+"so": "Reinforcement learning with verifiable rewards (RLVR) has emerged as a promising approach for improving the reasoning capabilities of large language models.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "2b90a1bb4d63": {
 "id": "2b90a1bb4d63",
 "s": "epoch",
@@ -2655,6 +2798,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"2bc102987997": {
+"id": "2bc102987997",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.30184",
+"d": 1797577656,
+"to": "Dendritic gating and persistent activity enable effective local learning in model recurrent networks",
+"so": "Understanding how a network's own dynamics can support effective local learning is a central challenge for modeling cortical learning and for energy-efficient learning in hardware.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "2bc70298c5f4": {
 "id": "2bc70298c5f4",
@@ -2743,6 +2897,17 @@
 "lang": "it",
 "seen": 1797697954,
 "ac": "sicurezza"
+},
+"2d23bb41abeb": {
+"id": "2d23bb41abeb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27996",
+"d": 1797488069,
+"to": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+"so": "A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "strumenti"
 },
 "2d2eaa65f804": {
 "id": "2d2eaa65f804",
@@ -2970,6 +3135,17 @@
 "seen": 1797626841,
 "ac": "modelli"
 },
+"30c0c9f3a473": {
+"id": "30c0c9f3a473",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.25843",
+"d": 1797393148,
+"to": "Initial Inventory Decisions Without Demand History: An Empirical Study of Cross-Product Transfer",
+"so": "Organizations often must stock a new product before observing its demand. We study how product metadata and histories of other products can support this initial order.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "3120537bb3c8": {
 "id": "3120537bb3c8",
 "s": "importai",
@@ -3161,6 +3337,17 @@
 "lang": "en",
 "seen": 1797771741
 },
+"345a514e9413": {
+"id": "345a514e9413",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26724",
+"d": 1797433185,
+"to": "Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images",
+"so": "Integrating whole slide images (WSIs) with genomic profiles improves cancer survival prediction, yet the high cost and limited availability of genomic sequencing hinder multimodal clinical deployment.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
+},
 "3477993a179d": {
 "id": "3477993a179d",
 "s": "politico",
@@ -3214,6 +3401,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"352708383433": {
+"id": "352708383433",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26290",
+"d": 1797416182,
+"to": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
+"so": "Fetal heart rate (FHR) monitoring is widely used to assess fetal well-being, yet its predictive value across maternal and fetal outcomes remains incompletely characterized.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
 },
 "355349876b90": {
 "id": "355349876b90",
@@ -3352,6 +3550,27 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"380ceefecb58": {
+"id": "380ceefecb58",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27075",
+"d": 1797444029,
+"to": "Are we aligned yet?",
+"so": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "sicurezza"
+},
+"3811164df1a6": {
+"id": "3811164df1a6",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PalJveENXdk5UdHpxdzJCVm8zeWVYdjdtUkE0cXZMVzA0X0RhM0N2TXJiWVpDaHJsQmNVM0NXTmMxZ2ZUOWh4bll1WVF4Z0k4czZMRko3Wm1QOUtvTG1yMExmdUJULWE4eEluVUxKSnQ?oc=5",
+"d": 1797853231,
+"to": "Five CEO lessons from Canada's Mark Carney",
+"so": "",
+"lang": "en",
+"seen": 1797854540
 },
 "39069558a760": {
 "id": "39069558a760",
@@ -3566,6 +3785,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
+"ac": "strumenti"
+},
+"3c3e57d2f4c8": {
+"id": "3c3e57d2f4c8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.30006",
+"d": 1797567137,
+"to": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+"so": "Current long video agents ignore how long the user is willing to wait. Given a short time budget, they frequently fail to answer within the budget, and when forced to answer, they are much less accurate.",
+"lang": "en",
+"seen": 1797854540,
 "ac": "strumenti"
 },
 "3c5abe6e111f": {
@@ -3835,6 +4065,22 @@
 "lang": "it",
 "seen": 1797598342
 },
+"3f5d64ff5661": {
+"id": "3f5d64ff5661",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03389-z",
+"d": 1797811200,
+"to": "Boltz-1: democratizing biomolecular interaction modeling",
+"so": "",
+"lang": "en",
+"seen": 1797854540,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-21",
+"t": "Boltz-1",
+"k": "rilascio"
+}
+},
 "3f69d08fe899": {
 "id": "3f69d08fe899",
 "s": "hfpapers",
@@ -3973,6 +4219,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"415468494b76": {
+"id": "415468494b76",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPa2Z0UmpIRmQ4M0N6ZDMwc19RVUxNdXNJYW92UHl2anZRTVpIZUZNZ1J3Tmp3ZUZpZVlKT1FRY1BTRHJwVnk0LUpiWG5WYWxETXFtNWpCeTZjaTRRcmNYN2Y4N2w1NGtjaXZpNTQzSXBWSW55eXI2NVJBeG9lWmRwVG1tWHA5UVIwQ0NhZjM1d1BNaFN5X0ZtQXhwcE01V1U2dUE1bVhmMkFMYURaQ1ZLZGx5cVRUOHRETkJfMzVFTDBfWTVaS1NQemNRMDB4QW1DZ2Vmc016MjVTOWZ4SHFBMU45TGhXbHphRHFxWDhzNUg4SXE2X0k4YmxwdGNxVmcxNnZ3OFNpNWFzMmV5UGUzUVdn0gGSAkFVX3lxTE9rZnRSakhGZDgzQ3pkMzBzX1FVTE11c0lhb3ZQeXZqdlFNWkhlRk1nUndOandlRmllWUpPUVFjUFNEcnBWeTQtSmJYblZhbERNcW01akJ5NmNpNFFyY1g3Zjg3bDU0a2Npdmk1NDNJcFZJbnl5cjY1UkF4b2VaZHBUbW1YcDlRUjBDQ2FmMzV3UE1oU3lfRm1BeHBwTTVXVTZ1QTVtWGYyQUxhRFpDVktkbHlxVFQ4dEROQl8zNUVMMF9ZNVpLU1B6Y1EwMHhBbUNnZWZzTXoyNVM5ZnhIcUExTjlMaFdsemFEcXFYOHM1SDhJcTZfSThibHB0Y3FWZzE2dnc4U2k1YXMyZXlQZTNRV2c?oc=5",
+"d": 1797850922,
+"to": "Stanotte alle 22:00 nuovo test di lancio per Starship di SpaceX dal Texas",
+"so": "",
+"lang": "it",
+"seen": 1797854540
+},
 "41846ecb19a2": {
 "id": "41846ecb19a2",
 "s": "anthropic",
@@ -4014,6 +4270,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"425a15d98b34": {
+"id": "425a15d98b34",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03293-6",
+"d": 1797811200,
+"to": "Template-based RNA structure prediction advanced through a blind code competition",
+"so": "",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
 },
 "4285ac0b5a2b": {
 "id": "4285ac0b5a2b",
@@ -4078,6 +4345,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"4353aa139221": {
+"id": "4353aa139221",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27282",
+"d": 1797428114,
+"to": "Reliable Activation Steering under Sampling",
+"so": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "439485f14ad6": {
 "id": "439485f14ad6",
@@ -4193,6 +4471,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "media"
+},
+"453eb3cf2fcf": {
+"id": "453eb3cf2fcf",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26556",
+"d": 1797427750,
+"to": "Conditioning Placement and Inter-Agent Propagation in Joint Diffusion Models",
+"so": "In a generative model for multi-agent behavior, conditioning one agent can affect the behavior of other generated agents.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "457556d9e6d2": {
 "id": "457556d9e6d2",
@@ -4784,6 +5073,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"4e471b2a89e1": {
+"id": "4e471b2a89e1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26858",
+"d": 1797436857,
+"to": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+"so": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "sicurezza"
+},
 "4e6df2e41824": {
 "id": "4e6df2e41824",
 "s": "googlecloud",
@@ -5197,6 +5497,17 @@
 "lang": "en",
 "seen": 1797764560
 },
+"54e4149bf0fa": {
+"id": "54e4149bf0fa",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26479",
+"d": 1797424465,
+"to": "Stochastic Generalised Second-Price Auctions",
+"so": "Sponsored advertisements in marketplaces are typically allocated deterministically through a Generalised Second-Price auction, ranking ads by the expected welfare they will entail.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "54e5371ad475": {
 "id": "54e5371ad475",
 "s": "anthropic",
@@ -5495,6 +5806,17 @@
 "so": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
 "lang": "en",
 "seen": 1797598342
+},
+"591ee65a37fd": {
+"id": "591ee65a37fd",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13d0xCNUwzaUtJTGR2MDJDbC1fbjFWTmxqaDFQc3V3Y1lDQUFPTXhyRnprMkx6U1ZNTlA1OWNZUUN5eXIwYnJDVXFya1BRTTk2MlBuM3d2U19ITlRBTTRuVzhScHgyQXB4QXBIcnppNDVzcEk?oc=5",
+"d": 1797852612,
+"to": "Think inside the boxes to unlock AI creativity",
+"so": "",
+"lang": "en",
+"seen": 1797854540,
+"ac": "societa"
 },
 "59213eb3ab68": {
 "id": "59213eb3ab68",
@@ -6025,6 +6347,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"62d6496a145f": {
+"id": "62d6496a145f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQTlnbUFiWjlkUEhheFU1czBSMEVpdFZmME8zaG14SVhTQjQ4YnQtRFFpQTRpQWZrdWQtVWhlYkU1ejdWRENBM2FzaVUxX2ZvSFFibEhOcVFmNEdwa3dUaTlnX2ZSQzV3ckJxR1hZT2tiaERzTTctMWtNaEQtOVJNUmlsVFhtN19SVnR2S3ZTZHdaR3lwTzVqRkJwMkpyaXR1RUdWMVpkMXVjcHJRSDdILUJSc3lmSlJIMFRWUWNfMnpCVW9CQXhzQWVHVmtKVnJsQ3YtajZ0Z1RGWWZCMjYxYWt6MEJjVGFEdVRHUVd6VHI2THY5OWhpSHdNTER1bEVaby1UbtIBhAJBVV95cUxQQTlnbUFiWjlkUEhheFU1czBSMEVpdFZmME8zaG14SVhTQjQ4YnQtRFFpQTRpQWZrdWQtVWhlYkU1ejdWRENBM2FzaVUxX2ZvSFFibEhOcVFmNEdwa3dUaTlnX2ZSQzV3ckJxR1hZT2tiaERzTTctMWtNaEQtOVJNUmlsVFhtN19SVnR2S3ZTZHdaR3lwTzVqRkJwMkpyaXR1RUdWMVpkMXVjcHJRSDdILUJSc3lmSlJIMFRWUWNfMnpCVW9CQXhzQWVHVmtKVnJsQ3YtajZ0Z1RGWWZCMjYxYWt6MEJjVGFEdVRHUVd6VHI2THY5OWhpSHdNTER1bEVaby1Ubg?oc=5",
+"d": 1797604153,
+"to": "Quando la disabilità nasconde un disturbo psichiatrico",
+"so": "",
+"lang": "it",
+"seen": 1797854540
 },
 "62e343411249": {
 "id": "62e343411249",
@@ -7144,6 +7476,22 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"75f81dee659b": {
+"id": "75f81dee659b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.30880",
+"d": 1797604967,
+"to": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
+"so": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes. This computational ballast limits achievable statistics and recurs at every design iteration.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-18",
+"t": "MAGI v1.0",
+"k": "rilascio"
+}
+},
 "760c8ad0fce5": {
 "id": "760c8ad0fce5",
 "s": "epoch",
@@ -7602,6 +7950,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"7d2f58fa7fe6": {
+"id": "7d2f58fa7fe6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRkNWWXhnTF92by1KT3lnVy0tVFhETnIybE44dnZRUHVjRHJYOVZZLWpGUmVZWWNqY0Rtc0VWaEw2TTBVUERUa2xrMko5TTdwbmFsUm1ZaDEzclhuZ1h4VDhqWVBPLXRkd2V0RGNqb3Rydjg4Yy1YaHlTR1ZnMUc4eG5EQ2RDUmRJUEpHMVZaTEQxekZ4WjNjZmZ4RVFlRDFOLXJZcS1XSVdMdnJhUmVtT1lxcDE0d2xrU0FLR042LVF0X1NpcnFKSzR6anpqMVVMd2pZNFpBdFpMaVk4a0wxNmZ1bGdZT0p4NEdLaXF4aDbSAfABQVVfeXFMT0ZDVll4Z0xfdm8tSk95Z1ctLVRYRE5yMmxOOHZ2UVB1Y0RyWDlWWS1qRlJlWVljamNEbXNFVmhMNk0wVVBEVGtsazJKOU03cG5hbFJtWWgxM3JYbmdYeFQ4allQTy10ZHdldERjam90cnY4OGMtWGh5U0dWZzFHOHhuRENkQ1JkSVBKRzFWWkxEMXpGeFozY2ZmeEVRZUQxTi1yWXEtV0lXTHZyYVJlbU9ZcXAxNHdsa1NBS0dONi1RdF9TaXJxSks0emp6ajFVTHdqWTRaQXRaTGlZOGtMMTZmdWxnWU9KeDRHS2lxeGg2?oc=5",
+"d": 1797846165,
+"to": "Borsa: Europa in rialzo con semiconduttori e difesa, Milano +0,7%",
+"so": "",
+"lang": "it",
+"seen": 1797854540
+},
 "7d34a6e5206d": {
 "id": "7d34a6e5206d",
 "s": "hfpapers",
@@ -7656,6 +8014,17 @@
 "seen": 1797681748,
 "ac": "sicurezza"
 },
+"7dca13256a0c": {
+"id": "7dca13256a0c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28172",
+"d": 1797496112,
+"to": "CrossViewReasoner: Spatial Reasoning for Active Perception",
+"so": "Visual localization and 3D reconstruction are fundamental to robotic perception in large-scale outdoor environments. Ground and aerial observations provide complementary information about the same scene, yet existing approaches primarily reason over a fixed set of acquired images and make limited use of the opportunity to actively gather…",
+"lang": "en",
+"seen": 1797854540,
+"ac": "robotica"
+},
 "7deabd33c2ef": {
 "id": "7deabd33c2ef",
 "s": "ilpost",
@@ -7665,6 +8034,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797787940
+},
+"7e0ac4cc24e1": {
+"id": "7e0ac4cc24e1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28306",
+"d": 1797501735,
+"to": "Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning",
+"so": "In-line inspection of industrial products requires non-contact, high-speed measurement of three-dimensional (3D) surface shape.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "scienza"
 },
 "7e46c4a6a8ed": {
 "id": "7e46c4a6a8ed",
@@ -7976,6 +8356,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"840b3bf8950b": {
+"id": "840b3bf8950b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.30853",
+"d": 1797604070,
+"to": "Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking",
+"so": "Query-based multi-object tracking (MOT) integrates object detection and trajectory association into a unified framework. Its query propagation mechanism improves temporal modeling but also introduces new robustness risks. MOT processes long videos and therefore requires perturbations that transfer across videos.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "sicurezza"
+},
 "849e14c8c8c5": {
 "id": "849e14c8c8c5",
 "s": "ansa_tech",
@@ -8122,6 +8513,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"88e6a986cf04": {
+"id": "88e6a986cf04",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOYkZ6WHZ0cDVuTWRzSEoxS0lqOVNsRUZvM3kyd2ExdWFwMTZ4ZWJYN0VydDdCNFptV283VTN0STRzOVY5SE04SDFaMTY0dnNOZTRDbkgyQXVZbXozcEVuVDlMSlVvNVFuaHVqX0w5OFZybURCY1BwN2NRbnh3anlkS2dSZ0d5WEpGTl9wRnhuNElEbm9taFE4YjMyQTZoZjJmaTZMUGNkTWQyaWRtTlVFYV9Ub0ZzNXFjZjV4RnZMYmNMTGp5ZWEyNmxKZnNJcUUwWmpjaWJjRFdwbFNyZmRLb3dUbnpnNGdkcHM3V2lLSmlhU0VQZDczTVBsNDdkMHhBanlrV2ZRVm9rWHdVNUdVVC10UlhLVTJVNDhqNEpWa2RZMWNtcmfSAasCQVVfeXFMT1pEcDlTOU8ybWdiM3VXSFJoVm9YdWkyT0I0MGNwV0Q2NkwtZkN2T21hWU5PYXFsNHhCa1VONUVCSjhua2FnZHZYMlJsZXNZZDJHazhtS0VRLVJxaDNxS0RLcnRKLS1yVncwMnJRdmVWeWtmUUxTS0o5ZEgtdkJLRk00OHR1b3ZQUWJfR1FUMDA4NGczVGI2czF2STRpdFdfT3ZQNmtKNm9sOF94OVo0cmFBMXRqZWFwTDJEUXd0SDhxWGx6MEVXZXowT3BjWWxjUGFCSVN4dHROTC1ENUtoRUlwSkE0ekZPckdBNzJoajVjX1kyX2htYzJHXzJSel9qMnVUdjlYTVFCVGlxV09nQWQ1dEFuZDZrcllfOXBRcWV6eFdFYjh4MlVpNlk?oc=5",
+"d": 1797599460,
+"to": "Tumore al seno, al Regina Elena di Roma un ambulatorio per la salute sessuale",
+"so": "",
+"lang": "it",
+"seen": 1797854540
 },
 "88fd47752956": {
 "id": "88fd47752956",
@@ -8610,6 +9011,17 @@
 "seen": 1797706945,
 "ac": "matematica"
 },
+"9260c892372d": {
+"id": "9260c892372d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26477",
+"d": 1797424271,
+"to": "Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals",
+"so": "Object-centric world models learn object-state transitions, but most do not explicitly model how interactions alter them. Routine motion dilutes rare interactions, making learning inefficient.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "92642746f4c0": {
 "id": "92642746f4c0",
 "s": "hackernews",
@@ -8769,6 +9181,16 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"952d3682ee54": {
+"id": "952d3682ee54",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcTRDWTNhdnZmWDdDUHNlRVFqVnZzYk0wa0Z4U2VWXzh3cW9mNVJxOE9GNGZOSlZwT3c2X3Q0RXMtempOYS1aLUFXMHpBY3pvT0lQSFZ3VU9yWkJ1VUpEQ3hOc0k3SGRfSUNYWEVyMkNIakg5OVluMERBQ09zZ0lTUXhBVTVOSzdfU2wzN0RMd1JqYXl5NTZ1UWwzcGdaRzRHVXo5Q1lIVndxQ0g0cHNLQlZ5QkdHQmNjb0JxdFZmYzhhTzUxRHl2YkFGb2p3MERxTjIxM1R2dDBCb3lVSU9IYlpR0gHiAUFVX3lxTFBxNENZM2F2dmZYN0NQc2VFUWpWdnNiTTBrRnhTZVZfOHdxb2Y1UnE4T0Y0Zk5KVnBPdzZfdDRFcy16ak5hLVotQVcwekFjem9PSVBIVndVT3JaQnVVSkRDeE5zSTdIZF9JQ1hYRXIyQ0hqSDk5WW4wREFDT3NnSVNReEFVNU5LN19TbDM3REx3UmpheXk1NnVRbDNwZ1pHNEdVejlDWUhWd3FDSDRwc0tCVnlCR0dCY2NvQnF0VmZjOGFPNTFEeXZiQUZvancwRHFOMjEzVHZ0MEJveVVJT0hiWlE?oc=5",
+"d": 1797682501,
+"to": "L'Umbria scende a 21 domande di brevetto europeo nel 2025",
+"so": "",
+"lang": "it",
+"seen": 1797854540
+},
 "9536f9f14d79": {
 "id": "9536f9f14d79",
 "s": "googleai",
@@ -8779,6 +9201,28 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"95510504a15d": {
+"id": "95510504a15d",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03390-6",
+"d": 1797811200,
+"to": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM",
+"so": "",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
+},
+"9558f2b1e539": {
+"id": "9558f2b1e539",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.24395",
+"d": 1797338592,
+"to": "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition",
+"so": "Conventional statistical signal processing and modern deep learning are usually taught as two separate subjects, and the success of learned classifiers is often read as a refutation of the classical theory.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "958278060c78": {
 "id": "958278060c78",
@@ -8949,6 +9393,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598643
+},
+"97e278fdd812": {
+"id": "97e278fdd812",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.29418",
+"d": 1797533826,
+"to": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+"so": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "scienza"
 },
 "97eeb16efc6f": {
 "id": "97eeb16efc6f",
@@ -9642,6 +10097,22 @@
 "seen": 1797598538,
 "ac": "ricerca"
 },
+"a43ac95337ba": {
+"id": "a43ac95337ba",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26631",
+"d": 1797430758,
+"to": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+"so": "A full-sphere panorama captures the complete 360° horizontal and 180° vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP). ERP images must keep the left and right boundaries periodic, absorb latitude-dependent scale distortion, and stay coherent across viewing directions.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-16",
+"t": "Panova 1.0",
+"k": "rilascio"
+}
+},
 "a4534d543522": {
 "id": "a4534d543522",
 "s": "googleai",
@@ -9740,6 +10211,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"a6771a751543": {
+"id": "a6771a751543",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWJBY1ZMczJhVUZKTmE4TVdvbTRTdTdTcHplczBRcDRoc0FvUjlldXBsWWF5NEZnd1JEblNaQW9hNUVhZ29mQTdwTHBZU1hoc0tEWUV2bXVJaWFXaE52eE80SUY5dXhDQV9JVUVVb2hlZDdmbzQ2MXJWNDgwLTJ5WWZNNA?oc=5",
+"d": 1797409634,
+"to": "In Giappone ci sono così tanti orsi che hanno cominciato a mangiarli",
+"so": "",
+"lang": "it",
+"seen": 1797854540
 },
 "a733323c217d": {
 "id": "a733323c217d",
@@ -10126,6 +10607,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"abe36bc53872": {
+"id": "abe36bc53872",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.25473",
+"d": 1797368170,
+"to": "Geometry-Conditioned Post-Training: Teaching Diffusion Priors to Use Exact Measurement Geometry in Inverse Problems",
+"so": "Pretrained diffusion models provide powerful image priors for inverse problems, but training-free methods often require expensive sampling for each new observation.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "ac1894a22563": {
 "id": "ac1894a22563",
 "s": "hfpapers",
@@ -10226,6 +10718,17 @@
 "lang": "en",
 "seen": 1797696138,
 "ac": "sicurezza"
+},
+"ae0a19c6982b": {
+"id": "ae0a19c6982b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.24498",
+"d": 1797342736,
+"to": "Modular Counting in Fast-Weight Memories with Frozen Gradients",
+"so": "Mini-batch test-time training evaluates every gradient in a block at the same incoming weights. We ask how closely a memory can track one prototype per residue modulo $m$ and how many states it needs for exact prediction. We assume unit retention and a fixed write coefficient per symbol for counting.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "ae312d736ad7": {
 "id": "ae312d736ad7",
@@ -10927,6 +11430,17 @@
 "lang": "it",
 "seen": 1797832941
 },
+"b942fab99a8b": {
+"id": "b942fab99a8b",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-04045-4",
+"d": 1797811200,
+"to": "Artifical general intelligence is coming: taming it will require democratic reforms",
+"so": "",
+"lang": "en",
+"seen": 1797854540,
+"ac": "policy"
+},
 "b955d09be7c3": {
 "id": "b955d09be7c3",
 "s": "ncsc",
@@ -11139,6 +11653,17 @@
 "seen": 1797706945,
 "ac": "evaluation"
 },
+"bd4d32891040": {
+"id": "bd4d32891040",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.29460",
+"d": 1797497770,
+"to": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+"so": "Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs. But these gating mechanisms frequently suffer from expert collapse, redundant representations for continuous control tasks under non-stationary environments.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "bd769828e6bd": {
 "id": "bd769828e6bd",
 "s": "anthropic",
@@ -11169,6 +11694,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"bdca50a199db": {
+"id": "bdca50a199db",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28588",
+"d": 1797512414,
+"to": "Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs",
+"so": "Video-LLMs have emerged as powerful tools for video understanding, but they still struggle with fine-grained tasks like counting. Simple fine-tuning on counting data improves this, however it comes at a cost of general video understanding performance.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "media"
 },
 "bdce3d039b5a": {
 "id": "bdce3d039b5a",
@@ -11313,6 +11849,17 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"bff02f9eb3ab": {
+"id": "bff02f9eb3ab",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.24607",
+"d": 1797346510,
+"to": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+"so": "Closed-loop embodied agents that pair a large VLM brain with low-level skills must continuously answer two online questions during execution: is the current subtask complete, and has something gone wrong? Invoking a frontier VLM brain for every check takes seconds or even minutes, failing in dynamic scenes requiring rapid responses.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "robotica"
+},
 "bffc84c1f3c7": {
 "id": "bffc84c1f3c7",
 "s": "hfpapers",
@@ -11355,6 +11902,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797607047
+},
+"c0581ed7312d": {
+"id": "c0581ed7312d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28081",
+"d": 1797492199,
+"to": "The Supervision Ladder for Tabular Foundation Models",
+"so": "Simulators that generate pretraining tables for tabular foundation models can supervise with probabilities that average over hidden variables, such as latent features or the mechanism that generated the table, instead of hard labels.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "c082269cff0e": {
 "id": "c082269cff0e",
@@ -11420,6 +11978,17 @@
 "seen": 1797769943,
 "ac": "scienza"
 },
+"c17f645a59d3": {
+"id": "c17f645a59d3",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.24485",
+"d": 1797342076,
+"to": "Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery",
+"so": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footprint computationally expensive, particularly when using modern learned matchers.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "c196fa7c0717": {
 "id": "c196fa7c0717",
 "s": "epoch",
@@ -11472,6 +12041,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"c27b1d45fbb9": {
+"id": "c27b1d45fbb9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRjdQaHVaSFdIUmZJTVRlLU5UNFRYY25DVTNFTndQSi15bmtra0RhNkVFQjhwNktVaTZ0T1ExWVNOLUpYRW1TUEx4SVFFenNSakhlQ1pCTjJKZTZLQlAxZ0JyYjB5NzhUZUdrZEE3MDQ3Q05yRXZ6U0RLQlIyWmoyQ3RTOHpiY1BoS0FpNnQzQ0puOUNlZXdCdXlfcVRtc2FTM295LThoUWlCOHpwZXZiNUJncFVmM0Z0SUZaazcxbDFYR3M1YXBZNGpqaVZRdjVOSkFQV3RmV0ZYa1ZkQnlqUlVUYkZyMmlUTklCdkgzN204VlMwUl9CNGgwM1V0NHBRZzVvb2lVVThDOEts0gGMAkFVX3lxTE9GN1BodVpIV0hSZklNVGUtTlQ0VFhjbkNVM0VOd1BKLXlua2trRGE2RUVCOHA2S1VpNnRPUTFZU04tSlhFbVNQTHhJUUV6c1JqSGVDWkJOMkplNktCUDFnQnJiMHk3OFRlR2tkQTcwNDdDTnJFdnpTREtCUjJaajJDdFM4emJjUGhLQWk2dDNDSm45Q2Vld0J1eV9xVG1zYVMzb3ktOGhRaUI4enBldmI1QmdwVWYzRnRJRlprNzFsMVhHczVhcFk0amppVlF2NU5KQVBXdGZXRlhrVmRCeWpSVVRiRnIyaVROSUJ2SDM3bThWUzBSX0I0aDAzVXQ0cFFnNW9vaVVVOEM4S2w?oc=5",
+"d": 1797691906,
+"to": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro",
+"so": "",
+"lang": "it",
+"seen": 1797854540
 },
 "c2f177d8005b": {
 "id": "c2f177d8005b",
@@ -11577,6 +12156,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"c5a2fa216b1e": {
+"id": "c5a2fa216b1e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27970",
+"d": 1797486657,
+"to": "TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?",
+"so": "Video temporal grounding (VTG) asks a model to find the video moment that a text query describes. Recent methods based on multimodal large language models (MLLMs) report improvements, but often together with new training data, inputs, or base models, so it is unclear what produces a gain.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "evaluation"
+},
 "c5e2a5808b2a": {
 "id": "c5e2a5808b2a",
 "s": "axios",
@@ -11669,6 +12259,17 @@
 "lang": "it",
 "seen": 1797843738,
 "ac": "business"
+},
+"c79d53db1178": {
+"id": "c79d53db1178",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.30125",
+"d": 1797574804,
+"to": "Delegated-Authority Underuse in Large Language Models",
+"so": "Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call this failure to exercise explicitly delegated final decision authority delegated-authority underuse (DAU).",
+"lang": "en",
+"seen": 1797854540,
+"ac": "strumenti"
 },
 "c8674f293dc3": {
 "id": "c8674f293dc3",
@@ -11906,6 +12507,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"cb93f71dd891": {
+"id": "cb93f71dd891",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03322-4",
+"d": 1797811200,
+"to": "An agentic AI spatial molecular foundation model of the brain",
+"so": "",
+"lang": "en",
+"seen": 1797854540,
+"ac": "bio"
+},
 "cbe74290c92f": {
 "id": "cbe74290c92f",
 "s": "ilpost",
@@ -12087,6 +12699,16 @@
 "seen": 1797681748,
 "ac": "strumenti"
 },
+"ce6869e29b96": {
+"id": "ce6869e29b96",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGJuaUtCMjFKSkZvRnBnby1ha2FqY1BxaWxGNWdvVkY2RUR1Z1NtV1hfR1RDbTNudng5ODBwQXNNdHN4aEZpN3gtYkEzY19ZVTIxWG1qUU1zLWdNNnZkeFl2eHdoQkJXRHdydmhkN3NVTV83XzlmYmhFQ2dqalJuQS1tLXU?oc=5",
+"d": 1797328504,
+"to": "Arriva Tiberina, la newsletter su Roma del Post",
+"so": "",
+"lang": "it",
+"seen": 1797854540
+},
 "cf1cc1eadb3d": {
 "id": "cf1cc1eadb3d",
 "s": "epoch",
@@ -12174,6 +12796,17 @@
 "seen": 1797625938,
 "ac": "policy"
 },
+"d00f3bca6fc8": {
+"id": "d00f3bca6fc8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27349",
+"d": 1797447601,
+"to": "Hysteretic dynamics of nonlinear learning in neural networks",
+"so": "Neural networks with nonlinear activation functions can approximate any continuous function to arbitrary accuracy if made wide enough. But what happens if the activation function is perturbatively close to being linear?",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
+},
 "d0798b9a3b3f": {
 "id": "d0798b9a3b3f",
 "s": "politico",
@@ -12256,6 +12889,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d1e12c53564d": {
+"id": "d1e12c53564d",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRi1BZ29kdG9maVJLb0lMM0o2b1pLcURvdDcyQ1lqS1B1c1ZaVzdOVlkyN2t6cDZtSTJTMXdycW5KRnAxMjlrYWdOYnVOZ1NOQTAzRFZveVVvQzE5ZTlmcGFXRGlCUkdLWW9WdldSZ2wxbVlmYmZlb05kSkg0N3NRZ3E0MTdZX1F3YkE?oc=5",
+"d": 1797644040,
+"to": "Set up the Microsoft 365 connector | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797854540
 },
 "d28a5b66f5ed": {
 "id": "d28a5b66f5ed",
@@ -12550,6 +13193,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d6de9f2bef88": {
+"id": "d6de9f2bef88",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27824",
+"d": 1797477923,
+"to": "PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding",
+"so": "Despite the strong generalizability of vision foundation models, they struggle to achieve comparable performance on panoramic images due to spatial distortion and horizontal boundary discontinuity. Existing methods attempt to mitigate distortion by replacing conventional square patches with tangent patches.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "media"
+},
 "d6ee4c6787fd": {
 "id": "d6ee4c6787fd",
 "s": "netflix",
@@ -12632,6 +13286,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d85596002140": {
+"id": "d85596002140",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.27954",
+"d": 1797485900,
+"to": "Multiple Shooting for Gradient-Based Planning with World Models",
+"so": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "d89c0cd582d7": {
 "id": "d89c0cd582d7",
@@ -13943,6 +14608,17 @@
 "seen": 1797831139,
 "ac": "sicurezza"
 },
+"eefbac819660": {
+"id": "eefbac819660",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26992",
+"d": 1797441455,
+"to": "Approximation Regret for Combinatorial Bandits via Feasible Linearizations",
+"so": "We study combinatorial bandits in which a learner repeatedly plays a feasible combination of items, such as an independent set of a matroid, and observes one noisy value of it. Rewards are submodular or otherwise nonlinear and may change adversarially, so the learner competes with a fraction $α$ of the best fixed combination.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "matematica"
+},
 "ef287b396fa4": {
 "id": "ef287b396fa4",
 "s": "nvidia",
@@ -14091,6 +14767,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"f228bef88897": {
+"id": "f228bef88897",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.28293",
+"d": 1797501312,
+"to": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+"so": "Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, runtime behavior, and visual feedback consistent.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "evaluation"
 },
 "f258e33b5eb5": {
 "id": "f258e33b5eb5",
@@ -14900,6 +15587,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "societa"
+},
+"ff534492a0cf": {
+"id": "ff534492a0cf",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.26234",
+"d": 1797414126,
+"to": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+"so": "In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent.",
+"lang": "en",
+"seen": 1797854540,
+"ac": "ricerca"
 },
 "ff62d7704d19": {
 "id": "ff62d7704d19",
