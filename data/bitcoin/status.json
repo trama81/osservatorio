@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 61,
+  "n": 60,
   "ok": true
  },
  "cftc": {
@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 6,
   "ok": true
  },
  "core_rel": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1797816743,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptonomist": {
   "down": null,
@@ -126,10 +126,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1797809540,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,

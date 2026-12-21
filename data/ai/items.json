@@ -11232,6 +11232,17 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"687d0ae3f9f6": {
+"id": "687d0ae3f9f6",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+"d": 1797813260,
+"to": "OpenAI halts AI experiment after agents begin pursuing own goals",
+"so": "",
+"lang": "en",
+"seen": 1797816743,
+"ac": "sicurezza"
+},
 "689fcc2f9d9b": {
 "id": "689fcc2f9d9b",
 "s": "artificialanalysis",
@@ -12104,6 +12115,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "sicurezza"
+},
+"7101a5f788fb": {
+"id": "7101a5f788fb",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1BuNmN0Mk9GVGlKdU1LaFlvLWhjZnlzcmMzd2RkOUdRWURDQkFxYThob1VQbGNNNzRfcEZZLUNhNDRDelNXT3lpT1I3TnMycnBLY0d5dnYxc2xJX21fdmlwLTktb1JOVnhIU19vZ2dwV19NMHlpV3k4MU1Wa0g2R1BEdUtSTzgyekZBWVpLcmI3XzdxNG5uNTFEdnJRN1VpcVlETjBFdFljUDhnUFBr?oc=5",
+"d": 1797680940,
+"to": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
+"so": "",
+"lang": "en",
+"seen": 1797816743
 },
 "71247a7ab816": {
 "id": "71247a7ab816",
@@ -17301,6 +17322,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797608841
+},
+"a56ac592974b": {
+"id": "a56ac592974b",
+"s": "deepmind",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUckNFTnpldlpNM043cFAySGl2V25GNmlUdVlyUjRjdERRelJhTWxKWElJLWZVSWNWSG1kQU5jV3ZGQzluaXJhMlEtZ25MQlF0WlB2TjBWTHFxVmQzUGxhSFNodmhrM05hRHpr?oc=5",
+"d": 1797564468,
+"to": "EmbeddingGemma for Biomedicine",
+"so": "",
+"lang": "en",
+"seen": 1797816743,
+"ac": "bio"
 },
 "a573ccd8cee7": {
 "id": "a573ccd8cee7",
