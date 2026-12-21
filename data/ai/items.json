@@ -6645,6 +6645,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"62afc6f113fa": {
+"id": "62afc6f113fa",
+"s": "latentspace",
+"u": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+"d": 1797883135,
+"to": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+"so": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+"lang": "en",
+"seen": 1797883345,
+"ac": "business"
+},
 "62d6496a145f": {
 "id": "62d6496a145f",
 "s": "ansa_tech",
@@ -7223,6 +7234,22 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "media"
+},
+"6bf19563efba": {
+"id": "6bf19563efba",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZWktOS2RMc1dPNnVxOFltTU1uWUtydllmR2hjUFRYMU10Ylp1T0RZanctYUZYM0RtUklEbkx2bTVwcmRSRXFuTU53YUZ5b0wwR05JOWt0MzFkRnJWb21QS256RF8?oc=5",
+"d": 1797882004,
+"to": "Turn ideas into physical objects with Claude 3D Builds",
+"so": "",
+"lang": "en",
+"seen": 1797883345,
+"ac": "strumenti",
+"ev": {
+"d": "2026-12-21",
+"t": "Lancio di Claude 3D Builds",
+"k": "lancio"
+}
 },
 "6bfbade97b42": {
 "id": "6bfbade97b42",
@@ -9124,6 +9151,22 @@
 "seen": 1797841939,
 "ac": "societa"
 },
+"8bc6c311dea4": {
+"id": "8bc6c311dea4",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+"d": 1797882134,
+"to": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797883345,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-21",
+"t": "Introduzione di Claude Opus 5.6 e Claude Sonnet 5.6",
+"k": "rilascio"
+}
+},
 "8be442cafb7c": {
 "id": "8be442cafb7c",
 "s": "axios",
@@ -9662,6 +9705,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"94c6f4cea343": {
+"id": "94c6f4cea343",
+"s": "zvi",
+"u": "https://thezvi.wordpress.com/2026/12/21/write-wedding/",
+"d": 1797883345,
+"to": "Write Wedding",
+"so": "Something strange and wonderful happened on the way to doing chip design work. We will get a full report from OpenAI later, and update further. It also seems important to ponder all of this in advance of that report, including …",
+"lang": "en",
+"seen": 1797883345,
+"ac": "business"
 },
 "94e1925493f4": {
 "id": "94e1925493f4",
@@ -13489,6 +13543,16 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
+"d01d17bce070": {
+"id": "d01d17bce070",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMDJnV2NpZ3hDM3B1RW5rUDZ2TmxIMlN5eFgyU0xhNmtDRFpOdnFLcE1KVjhBeGJqVFEyZFd1MGI5Zm9XeXRsczdoNGVxbzFyYXFFY0JNLWVycjVwelhTUWh6WGtYZGtoM0lFM2x1eFFrS1cxQzlCLTJUaWJ3aTg0ZThwOVVUR1FrenF4RnBvOUlEYzlyeDFXTWFwYmRCTWt3bEJfQkZVY0FpNGJtem5KU2pRTlpWVl9fX0JUV1B0RGc1QVgyVXJzQmxTSFJQNk8zRGt0NVpyQzZWYjRkZjlPZ3M3QjgzTVJ0cHVhRHdSTnAyWDI4OThoRDh3bmlIamQwMzhSUG1WN3NMa0F1b3VSN0dKM3ZTak3SAZwCQVVfeXFMTldPTUY0REhhSExER29mV25hOWcwM0cwNFFpYmF2eFBURWdWejVaajA4R1VUU05RcS1ZYnlxOUl5SFE2cmYzRG9yUFdHaVI5WE5JUVlVai12T1RINnhURmFpMkF3X2pSLTNJRWM4Y1oxNVVjRTJoOUVNbWQ3R0ZKR0t4anJ2SFlTVURsMS1oTUZySTFTSVlkdlFkLTF3VjZjVnNrZWdYNXpqSGpKMTRLT2ZmN0JBd1ZZQlBKU2pIRjdHUWk2U2ZHSUVOZEFUa09VWVl2NlV1RF9BNWtpMUNvamV6ZWF3dVVKNmsyOG1VY0Z6VU1QNVJKYy1QeE9nX24zUFRJU0ktal9CSDlxUERCYkphaFB2U21IdUg5bEY?oc=5",
+"d": 1797867900,
+"to": "Ospedale di Terni 'un 2026 di crescita, innovazione e miglioramento delle performance'",
+"so": "",
+"lang": "it",
+"seen": 1797883345
+},
 "d0798b9a3b3f": {
 "id": "d0798b9a3b3f",
 "s": "politico",
@@ -16143,6 +16207,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"faabf5bf22a2": {
+"id": "faabf5bf22a2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xdjI1ZngzTktFZUV6WDdGOTdRNHptSDJMdDlzTXFYZm1oOFg1RkRxWDltWlRJTVp1WTlzTXJ6QTJYdXBBaDFYak1oNFNRVEtzcmIyM0lNbDMyLTdKanBsVXJZSQ?oc=5",
+"d": 1797875774,
+"to": "Anthropic’s alignment evaluations",
+"so": "",
+"lang": "en",
+"seen": 1797883345,
+"ac": "sicurezza"
 },
 "fabfbfb10bdd": {
 "id": "fabfbfb10bdd",
