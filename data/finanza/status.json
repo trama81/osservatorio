@@ -14,7 +14,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 15,
+  "n": 11,
   "ok": true
  },
  "consob": {
@@ -50,7 +50,7 @@
  "ivass": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 6,
   "ok": true
  },
  "mef": {

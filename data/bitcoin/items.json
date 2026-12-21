@@ -736,6 +736,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"10b4c5975bf8": {
+"id": "10b4c5975bf8",
+"s": "cryptonomist",
+"u": "https://cryptonomist.ch/2026/12/21/prezzo-di-chainlink-rimbalzo-resta-sotto-ema50-dollari-21-dicembre-2026/",
+"d": 1797834769,
+"to": "Prezzo di Chainlink: il rimbalzo resta sotto la EMA50 a 8,77 dollari",
+"so": "Prezzo di Chainlink resta sotto le medie mobili a 7,85 dollari in un contesto di paura estrema, segnali di recupero ma ancora cautela tecnica.",
+"lang": "it",
+"seen": 1797836558
+},
 "1144481dc599": {
 "id": "1144481dc599",
 "s": "esma",
@@ -4761,6 +4771,17 @@
 "lang": "it",
 "seen": 1797687139
 },
+"735335ff1cc0": {
+"id": "735335ff1cc0",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVhLaVJVMjd2OWFLdGtMTU12d1RxM1hZRVZJWVh0QldPcV9RREpKRmF5cHJqRVMyeElXclJ2S0M0UkcyWlFMZE8xVzVyd2JkcnVuck1jNGVYZFRndTJ1T2RuS3dZV1psNERBZ1J1WmVNMzg5VzV3YkROVWtKcjJwcUlHYTMxLVVTYmVzOGk1Z0tzODZORzl1TnJfRjM0UUw2WElKc1lyVkRQbnYtc0luNkxyWQ?oc=5",
+"d": 1797830201,
+"to": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+"so": "",
+"lang": "en",
+"seen": 1797836558,
+"ac": "sicurezza"
+},
 "73789f3159c6": {
 "id": "73789f3159c6",
 "s": "stacker",
@@ -6641,6 +6662,17 @@
 "seen": 1797694351,
 "ac": "policy"
 },
+"a4758b8da6ad": {
+"id": "a4758b8da6ad",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196495/buongiorno-borse-21-dicembre-2026/",
+"d": 1797835121,
+"to": "Buongiorno Borse, 21 dicembre: l’AI sfugge ancora ai controlli, Bitcoin rimane in range | La diretta",
+"so": "Settimana corta per le borse globali, Bitcoin ancora in range e nuove restrizioni USA sui chip destinati alla Cina. L'articolo Buongiorno Borse, 21 dicembre: l’AI sfugge ancora ai controlli, Bitcoin rimane in range | La diretta proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797836558,
+"ac": "mercato"
+},
 "a4d02b18a0b2": {
 "id": "a4d02b18a0b2",
 "s": "decrypt",
@@ -7726,6 +7758,16 @@
 "t": "Decisione tassi BCE",
 "k": "voto"
 }
+},
+"bbfe957d9614": {
+"id": "bbfe957d9614",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+"d": 1797836380,
+"to": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+"so": "",
+"lang": "en",
+"seen": 1797836558
 },
 "bc653cfa9780": {
 "id": "bc653cfa9780",

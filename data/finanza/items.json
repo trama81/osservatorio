@@ -3313,6 +3313,17 @@
 "seen": 1797746560,
 "ac": ""
 },
+"784d912e6c12": {
+"id": "784d912e6c12",
+"s": "ivass",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcm5aTTV1V1J2QURReFZaNWRYOFhBOTRadE15ZTNjTVMzaExidm9TdktyT0xoMFlEMjFuYVZnNWwtaFRWTmVUa0cxRWdBNlBESjUxU3Q2c25iUk5jUU9fTk5RYXRqWV95WmJXcEVqYklsck8tTmh4NnRLeFNIdjNtT1phUHFCOXBNVXhfdHRJUkNGdXpJZjhKR2tiYlQxMlJCU0tF?oc=5",
+"d": 1797494400,
+"to": "Aggiornato al 17-12-2026 COD_IVASS DENOMINAZIONE_IMPRESA INDIRIZZO WEB A495S ALLEANZA ASSICURAZIONI S.P.A. https://www.alleanza.",
+"so": "",
+"lang": "it",
+"seen": 1797836558,
+"ac": "assicurazioni"
+},
 "792b91c422c9": {
 "id": "792b91c422c9",
 "s": "quifinanza",
@@ -4513,6 +4524,17 @@
 "seen": 1797681748,
 "ac": "investimenti"
 },
+"a1ffe022fd74": {
+"id": "a1ffe022fd74",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdkNuNkZPTFFLcEtJMGlYRW81TzhPeVphXy1LWEhTeFp1QXRFbEZWMWdVT1JCeC04Q0thSllqcHNRdVI4bnBhZmlmblE5cV9QOV9WQlptZkc3LWdzWHpLVzBwLW5kUjFNU25CT0tMYmZkNlFWN3YxUGVXaXJoZ1l4TDVKTmhGNmFCQ2FmbFEyOEk4eks0X0E?oc=5",
+"d": 1797235200,
+"to": "VI workshop di finanza pubblica locale",
+"so": "",
+"lang": "it",
+"seen": 1797836558,
+"ac": "macro"
+},
 "a24ac3bd001d": {
 "id": "a24ac3bd001d",
 "s": "milano_finanza",
@@ -4595,6 +4617,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"a3654451575f": {
+"id": "a3654451575f",
+"s": "milano_finanza",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTk5wbjNaTWlRM0NxLWFNdVpZMWtqVm96ckhhR0RPbnd3dVVfLXkzVDZxVERDRDJmdTFRZmRUcVpfdExIYm5GR0hBOXBtZzlPSURYcGkwQk1CZUt2dDRrY0hDcVZWanYwT29ueXJkMXhjeWJpcmxkQlQzdS1Fa21sbXlKWHFHVlhZYmtvbmxEMHZyeS1pSmhnNE9GODNrYXkwQlJVNm52WXFXNkpXa0dv?oc=5",
+"d": 1797834952,
+"to": "Finanziamenti legge di bilancio: motocross, cravate e cani militari",
+"so": "",
+"lang": "it",
+"seen": 1797836558,
+"ac": "credito"
 },
 "a44a2cffb926": {
 "id": "a44a2cffb926",
@@ -5697,6 +5730,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"cc4b8172cc34": {
+"id": "cc4b8172cc34",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZNRzNhUTRRanZTRFJLNG5tX3l0VWhFNkRSUHM4anlUeU52VHJaRDBXZC1jLUQwUlVKVWt4bGxvSWFsV2FIc3NRUmY4aGhFM3hHWlo5TWQyVnNvT1lWRllsbENjdk5FRERjTzVYSlZJbjZIczJYblZkOGZpQlNtcXZVSDJMNThTLURuOVczQ3VoMFJtOE5YdUZGVDZqMTY0?oc=5",
+"d": 1797835457,
+"to": "Accertamento induttivo puro, vale l’elemento meramente indiziario",
+"so": "",
+"lang": "it",
+"seen": 1797836558
+},
 "cc7d68b63ae5": {
 "id": "cc7d68b63ae5",
 "s": "sole",
@@ -5728,6 +5771,22 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "pensioni"
+},
+"cde218312fa3": {
+"id": "cde218312fa3",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-fiducia-camera/1028734/",
+"d": 1797836321,
+"to": "Manovra verso la fiducia alla Camera dopo le ultime modifiche su rottamazione e credito d’imposta",
+"so": "Manovra 2027: dalla rottamazione quinquies salta l'estensione alle Casse dei professionisti. Prima la fiducia alla Camera, poi il passaggio in Senato",
+"lang": "it",
+"seen": 1797836558,
+"ac": "fisco",
+"ev": {
+"d": "2026-12",
+"t": "Voto di fiducia alla Camera sulla Manovra 2027",
+"k": "voto"
+}
 },
 "ce04cc79b93a": {
 "id": "ce04cc79b93a",
