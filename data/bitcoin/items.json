@@ -1537,6 +1537,16 @@
 "lang": "en",
 "seen": 1797606164
 },
+"2b203df41501": {
+"id": "2b203df41501",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoYVlaVW5XTUFoUlpEbUR5QWR3aDV1SEVFVUNlZllWdTBjcEdNUklSTkczQ2pGMXgtcWFuNWFMZUoteFdfb1BTd3MtM3VOUWhyZlVtMXZDR1M1LUJCUEo0?oc=5",
+"d": 1797531699,
+"to": "https://www.coindesk.com/nl/sitemaps/crypto-14.xml",
+"so": "",
+"lang": "en",
+"seen": 1797895940
+},
 "2baf7a3d7c80": {
 "id": "2baf7a3d7c80",
 "s": "coindesk",
@@ -8542,6 +8552,17 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "policy"
+},
+"f137c7420b7b": {
+"id": "f137c7420b7b",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUdsTmxYUU1HU2JFSlp0WUFqQktRZEo4Uk80V3pRYjRDdldGZ0E3aEk3QzV3eXBONzVnd1VhbjFMcmdDbnVlY1JxSFIwdUZtR1BYall3N2ZMTDJLaUx5akdVbzZTMDliZ1doNFpPTk50ZDdvVGpxaXpuOXFfOGtaNHYxSkt5bVU0MUN3OG5pekYzSHdwT2pGd3dEenR1dk5y?oc=5",
+"d": 1797890412,
+"to": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning",
+"so": "",
+"lang": "en",
+"seen": 1797895940,
+"ac": "protocollo"
 },
 "f1469dc3e23d": {
 "id": "f1469dc3e23d",
