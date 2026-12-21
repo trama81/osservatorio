@@ -626,6 +626,17 @@
 "lang": "it",
 "seen": 1797683539
 },
+"169e8b70dbf1": {
+"id": "169e8b70dbf1",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEa1QteklGZmV1TVhVdTNrbkpHMGNFOHEtVjN2cTEwMlVkaTZoaW1KaktkZHE2VGl5dXNPVXE2cGQtbGpMM2JhRU44NHM4XzNtdmhwOEpWZXNqWXBpWjhZQWJVeW1sYU52aS1ZUUw4VQ?oc=5",
+"d": 1797798780,
+"to": "Bonus casa confermati, frena la spesa delle famiglie",
+"so": "",
+"lang": "it",
+"seen": 1797832941,
+"ac": "casa"
+},
 "1908cd26f227": {
 "id": "1908cd26f227",
 "s": "milano_finanza",
@@ -2928,6 +2939,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797755543
+},
+"6b0ee0cdfdd7": {
+"id": "6b0ee0cdfdd7",
+"s": "milano_finanza",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkQ1c1V3bUs4bGxHRVhMS3BBS25LenhuUW96aWctWHpibE9QYjY5alNXaUJzcVRTNl9uem54cUxTVThQcGQ5QXZ0blVmN3NZWEtUc1loRTcwUUwyZGlNS2lNZFdCT0NoSFBjR3BqXzBJUnUtcGhhTUswUjFyRFZ1bzBwaWRlTXZGS1c1M01Ibkt2NmZpUHQ1WnktZmZiclFtclRucE1yTXhudWdBN2c?oc=5",
+"d": 1797616392,
+"to": "Micron, il Ceo Mehrotra: \"Buyback da 52 miliardi nei prossimi mesi\"",
+"so": "",
+"lang": "it",
+"seen": 1797832941
 },
 "6bba17d959ac": {
 "id": "6bba17d959ac",
@@ -5417,6 +5438,22 @@
 "so": "Guardie giurate localizzate ogni 120 secondi senza autorizzazione né informativa: il Garante privacy multa la società per oltre 2 milioni",
 "lang": "it",
 "seen": 1797681748
+},
+"c3e43b59e9f9": {
+"id": "c3e43b59e9f9",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/modello-red-inps-2026-redditi-scadenza/1026667/",
+"d": 1797832844,
+"to": "Modello RED INPS 2026 per i redditi ’25, chi deve inviarlo ed entro quale scadenza",
+"so": "Pensionati con assegni legati al reddito: chi deve inviare il Modello RED per i redditi 2025, chi è esonerato e cosa si rischia se si salta",
+"lang": "it",
+"seen": 1797832941,
+"ac": "pensioni",
+"ev": {
+"d": "2026-12",
+"t": "Scadenza invio Modello RED INPS 2026",
+"k": "scadenza"
+}
 },
 "c4b83845f5f4": {
 "id": "c4b83845f5f4",

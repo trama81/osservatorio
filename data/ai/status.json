@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -56,7 +56,7 @@
  "garante": {
   "down": null,
   "err": null,
-  "n": 39,
+  "n": 38,
   "ok": true
  },
  "github": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 33,
   "ok": true
  },
  "importai": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 88,
+  "n": 89,
   "ok": true
  },
  "mitnews": {
@@ -182,7 +182,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 21,
+  "n": 22,
   "ok": true
  },
  "politico": {

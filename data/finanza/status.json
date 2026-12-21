@@ -2,7 +2,7 @@
  "altroconsumo": {
   "down": null,
   "err": null,
-  "n": 16,
+  "n": 15,
   "ok": true
  },
  "ansa_economia": {
@@ -20,7 +20,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 25,
   "ok": true
  },
  "covip": {
