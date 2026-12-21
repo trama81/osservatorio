@@ -14,13 +14,13 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 27,
+  "n": 28,
   "ok": true
  },
  "covip": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 2,
   "ok": true
  },
  "ecb": {
@@ -32,13 +32,13 @@
  "economiapertutti": {
   "down": null,
   "err": null,
-  "n": 31,
+  "n": 30,
   "ok": true
  },
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 50,
+  "n": 51,
   "ok": true
  },
  "ilpost_economia": {
