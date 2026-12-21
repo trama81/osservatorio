@@ -2165,6 +2165,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"457459612a73": {
+"id": "457459612a73",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDJsdzYwcVVDeWxyMEdyejZfanZGSGJfeEdEMVlGMHdBdDU0dXpyakJhUWpUZWl1cmhlTGdHUExDUlFYcFNPS2NXTlBjOEZEY2NLUGhRTW53VXYtcTN0RUI5OEtuQkU2enpMV0llUE9mWW1BQ05oUjZfQVRhdHJQMFRRbUlKZF91QzU0NlppVnEtUWs0ZDFJR3ZiMkVLUVRBM1JYX1owbm5hN3hIZDMtLURwbDRlS1hGNXc?oc=5",
+"d": 1797844690,
+"to": "Bitcoin (BTC) is again struggling to join the Wall Street recovery. Here's why",
+"so": "",
+"lang": "en",
+"seen": 1797847342,
+"ac": "mercato"
+},
 "459b6dd9cb84": {
 "id": "459b6dd9cb84",
 "s": "cointelegraph",
@@ -6236,6 +6247,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"c73751ea3e53": {
+"id": "c73751ea3e53",
+"s": "decrypt",
+"u": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+"d": 1797846601,
+"to": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+"so": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+"lang": "en",
+"seen": 1797847342
 },
 "c73b7a2518d9": {
 "id": "c73b7a2518d9",

@@ -694,6 +694,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"26cae9a4cf6e": {
+"id": "26cae9a4cf6e",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Gara-a-procedura-aperta-ai-sensi-del-d.lgs.-36-2023-e-s.m.i.-per-la-conclusione-di-un-accordo-quadro-per-ogni-lotto-avente-ad-oggetto-laffidamento-di-servizi-di-manutenzione-di-sistemi-Enterprise-e-dispositivi-End-User-per-la-pubblica-amministrazione/",
+"d": 1797844659,
+"to": "Gara a procedura aperta ai sensi del d.lgs. 36/2023 e s.m.i., per la conclusione di un accordo quadro per ogni lotto avente ad oggetto l’affidamento di servizi di manutenzione di sistemi Enterprise e dispositivi End-User per la pubblica amministrazione – ID 2999 [CIG: Lotto 1 BE58A11F64; Lotto 2 BE58A1203C; Lotto 3 BE58A1310F; Lotto 4 BE58A141E2; Lotto 5 BE58A152B5]",
+"so": "",
+"lang": "it",
+"seen": 1797847342
+},
 "27f34d981bb9": {
 "id": "27f34d981bb9",
 "s": "quifinanza",
@@ -1086,6 +1096,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "risparmio"
+},
+"3c7d7a57ee3c": {
+"id": "3c7d7a57ee3c",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Gara-a-procedura-aperta-per-lacquisizione-di-una-Piattaforma-di-Learning-Management-System-LMS-e-servizi-correlati-per-Acquisti-in-rete-ID-3067-CIG-Lotto-1-BE58CF4140/",
+"d": 1797845817,
+"to": "Gara a procedura aperta per l’acquisizione di una Piattaforma di Learning Management System (LMS) e servizi correlati per Acquisti in rete – ID 3067 [CIG: Lotto 1 BE58CF4140]",
+"so": "",
+"lang": "it",
+"seen": 1797847342
 },
 "3d4f4dc2f931": {
 "id": "3d4f4dc2f931",
@@ -2002,6 +2022,27 @@
 "lang": "it",
 "seen": 1797681748
 },
+"717d022942cf": {
+"id": "717d022942cf",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/mimit-ancora-giu-il-prezzo-medio-dei-carburanti-verde-a-1867-euro_e35013b4-822a-4876-9dc2-8ed375e13242.html",
+"d": 1797845770,
+"to": "Mimit, ancora giù il prezzo medio dei carburanti, verde a 1,867 euro e gasolio a 2,129",
+"so": "In autostrada benzina a 1,910 euro al litro e gasolio a 2,165 euro in modalità self",
+"lang": "it",
+"seen": 1797847342
+},
+"725e3d8aa9ed": {
+"id": "725e3d8aa9ed",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-100/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797847200,
+"to": "N. 100 - Le commissioni dell'euro digitale: un contributo al dibattito sul modello di remunerazione",
+"so": "",
+"lang": "it",
+"seen": 1797847342,
+"ac": "banche"
+},
 "7323de56ee30": {
 "id": "7323de56ee30",
 "s": "bancaditalia",
@@ -2872,6 +2913,16 @@
 "k": "rilascio"
 }
 },
+"9fa253ccc1ae": {
+"id": "9fa253ccc1ae",
+"s": "quifinanza",
+"u": "https://quifinanza.it/salute/vaccinazioni-nuovo-calendario/1028806/",
+"d": 1797847185,
+"to": "Nuovo calendario vaccinale, cosa cambia: più protezione per neonati, adulti e anziani",
+"so": "Approvato il calendario che aggiorna quello del 2023. Arrivano nuove protezioni contro l'RSV, con anticorpi monoclonali per i neonati e vaccinazione in gravidanza. Confermate le principali coperture per fasce d'età.",
+"lang": "it",
+"seen": 1797847342
+},
 "9fe33caeecd1": {
 "id": "9fe33caeecd1",
 "s": "ansa_economia",
@@ -3136,6 +3187,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"ad21669134a7": {
+"id": "ad21669134a7",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_916cc757-1d94-4620-a9d1-7e11d22c61e6.html",
+"d": 1797846344,
+"to": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue",
+"so": "Entrambi i dossier passano alla presidenza lituana dell'Ue",
+"lang": "it",
+"seen": 1797847342
 },
 "ad293f02d325": {
 "id": "ad293f02d325",
@@ -3911,6 +3972,16 @@
 "lang": "it",
 "seen": 1797764560
 },
+"d3699acc8589": {
+"id": "d3699acc8589",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-europa-in-rialzo-con-semiconduttori-e-difesa-milano-07_e3a497cc-5de1-4629-a468-980c8e7ed424.html",
+"d": 1797845885,
+"to": "Borsa: Europa in rialzo con semiconduttori e difesa, Milano +0,7%",
+"so": "Future Usa positivi, acquisti su Renault e Stellantis, banche in ordine sparso",
+"lang": "it",
+"seen": 1797847342
+},
 "d3e3fc547db3": {
 "id": "d3e3fc547db3",
 "s": "fiscooggi",
@@ -4567,5 +4638,15 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"ff11d58e503f": {
+"id": "ff11d58e503f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/plenitude-nuova-rateizzazione-agevolata-per-clienti-domestici-e-microimprese_2b2245ba-1728-46f2-9665-480808665f29.html",
+"d": 1797845722,
+"to": "Plenitude, nuova rateizzazione agevolata per clienti domestici e microimprese",
+"so": "Dal 1 dicembre 2026 al 31 maggio 2027",
+"lang": "it",
+"seen": 1797847342
 }
 }
