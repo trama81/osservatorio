@@ -1302,6 +1302,16 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"427daddbcda5": {
+"id": "427daddbcda5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/wall-street-apre-in-rialzo-dj-060-nasdaq-102_d4675aaf-f3b9-40da-8847-72342298b327.html",
+"d": 1797863839,
+"to": "Wall Street apre in rialzo, Dj +0,60%, Nasdaq +1,02%",
+"so": "",
+"lang": "it",
+"seen": 1797865347
+},
 "43a98943e1ad": {
 "id": "43a98943e1ad",
 "s": "ilpost_economia",
@@ -2081,6 +2091,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "macro"
+},
+"6c2685d25187": {
+"id": "6c2685d25187",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/enea-fattura-energetica-italiana-2026-oltre-i-60-miliardi-di-euro-32_ad0fadb7-592e-4b1c-ba2a-7cfeebd400bf.html",
+"d": 1797864810,
+"to": "Enea, fattura energetica italiana 2026 oltre i 60 miliardi di euro (+32%)",
+"so": "Ma paese meno sensibile in Ue all'aumento dei prezzi energetici",
+"lang": "it",
+"seen": 1797865347
 },
 "6d27c15ab7f3": {
 "id": "6d27c15ab7f3",
@@ -2975,6 +2995,16 @@
 "so": "'Infondante le indiscrezioni pubblicate in questi giorni'",
 "lang": "it",
 "seen": 1797681748
+},
+"9272f0193552": {
+"id": "9272f0193552",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/accordo-ceb-icsc-prestito-da-150-milioni-per-impianti-sportivi-e-culturali_95c94967-4697-4dc9-9b64-539b1f68a129.html",
+"d": 1797864005,
+"to": "Accordo Ceb-Icsc, prestito da 150 milioni per impianti sportivi e culturali",
+"so": "Programma di investimento complessivo da 300 milioni in tutta Italia",
+"lang": "it",
+"seen": 1797865347
 },
 "93c2d4f58e6f": {
 "id": "93c2d4f58e6f",
@@ -4845,6 +4875,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"f9375e1e54a2": {
+"id": "f9375e1e54a2",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-petrolio-in-rialzo-a-new-york-a-8261-dollari_2d7afd16-f8d0-41c0-9645-bb6cbf2ec0ec.html",
+"d": 1797863842,
+"to": "Il petrolio in rialzo a New York a 82,61 dollari",
+"so": "Quotazioni salgono dell'1,67%",
+"lang": "it",
+"seen": 1797865347
 },
 "f9f2f9d42ab1": {
 "id": "f9f2f9d42ab1",
