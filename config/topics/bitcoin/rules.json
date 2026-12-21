@@ -34,6 +34,27 @@
     {
       "rx": "^(re|fwd): |^daily discussion|^mentor monday|^weekly|^moon ?day",
       "why": "Thread ricorrente"
+    },
+    {
+      "rx": "\\btee$|\\bhoodie\\b|^cgc graded|issue cover$|\\bsticker\\b",
+      "why": "Prodotto del negozio",
+      "src": [
+        "btcmag"
+      ]
+    },
+    {
+      "rx": "^lnd: [a-z]+/v\\d",
+      "why": "Rilascio di un modulo interno",
+      "src": [
+        "lnd_rel"
+      ]
+    },
+    {
+      "rx": "^article \\d+\\w*\\b",
+      "why": "Pagina normativa senza notizia",
+      "src": [
+        "esma"
+      ]
     }
   ],
   "categories": [

@@ -70,16 +70,23 @@
       ]
     },
     {
-      "rx": "24 ore mutui online|^indici .{0,60}\\bETF\\b|^mutui casa \\d{4}",
-      "why": "Scheda prodotto o pagina di servizio",
-      "src": [
-        "sole"
-      ]
-    },
-    {
       "rx": "^operazione di rifinanziamento|^alert sanzioni|^banca d'italia$",
       "why": "Ricerca o statistica di routine",
       "src": [
+        "bancaditalia"
+      ]
+    },
+    {
+      "rx": "^(?!.*[a-zàèéìòù]{4}).*$",
+      "why": "Titolo illeggibile"
+    },
+    {
+      "rx": "^ragioneria generale dello stato|^supporto$|^sospensione orario|^consultazione pubblica contenziosi|^incarico attuale|^infokit$|\\.pdf$|\\(\\s*csv\\b|^aggiornato al \\d",
+      "why": "Pagina di servizio o avviso d'ufficio",
+      "src": [
+        "mef",
+        "consob",
+        "ivass",
         "bancaditalia"
       ]
     }
