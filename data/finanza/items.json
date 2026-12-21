@@ -5904,6 +5904,16 @@
 "lang": "it",
 "seen": 1797764560
 },
+"d3cb749cb7a8": {
+"id": "d3cb749cb7a8",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMW9OeDd0c1otdExhU2tiTVVNNXRaejQ2aDZqdXBxWUtTMllGSzBvclR1eFI1VjNhWFJjZFJaWllZeGR5LTRTM1hoLXlfLTZudGxrVldHU1Z2UUFtcXZkaGFwdjRObldtWERyR3RJbVFyYkRCZThXdV81QXIya09EOXU3bi1oYjF3TG1EVWhNNk4yLTQ?oc=5",
+"d": 1797833171,
+"to": "Blog | Il calendario dell'avvento di Info Data -4 - Info Data",
+"so": "",
+"lang": "it",
+"seen": 1797834740
+},
 "d3e3fc547db3": {
 "id": "d3e3fc547db3",
 "s": "fiscooggi",
@@ -5944,6 +5954,16 @@
 "so": "Ritirato l'emendamento alla manovra che avrebbe esteso i confini della sanatoria",
 "lang": "it",
 "seen": 1797681748
+},
+"d608c97654ad": {
+"id": "d608c97654ad",
+"s": "ivass",
+"u": "https://www.ivass.it/media/interviste/intervista/adp-legge-24-2017?com.dotmarketing.htmlpage.language=1",
+"d": 1797602760,
+"to": "La legge 24/2017: la forza dei principi e le prospettive di riforma",
+"so": "Intervento di Antonio Rosario De Pascalis alla Tavola rotonda \"Responsabilità sanitaria, dieci anni dopo: quale equilibrio tra sicurezza delle cure, tutela del paziente, protezione dei professionisti, copertura del rischio e sostenibilità del sistema?\"",
+"lang": "it",
+"seen": 1797834740
 },
 "d648228bb68d": {
 "id": "d648228bb68d",
@@ -6608,6 +6628,22 @@
 "lang": "it",
 "seen": 1797766399,
 "ac": "altro"
+},
+"f0e40a1d2f3b": {
+"id": "f0e40a1d2f3b",
+"s": "sole",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6elVhNjUtbTFPQmEzTUN0MEhJVlF4Z2VlZlRuN0FaeHZOMFV2U0NuVERxRnVzYWhnS3FOd0dlQlg2emhTVlRzTHdBQy1ZQ3lQdkI1T0EwQnhUNVdv?oc=5",
+"d": 1797801300,
+"to": "Bonus colonnine domestiche: sportello riaperto fino al 31 gennaio 2027",
+"so": "",
+"lang": "it",
+"seen": 1797834740,
+"ac": "casa",
+"ev": {
+"d": "2027-01-31",
+"t": "Chiusura sportello bonus colonnine domestiche",
+"k": "scadenza"
+}
 },
 "f2c4581048ff": {
 "id": "f2c4581048ff",
