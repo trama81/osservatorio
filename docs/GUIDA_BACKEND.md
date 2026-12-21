@@ -31,7 +31,8 @@ file statici (`data/…`) letti dal sito su GitHub Pages.
 | `scripts/check_config.py` | Valida la configurazione prima di ogni giro |
 | `scripts/build_data.py` | Pipeline principale: scarica, filtra, classifica, raggruppa, punteggia, traduce, scrive |
 | `scripts/ai_classify.py` | Categoria con Gemini Flash-Lite, sopra le parole chiave |
-| `scripts/translate.py` | Traduzione EN→IT offline con cache |
+| `scripts/ai_translate.py` | Traduzione EN→IT con Gemini Flash-Lite delle notizie tenute |
+| `scripts/translate.py` | Traduzione EN→IT offline di riserva, con cache |
 | `scripts/weekly_report.py` | Report settimanale scritto da Gemini |
 | `scripts/report_files.py` | Versioni Markdown e PDF dei report |
 | `scripts/report_due.py` | Dice se il report della settimana manca (ripiego al cron) |
@@ -41,7 +42,8 @@ file statici (`data/…`) letti dal sito su GitHub Pages.
 | `data/<id>/status.json` | Esito di ogni fonte all'ultimo giro |
 | `data/<id>/reports.js`, `data/<id>/reports/` | Report settimanali (dati, .md, .pdf) |
 | `data/topics.js` | Riepilogo argomenti per i riquadri in alto |
-| `data/translations.json` | Cache delle traduzioni (comune a tutti) |
+| `data/translations_ai.json` | Cache delle traduzioni di Gemini (comune a tutti) |
+| `data/translations.json` | Cache delle traduzioni offline (comune a tutti) |
 | `data/gemini_usage.json` | Contatore giornaliero delle chiamate a Gemini |
 
 ## 3. Ciclo di aggiornamento (workflow "Aggiorna notizie")
@@ -150,15 +152,16 @@ Per ogni fonte e giorno si tengono al massimo `cap` notizie (default 4), le migl
 le altre diventano scartate con motivo "Oltre la quota giornaliera della fonte".
 
 ### 4.9 Vicende (`build_stories`)
-Raggruppa notizie di fonti diverse sullo stesso fatto. Due titoli sono **simili** se, sui token
-(parole ≥3 lettere, senza stopword):
-- Jaccard ≥ `jaccard` (0,3), oppure
-- condividono almeno `min_shared_rare` (2) parole rare (frequenza ≤ max(`rare_df`, `rare_frac` × totale)), oppure
-- condividono un nome proprio raro (≥4 lettere) e Jaccard ≥ `jaccard_named` (0,15).
+Raggruppa notizie di fonti diverse sullo stesso fatto, confrontando i titoli originali.
+- Ogni parola pesa in base alla sua rarità nell'archivio. Mesi, giorni, formule da titolo (`GENERIC`) e
+  `stopwords` dell'argomento non contano; singolari e plurali sono uniti in modo approssimativo.
+- Due parole che compaiono quasi sempre insieme ("Hugging Face") sono un solo nome, non due indizi.
+- Due notizie entro `max_gap_hours` (96 h) hanno una somiglianza da 0 a 1 (coseno), purché le parole in
+  comune siano abbastanza rare (`min_shared`; più alto = più severo).
+- Si uniscono i gruppi più simili finché la somiglianza **media** tra i membri resta ≥ `similarity` (0,23):
+  una notizia "ponte" non incolla due fatti diversi. Alzare `similarity` dà vicende più piccole e sicure.
 
-Clustering greedy in ordine di data, senza catene: una notizia entra in una vicenda solo se è simile ad
-almeno metà dei membri ed entro `max_gap_hours` (96 h) dall'ultimo. Una seconda passata unisce vicende
-"sorelle". Una vicenda vale se ha almeno 2 notizie da 2 fonti; si tengono al massimo 10 membri.
+Una vicenda vale se ha almeno 2 notizie da 2 fonti; si tengono al massimo 10 membri.
 La **principale** è quella con punteggio base più alto (a parità, fonte primaria e poi la più vecchia).
 
 ### 4.10 Punteggio, "Da non perdere", Breaking
@@ -173,7 +176,14 @@ La **principale** è quella con punteggio base più alto (a parità, fonte prima
 
 I valori tra parentesi sono quelli di Bitcoin: ogni argomento li fissa nel proprio `rules.json`.
 
-### 4.11 Traduzione (`translate.py`)
+### 4.11 Traduzione (`ai_translate.py` e `translate.py`)
+Prima Gemini Flash-Lite, solo per le notizie inglesi **tenute**:
+- blocchi da 25 notizie, le più recenti per prime, al massimo 6 blocchi e 150 s per giro (l'arretrato si
+  smaltisce nei giri seguenti);
+- stesso contatore della classificazione, che ha la precedenza: oltre 350 chiamate al giorno la traduzione si ferma;
+- ogni testo è controllato (non vuoto, lunghezza plausibile) e salvato in `data/translations_ai.json`.
+
+Il traduttore offline copre tutto il resto: notizie scartate, errori di Gemini, quota finita, chiave assente.
 - Modello Argos Translate en→it (OPUS-MT) eseguito con ctranslate2 + sentencepiece, senza torch.
   Scaricato una volta in `.cache/argos` (in cache su Actions).
 - Una sola passata per tutti gli argomenti, solo per notizie `lang: en` (titolo e sintesi).
@@ -271,6 +281,6 @@ messaggistica tengono l'anteprima in cache per giorni.
 ## 9. Limiti noti
 - Google News limita le richieste ravvicinate (429): l'archivio evita di perdere notizie già viste.
 - Alcuni siti bloccano i bot (es. gnusha.org, usato solo come ripiego).
-- La traduzione offline è discreta, non perfetta.
+- La traduzione offline, usata come riserva, è discreta, non perfetta.
 - I limiti gratuiti di Gemini non sono pubblicati da Google: il contatore resta prudente.
 - Un giro oltre 60 s consuma 2 minuti di Actions invece di 1 (rilevante solo se il repo tornasse privato).

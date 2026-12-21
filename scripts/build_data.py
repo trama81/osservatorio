@@ -16,6 +16,7 @@ import email.utils
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -290,87 +291,106 @@ def discard_reason(T, it):
 
 
 # --------------------------------------------------------------------------- stories
-def tokens(T, title):
-    t = re.sub(r"[^\w\s$.-]", " ", title.lower())
-    out = set()
-    for w in t.split():
-        w = w.strip(".-")
-        if len(w) < 3 and not re.match(r"\d", w):
+# parole che non dicono di quale fatto si parla: mesi, giorni, verbi e formule da titolo
+GENERIC = set("""january february march april may june july august september october november december jan feb mar apr
+jun jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday
+gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
+introducing introduces introduce announcing announces announced launches launch launched releases release released
+available using use uses used here's here your you our we they their his her get gets make makes made all one two three
+time years year months month proposal draft bip update updates updated roundup newsletter show does did do has have had
+only still again next big best while when where which both every most much other others some any state open control
+novità ultime ultima nuova nuovo nuove nuovi quanto quando dal dalla dai dalle solo anno anni mese giorni accordo
+firmato""".split())
+
+
+def title_words(T, title, lang):
+    """Parole significative del titolo, nell'ordine; "" dove c'era una parola da ignorare (interrompe le coppie).
+    "Mistral 5" produce anche "mistral~5": la versione distingue un prodotto dall'altro."""
+    out = []
+    for w in re.findall(r"[\w$][\w$.,'’-]*", title.lower().replace(",000", "k")):
+        w = re.sub(r"['’]s$", "", w.strip(".,-'’"))
+        if re.fullmatch(r"v?\$?\d[\d.,]*[kmb]?", w):
+            if out and out[-1] and "~" not in out[-1] and re.fullmatch(r"v?\d{1,2}(\.\d+)*", w):
+                out.append(out[-1] + "~" + w)
+            else:
+                out.append("" if re.fullmatch(r"\d{1,2}|(19|20)\d\d", w) else w)
             continue
-        if w in T.stop or re.fullmatch(r"\d{1,2}", w):
+        if len(w) < 3 or w in T.stop or w in GENERIC:
+            out.append("")
             continue
-        out.add(w)
+        # singolare/plurale e desinenze: basta una radice approssimativa
+        if lang == "it":
+            w = w.rstrip("aeioàèéìòù") if len(w) > 4 else w
+        elif len(w) > 4 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]
+        out.append(w[:8])
     return out
 
 
-def proper_tokens(title):
-    """Parole con maiuscola non in prima posizione: nomi propri, sigle, progetti."""
-    words = re.findall(r"[\w$.-]+", title)
-    return {w.lower().strip(".-") for i, w in enumerate(words) if i > 0 and (w[:1].isupper() or w.isupper()) and len(w) >= 3}
+def title_vectors(T, items):
+    """{id: {parola: peso}}: piu' una parola e' rara nell'archivio, piu' pesa. Due parole che compaiono quasi
+    sempre insieme ("Hugging Face", "Wall Street") sono un solo nome e non contano come due indizi."""
+    seqs = {it["id"]: title_words(T, it["to"], it["lang"]) for it in items}
+    df, pairs = {}, {}
+    for s in seqs.values():
+        for w in set(s) - {""}:
+            df[w] = df.get(w, 0) + 1
+        for p in {(a, b) for a, b in zip(s, s[1:]) if a and b and "~" not in b}:
+            pairs[p] = pairs.get(p, 0) + 1
+    weight = lambda n: math.log((len(seqs) + 1) / n)  # noqa: E731
+    out = {}
+    for iid, s in seqs.items():
+        v, k = {}, 0
+        while k < len(s):
+            p = tuple(s[k:k + 2])
+            if s[k] and pairs.get(p, 0) >= 3 and pairs[p] >= 0.5 * min(df[p[0]], df[p[1]]):
+                v[" ".join(p)] = 1.5 * weight(pairs[p])
+                k += 2
+                continue
+            if s[k]:
+                v[s[k]] = weight(df[s[k]])
+            k += 1
+        out[iid] = v
+    return out
 
 
 def build_stories(T, items):
     cfg = T.rules["stories"]
-    pool = [it for it in items if not it["sc"]]
-    toks = {it["id"]: tokens(T, it["to"]) for it in pool}
-    props = {it["id"]: proper_tokens(it["to"]) for it in pool}
-    df = {}
-    for ts in toks.values():
-        for w in ts:
-            df[w] = df.get(w, 0) + 1
-    rare_cut = max(cfg["rare_df"], cfg["rare_frac"] * len(pool))
-
-    def similar(a, b):
-        ta, tb = toks[a["id"]], toks[b["id"]]
-        inter = ta & tb
-        if not inter:
-            return False
-        jac = len(inter) / len(ta | tb)
-        if jac >= cfg["jaccard"]:
-            return True
-        rare = [w for w in inter if df.get(w, 0) <= rare_cut]
-        if len(rare) >= cfg["min_shared_rare"]:
-            return True
-        named = [w for w in rare if w in props[a["id"]] and w in props[b["id"]] and len(w) >= 4]
-        return bool(named) and jac >= cfg["jaccard_named"]
-
-    # clustering greedy senza catene: una notizia entra in una vicenda solo se
-    # somiglia alla maggioranza dei suoi membri
-    pool.sort(key=lambda x: x["d"])
+    pool = sorted((it for it in items if not it["sc"]), key=lambda x: x["d"])
+    vec = title_vectors(T, items)
+    norm = {i: math.sqrt(sum(x * x for x in v.values())) for i, v in vec.items()}
+    min_shared = cfg["min_shared"] * math.log(len(items) + 1)
     gap = cfg["max_gap_hours"] * 3600
-    clusters = []
-    for it in pool:
-        if not toks[it["id"]]:
-            continue
-        best, best_hits = None, 0
-        for cl in clusters:
-            if it["d"] - cl[-1]["d"] > gap:
-                continue
-            hits = sum(1 for m in cl if similar(it, m))
-            if hits * 2 >= len(cl) and hits > best_hits:
-                best, best_hits = cl, hits
-        if best is not None:
-            best.append(it)
-        else:
-            clusters.append([it])
-    # seconda passata: unisce vicende sorelle (meta' delle coppie simili)
-    merged = True
-    while merged:
-        merged = False
-        for i in range(len(clusters)):
-            for j in range(i + 1, len(clusters)):
-                A, B = clusters[i], clusters[j]
-                if len(A) + len(B) < 3:
-                    continue
-                pairs = sum(1 for a in A for b in B if similar(a, b))
-                if pairs * 2 >= len(A) * len(B):
-                    clusters[i] = A + B
-                    del clusters[j]
-                    merged = True
-                    break
-            if merged:
+
+    # somiglianza (0-1) tra le coppie vicine nel tempo che hanno in comune abbastanza parole rare
+    sim = {}
+    for i, a in enumerate(pool):
+        for b in pool[i + 1:]:
+            if b["d"] - a["d"] > gap:
                 break
-    groups = {i: cl for i, cl in enumerate(clusters)}
+            va, vb = vec[a["id"]], vec[b["id"]]
+            shared = va.keys() & vb.keys()
+            if shared and sum(va[w] for w in shared) >= min_shared:
+                sim[(a["id"], b["id"])] = sum(va[w] * vb[w] for w in shared) / (norm[a["id"]] * norm[b["id"]])
+
+    # unisce ogni volta i due gruppi piu' simili in media, finche' la media resta sopra la soglia:
+    # cosi' una notizia "ponte" non incolla due fatti diversi
+    clusters = {it["id"]: [it] for it in pool}
+    link = dict(sim)  # (gruppo, gruppo) -> somma delle somiglianze
+    while link:
+        (a, b), best = max(((k, v / (len(clusters[k[0]]) * len(clusters[k[1]]))) for k, v in link.items()),
+                           key=lambda x: x[1])
+        if best < cfg["similarity"]:
+            break
+        clusters[a] += clusters.pop(b)
+        merged = {}
+        for (x, y), v in link.items():
+            x, y = (a if x == b else x), (a if y == b else y)
+            if x != y:
+                k = (x, y) if (y, x) not in merged else (y, x)
+                merged[k] = merged.get(k, 0) + v
+        link = merged
+    groups = clusters
     stories = []
     for members in groups.values():
         srcs = {m["s"] for m in members}
@@ -704,7 +724,12 @@ def build(args):
         Tr = translate.Translator()
         en = [it for r in results.values() for it in r["items"] if it["lang"] == "en"]
         t1 = time.time()
-        res = Tr.translate_many([it["to"] for it in en] + [it["so"] for it in en if it.get("so")])
+        # prima Gemini (solo notizie tenute); il traduttore offline copre scartate, errori e quota finita
+        import ai_translate
+        res = ai_translate.translate_new(en, terms, os.path.join(DATA, "translations_ai.json"),
+                                         os.path.join(DATA, "gemini_usage.json"), NOW, prune=not args.topic)
+        todo = [x for it in en for x in (it["to"], it.get("so")) if x and x not in res]
+        res.update(Tr.translate_many(todo))
         for it in en:
             it["t"] = res.get(it["to"])
             it["sum"] = res.get(it["so"]) if it.get("so") else ""

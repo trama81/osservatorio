@@ -73,6 +73,19 @@ EV_KINDS = ["rilascio", "aggiornamento", "lancio", "conferenza", "scadenza", "le
 EV_DATE = re.compile(r"^\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$")
 
 
+def generate(key, model, prompt, schema, timeout=TIMEOUT):
+    """Una chiamata a Gemini con risposta JSON vincolata allo schema (usata anche da ai_translate.py)."""
+    body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                       "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
+                                            "responseSchema": schema}}).encode()
+    req = urllib.request.Request(API.format(model), data=body, method="POST",
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        out = json.load(r)
+    txt = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
+    return json.loads(txt)
+
+
 def call(key, model, prompt, enum):
     ev = {"type": "OBJECT", "nullable": True, "properties": {
         "data": {"type": "STRING", "description": "AAAA-MM-GG, oppure AAAA-MM se il giorno non e' noto"},
@@ -81,15 +94,7 @@ def call(key, model, prompt, enum):
         "required": ["data", "titolo", "tipo"]}
     schema = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
         "n": {"type": "INTEGER"}, "c": {"type": "STRING", "enum": enum}, "ev": ev}, "required": ["n", "c"]}}
-    body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                       "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
-                                            "responseSchema": schema}}).encode()
-    req = urllib.request.Request(API.format(model), data=body, method="POST",
-                                 headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        out = json.load(r)
-    txt = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
-    return json.loads(txt)
+    return generate(key, model, prompt, schema)
 
 
 def build_prompt(block, topics):

@@ -324,18 +324,14 @@
     "breaking_max": 3
   },
   "stories": {
-    "max_gap_hours": 96,
-    "jaccard": 0.3,
-    "min_shared_rare": 2,
-    "rare_df": 4,
-    "min_items": 2,
-    "min_sources": 2,
-    "max_items": 10,
-    "rare_frac": 0.03,
-    "long_token": 7,
-    "jaccard_named": 0.15
-  },
-  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre ai artificial intelligence intelligenza artificiale model models modello modelli llm llms company companies tech week day today year first report reports says amid sees million billion back above below weekly daily analysts analyst firm firms",
+  "max_gap_hours": 96,
+  "similarity": 0.23,
+  "min_shared": 1.0,
+  "min_items": 2,
+  "min_sources": 2,
+  "max_items": 10
+ },
+  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre ai artificial intelligence intelligenza artificiale model models modello modelli llm llms company companies tech week day today year first report reports says amid sees million billion back above below weekly daily analysts analyst firm firms agent agents coding sdk accurate",
   "presets": [
     {
       "id": "selezione",
