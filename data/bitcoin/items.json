@@ -3495,6 +3495,17 @@
 "lang": "en",
 "seen": 1797593960
 },
+"53bcd82788bc": {
+"id": "53bcd82788bc",
+"s": "stacker",
+"u": "https://stacker.news/items/1634209",
+"d": 1797812536,
+"to": "Sunday Survey: When will we see cryptographically relevant quantum computers?",
+"so": "",
+"lang": "en",
+"seen": 1797813137,
+"ac": "sicurezza"
+},
 "54130e6e4c2c": {
 "id": "54130e6e4c2c",
 "s": "coindesk",
@@ -5517,6 +5528,17 @@
 "so": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet.",
 "lang": "en",
 "seen": 1797598342
+},
+"8a2f5b35a8ae": {
+"id": "8a2f5b35a8ae",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5",
+"d": 1797812520,
+"to": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+"so": "",
+"lang": "en",
+"seen": 1797813137,
+"ac": "mercato"
 },
 "8b11da33e620": {
 "id": "8b11da33e620",
