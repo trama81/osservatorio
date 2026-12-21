@@ -36,7 +36,7 @@ Google DeepMind ha presentato Gemini Titanium per rafforzare le difese informati
 
 ## Nuove funzioni per Claude Code, Skydive per Mac e Claude Sheets
 
-*Strumenti*
+*Strumenti per sviluppatori*
 
 Anthropic ha reso disponibile la funzione Claude Sheets e introdotto le conversazioni vocali in Claude Code insieme al ripristino del comando /buddy [^33][^34][^35][^36]. OpenAI ha lanciato Skydive, una funzionalità che consente a ChatGPT di osservare e operare direttamente sui computer Mac in tempo reale [^37][^38][^39]. L'introduzione di Skydive ha tuttavia sollevato avvertenze da parte di esperti di sicurezza riguardo alla tutela della privacy degli utenti [^37].
 
