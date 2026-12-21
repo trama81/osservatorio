@@ -2469,6 +2469,16 @@
 "lang": "en",
 "seen": 1797626841
 },
+"163f1890a387": {
+"id": "163f1890a387",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFI2Nm9mMXZWZTNhM2trejlVb0JrVUZxMXFMT3QzdzFFT2RMMWN6QWJEVlFfRnFCYUhtNG53NlRBR3MtQW5WZ0V5bzdEYk9xcEctRkNaYUxGWlRrZ1pWQTZtTjIzLVpGczhheFhVYjZBeTBiY2RUS1lzMU1hdjdmNTVHODRuYVVHd01sY190NFMtZ0otVnRTVVVLcVBrS3YyS2Y4U0Zn?oc=5",
+"d": 1797577800,
+"to": "German Consumer Confidence Falls to Eight-Month Low on High Prices",
+"so": "",
+"lang": "en",
+"seen": 1797818544
+},
 "1648bc87b2cc": {
 "id": "1648bc87b2cc",
 "s": "zvi",
@@ -7840,6 +7850,16 @@
 "seen": 1797769943,
 "ac": "bio"
 },
+"490f07fe1998": {
+"id": "490f07fe1998",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2FrRXF1UGxCRkhsaE5RUi1SRVZZUVg3SldTV0libzdxVndmQmI5N2hyQmZtQ20wSzhMMjVfdVk1WDF0TDFMck4wQlk0YUVHVHF4dnNSQUVXMHFQdC1LWldpZnhmbEJlRTJ4TFNYbURqcGk3TWJsdzQ0N2NVb0xRTUdPemhKUE4yaVE?oc=5",
+"d": 1797814800,
+"to": "Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028",
+"so": "",
+"lang": "en",
+"seen": 1797818544
+},
 "4915c06fd7c2": {
 "id": "4915c06fd7c2",
 "s": "hfpapers",
@@ -8758,6 +8778,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797635855
+},
+"510b49869160": {
+"id": "510b49869160",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1B3M0I5M1l1ZXAyQnlOcXZucHdkUE1EWWNTLVhmampwS2NvLXpWTm9LUXVMYWlydHNsVDBWZUZ3eGRPMHBKOXFsUUFwQmhNUHdlT0ZXbWt0MzZRNlppNUZ6SHVuUmR0RHo4d3A2OS11UmR6c3hTbDVuUmxnNnpLUVREMVpzN3Zxb2tBX0thcGxTbF96Xzd0NnBVTU52dklkOWVOamlR?oc=5",
+"d": 1797718464,
+"to": "Iconic 1998 Michael Jordan patch card sells for record $5.55M",
+"so": "",
+"lang": "en",
+"seen": 1797818544
 },
 "511354e88054": {
 "id": "511354e88054",
@@ -12020,6 +12050,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797775340
+},
+"6fb45971c1de": {
+"id": "6fb45971c1de",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5",
+"d": 1797591660,
+"to": "Russia’s Central Bank Warns of Rate Rises in 2027",
+"so": "",
+"lang": "en",
+"seen": 1797818544
 },
 "6fc467819ec9": {
 "id": "6fc467819ec9",
@@ -17132,6 +17172,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"a311b8250eb1": {
+"id": "a311b8250eb1",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGg4UUpjalh4bHQxUVpyTmVtRkwySVlNSnRIZlFVY04wTEd1M1Z5c0dNMTJFNXc3alpmam50VHA1cmxZTndMS3VMQWFFamRkYXJVRUd5cExnMXhJNW5TRXphSDdNaFdnYnpjZnBiY0ZoaXEzV3Aya0VGT09zUVo3dW9ndURzZ1RlcE1oTQ?oc=5",
+"d": 1797600300,
+"to": "How to Ease Your Holiday Travel Stress",
+"so": "",
+"lang": "en",
+"seen": 1797818544
 },
 "a317e0b759b8": {
 "id": "a317e0b759b8",
@@ -23447,6 +23497,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"dc955f0de454": {
+"id": "dc955f0de454",
+"s": "hackernews",
+"u": "https://github.com/deepseek-ai/3fs",
+"d": 1797790976,
+"to": "3FS: High Performance Distributed Filesystem",
+"so": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 253 Comments: 52",
+"lang": "en",
+"seen": 1797818544,
+"ac": "strumenti"
 },
 "dcb13bd9beff": {
 "id": "dcb13bd9beff",

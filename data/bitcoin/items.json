@@ -10371,6 +10371,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"fa8ebd1b238c": {
+"id": "fa8ebd1b238c",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
+"d": 1797817422,
+"to": "UR3: repair frames for animated QR codes, for post-quantum PSBTs",
+"so": "Post-quantum signatures run from a few hundred bytes to about 8 KB each, so a signed multi-input PSBT can reach tens of kilobytes: hundreds to thousands of QR frames at the 30 to 140 bytes per frame that small signing devices use. Animated QR provides a narrow one-way channel the user can watch, with no device software stack in between.",
+"lang": "en",
+"seen": 1797818544,
+"ac": "protocollo"
+},
 "fa91ea7e59ac": {
 "id": "fa91ea7e59ac",
 "s": "cryptoslate",
