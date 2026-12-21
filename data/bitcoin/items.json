@@ -5133,6 +5133,17 @@
 "seen": 1797782546,
 "ac": "altro"
 },
+"7c66e494ce38": {
+"id": "7c66e494ce38",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/verifiable-xor-key-splitting-checking-2-of-2-xor-backups-against-a-public-key-without-recombining/3871",
+"d": 1797830765,
+"to": "Verifiable XOR key splitting: checking 2-of-2 XOR backups against a public key without recombining",
+"so": "I’ve written a paper and created an app demonstrating a way for two custodians of XOR backup shares to check their own share against a known public key Q, with the shares kept apart. A public proof shows that the committed shares K and X satisfy K⊕X = log_G Q.",
+"lang": "en",
+"seen": 1797831139,
+"ac": "protocollo"
+},
 "7c671f720882": {
 "id": "7c671f720882",
 "s": "thn",
