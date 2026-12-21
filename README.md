@@ -21,13 +21,15 @@ config/topics.json                  elenco degli argomenti (ordine dei riquadri,
 config/topics/<id>/sources.json     fonti dell'argomento (URL, genere, lingua, filtro, quota giornaliera)
 config/topics/<id>/rules.json       regole dell'argomento (categorie, scartate, punteggio, vicende, viste)
 scripts/build_data.py               per ogni argomento: feed -> filtro -> classificazione -> vicende -> punteggio -> traduzione
-scripts/translate.py                traduzione EN->IT offline e gratuita (modello Argos/OPUS-MT con ctranslate2)
+scripts/ai_translate.py             traduzione EN->IT con Gemini Flash-Lite delle notizie tenute (serve GEMINI_API_KEY)
+scripts/translate.py                traduzione EN->IT offline di riserva (modello Argos/OPUS-MT con ctranslate2)
 data/<id>/data.js                   dati mostrati dal sito (ultimi 7 giorni)
 data/<id>/data-old.js               giorni precedenti, scaricati solo quando servono
 data/<id>/items.json                archivio delle notizie degli ultimi 30 giorni
 data/<id>/status.json               stato di ogni sorgente all'ultimo aggiornamento
 data/topics.js                      riepilogo per i riquadri in alto
-data/translations.json              cache delle traduzioni (comune a tutti gli argomenti)
+data/translations_ai.json           cache delle traduzioni di Gemini (comune a tutti gli argomenti)
+data/translations.json              cache delle traduzioni offline (comune a tutti gli argomenti)
 index.html, app.js, styles.css      interfaccia (nessuna dipendenza)
 .github/workflows/update-data.yml   aggiornamento automatico ogni 30 minuti
 ```

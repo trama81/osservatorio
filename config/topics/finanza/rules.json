@@ -9,6 +9,16 @@
   "offtopic_label": "Fuori perimetro",
   "discard": [
     {
+      "rx": "^direzione centrale|avviso pubblico|^(comunicato stampa )?roma, \\d|^inps talk|graduatoria",
+      "why": "Avviso amministrativo",
+      "src": ["inps"]
+    },
+    {
+      "rx": "^in viaggio con la banca d'italia",
+      "why": "Evento sul territorio",
+      "src": ["economiapertutti"]
+    },
+    {
       "rx": "sponsored|partner content|contenuto sponsorizzato|pubbliredazionale|advertorial|paid partnership",
       "why": "Contenuto sponsorizzato"
     },
@@ -234,6 +244,10 @@
   "hot": {
     "terms": [
       {
+        "rx": "\\bpodio\\b|\\bpremi(o|ata|ato)\\b|\\bawards?\\b|insediamento|campagna (informativa|di comunicazione)|convegno|seminario",
+        "w": -4
+      },
+      {
         "rx": "approva|approvato|entra in vigore|nuova legge|decreto|circolare|scadenza fiscale|riforma fiscale|riforma (delle )?pensioni",
         "w": 4
       },
@@ -250,7 +264,7 @@
         "w": 3
       },
       {
-        "rx": "\\bpensioni\\b|pensione (anticipata|di vecchiaia)|uscita anticipata|in pensione a \\d\\d anni|quota \\d\\d\\d?\\b|cedolino|rivalutazion|(?-i:\\bINPS\\b|\\bTFR\\b)|fondo pensione|contributi (volontari|previdenziali)|riscatto (della )?laurea",
+        "rx": "\\bpensioni\\b|pensione (anticipata|di vecchiaia)|uscita anticipata|in pensione a \\d\\d anni|quota \\d\\d\\d?\\b|cedolino|rivalutazion|(?-i:\\bTFR\\b)|fondo pensione|contributi (volontari|previdenziali)|riscatto (della )?laurea",
         "w": 2
       },
       {
@@ -288,18 +302,14 @@
     "breaking_max": 3
   },
   "stories": {
-    "max_gap_hours": 96,
-    "jaccard": 0.3,
-    "min_shared_rare": 2,
-    "rare_df": 4,
-    "min_items": 2,
-    "min_sources": 2,
-    "max_items": 10,
-    "rare_frac": 0.03,
-    "long_token": 7,
-    "jaccard_named": 0.15
-  },
-  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima conto conti banca banche finanza finanziario finanziaria risparmio investimenti economia",
+  "max_gap_hours": 96,
+  "similarity": 0.23,
+  "min_shared": 1.0,
+  "min_items": 2,
+  "min_sources": 2,
+  "max_items": 10
+ },
+  "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima conto conti banca banche finanza finanziario finanziaria risparmio investimenti economia credito crediti imposta d'imposta",
   "presets": [
     {
       "id": "selezione",

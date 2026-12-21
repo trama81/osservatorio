@@ -266,17 +266,13 @@
     "breaking_max": 3
   },
   "stories": {
-    "max_gap_hours": 96,
-    "jaccard": 0.3,
-    "min_shared_rare": 2,
-    "rare_df": 4,
-    "min_items": 2,
-    "min_sources": 2,
-    "max_items": 10,
-    "rare_frac": 0.03,
-    "long_token": 7,
-    "jaccard_named": 0.15
-  },
+  "max_gap_hours": 96,
+  "similarity": 0.23,
+  "min_shared": 1.0,
+  "min_items": 2,
+  "min_sources": 2,
+  "max_items": 10
+ },
   "stopwords": "the a an and or of to in on for with by at from as is are was were be been it its this that these those after before over under into about amid says said say new how why what who will can could may might than then more most less up down out off just not no yes vs via per il lo la i gli le un una uno e ed o di da del della dei degli delle al alla ai agli alle nel nella nei negli nelle con su sul sulla sui tra fra che chi cosa come perché non più meno anche ma se sono è era ha hanno dopo prima oltre bitcoin btc crypto cripto market price week day today year first report reports bitcoin's btc's developers developer says amid sees hits record million billion first back above below holders holder traders trader report weekly daily price prices analysts analyst exchange crypto's market's stock stocks company firm firms",
   "_focus": "Temi prioritari voluti da Mattia: spazi degli sviluppatori (mailing list, Delving, Optech), cybersecurity, minacce AI/quantum a Bitcoin, risposta di community e governance. Regolati con boost delle fonti, category_bonus e hot.terms.",
   "genre_default_category": {
