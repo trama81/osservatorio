@@ -5547,6 +5547,17 @@
 "seen": 1797843738,
 "ac": "policy"
 },
+"507daa256b82": {
+"id": "507daa256b82",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKOWhSTndXNHcyS1N3VkdRWllMRjdKandFXzhIZEpjZURwQXRoV3JpaTRZamxyWHY4amFscXpmZ2FSU2JGVkpXRWhQZ0VrTk1tS0l3SmVjeGNzUmVkcmFKOFpMUGtMa2RqN3REdTcyZw?oc=5",
+"d": 1797881280,
+"to": "Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797888743,
+"ac": "modelli"
+},
 "50fd8c3f1e62": {
 "id": "50fd8c3f1e62",
 "s": "ansa_tech",
@@ -8337,6 +8348,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"7a9108268539": {
+"id": "7a9108268539",
+"s": "hackernews",
+"u": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+"d": 1797878423,
+"to": "Claude sabotaged latest Strata release?",
+"so": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 382 Comments: 71",
+"lang": "en",
+"seen": 1797888743,
+"ac": "sicurezza"
+},
 "7ae2946bb0aa": {
 "id": "7ae2946bb0aa",
 "s": "hackernews",
@@ -9783,6 +9805,17 @@
 "seen": 1797769943,
 "ac": "ricerca"
 },
+"945597f48594": {
+"id": "945597f48594",
+"s": "hackernews",
+"u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+"d": 1797881762,
+"to": "Opus 5.6 and Sonnet 5.6",
+"so": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 504 Comments: 435",
+"lang": "en",
+"seen": 1797888743,
+"ac": "modelli"
+},
 "949f2f475846": {
 "id": "949f2f475846",
 "s": "politico",
@@ -10416,6 +10449,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"9dc6c01753d5": {
+"id": "9dc6c01753d5",
+"s": "arstechnica",
+"u": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+"d": 1797887283,
+"to": "When AI can outthink us, what still makes humans special?",
+"so": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+"lang": "en",
+"seen": 1797888743,
+"ac": "societa"
 },
 "9dc88386aad0": {
 "id": "9dc88386aad0",
@@ -16565,6 +16609,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fcde8066dcc8": {
+"id": "fcde8066dcc8",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBHV2FaRWxiZjVReHJ1Ml9lODhwRmJSZHhRUmRVNlpCSkFnelNXMHZHZ09RbzFQY1FXN2lVaVRhZjNaY25pc3hfLUdsN1ZTalNSN3U4RWNRMWVIRVppdEthWm5KVlprMHBzTW53akM5RjJCZWNwZkhGdXJ0MC1RMzVsTEc0bndOTW1YbUk2eFNVM3VpUVNWRk5EQUw0RERSbVE?oc=5",
+"d": 1797886800,
+"to": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+"so": "",
+"lang": "en",
+"seen": 1797888743
 },
 "fcedd58368ca": {
 "id": "fcedd58368ca",
