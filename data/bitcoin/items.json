@@ -711,6 +711,22 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"1774aca90241": {
+"id": "1774aca90241",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rTF9aUzVHUVdLUTZ3TU9aV1hJZjZXdzdlU0dieElxdDkydGRobWxxSXNMS2FmN3FoNy1qeGRQT3JxQXFvWjdsWFZwMHNTWmExckZrYjdKUnVvSVZDYVBjV1lzYThRaUhSUmF5NnRhdjNmQl9pN2J3VDZZM0RGQTA?oc=5",
+"d": 1797875744,
+"to": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+"so": "",
+"lang": "en",
+"seen": 1797876146,
+"ac": "sicurezza",
+"ev": {
+"d": "2026-12",
+"t": "Roadmap post-quantum BitGo",
+"k": "aggiornamento"
+}
+},
 "18016e293c68": {
 "id": "18016e293c68",
 "s": "criptovaluta",
@@ -1276,6 +1292,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"2465c25568b0": {
+"id": "2465c25568b0",
+"s": "sec",
+"u": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+"d": 1797871961,
+"to": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+"so": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+"lang": "en",
+"seen": 1797876146
 },
 "249b5f06f4cb": {
 "id": "249b5f06f4cb",
@@ -4747,6 +4773,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"8e699454487c": {
+"id": "8e699454487c",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196605/tom-lee-bitmine-5-ethereum/",
+"d": 1797874800,
+"to": "Tom Lee arriva al 5% di Ethereum e si ferma, pur confermando supporto massimo all’ecosistema",
+"so": "Bitmine raggiunge l'obiettivo dei 6,1 milioni di ETH dopo 76 settimane di acquisti consecutivi. L'articolo Tom Lee arriva al 5% di Ethereum e si ferma, pur confermando supporto massimo all’ecosistema proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797876146
+},
 "8f834688ab20": {
 "id": "8f834688ab20",
 "s": "coindesk",
@@ -4976,6 +5012,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"952b7ef425b8": {
+"id": "952b7ef425b8",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797874976,
+"to": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+"so": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+"lang": "en",
+"seen": 1797876146,
+"ac": "macro"
 },
 "9542b9e59ef3": {
 "id": "9542b9e59ef3",

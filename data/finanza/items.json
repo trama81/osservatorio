@@ -456,6 +456,17 @@
 "lang": "it",
 "seen": 1797683539
 },
+"1451c6bec806": {
+"id": "1451c6bec806",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWDR2cXBZZzJJd2lKRUZOWU04bE1ONWY4MTRPbzEwR3lFa3loTVI2clZ1Tjl4QWNGbE9sTjFUR0NXTlRpeHZXVXhQcEF6dm0zci1jSXc3Zm1Kb1l3UWZPbUgzZURDMzNTRVk2S0RxRXM3OExhUkZRd1VtRlRlXzFud0xCRlZ4MzRzcTU0RFRMMEViYjQ?oc=5",
+"d": 1797866741,
+"to": "Soggetti che corrispondono pensioni – Comunicazioni",
+"so": "",
+"lang": "it",
+"seen": 1797876146,
+"ac": "pensioni"
+},
 "1517e5df0a31": {
 "id": "1517e5df0a31",
 "s": "ansa_economia",
@@ -2199,6 +2210,16 @@
 "seen": 1797681748,
 "ac": "assicurazioni"
 },
+"6923df28d95e": {
+"id": "6923df28d95e",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/porti-22-assunzioni-a-tempo-indeterminato-a-trieste-e-monfalcone_ec643106-62e0-4254-8c9d-14955c43f9b8.html",
+"d": 1797875582,
+"to": "Porti: 22 assunzioni a tempo indeterminato a Trieste e Monfalcone",
+"so": "Al 15/12 Alpt a quota 50.500 giornate (+6,3%). Consalvo, \"continueremo a investire\"",
+"lang": "it",
+"seen": 1797876146
+},
 "69c4640e8d55": {
 "id": "69c4640e8d55",
 "s": "ecb",
@@ -3262,7 +3283,8 @@
 "to": "Attività intrattenimenti – Imposta",
 "so": "",
 "lang": "it",
-"seen": 1797874345
+"seen": 1797874345,
+"ac": "fisco"
 },
 "99717ff4c17c": {
 "id": "99717ff4c17c",
@@ -4071,6 +4093,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"bf16dc8b60d8": {
+"id": "bf16dc8b60d8",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-torna-sopra-50.000-punti-spinta-da-stellantis-e-dalla-difesa_c4003485-8e57-4100-b83f-c2957c5387b2.html",
+"d": 1797874456,
+"to": "Borsa: Milano torna sopra 50.000 punti spinta da Stellantis e dalla difesa",
+"so": "In luce Leonardo e Fincantieri. Vola Bff Bank",
+"lang": "it",
+"seen": 1797876146
+},
 "bf4a910264a9": {
 "id": "bf4a910264a9",
 "s": "fiscooggi",
@@ -4079,7 +4111,8 @@
 "to": "Sostituti d'imposta – Produttività",
 "so": "",
 "lang": "it",
-"seen": 1797874345
+"seen": 1797874345,
+"ac": "fisco"
 },
 "bf5eb8de444a": {
 "id": "bf5eb8de444a",
@@ -4585,6 +4618,16 @@
 "lang": "it",
 "seen": 1797834740
 },
+"d6418f3f3bf4": {
+"id": "d6418f3f3bf4",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_144d0e90-88f3-4591-9cfd-a05b60739517.html",
+"d": 1797875777,
+"to": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+"so": "Sotto la lente possibili pratiche commerciali scorrette per modifiche unilaterali",
+"lang": "it",
+"seen": 1797876146
+},
 "d648228bb68d": {
 "id": "d648228bb68d",
 "s": "inps",
@@ -4869,6 +4912,17 @@
 "lang": "it",
 "seen": 1797688941
 },
+"e809ddfae542": {
+"id": "e809ddfae542",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56eFctTDFRMGd5T0ZsMkNGSDQtNlA1MkJHazhEbDV3MzM2ZVVobm5nLWZQXzgweGhNUmtSdXluVmFrQTE0aDdSYmtmN05sN2ZCSmxEampobTJtMzU0TVJUTW5mekhwMDhHMDZTQVJDWUNCRUgtMEFLY0lR?oc=5",
+"d": 1797866400,
+"to": "Sostituti d'imposta – Versamenti",
+"so": "",
+"lang": "it",
+"seen": 1797876146,
+"ac": "fisco"
+},
 "e891f78046ec": {
 "id": "e891f78046ec",
 "s": "mef",
@@ -5064,6 +5118,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"f0562b4dfeb1": {
+"id": "f0562b4dfeb1",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdE9PbWw0aHdqZWRmbmdUV2VlZVNGY0F6ZTVuYU9OcTEzZHUzZXpiNXZOVWgyQVZFZ3NoWWJ3dVc1cXdCUWNudlFoajd3Rkh5SnJ6X3dnTGtnQWdHN3d3SUNSTENwMk5ueTBIWlloakxYYXE5VG1mX3NKMDBqeXZqZk1rczliekVmUDR3Y2lRWkEwSFZXNXdDcVdkNkE4dXFy?oc=5",
+"d": 1797866741,
+"to": "Retribuzioni “non continuative” a dipendenti Pa – Comunicazione",
+"so": "",
+"lang": "it",
+"seen": 1797876146
+},
 "f06ac434d2f7": {
 "id": "f06ac434d2f7",
 "s": "ansa_economia",
@@ -5105,6 +5169,17 @@
 "so": "La Ferrari avrebbe offerto a Massimo Rivola il ruolo di team principal: il manager di Aprilia chiede garanzie sui poteri. Decisione nel 2027",
 "lang": "it",
 "seen": 1797681748
+},
+"f4d6b2726de9": {
+"id": "f4d6b2726de9",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3Q5cDdjT2NuRlRBU3FGTDg5OFZXZzhmb2xBMzlaTkVlTEpvLWJaQnJtOUpuNjEyRHE2LW9UNHpZUDJybElCTnh0eWxkbUN2VW43cEw3ODI2czhRV25ua3h4NkxVNG1jeFNVM3VucWI4Qy1Yc0tVYzZ6VFpSekZQc0hHZ2c?oc=5",
+"d": 1797866741,
+"to": "Sostituti d’imposta – Assistenza fiscale",
+"so": "",
+"lang": "it",
+"seen": 1797876146,
+"ac": "fisco"
 },
 "f609946420dd": {
 "id": "f609946420dd",

@@ -2446,7 +2446,13 @@
 "to": "Earendil releases Pi Roam, an open-source agentic operating system",
 "so": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
 "lang": "en",
-"seen": 1797874345
+"seen": 1797874345,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-21",
+"t": "Lancio di Pi Roam",
+"k": "lancio"
+}
 },
 "250fe17bbcbb": {
 "id": "250fe17bbcbb",
@@ -5358,6 +5364,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"4ff786e368a7": {
+"id": "4ff786e368a7",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1dNai1rOWdTNFAxbXlHMm5UNE40SmhzLW5BVDFEX19hc2E0VlVtUnpRa3BMRkdQS1lRSGdnTFEyTzg3SGVaYUtVdEcweXg1ajFKQzQ1QU9vajBuMDg2YUFUbURvQmNBVGNPaExFaU5kR0F2MVQxTzdFR3BNeGhqRlc4WjUwNXI5SmtuRm9vaHN5QjFqalJn?oc=5",
+"d": 1797872810,
+"to": "Kohlberg to exit Nelipak via $1.63B sale to DuPont",
+"so": "",
+"lang": "en",
+"seen": 1797876146
+},
 "500581e8b250": {
 "id": "500581e8b250",
 "s": "axios",
@@ -6862,6 +6878,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"67bc54ac341a": {
+"id": "67bc54ac341a",
+"s": "github",
+"u": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+"d": 1797874216,
+"to": "Highlights from Git 2.98",
+"so": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.",
+"lang": "en",
+"seen": 1797876146,
+"ac": "strumenti"
+},
 "67d20ad70772": {
 "id": "67d20ad70772",
 "s": "politico",
@@ -6871,6 +6898,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"67f8abe35edd": {
+"id": "67f8abe35edd",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNHdrQkRMWGVOVVg5M0hRdGJLbXFYYmVLWVR6a1paZXluQ1lsV1UyM1dDVUs2SnR6WjBBRGlCa0lUdFgtcFFHRUFWQkY3YVlFRllOeHBoSGxBd00xOWhMbW5fbFVVUDhGY3laRG5wQTl2UDdzUER4YjRkTmJKRWJ2Uzg5Yy00ZW5EMkZkenI1VVZHQlkzay00T1M4MmQ1bDJCVUt3NG8xVWpBRDFKcVB1Tk9pV05ZZkxEWHNBNjE3dmVhMzZzX1BXOTZvSmttZDk5U3QzTkNNZXdwM2c1ZkFBZDZObkhBdUd4NDREeTFkWVlMLTlrZ2VfSS0yeV80aHUzcUE1N2JqVnd2NkNQNlHSAZMCQVVfeXFMTk1HZGx2cVpVRnlqa2FmS1NvYjVWSFdwYk9ka19aQ29TeTFNbFZVdk5NNU9IdnNHejZDRm8zVENZdW43S2RwVF9zVEpTbVJ1QXRJZFVqcUNRWWwzYXJ4d0tmRmZKbTdEbE5XQkk4MlRHWkh4dmR1TEp4bzhvemtfVnJ2MVFBTVFSZXhjRXpYSFNzeFVhbDJraFljdzVVSE02MzF2U0ZGb3JPdGVTSjVNX1M0ZGFycEp6bnF1ZW5GSUlyVVN3eVZsQ3J4eGVDMF9yMm5mYnlabE85M3RCTlh6ZkQ1Z0RXVF9zMGJwV2ZfM21jcUVYUUV0VWgyN2dkY2ZzSjFCblNoV0hNNUNlWGlsY1F0TTA?oc=5",
+"d": 1797703080,
+"to": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+"so": "",
+"lang": "it",
+"seen": 1797876146
 },
 "680b35173b97": {
 "id": "680b35173b97",
@@ -7574,7 +7611,8 @@
 "to": "What’s new in AI infrastructure and orchestration in December",
 "so": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit.",
 "lang": "en",
-"seen": 1797874345
+"seen": 1797874345,
+"ac": "business"
 },
 "7331f45a06e5": {
 "id": "7331f45a06e5",
@@ -9120,6 +9158,16 @@
 "seen": 1797681748,
 "ac": "bio"
 },
+"8e97bbbb191e": {
+"id": "8e97bbbb191e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeG5OQ2stNFQxbk4zQ0gybFhnLU5pLVRibGF3QVRoMTVWQXZZZlB5UHJNTzNINjVWdk1GTlZrdWNwVjMtSEI3MC1CWGV3LXJuejFIM0VWTG5xdVlHNi12TDNpTnhjUS01eXlfYTBaZXh2TlcxWTRvRlQ2aURQVmhkd2V2ZHVmNVJYNlllU2NJenVncUJwZ3lCRzFCQWhLZWNOZEVrOTlvQ1RXaVBPVndJbDJVaDRKN1Vsb3ZfR3hQUG5VWUxLb1hCX2tndDEyN0xYVEw0ZUdKOWdSME9GaGhSZG5RZ2d4a1Ayb3VnZDFwMFFMUnE2UW04VmVGUlVFclhk0gGAAkFVX3lxTFB4bk5Day00VDFuTjNDSDJsWGctTmktVGJsYXdBVGgxNVZBdllmUHlQck1PM0g2NVZ2TUZOVmt1Y3BWMy1IQjcwLUJYZXctcm56MUgzRVZMbnF1WUc2LXZMM2lOeGNRLTV5eV9hMFpleHZOVzFZNG9GVDZpRFBWaGR3ZXZkdWY1Ulg2WWVTY0l6dWdxQnBneUJHMUJBaEtlY05kRWs5OW9DVFdpUE9Wd0lsMlVoNEo3VWxvdl9HeFBQblVZTEtvWEJfa2d0MTI3TFhUTDRlR0o5Z1IwT0ZoaFJkblFnZ3hrUDJvdWdkMXAwUUxScTZRbThWZUZSVUVyWGQ?oc=5",
+"d": 1797866318,
+"to": "Natale e Capodanno nel Piceno, la diocesi unisce carità, preghiera e pace insieme",
+"so": "",
+"lang": "it",
+"seen": 1797876146
+},
 "8f0144b4c0c5": {
 "id": "8f0144b4c0c5",
 "s": "ansa_tech",
@@ -9163,6 +9211,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "sicurezza"
+},
+"8f47520dc9a1": {
+"id": "8f47520dc9a1",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+"d": 1797874949,
+"to": "Proton takes on Google Translate with a privacy-focused translation service",
+"so": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+"lang": "en",
+"seen": 1797876146,
+"ac": "strumenti"
 },
 "8f5d51a24701": {
 "id": "8f5d51a24701",
@@ -9813,6 +9872,17 @@
 "lang": "it",
 "seen": 1797808215
 },
+"9af505434787": {
+"id": "9af505434787",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+"d": 1797875652,
+"to": "Sharing our current approach to aligning Claude",
+"so": "",
+"lang": "en",
+"seen": 1797876146,
+"ac": "sicurezza"
+},
 "9b36c446e927": {
 "id": "9b36c446e927",
 "s": "ansa_tech",
@@ -10166,6 +10236,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"9f8c19673737": {
+"id": "9f8c19673737",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdEQzTFBhcTI1Z1lpNm94clZLWTJSbmFlZ2Z0Mk9VVkRxdHFMYTNzdnUzUDM2bG5sc25jUWVzdHdmZzRqbXp6SlJUN01fWVlGdWZ1YzlfNGhLZHp0OFVJTkpqeHQ2N05xUHVIZ2M5T3dvT29qLUZSeWdTeWVjbFg1QUZZc3dheC1LT1FJODdXNHV5RDhaSDZr?oc=5",
+"d": 1797874163,
+"to": "AI startup with Duke ties signs sponsorship deal with Blue Devils",
+"so": "",
+"lang": "en",
+"seen": 1797876146
+},
 "9f9d778ef7d6": {
 "id": "9f9d778ef7d6",
 "s": "epoch",
@@ -10477,6 +10557,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"a48a5b150d39": {
+"id": "a48a5b150d39",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeVpNbXdFdVM5YXh6TlY5ckIzSDcweGJCVnZYcnBvYWd2c1hvMjhnWGdpS2dCS3lmd2JoazV6dVRTQlRENl9MYXlSYU5fNTl2YzRCMlN4UUhqYXdra2doQlpqcFA5YmU1aUkyUXdzYWNYbE5ULThXSm5TcHJrWjlUNV9LeTlDSWJ3MVdwUmZkX3R0dS1ER0FlbHA2Zm5tQ2ZLZU9hU2pFdkdVeVl3eUNtR3lJTGp0SEZHS0hnVjZuc2ZVOUFFT0JLMTJJcG1SMEZTbXVvaVRuNHBrLTJVOEdmXzF5XzJ5bXR4bFlnS0tyZm5tTmxGeXl6WXgzSURnZ2djVHc?oc=5",
+"d": 1797875700,
+"to": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+"so": "",
+"lang": "it",
+"seen": 1797876146,
+"ac": "policy"
 },
 "a56ac592974b": {
 "id": "a56ac592974b",
@@ -12328,6 +12419,16 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
+"c05d78306486": {
+"id": "c05d78306486",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTGZwT2tIemc0b3VpQXNPWm1YUllzQ05PbGh4dWg2WS1US1BVc28wYmZmWWFSY1MxY0txMUs0bHc3d2hWVXpCdHd6NVdHbmRWem91QmxrVFhzWkxTMUpnajhhWlBIV2hjek5SbWp4eGY3WWZsTkhERC1PWExfa29KNUZtYUItM3J6M3lkUjhjTms2N1lXdUt0bEI3LVNTVzVrT0QwVGRmSTB1RXR0N0M5NFQ4LXB2TkRaNUZwRlRINk0tem9vckJ6RnFSMUVhTWQ2UzRYUjlFRmlnazREXzduWmxVN3NHeE5laURBRTRBaEs5enVOaW5vWmpneE1OajhuRWcyVtIBigJBVV95cUxNRGF3SVVpMzJibmtRaTFPS0VFS1dqMVdjdUROMThLX05fTmZOM1RsZkxVSGFnYjBTdXpPSWNSclRiZllwdjZkLWg3TlpHSUlvRTNwWElfVXRMS3lCVUMxcl8wWXhlTFhWWGV6QmctM1BBMWc5S2lvX3prOV9SMGdJdVJFR2RUa3dDM0xtV3hFcmlBZjQwWGhFRWRvS0xjdDQwTjlZQ0NpNFdZYlBMWXNZOXd5RTZUUndYTVRyZlRnNlVyYkRSTzVja2NkdTdnVnhZak9xS0lKejk2Uk9SSHprYXUxUmlJdFpaM05CM3h2OEx3MGtIMHU3STlkblMxQVF4M1BSYU9TaEdZZw?oc=5",
+"d": 1797874740,
+"to": "Confcommercio Como, i turisti devono poter trovare i prezzi migliori",
+"so": "",
+"lang": "it",
+"seen": 1797876146
+},
 "c082269cff0e": {
 "id": "c082269cff0e",
 "s": "deepmind",
@@ -13676,7 +13777,8 @@
 "to": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
 "so": "",
 "lang": "en",
-"seen": 1797874345
+"seen": 1797874345,
+"ac": "robotica"
 },
 "d742e308beaf": {
 "id": "d742e308beaf",
