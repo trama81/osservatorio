@@ -618,7 +618,8 @@
 "to": "Anthropic Wants to End Humanity's Good Fortunes",
 "so": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 391 Comments: 150",
 "lang": "en",
-"seen": 1797870742
+"seen": 1797870742,
+"ac": "societa"
 },
 "0aee02e94c3a": {
 "id": "0aee02e94c3a",
@@ -808,7 +809,8 @@
 "to": "La crescita globale e le ambizioni di intelligenza artificiale nel 2027 dipenderanno da reti aziendali più solide, secondo Expereo",
 "so": "",
 "lang": "it",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "business"
 },
 "0d18f27c72f5": {
 "id": "0d18f27c72f5",
@@ -6416,6 +6418,16 @@
 "seen": 1797681748,
 "ac": "robotica"
 },
+"607e37882840": {
+"id": "607e37882840",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbjBNbzl0ZVJsLUY2RHUwQkQtNkNvLWFZLUNrZ3dCX0pqZ3YzSnFpaGdXcW10eWJjcDRqLUJMUk1RODZpVEZWdklPVDUtU2laUFFNN0VmRElXRGNsOTI2UjhoeEFnZmFtZWN1S1o3V0ItVlFQQWVRLVFIWmM3NXMwTUtxejRzRGI1b3BnWl9wdTY2NHhzRXB1dDByTVJlYnA1Y01wLQ?oc=5",
+"d": 1797871560,
+"to": "Belgium puts US fighter jet purchase on ice after government collapse",
+"so": "",
+"lang": "en",
+"seen": 1797872540
+},
 "607e59b8f630": {
 "id": "607e59b8f630",
 "s": "mitnews",
@@ -6872,6 +6884,17 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"6869c3e02f14": {
+"id": "6869c3e02f14",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BN01SSTJZbDdNdVZKNnhMdXU2eGRLT3Mtc0hJWVJsemxtUkpjVWRMaVl4MGxYWFNPbXJoTU9tTDhNVlE3dlVwcnQ3OWNDWHZXTDREUWxrTHY5MC11RmZQTTIwZjRiLW91Z0Jr?oc=5",
+"d": 1797872292,
+"to": "Why AI might be a fiscal washout",
+"so": "",
+"lang": "en",
+"seen": 1797872540,
+"ac": "societa"
+},
 "68b223ca4c39": {
 "id": "68b223ca4c39",
 "s": "googleai",
@@ -6943,7 +6966,8 @@
 "to": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
 "so": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
 "lang": "en",
-"seen": 1797868944
+"seen": 1797868944,
+"ac": "business"
 },
 "6aabe7cba899": {
 "id": "6aabe7cba899",
@@ -6964,6 +6988,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"6ac8274066a7": {
+"id": "6ac8274066a7",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Z0o3c2FnZmtnUXcwMnFhcjlUczMwbGpRUGtxM25MYTZuZ2NkVHgxZ3RhY29ZNHJIWi0zV3NsZEF0OFR6akNvdGszVUdJSk1WVVhhMWU3eTdlWkVXQmVVQzN0OTZVYkJkWVBPSw?oc=5",
+"d": 1797867600,
+"to": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
+"so": "",
+"lang": "en",
+"seen": 1797872540
 },
 "6ad23335a6a3": {
 "id": "6ad23335a6a3",
@@ -9760,6 +9794,17 @@
 "lang": "en",
 "seen": 1797605239
 },
+"9ba978cd7e71": {
+"id": "9ba978cd7e71",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+"d": 1797871331,
+"to": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+"so": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+"lang": "en",
+"seen": 1797872540,
+"ac": "sicurezza"
+},
 "9be5e8e9f3cc": {
 "id": "9be5e8e9f3cc",
 "s": "epoch",
@@ -9910,7 +9955,8 @@
 "to": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
 "so": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
 "lang": "en",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "prodotti"
 },
 "9d5d92024c67": {
 "id": "9d5d92024c67",
@@ -14235,7 +14281,8 @@
 "to": "OpenAI Voyager announced",
 "so": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 290 Comments: 225",
 "lang": "en",
-"seen": 1797870742
+"seen": 1797870742,
+"ac": "modelli"
 },
 "e34fb6cae332": {
 "id": "e34fb6cae332",
@@ -14267,7 +14314,8 @@
 "to": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
 "so": "",
 "lang": "it",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "modelli"
 },
 "e45df84009bf": {
 "id": "e45df84009bf",
@@ -14520,7 +14568,8 @@
 "to": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
 "so": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
 "lang": "en",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "evaluation"
 },
 "e837f991b9b0": {
 "id": "e837f991b9b0",
@@ -14656,7 +14705,8 @@
 "to": "These are the Copilot skills GitHub employees use every day",
 "so": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
 "lang": "en",
-"seen": 1797870742
+"seen": 1797870742,
+"ac": "strumenti"
 },
 "ea6e1f970618": {
 "id": "ea6e1f970618",
@@ -15196,6 +15246,16 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "evaluation"
+},
+"f22e2eb5c47e": {
+"id": "f22e2eb5c47e",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNampyQ0NwVTNuY1lRUllwaVBLSVhETGQ5dUtCUE0tSGZYS0hUYjBBTFU4XzJtNUJWSHN5eU9VV3ZIM21ORjFtMzFRdlZ2Y0U4c1VoMDV0cE5qQlEtZW1RT1hUMW9jQy1LOEkxbmV0WnpGbktuOXU5WnNuM1BGd19teGxDNzdiREdXWGI5VlZ1OXNmenMwa3pZZV9OUXlsRE9GTlE?oc=5",
+"d": 1797870240,
+"to": "Czech government fires cyber chief following interior ministry hack",
+"so": "",
+"lang": "en",
+"seen": 1797872540
 },
 "f258e33b5eb5": {
 "id": "f258e33b5eb5",

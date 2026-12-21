@@ -295,6 +295,17 @@
 "seen": 1797606164,
 "ac": "mercato"
 },
+"0b8bdec0b4f3": {
+"id": "0b8bdec0b4f3",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
+"d": 1797872410,
+"to": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
+"so": "I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797872540,
+"ac": "altro"
+},
 "0c4016648d80": {
 "id": "0c4016648d80",
 "s": "thn",
@@ -771,7 +782,8 @@
 "to": "Bitcoin perde oltre il 24% a dicembre, mentre Wall Street rimbalza in vista del rally di Natale",
 "so": "Bitcoin e le crypto attraversano un dicembre pesante. Wall Street rialza la testa con le Big Tech e guarda al possibile rally di Natale. L'articolo Bitcoin perde oltre il 24% a dicembre, mentre Wall Street rimbalza in vista del rally di Natale proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "mercato"
 },
 "19bec707b8d4": {
 "id": "19bec707b8d4",
@@ -1682,7 +1694,8 @@
 "to": "Witness transaction inclusion proofs: keeping one format",
 "so": "There’s no BIP for proving that a transaction is in a block by its wtxid, so I wrote a draft ( mailing list ). It has two formats, and I’d like to keep only format 2. Format 1 is a plain Merkle branch per transaction, as in the Bitcoin Core and Electrum protocol drafts.",
 "lang": "en",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "protocollo"
 },
 "324e6842f838": {
 "id": "324e6842f838",
@@ -1786,7 +1799,8 @@
 "to": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
 "so": "",
 "lang": "en",
-"seen": 1797868944
+"seen": 1797868944,
+"ac": "etf"
 },
 "3723009f50ce": {
 "id": "3723009f50ce",
@@ -2318,6 +2332,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"4615b7833113": {
+"id": "4615b7833113",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXZUd043bm54VElzMkFEb3hDbTRESmI4bWdIeTg1bFV6Nm56RlBaTHQwV1NxbngwbnN6Yl9LdkJJVlNkMkFzY19HZGk5YmpDTlJnTEc3SmFOX25FQkM5U0M5UGxUWk1Pd2o0UXdzWHM4a3F5dWxlVnhoUnZyYkdMbUNhU3lqcWpNamt6eXVwVUsxdFJNYkxqcVk5MDJPNExQWjl6R3psYThNbUt4TWltRnZMaWNIcW01WUx6ZWwxVk11ZGs0?oc=5",
+"d": 1797866263,
+"to": "Got hit with the whole MrBeast crypto scre...",
+"so": "",
+"lang": "en",
+"seen": 1797872540
+},
 "46589a49335e": {
 "id": "46589a49335e",
 "s": "coindesk",
@@ -2820,6 +2844,16 @@
 "seen": 1797595023,
 "ac": "sicurezza"
 },
+"52776549a980": {
+"id": "52776549a980",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEtoWXpMcHN3N1o1YXIzQkRlTk9IVzY4WjkzbkRfSjVhNE1vZ240YzVObU93NkEydkFJUWI2U0x5R3dRZjllejJyRzNsTkJOazNPTEZHWFVlLWFocllCYjJWN0RoMm1PRkU0V1BLWS1MNFBhcngxaHBFYVVWTzI1c3N4eDg2QW92Q0NTS3hVM25fa3FaZmhod2ttSGRwM2hDdWhocEM1YnlRZDlKbFlCVA?oc=5",
+"d": 1797872195,
+"to": "ESMA publishes updated guidance on MiFIR transparency requirements -",
+"so": "",
+"lang": "en",
+"seen": 1797872540
+},
 "5305620928e9": {
 "id": "5305620928e9",
 "s": "coindesk",
@@ -2901,7 +2935,8 @@
 "to": "Strive (ASST) Buys 40 Bitcoin, Holdings Reach 44,350 BTC",
 "so": "",
 "lang": "en",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "etf"
 },
 "5576d54b5e25": {
 "id": "5576d54b5e25",
@@ -4191,7 +4226,8 @@
 "to": "Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
 "so": "I’m not a cryptography expert, but I wanted to get some intuitive understanding of the different post-quantum signatures and their trade-offs.",
 "lang": "en",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "sicurezza"
 },
 "7ee7ea736fa1": {
 "id": "7ee7ea736fa1",
@@ -5272,7 +5308,8 @@
 "to": "BTC Market Pulse: Week 52",
 "so": "Bitcoin trades near $45k on Monday after a choppy week. Open interest in coins keeps climbing into the sell-off, while ETF outflows return, capital leaves the network and most supply sits at a loss.",
 "lang": "en",
-"seen": 1797870742
+"seen": 1797870742,
+"ac": "mercato"
 },
 "a168de98fd8b": {
 "id": "a168de98fd8b",
@@ -6195,6 +6232,16 @@
 "lang": "en",
 "seen": 1797836558
 },
+"bc232ae5633e": {
+"id": "bc232ae5633e",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGlIVDhVcjV3Y2RQdUJkUnlFUmJXckR3aGZ1SnRJSjdDbzdNY0FsRUJaaWYyYjh1YXhXREhnaUk5S2liRGVFR1ZoMEkzblAwZHA0Z0dpdU5uemh2b29aUjBPeTlPTVBiSm5mNXh2Qmk3Q0xnd1BpM21LRG5Gd09SZGRxVWFFRy1iVUpBYkZUSXZTWWpDQVU3bzh5clFGczRNaHUwT01DdGNMWVhHLXdjcUtpY3hjVnJhV3dhNGVMM0NGSG8yMDhfVlhRYkJrekRZVzl2Mw?oc=5",
+"d": 1797871794,
+"to": "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says",
+"so": "",
+"lang": "en",
+"seen": 1797872540
+},
 "bc653cfa9780": {
 "id": "bc653cfa9780",
 "s": "decrypt",
@@ -6415,7 +6462,8 @@
 "to": "Bitwise Says Quantum-Resistant Bitcoin Odds Hit 60%",
 "so": "",
 "lang": "en",
-"seen": 1797868944
+"seen": 1797868944,
+"ac": "sicurezza"
 },
 "c1c05c505e20": {
 "id": "c1c05c505e20",
@@ -6425,7 +6473,8 @@
 "to": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
 "so": "Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin. The company paid about $68 million for the coins, or $45,551 each on average, according to its Dec.",
 "lang": "en",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "etf"
 },
 "c1e27b1560de": {
 "id": "c1e27b1560de",
@@ -6923,7 +6972,8 @@
 "to": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
 "so": "",
 "lang": "en",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "mercato"
 },
 "cd31145c0ba0": {
 "id": "cd31145c0ba0",
@@ -8137,7 +8187,8 @@
 "to": "Strategy compra 1.500 Bitcoin per Natale, ma il conto lo pagano gli azionisti MSTR",
 "so": "Oltre 629 milioni di dollari raccolti con nuove azioni: più della metà finanzia il riacquisto delle preferred STRC. L'articolo Strategy compra 1.500 Bitcoin per Natale, ma il conto lo pagano gli azionisti MSTR proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "etf"
 },
 "f18ad42d437a": {
 "id": "f18ad42d437a",

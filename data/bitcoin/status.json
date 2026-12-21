@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 12,
+  "n": 14,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 98,
+  "n": 97,
   "ok": true
  },
  "cointelegraph": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 42,
+  "n": 43,
   "ok": true
  },
  "fidelity": {
@@ -121,7 +121,7 @@
  },
  "hackernews": {
   "down": 1797861738,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
   "n": 0,
   "ok": false
  },

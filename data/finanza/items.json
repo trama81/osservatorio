@@ -360,7 +360,13 @@
 "to": "Cure dentistiche all’estero, la detrazione del 19% resta solo in Ue: stop per Albania e Turchia",
 "so": "Dal 2027 la detrazione Irpef del 19% per le cure dentistiche potrebbe essere esclusa per le prestazioni effettuate fuori dallo Spazio economico europeo",
 "lang": "it",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Stop detrazione 19% cure dentistiche extra-UE",
+"k": "legge"
+}
 },
 "1119197d6084": {
 "id": "1119197d6084",
@@ -902,7 +908,8 @@
 "to": "Ex Ilva, sindacati 'riorganizzare turni Cornigliano per risparmiare su costi energia'",
 "so": "Fim, Fiom, Uilm e Usb hanno presentato i termini dell'intesa",
 "lang": "it",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "reddito"
 },
 "2c44aa207ba7": {
 "id": "2c44aa207ba7",
@@ -1004,7 +1011,8 @@
 "to": "Avviso relativo all’indizione di una procedura per l’affidamento dei servizi integrati di rassegna stampa, monitoraggio dei media e dei social media e accesso ai notiziari delle agenzie di stampa per la COVIP",
 "so": "",
 "lang": "it",
-"seen": 1797868944
+"seen": 1797868944,
+"ac": "altro"
 },
 "340777758ede": {
 "id": "340777758ede",
@@ -1137,7 +1145,8 @@
 "to": "Confcooperative, con l'inflazione la spesa per cenone di Natale a 3,9 miliardi",
 "so": "'19 milioni di persone partono in vacanza, ma 10 milioni restano in povertà'",
 "lang": "it",
-"seen": 1797867144
+"seen": 1797867144,
+"ac": "risparmio"
 },
 "39b39cbc4701": {
 "id": "39b39cbc4701",
@@ -1491,6 +1500,16 @@
 "lang": "it",
 "seen": 1797856360
 },
+"466126eff4a1": {
+"id": "466126eff4a1",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGk1eThEWDRiSlEtd0pManFsejdJMmpURHNpZ2JvaHlrRml4VnFpcVZPOUFvbmJQN1BzUVYxZUdxTHRZcnlyU1daQ1dUXzdweGk5U0c4c3FtUk93QVZSaU9pYXVOYW1yWlV5aEpSNGxHWUdxM1NWTDI2N1NuRE91S0lNdUV1Ujg?oc=5",
+"d": 1797866032,
+"to": "Comunicato stampa del 21 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1797872540
+},
 "474adce597b8": {
 "id": "474adce597b8",
 "s": "quifinanza",
@@ -1640,6 +1659,16 @@
 "so": "In Sicilia arriva il reddito di restanza dell'Ars, su impulso di Ismaele La Vardera: 500 euro al mese ai giovani per non lasciare l'isola",
 "lang": "it",
 "seen": 1797681748
+},
+"4ee439c0ffd8": {
+"id": "4ee439c0ffd8",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-termina-in-rialzo-francoforte-126_d2004982-6a5d-4ab3-906d-463726e2ac65.html",
+"d": 1797871780,
+"to": "Borsa: l'Europa termina in rialzo, Francoforte +1,26%",
+"so": "",
+"lang": "it",
+"seen": 1797872540
 },
 "4f81635c40aa": {
 "id": "4f81635c40aa",
@@ -2004,6 +2033,16 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"61b05821272f": {
+"id": "61b05821272f",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mcUR2c3dZVmNwdkpWQTVwRG9OZ2t1YWNGS0p0VUp2TERqMTlYOVBqTEljckFZSmdyNm03X1JFRW10WE9lN3FuS1o0VTNmQnpLTmloTXJ5Tm1fcXcyZWg4UG9fa19Jck5fSlZPSml0NWZpVGQ0R0RN?oc=5",
+"d": 1797866741,
+"to": "Tobin Tax – Versamenti",
+"so": "",
+"lang": "it",
+"seen": 1797872540
+},
 "635da17e8575": {
 "id": "635da17e8575",
 "s": "ecb",
@@ -2160,6 +2199,16 @@
 "so": "Azienda Zero bandisce un concorso per 89 tecnici di laboratorio biomedico a tempo indeterminato in Veneto: posti, requisiti, prove e domanda.",
 "lang": "it",
 "seen": 1797681748
+},
+"6bd127f97adf": {
+"id": "6bd127f97adf",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-chiude-positiva-113_ee30b3c3-75c0-4a34-a075-2c6c16b36412.html",
+"d": 1797871380,
+"to": "Borsa: Milano chiude positiva, +1,13%",
+"so": "",
+"lang": "it",
+"seen": 1797872540
 },
 "6be46ba5cb52": {
 "id": "6be46ba5cb52",
@@ -2738,7 +2787,13 @@
 "to": "Liti con il Fisco, la Manovra 2027 taglia il conto fino al 95%: quando si paga solo il 5%",
 "so": "La Manovra 2027 potrebbe introdurre sconti fino al 95% sulle liti fiscali pendenti: requisiti, percentuali e scadenze della misura proposta.",
 "lang": "it",
-"seen": 1797870742
+"seen": 1797870742,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore Manovra 2027",
+"k": "legge"
+}
 },
 "8677299d9a29": {
 "id": "8677299d9a29",
@@ -3094,7 +3149,8 @@
 "to": "Accordo Ceb-Icsc, prestito da 150 milioni per impianti sportivi e culturali",
 "so": "Programma di investimento complessivo da 300 milioni in tutta Italia",
 "lang": "it",
-"seen": 1797865347
+"seen": 1797865347,
+"ac": "credito"
 },
 "93c2d4f58e6f": {
 "id": "93c2d4f58e6f",
@@ -3188,6 +3244,16 @@
 "so": "Chiedono un richiamo al rispetto nel dibattito sulla riforma della legge per la caccia",
 "lang": "it",
 "seen": 1797861738
+},
+"99c7456eda04": {
+"id": "99c7456eda04",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DTlFkM3VGR1FDNG9QWFdtb29EdmRRZFMxT3hadVFlV0t5eVRJQ25qTkFTR2E0LVdhdnhtUlc3ZlJSXzJPaWd3TEFSVkdEcHllSVVDUHg3aTJPTWJ2dElwc0c5Z0U3S2VHMGhYSmlZdlBiTUNMQ0NRY3kxUQ?oc=5",
+"d": 1797866741,
+"to": "Comunicazioni canone Tv",
+"so": "",
+"lang": "it",
+"seen": 1797872540
 },
 "9aeb6c1a8e9a": {
 "id": "9aeb6c1a8e9a",
@@ -3774,7 +3840,8 @@
 "to": "Fondazioni bancarie, Ires ridotta anche per i progetti affidati a terzi",
 "so": "",
 "lang": "it",
-"seen": 1797870742
+"seen": 1797870742,
+"ac": "fisco"
 },
 "b820130298f4": {
 "id": "b820130298f4",
@@ -3879,6 +3946,16 @@
 "so": "Dal 20 luglio 2027 le infrazioni stradali perseguibili oltreconfine passano da 8 a 18: a deciderlo una direttiva europea",
 "lang": "it",
 "seen": 1797868944
+},
+"bc5e6ee3b82e": {
+"id": "bc5e6ee3b82e",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE85SllwTjFJY0pGT0lydFlpR1VwQnRjckhNdUZ3b0RjQzNiVXY2UXhteThsb0VHS3JKdzFZWno3S0hOZnE2NFp3UmsxZm55eFNyZGM5YlpaUGdyaEcxMDdnR3FwenlwLThFNDUxOE5YejVudw?oc=5",
+"d": 1797870881,
+"to": "Fatturazione elettronica, +5,7% per l’imponibile Iva in dieci mesi",
+"so": "",
+"lang": "it",
+"seen": 1797872540
 },
 "bca2342871e4": {
 "id": "bca2342871e4",
@@ -4004,6 +4081,16 @@
 "so": "Le giornate di maggior affluenza sono il 19-20 dicembre, domenica 27 dicembre e domenica 3 gennaio",
 "lang": "it",
 "seen": 1797681748
+},
+"c25eae2f362e": {
+"id": "c25eae2f362e",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/benigni-fi-lobbligo-di-conto-monointestato-e-statalista-va-corretto_a9d26f11-1d93-4c79-beda-97ffbd34668a.html",
+"d": 1797872022,
+"to": "Benigni (FI), 'l'obbligo di conto monointestato è statalista, va corretto'",
+"so": "'Un principio giusto non può essere perseguito attraverso un'imposizione generalizzata'",
+"lang": "it",
+"seen": 1797872540
 },
 "c2c93e8a8f5b": {
 "id": "c2c93e8a8f5b",
@@ -4598,6 +4685,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"de7d979d9993": {
+"id": "de7d979d9993",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXlUeTl0bmdBaC16UVZ0emx4N3QwNnJDV1VveWpNN0QwalNreHNJVTRNZDFBN1c2OEpOZV9OanJ4a3lYSUsyUU50MTFycW1EbUxqWXBRUmotWk1MS2pzU0ptaS1WTDN6ajJhRWR4M3NXX1dGekt4YzExR3hZWER2Q3d5Z213WUY3T3J4by1UeGxhMTZNSDY4Q3pWYkV2WUE?oc=5",
+"d": 1797872216,
+"to": "Acquisto extra Ue, il visto tardivo non preclude il rimborso Iva",
+"so": "",
+"lang": "it",
+"seen": 1797872540
+},
 "df2e909ff7dd": {
 "id": "df2e909ff7dd",
 "s": "quifinanza",
@@ -4660,6 +4757,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "fisco"
+},
+"e415f8b77e2f": {
+"id": "e415f8b77e2f",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-voto-fiducia-camera-diretta/1028870/",
+"d": 1797872404,
+"to": "Legge di Bilancio 2027, voto di fiducia alla Camera: la diretta",
+"so": "Oggi a Montecitorio la chiama sulla Manovra da 26 miliardi, domani il voto finale e poi il Senato entro il 31 dicembre. Gli aggiornamenti",
+"lang": "it",
+"seen": 1797872540
 },
 "e41a03d4f0a5": {
 "id": "e41a03d4f0a5",
@@ -4805,6 +4912,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"eb662675bc8a": {
+"id": "eb662675bc8a",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE90OUhNMDVjM2U4ckt0Y3BBeHZCbmZTRDVnU0dwamhWOEpUVk1Nb2NHTU5lTk55ME1EZDJ2ZS13Q0dJaUhpNEd3OVlCemwtSFp6d29DMldXQmt2UlpSdm1OaEkwNkNNM1N2WXc2dllJTTJ2Zw?oc=5",
+"d": 1797866400,
+"to": "Enti pubblici – Versamenti",
+"so": "",
+"lang": "it",
+"seen": 1797872540
 },
 "eb7bc3ab4350": {
 "id": "eb7bc3ab4350",
