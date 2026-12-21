@@ -1302,6 +1302,16 @@
 "k": "scadenza"
 }
 },
+"26063e2e448f": {
+"id": "26063e2e448f",
+"s": "core_rel",
+"u": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+"d": 1797865472,
+"to": "Bitcoin Core: v30.6: Bitcoin Core 30.6 final",
+"so": "",
+"lang": "en",
+"seen": 1797867144
+},
 "2621a255233d": {
 "id": "2621a255233d",
 "s": "thn",
@@ -1501,6 +1511,16 @@
 "lang": "en",
 "seen": 1797665554
 },
+"2bfa370fefb6": {
+"id": "2bfa370fefb6",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+"d": 1797865841,
+"to": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+"so": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware.",
+"lang": "en",
+"seen": 1797867144
+},
 "2c0623dc2299": {
 "id": "2c0623dc2299",
 "s": "galaxy",
@@ -1643,6 +1663,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"321ae64ed904": {
+"id": "321ae64ed904",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/witness-transaction-inclusion-proofs-keeping-one-format/3886",
+"d": 1797865663,
+"to": "Witness transaction inclusion proofs: keeping one format",
+"so": "There’s no BIP for proving that a transaction is in a block by its wtxid, so I wrote a draft ( mailing list ). It has two formats, and I’d like to keep only format 2. Format 1 is a plain Merkle branch per transaction, as in the Bitcoin Core and Electrum protocol drafts.",
+"lang": "en",
+"seen": 1797867144
 },
 "324e6842f838": {
 "id": "324e6842f838",
@@ -6306,6 +6336,16 @@
 "so": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
 "lang": "en",
 "seen": 1797593707
+},
+"c1c05c505e20": {
+"id": "c1c05c505e20",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
+"d": 1797867040,
+"to": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
+"so": "Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin. The company paid about $68 million for the coins, or $45,551 each on average, according to its Dec.",
+"lang": "en",
+"seen": 1797867144
 },
 "c1e27b1560de": {
 "id": "c1e27b1560de",

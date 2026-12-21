@@ -790,6 +790,16 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"0d088f846ad6": {
+"id": "0d088f846ad6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQRDBta1Rja2VIRUJialBfc1htUk9LQXl6SEd2S202RldOUGFWMXpnSjdkbHQ2SkR5LVl6WkcyWXlVQ0k5RzFhclZXVy1udG4ydGVnLXV5RUlCemo5M0JucXE4ZERFRjBfUENJSkFXQnFaN3BYZlhCY2thcVgxSVphNWthaDBYZUVDSDRvZmdPVnBOSTV1ajZGSjl1RG5CQWYzd3F6M1h4WmpfVkhkMEhrMWQyU08xMEVIN3ppdE9WWjVRTVBVQTY1OHhfVlJOWGhTZnRIWjhRWF9lUlJFcGdMRWdhV2FaRVdJRTZyR2JJcGdlOHdTdlJxdXVBWDRjcXFzNHA1NDctejBLS3R0eGlEVnF1aEMwTkhRaHdUYV8yZWlKdC14NFN0VW1mS19KQjJtRUFRaHRn?oc=5",
+"d": 1797866400,
+"to": "La crescita globale e le ambizioni di intelligenza artificiale nel 2027 dipenderanno da reti aziendali più solide, secondo Expereo",
+"so": "",
+"lang": "it",
+"seen": 1797867144
+},
 "0d18f27c72f5": {
 "id": "0d18f27c72f5",
 "s": "anthropic",
@@ -1696,6 +1706,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1ac4be8efeb7": {
+"id": "1ac4be8efeb7",
+"s": "hackernews",
+"u": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+"d": 1797812536,
+"to": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+"so": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 258 Comments: 105",
+"lang": "en",
+"seen": 1797867144
 },
 "1b0d3f6ab7d7": {
 "id": "1b0d3f6ab7d7",
@@ -9124,6 +9144,16 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"905d2dcd5cb5": {
+"id": "905d2dcd5cb5",
+"s": "hackernews",
+"u": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+"d": 1797846448,
+"to": "Working on Servo and improving the web platform for everyone",
+"so": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 269 Comments: 91",
+"lang": "en",
+"seen": 1797867144
+},
 "90deb36adb57": {
 "id": "90deb36adb57",
 "s": "anthropic",
@@ -10454,6 +10484,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797614242
+},
+"a7707b81cf3e": {
+"id": "a7707b81cf3e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55R1lDWHM4LTJvOU11Z2gwMnl1NWk0YS1scnRjSGRDV1ROQi00c3ZBeW9fSXJ1NENkUG1jQmFWVXp5U0c3bTQ1dlhWN1NTVVk3R1VKRnkyTDBwemFtQzZnTmxCX0hxMG1tZ3Rn?oc=5",
+"d": 1797866436,
+"to": "I migliori videogiochi del 2026",
+"so": "",
+"lang": "it",
+"seen": 1797867144
 },
 "a7813bcbc115": {
 "id": "a7813bcbc115",
@@ -14168,6 +14208,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"e361abf9af08": {
+"id": "e361abf9af08",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQ1JvMm02S1h3N0NTeHo4RGxoYVFmV1BYOUxaNlNvMWJPN1lSNE1vZGFZUHAwODJKckQ2Zm5ZeEJCOXhLODRtdG54Vl9sVlpQTFFGRDRHamg0TUxkVkJqSC04b2h5UEQ5VXpNMjl3NmNRY2JSem9WQmJ4WlVQby0zakNaOWMxSEpMOG5aemVfcXl1cjNzbktiLXJIRXF5RGQzNVJOVFhZSjFQWkItTGx2a3N0MmtBcFMwYnNyMHBlYTNWZTk4WVZtOGF1anUycnpMb1B3bVBOSXYwNFRHZEVVVHJlYzZMemVFMFFpRVgyNVVnTkRocUFVZG5yMTBnNXhsTHZr0gGIAkFVX3lxTE5ZeTgzcFptdE14WU1JVkVVYjdVZU5NYkRHa2hIQlBkMUJMV216NzRUaUNPcno3Mk5SWFh3WDQ4Q0ZfeElzSklRTnB3ZFludm9YMTZEb0JEeW1KZ21tOVNJQTctZXhab2t4SGpvV2E0Wjg1T3ZOTWhwVTIxOXNNTmpBY0VOTUdELUU5S3YwOHBINEN3bHQ3Wk94azZiQ0ZlOTVrOVVlanBWUHdXamJIZkh1RU05OFNYNzRfTzJFWl93ZU9pVllJcEdmellJNVd6Nkd5RFpmejRZMUlwTTdiaTNsSThiN253UXNxZ1hrTzhoYWhldjcyR2cxTDBrLUh1TmlZSlE3Z1Y3Sg?oc=5",
+"d": 1797842040,
+"to": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
+"so": "",
+"lang": "it",
+"seen": 1797867144
 },
 "e45df84009bf": {
 "id": "e45df84009bf",

@@ -352,6 +352,16 @@
 "seen": 1797841939,
 "ac": "altro"
 },
+"107e391657fb": {
+"id": "107e391657fb",
+"s": "quifinanza",
+"u": "https://quifinanza.it/salute/detrazione-cure-dentistiche-estero-2027-solo-ue/1028872/",
+"d": 1797866980,
+"to": "Cure dentistiche all’estero, la detrazione del 19% resta solo in Ue: stop per Albania e Turchia",
+"so": "Dal 2027 la detrazione Irpef del 19% per le cure dentistiche potrebbe essere esclusa per le prestazioni effettuate fuori dallo Spazio economico europeo",
+"lang": "it",
+"seen": 1797867144
+},
 "1119197d6084": {
 "id": "1119197d6084",
 "s": "quifinanza",
@@ -500,6 +510,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "macro"
+},
+"1bce57434b50": {
+"id": "1bce57434b50",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-europa-sale-con-wall-street-e-spera-in-mini-rally-di-fine_0cb7e446-4dff-4e95-a5ed-b4af8d4231a2.html",
+"d": 1797865475,
+"to": "Borsa: Europa sale con Wall Street e spera in mini rally di fine anno, Milano +0,9%",
+"so": "Salgono senza scosse il petrolio e i rendimenti dei Treasuries americani",
+"lang": "it",
+"seen": 1797867144
 },
 "1df8215cd727": {
 "id": "1df8215cd727",
@@ -854,6 +874,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"2be72dfe083c": {
+"id": "2be72dfe083c",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/ex-ilva-sindacati-riorganizzare-turni-cornigliano-per-risparmiare-su-costi-energia_5164fde5-ee68-4364-9d66-5a3295adb3d3.html",
+"d": 1797865471,
+"to": "Ex Ilva, sindacati 'riorganizzare turni Cornigliano per risparmiare su costi energia'",
+"so": "Fim, Fiom, Uilm e Usb hanno presentato i termini dell'intesa",
+"lang": "it",
+"seen": 1797867144
+},
 "2c44aa207ba7": {
 "id": "2c44aa207ba7",
 "s": "consob",
@@ -1068,6 +1098,16 @@
 "so": "Corre anche Stellantis, frenano Italgas e Terna, non fa prezzo Bff",
 "lang": "it",
 "seen": 1797841939
+},
+"3978bbf39b67": {
+"id": "3978bbf39b67",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/confcooperative-con-linflazione-la-spesa-per-cenone-di-natale-a-39-miliardi_26c34e6e-b0f4-4060-9966-13f878542a43.html",
+"d": 1797866328,
+"to": "Confcooperative, con l'inflazione la spesa per cenone di Natale a 3,9 miliardi",
+"so": "'19 milioni di persone partono in vacanza, ma 10 milioni restano in povertà'",
+"lang": "it",
+"seen": 1797867144
 },
 "39b39cbc4701": {
 "id": "39b39cbc4701",
@@ -4297,6 +4337,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"d46be3115c29": {
+"id": "d46be3115c29",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/italian-sea-group-va-a-sri.-il-tribunale-stoppa-sanlorenzo_8ea73935-f347-4344-80a1-51cf72783e88.html",
+"d": 1797865902,
+"to": "Italian Sea Group va a Sri. Il Tribunale stoppa Sanlorenzo",
+"so": "Gallazzi, 'vogliamo restituirgli stabilità, fiducia e crescita'. Mercoledì la firma",
+"lang": "it",
+"seen": 1797867144
 },
 "d5febda13e58": {
 "id": "d5febda13e58",
