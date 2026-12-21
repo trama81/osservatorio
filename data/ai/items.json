@@ -462,17 +462,6 @@
 "lang": "en",
 "seen": 1797719537
 },
-"036a5d8cffea": {
-"id": "036a5d8cffea",
-"s": "artificialanalysis",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wVEdiZ3BYY0NXbzNGazdjTjJ4Rl9iaWN1VmRVdjVhNHI4eFppR1pvSWF2Y0RGSU1YYm1KeDAySDlpbWEtMVNkb0JXMVEzSXNJUXVJVUlGbzVaeG1kTUlCSDAyZUU0Zw?oc=5",
-"d": 1795227868,
-"to": "Bison 31B: Release, Decision Index Score, Performance & Price",
-"so": "",
-"lang": "en",
-"seen": 1797608841,
-"ac": "modelli"
-},
 "036b79e8e3ec": {
 "id": "036b79e8e3ec",
 "s": "politico",
@@ -1920,6 +1909,22 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"1036f2d8425f": {
+"id": "1036f2d8425f",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ncUtpYldpQjBWRVM5QWlCM0tmTy1mVkpmRjRFUmV6OGtHcVctWXBDNnRIcFFoaEtsVWhGdHEydGx1VTYtT1cwRWZjdHV4NTFCNk41Qi1uaTR6QzAwQTVUZEF2R2xMVms?oc=5",
+"d": 1797050602,
+"to": "GLiDE v1.3: Release, Decision Index Score, Performance & Price",
+"so": "",
+"lang": "en",
+"seen": 1797820340,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-12",
+"t": "Rilascio GLiDE v1.3",
+"k": "rilascio"
+}
+},
 "1086ee7cb8f0": {
 "id": "1086ee7cb8f0",
 "s": "anthropic",
@@ -2241,6 +2246,17 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "evaluation"
+},
+"1400506aa1b8": {
+"id": "1400506aa1b8",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
+"d": 1797819643,
+"to": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+"so": "",
+"lang": "en",
+"seen": 1797820340,
+"ac": "sicurezza"
 },
 "1437cfc063dc": {
 "id": "1437cfc063dc",
@@ -5364,6 +5380,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"315901ee6436": {
+"id": "315901ee6436",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGFPS0k2ZXhuMzNEOXVLT0FtNTUyWUVTZnRjVFliN09hMVFrU1VzS1Q0Z3pjc3lIcG00ZGNXTjVOX0RCX3NCMlRDZEU0MnJiOXozcXNHMGsyOTV2ZlNLWHVRS3dFLVZPbUc0bEtYTVc4dE5xVUtQWi03Z2NwNDU0bEt0TXZRTnFqSUE?oc=5",
+"d": 1797674400,
+"to": "The Supreme Court’s Memo to the Department of Justice, Annotated",
+"so": "",
+"lang": "en",
+"seen": 1797820340
+},
 "315fb775dc30": {
 "id": "315fb775dc30",
 "s": "mitnews",
@@ -6060,6 +6086,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"380365b9c9dd": {
+"id": "380365b9c9dd",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+"d": 1797814287,
+"to": "Shares rise in Asia, inflation and Nvidia remain a risk",
+"so": "",
+"lang": "en",
+"seen": 1797820340,
+"ac": "business"
 },
 "38bd80fd65da": {
 "id": "38bd80fd65da",
@@ -6885,6 +6922,16 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "ricerca"
+},
+"400472b0080e": {
+"id": "400472b0080e",
+"s": "filippo",
+"u": "https://words.filippo.io/yubikey-agent-pqc/",
+"d": 1797815198,
+"to": "yubikey-agent, Now with Post-Quantum SSH Keys",
+"so": "yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.",
+"lang": "en",
+"seen": 1797820340
 },
 "4005aa2c15a1": {
 "id": "4005aa2c15a1",
@@ -13346,6 +13393,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "evaluation"
+},
+"7c4265bd477d": {
+"id": "7c4265bd477d",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+"d": 1797808988,
+"to": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+"so": "",
+"lang": "en",
+"seen": 1797820340,
+"ac": "business"
 },
 "7c6bbded61f7": {
 "id": "7c6bbded61f7",
@@ -23593,6 +23651,16 @@
 "seen": 1797681748,
 "ac": "robotica"
 },
+"ddc418d25fce": {
+"id": "ddc418d25fce",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaTdXcXVxMXdDMV81MThnQ3lsdnRuTWVrNmM1aWNGZmptOURmd2pKeTVRelRkUlBLV0RDNGI3Rkdkd1hiU1RKMDJXa1NkeW1xV25ZOGpIWks1by16bS1HRGtob0JKTnN6aG9pSTBSWUlGTWloZFk4ckNTODBtbjl1TmVmVUs?oc=5",
+"d": 1797681600,
+"to": "The Most Popular Players in Baseball Are Ohtani, Judge…and Rocky Colavito?",
+"so": "",
+"lang": "en",
+"seen": 1797820340
+},
 "de4916ee70da": {
 "id": "de4916ee70da",
 "s": "wsj",
@@ -26260,6 +26328,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797741142
+},
+"f7888159ddf3": {
+"id": "f7888159ddf3",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uQzJHcVA0eHpzLWR3VVBCM0ZyLWF3cnRrVHV3cG4zbk5QZmJZdjdKeW9nSDBnQWtvdUxaUU1EV1NFcjQyREV6OWRmRGZBdzdRSk4wSEZ4N19lLWxVeWVhSFJhZHFRNVZONEVXZUNjY0NxMUhJcklLODJFTkU0aGs?oc=5",
+"d": 1797807602,
+"to": "NYT Crossword Answers for Dec. 21, 2026",
+"so": "",
+"lang": "en",
+"seen": 1797820340
 },
 "f79de6b1c8e2": {
 "id": "f79de6b1c8e2",
