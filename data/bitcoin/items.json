@@ -1016,6 +1016,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"20ec52b6a372": {
+"id": "20ec52b6a372",
+"s": "decrypt",
+"u": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+"d": 1797857298,
+"to": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+"so": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+"lang": "en",
+"seen": 1797858146
+},
 "2124e42219b9": {
 "id": "2124e42219b9",
 "s": "esma",
@@ -2347,6 +2357,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"4a1da3b3d787": {
+"id": "4a1da3b3d787",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+"d": 1797858070,
+"to": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+"so": "",
+"lang": "en",
+"seen": 1797858146,
+"ac": "etf"
 },
 "4a6e1941eead": {
 "id": "4a6e1941eead",
@@ -4708,6 +4729,17 @@
 "seen": 1797703348,
 "ac": "mercato"
 },
+"974d25de64df": {
+"id": "974d25de64df",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884",
+"d": 1797858073,
+"to": "P2QOP: Closing Notes and Unfinished Work",
+"so": "Last week I posted P2QOP (Quantum Occluded Pair), a post-quantum output type that keeps secp256k1 for everyday spends and has a hash-based key in the same address.",
+"lang": "en",
+"seen": 1797858146,
+"ac": "protocollo"
+},
 "97523fa24044": {
 "id": "97523fa24044",
 "s": "thn",
@@ -5007,6 +5039,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797640343
+},
+"a2148094cc47": {
+"id": "a2148094cc47",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHhsb1hIZGtOTTBidWJ0c0xsSEhEWjRhRGptNDMzcmVSVlc0UVEzOGlkdTR1ZmhJMnI4anA4bGt2Qm1uMTJRMklYY2tpT21KTkNQMWQyWllrRFJ5MVhDbTA3X0Q0QU1EQXpnQ0NIaUFvVjVqSXdrWVF6aDg2VlRGbUlLRDY0dUNSMlRhakxzazV2YS03UGt0Y1JobkhZTWdRMzdSTG8xRmIxRlNjeExXXzRn?oc=5",
+"d": 1797857368,
+"to": "Ethereum plans to suspend security penalty over quantum attack concerns",
+"so": "",
+"lang": "en",
+"seen": 1797858146
 },
 "a2bfbe9fae63": {
 "id": "a2bfbe9fae63",
@@ -7824,6 +7866,17 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
+},
+"f34568961872": {
+"id": "f34568961872",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
+"d": 1797856813,
+"to": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+"so": "Binance’s new USDC gold perpetual can shrink a shared margin cushion even when the Bitcoin contract’s mark price holds flat. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797858146,
+"ac": "mercato"
 },
 "f3ca68c4d2a0": {
 "id": "f3ca68c4d2a0",
