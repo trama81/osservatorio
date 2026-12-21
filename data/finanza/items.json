@@ -102,6 +102,17 @@
 "lang": "it",
 "seen": 1797777646
 },
+"04e12cdd669f": {
+"id": "04e12cdd669f",
+"s": "ecb",
+"u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+"d": 1797811200,
+"to": "Philip R. Lane: The December 2026 monetary policy decision",
+"so": "",
+"lang": "en",
+"seen": 1797852742,
+"ac": "macro"
+},
 "051381f3ad4a": {
 "id": "051381f3ad4a",
 "s": "mef",
@@ -1147,6 +1158,17 @@
 "so": "Crc, +1.550 euro all'anno in più per il carrello della spesa",
 "lang": "it",
 "seen": 1797762738
+},
+"3eab7a46fef4": {
+"id": "3eab7a46fef4",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/consob-in-primo-semestre-crescono-utili-societa-quotate-dividendi-a-268-miliardi_5dd1e89a-2222-4950-9c3d-78342a36f8f4.html",
+"d": 1797852327,
+"to": "Consob, in primo semestre crescono utili società quotate, dividendi a 26,8 miliardi",
+"so": "Rialzo del 10%. Aumento risultati non solo per banche e assicurazioni",
+"lang": "it",
+"seen": 1797852742,
+"ac": "investimenti"
 },
 "3f87181fe1c7": {
 "id": "3f87181fe1c7",
@@ -2612,6 +2634,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"88fa35f96260": {
+"id": "88fa35f96260",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_8d877c69-4b89-4d7c-8d1e-89eb245e55ce.html",
+"d": 1797852393,
+"to": "Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam",
+"so": "I contratti future sul mese di gennaio cedono il 7,5% a 66,3 euro",
+"lang": "it",
+"seen": 1797852742
+},
 "89c16c44a258": {
 "id": "89c16c44a258",
 "s": "consob",
@@ -2653,6 +2685,16 @@
 "so": "Confturismo-Swg, Campania in testa alle regioni più richieste, poi Puglia e Lombardia",
 "lang": "it",
 "seen": 1797681748
+},
+"8c1ace9ca870": {
+"id": "8c1ace9ca870",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/italgas-allaccia-ad-avetrana-il-23o-impianto-a-biometano-della-rete_7fd71afa-a65b-402b-91c1-60afd5627f6b.html",
+"d": 1797852052,
+"to": "Italgas allaccia ad Avetrana il 23/o impianto a biometano della rete",
+"so": "Con il flusso digitale a inversione produzione disponibile in tutto il paese",
+"lang": "it",
+"seen": 1797852742
 },
 "8c3743fc0fac": {
 "id": "8c3743fc0fac",
@@ -4574,6 +4616,16 @@
 "t": "Bonus musica, richieste",
 "k": "scadenza"
 }
+},
+"f7217c119581": {
+"id": "f7217c119581",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/terna-a-novembre-consumi-in-crescita-dell1_8b067abc-ad57-4453-8a77-10e6dfab62bd.html",
+"d": 1797850907,
+"to": "Terna, a novembre consumi in crescita dell'1%",
+"so": "Rinnovabili, da inizio anno 6,8 Gw di nuove installazioni",
+"lang": "it",
+"seen": 1797852742
 },
 "f76a73a3a924": {
 "id": "f76a73a3a924",
