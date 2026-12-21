@@ -2338,6 +2338,16 @@
 "lang": "en",
 "seen": 1797603434
 },
+"4a6e1941eead": {
+"id": "4a6e1941eead",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/",
+"d": 1797848444,
+"to": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
+"so": "The Dec. 20 checks covered Ethereum transfers, and neither exchange gave customers a recovery timetable. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797849144
+},
 "4a88e6958c62": {
 "id": "4a88e6958c62",
 "s": "cointelegraph",
@@ -7785,6 +7795,22 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"f50d4d8d8fa0": {
+"id": "f50d4d8d8fa0",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797847700,
+"to": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+"so": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+"lang": "en",
+"seen": 1797849144,
+"ac": "mercato",
+"ev": {
+"d": "2026-12-25",
+"t": "Scadenza opzioni Bitcoin da 9,5 miliardi",
+"k": "scadenza"
+}
 },
 "f53d04eff9d3": {
 "id": "f53d04eff9d3",
