@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1797825755,
+  "err": "URLError: <urlopen error timed out>",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
@@ -98,13 +98,13 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 28,
+  "n": 27,
   "ok": true
  },
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -210,10 +210,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1797823952,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
   "down": 1797823952,
@@ -224,7 +224,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
