@@ -194,6 +194,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"01a20e4d6dc3": {
+"id": "01a20e4d6dc3",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
+"d": 1797817969,
+"to": "China holds lending benchmarks in December for 19th successive month",
+"so": "",
+"lang": "en",
+"seen": 1797822139
+},
 "01a417bb022e": {
 "id": "01a417bb022e",
 "s": "reuters",
@@ -3141,6 +3151,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"1c373b0bc8c6": {
+"id": "1c373b0bc8c6",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaDVybllJYkp1cGV3OUNITGMtSUIzYWlESERyWTczRkN0aEhRMURudDlDcWdicktLQ1d0V0pvcFdhMmRBVUk1VzJEc0VINndzSnZTSjNkem10V19iOUIwR0VncElKdklwVGVRVzc2blFLS1l6a3dHZlBaelprblpYc3FIa2UzZW1pTXc?oc=5",
+"d": 1797767684,
+"to": "Non ha più molto senso parlare di panettone artigianale",
+"so": "",
+"lang": "it",
+"seen": 1797822139
+},
 "1c5b32ffc327": {
 "id": "1c5b32ffc327",
 "s": "reuters",
@@ -3776,6 +3796,16 @@
 "lang": "en",
 "seen": 1797612445,
 "ac": "strumenti"
+},
+"22403f059cc7": {
+"id": "22403f059cc7",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+"d": 1797816674,
+"to": "Oil prices rise on supply worries stoked by Middle East attacks",
+"so": "",
+"lang": "en",
+"seen": 1797822139
 },
 "225f6641a003": {
 "id": "225f6641a003",
@@ -4900,6 +4930,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797656539
+},
+"2cec7dac476c": {
+"id": "2cec7dac476c",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUNocXdiNzVxdElOSnEwVlQ3cXpUWXJuWmxNYS1Fc2JWZC1rMV8tWVBRSW5hVjVNbGFubENSMzVLSlRBODcwdFJaeFN0aXlwbzUzbEdKWGpVeldNa05BaGM2Tnl1bmtNaXNxY0djZTNFU2Q2Q2lfUFlSTmZTaWxDT09HMzhmMnFnZEtCSE9STTB5TXRIVkE?oc=5",
+"d": 1797777288,
+"to": "PODCAST: Israel protests, JD Vance heckled and tequila waste",
+"so": "",
+"lang": "en",
+"seen": 1797822139
 },
 "2d1679adeeab": {
 "id": "2d1679adeeab",
@@ -6118,6 +6158,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"394392c66488": {
+"id": "394392c66488",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
+"d": 1797692400,
+"to": "We’re Finally Seeing a Desire for National AI Regulation",
+"so": "",
+"lang": "en",
+"seen": 1797822139,
+"ac": "policy"
 },
 "3947eea7a739": {
 "id": "3947eea7a739",
@@ -8556,6 +8607,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"4ea48bc5885a": {
+"id": "4ea48bc5885a",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWN5T0c3RVlBbzJvcnB4QVV5eVFuMlRmZF9ULUxza2pNbUEzQUxIMDBGSXdEa2NQb2IwZ1pTY1dScVE4U0h2LW5JOWFyTkVlTjgyVUtQcUhRaWw0Z1dHck5zX1dXQmZBbFdwbVdXWVhJSk1Mel91UDl6Z3hXVnZ0Slg5VzdhXzNTdFltMDU3SC05QmVpVFdieXFPdzctMnVIVmxiVGdmRjJHREVMbGxRMjB0X3E?oc=5",
+"d": 1797580800,
+"to": "Faces of Power: Black Lawmakers Wield Unprecedented Influence in New Congress",
+"so": "",
+"lang": "en",
+"seen": 1797822139
 },
 "4eb37024a0a9": {
 "id": "4eb37024a0a9",
@@ -15532,6 +15593,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797804146
+},
+"93b43d92f2c2": {
+"id": "93b43d92f2c2",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81bnd5R0I1Nkw0cldGcHNJZjliaTJHdnlPXzRSSk9vMHk5U0l0TGYtY0xRM2trMHJzQTZoQkFJN2xhWFlkbEVJTVMzaEVlNXFIT2xJdlVKdDJkZFU2elZR?oc=5",
+"d": 1797567833,
+"to": "Hybrid threats – Page 4",
+"so": "",
+"lang": "en",
+"seen": 1797822139
 },
 "93e0dbfb7cce": {
 "id": "93e0dbfb7cce",
