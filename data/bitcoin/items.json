@@ -1990,6 +1990,16 @@
 "lang": "en",
 "seen": 1797628642
 },
+"3d1e5653d60d": {
+"id": "3d1e5653d60d",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+"d": 1797870654,
+"to": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+"so": "",
+"lang": "en",
+"seen": 1797870742
+},
 "3d69814919a3": {
 "id": "3d69814919a3",
 "s": "lynalden",
@@ -4538,6 +4548,16 @@
 "seen": 1797813137,
 "ac": "mercato"
 },
+"8abc49fc9e25": {
+"id": "8abc49fc9e25",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196537/cathie-wood-ark-posizioni-crypto-rischio-quantum/",
+"d": 1797869820,
+"to": "Cathie Wood ritratta: “Avrei dovuto dimezzare alcune posizioni crypto” | sottovalutato il rischio quantum",
+"so": "Cathie Wood ammette che ARK avrebbe dovuto ridurre molto di più l’esposizione verso alcuni titoli crypto su cui puntava meno. L'articolo Cathie Wood ritratta: “Avrei dovuto dimezzare alcune posizioni crypto” | sottovalutato il rischio quantum proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797870742
+},
 "8ae148f23c0f": {
 "id": "8ae148f23c0f",
 "s": "coindesk",
@@ -5243,6 +5263,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"a0e27e1dc582": {
+"id": "a0e27e1dc582",
+"s": "glassnode",
+"u": "https://research.glassnode.com/btc-market-pulse-week-52-2026/",
+"d": 1797869363,
+"to": "BTC Market Pulse: Week 52",
+"so": "Bitcoin trades near $45k on Monday after a choppy week. Open interest in coins keeps climbing into the sell-off, while ETF outflows return, capital leaves the network and most supply sits at a loss.",
+"lang": "en",
+"seen": 1797870742
 },
 "a168de98fd8b": {
 "id": "a168de98fd8b",

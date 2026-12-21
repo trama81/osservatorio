@@ -610,6 +610,16 @@
 "k": "rilascio"
 }
 },
+"0ae72ae8a948": {
+"id": "0ae72ae8a948",
+"s": "hackernews",
+"u": "https://simmsreeve.com/blog/lucky/",
+"d": 1797864465,
+"to": "Anthropic Wants to End Humanity's Good Fortunes",
+"so": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 391 Comments: 150",
+"lang": "en",
+"seen": 1797870742
+},
 "0aee02e94c3a": {
 "id": "0aee02e94c3a",
 "s": "epoch",
@@ -10526,6 +10536,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"a7a9b289ad37": {
+"id": "a7a9b289ad37",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkJtNEZ6bE90LWtfOXQtcUhPWVhnX253OFFiZmtveTJrQWVrckxxLTBhSUlzOFhQRDlMSEc0dXFQMzBsVmczS2VyOEtFV09FTHduWXh2WU1QZkNnb1J5X005YUt2NGNhUUtkOHA2aWlwUUFFM1hTTlBuMWZJSFZaWVhPYkpXUmxEdGpyZHEwcHQ3VjhzQmJYb1pMTGpQSVVQWWxzN1hucTN2cXdPUDZpckhnZVB6NFB0bXdOVUl5bFk5TWxVRmdVaG16THBxdXFEUjBFSHJMQnJlazF5dnBZ?oc=5",
+"d": 1797858360,
+"to": "Borsa: Milano migliora (+1,2%), bene Fincantieri e Leonardo",
+"so": "",
+"lang": "it",
+"seen": 1797870742
+},
 "a7b018377618": {
 "id": "a7b018377618",
 "s": "simonw",
@@ -10740,6 +10760,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"aa4363c40b54": {
+"id": "aa4363c40b54",
+"s": "pagellapolitica",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zczIzTmo5MzBFRlplT0Mza3Q2WHloOGVuaHdQT2plbFU4TnZXVVRRM016MTRoZzVBdmlRLTZwSHBFbFUyQXBaM3VCYTRVOGRySW9tRGpXOHV3M3l3aEFaclBtUURJbThXMjVUUkx3?oc=5",
+"d": 1797869825,
+"to": "Cosa può fare davvero l’UE contro le Big Tech",
+"so": "",
+"lang": "it",
+"seen": 1797870742
 },
 "aa936c3c419d": {
 "id": "aa936c3c419d",
@@ -14197,6 +14227,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"e337acc79ce4": {
+"id": "e337acc79ce4",
+"s": "hackernews",
+"u": "https://openai.com/index/voyager/",
+"d": 1797861481,
+"to": "OpenAI Voyager announced",
+"so": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 290 Comments: 225",
+"lang": "en",
+"seen": 1797870742
+},
 "e34fb6cae332": {
 "id": "e34fb6cae332",
 "s": "hfpapers",
@@ -14607,6 +14647,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"ea65f29e8f91": {
+"id": "ea65f29e8f91",
+"s": "github",
+"u": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+"d": 1797868800,
+"to": "These are the Copilot skills GitHub employees use every day",
+"so": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+"lang": "en",
+"seen": 1797870742
 },
 "ea6e1f970618": {
 "id": "ea6e1f970618",
