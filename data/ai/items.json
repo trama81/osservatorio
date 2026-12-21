@@ -93,6 +93,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0170f7601e28": {
+"id": "0170f7601e28",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GSVlpam5KYkdib3REOXFIcFpweWpmY0FNdVJFTHdLN1UxbnYxRUtQUGZsQnI4MlhMbFdQUWtScTBoQVdKbXdZM0x6MThSQUhFWnVOcy1CdFUyMjhXWDNCSVFEeTY4WWpIYS1vTnVocGhpSlJhby12RzFXTE4?oc=5",
+"d": 1797875875,
+"to": "An update on inoculation prompting",
+"so": "",
+"lang": "en",
+"seen": 1797886943,
+"ac": "ricerca"
+},
 "018f36eef13e": {
 "id": "018f36eef13e",
 "s": "politico",
@@ -1805,6 +1816,17 @@
 "seen": 1797669143,
 "ac": "strumenti"
 },
+"1b647c9b5158": {
+"id": "1b647c9b5158",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXB5ekE5dXlLM0wzbV8yNDdhanN5WXpGLV95Mnl3RWxCRmQ4dFBDNGlkZ2c1ZzFsUVNKaEctcDJkOHBPNDkteEtuWjdROWVTbzZxbEtfVHprM2RKMFUzMGV6T3RuMzR0bHpGYlBab3g5a2QtN3FLWnVpaEdqS1piUnpB?oc=5",
+"d": 1797877842,
+"to": "Holiday 2026 usage promotion",
+"so": "",
+"lang": "en",
+"seen": 1797886943,
+"ac": "business"
+},
 "1bdf422fa5b5": {
 "id": "1bdf422fa5b5",
 "s": "epoch",
@@ -2278,6 +2300,17 @@
 "lang": "en",
 "seen": 1797612445,
 "ac": "strumenti"
+},
+"2217be69bc00": {
+"id": "2217be69bc00",
+"s": "openai",
+"u": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+"d": 1796860800,
+"to": "Firmware Vulnerability Research With Codex",
+"so": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+"lang": "en",
+"seen": 1797886943,
+"ac": "sicurezza"
 },
 "223b1a977569": {
 "id": "223b1a977569",
@@ -3970,6 +4003,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3bd77699e650": {
+"id": "3bd77699e650",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzbzFlTmNFeGdYTUNQbnBIc3FHNjhTLUhMSE5maHNTZ2VZemNkLTRFbGstX0Y1RkRjTFZMaXBfd196MkM4WEdVUWFKQTVjSGh6TzNTNGFvSEJTdjgxX0p1Zk1IQzVzQndUSGs0?oc=5",
+"d": 1797882589,
+"to": "Claude Opus 5.6 and Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797886943,
+"ac": "modelli"
+},
 "3bf7f4bcfffb": {
 "id": "3bf7f4bcfffb",
 "s": "openai",
@@ -4507,6 +4551,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"429e2e5a106d": {
+"id": "429e2e5a106d",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11RG5UazZ0M3MxV0hJV1ZZU19DYWZsd2VBYl94LXJDVWowVDQ2ZVk0dHBXVWlFUjMzUUhUU05ERTdNYlpfMUVOZEdlVmp0MXBTNUFJZFFxUDRULTNGY2VhM193U1o?oc=5",
+"d": 1797882585,
+"to": "Introducing Claude 3D Builds, now in beta",
+"so": "",
+"lang": "en",
+"seen": 1797886943,
+"ac": "media"
 },
 "42b76405b3f7": {
 "id": "42b76405b3f7",
@@ -8378,6 +8433,17 @@
 "seen": 1797730344,
 "ac": "strumenti"
 },
+"7bf8937b38a7": {
+"id": "7bf8937b38a7",
+"s": "googleai",
+"u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+"d": 1797868800,
+"to": "Google’s 70 most helpful tips and prompts of 2026",
+"so": "",
+"lang": "en",
+"seen": 1797886943,
+"ac": "strumenti"
+},
 "7c36cd12bcd2": {
 "id": "7c36cd12bcd2",
 "s": "epoch",
@@ -10049,6 +10115,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"996a2b0ffaad": {
+"id": "996a2b0ffaad",
+"s": "openai",
+"u": "https://openai.com/index/introducing-gpt-6-2-cyber",
+"d": 1797811200,
+"to": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+"so": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+"lang": "en",
+"seen": 1797886943,
+"ac": "sicurezza"
 },
 "996e1b165de6": {
 "id": "996e1b165de6",
@@ -12283,6 +12360,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797823952
+},
+"ba98ee16e3ab": {
+"id": "ba98ee16e3ab",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUhLU1pxT1JwcVdKUExyVU1reHpsbUhUUkFFVG9lMWlQZG5LY1MtVTA3clNTemdSQkJXSHhWQko1QmdtdUNGQkpJUm5nVXRlT2hZN0pQMlNqWExiNEltcEdab3Q1XzNUZm9mSFVybG8xdVEyQlFnWlBwTVJxMW9hVXU4eUJ5RjdjMWpJZDJBUlphS3BCQU1iRnRjaXMwSFk?oc=5",
+"d": 1797881473,
+"to": "Prompting Claude Opus 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797886943,
+"ac": "strumenti"
 },
 "bab42aca1526": {
 "id": "bab42aca1526",
@@ -14657,6 +14745,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"e2064b9c76cf": {
+"id": "e2064b9c76cf",
+"s": "arstechnica",
+"u": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+"d": 1797884999,
+"to": "Robots build solar farms as US solar power growth faces labor shortage",
+"so": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+"lang": "en",
+"seen": 1797886943,
+"ac": "robotica"
+},
 "e228447f4e19": {
 "id": "e228447f4e19",
 "s": "politico",
@@ -16446,6 +16545,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fcb605a1fc55": {
+"id": "fcb605a1fc55",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEsxRkUzdmdOS1p2eEZiTTZRZ1NwZDVwd2hhTUFoaW9WdjJpSnBkRmZyWmZZSWowejRKdGQxVnhWTlJDejFrLTNIWW9iaVNuTC1Md0t5dEhYNHNTZEE0elNQSm1nUnJBT2JfWmdnaTRqOVh3WFJvM3cxR29hOF9qd3Nxc2I5VVdaeWlqYWFCS2tuVkdaMjkzdkZvODdUWTRhcEpPYTlOSVYxV1E?oc=5",
+"d": 1797520500,
+"to": "12 things the EU didn’t want you to know this year",
+"so": "",
+"lang": "en",
+"seen": 1797886943
 },
 "fccdd9a430a3": {
 "id": "fccdd9a430a3",
