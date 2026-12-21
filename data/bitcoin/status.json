@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 97,
+  "n": 98,
   "ok": true
  },
  "cointelegraph": {
@@ -121,7 +121,7 @@
  },
  "hackernews": {
   "down": 1797861738,
-  "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
   "n": 0,
   "ok": false
  },

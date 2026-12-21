@@ -51,6 +51,16 @@
 "seen": 1797681748,
 "ac": "casa"
 },
+"026f31f38a70": {
+"id": "026f31f38a70",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-prezzo-del-gas-e-in-deciso-calo-ad-amsterdam-a-68-euro_9cad9e64-4234-40dc-98af-71a01117caf4.html",
+"d": 1797873214,
+"to": "Il prezzo del gas è in deciso calo ad Amsterdam a 68 euro",
+"so": "",
+"lang": "it",
+"seen": 1797874345
+},
 "03815142436b": {
 "id": "03815142436b",
 "s": "ilpost_economia",
@@ -166,6 +176,16 @@
 "lang": "it",
 "seen": 1797777646,
 "ac": "fisco"
+},
+"08e8060dd6fd": {
+"id": "08e8060dd6fd",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFckhJR1o0b1B6bFAwazQ5TjJhT0JBWjhTWGRveE1IMV9mNzVGR0stUGM1SW5kMnphMlZsVUFMVTllTXh2Yjl1c1NpQzJGdDBQUzFIaTNfazd0YTliSmljeDNJS2FVcEd4NDByT0E1blkwQ2FDSC0zUWI5NFE?oc=5",
+"d": 1797866741,
+"to": "Split payment – Versamento",
+"so": "",
+"lang": "it",
+"seen": 1797874345
 },
 "096f7a4333e8": {
 "id": "096f7a4333e8",
@@ -1607,6 +1627,16 @@
 "so": "Brent passa di mano a 90,13 dollari al barile",
 "lang": "it",
 "seen": 1797838367
+},
+"4a7aec4ae595": {
+"id": "4a7aec4ae595",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/lo-spread-btp-bund-chiude-in-aumento-a-101-punti_2d5f26b1-561a-472c-8212-a4651fd9a807.html",
+"d": 1797872808,
+"to": "Lo spread Btp-Bund chiude in aumento a 101 punti",
+"so": "Il rendimento del decennale italiano sale al 4,21%",
+"lang": "it",
+"seen": 1797874345
 },
 "4bc4f8bce9a1": {
 "id": "4bc4f8bce9a1",
@@ -3224,6 +3254,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"984274d99dde": {
+"id": "984274d99dde",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb1dNYUZsUWlSS3EyQk52SnpxUjVCdzZBQjlLT0xseGwySmZwa2t4dHNHNk13V09hM0pwMzVBTURTNzEyRkNKZlJYeVQzUkRUZkJDbHRMcmlCeU1DMVhtLVlzZC1WVlVpcHBHeW1MYWxzZ2tMRzNBM0dWcFBUWTJBdWtiWVVvSDVsV0VxRFh3?oc=5",
+"d": 1797866741,
+"to": "Attività intrattenimenti – Imposta",
+"so": "",
+"lang": "it",
+"seen": 1797874345
+},
 "99717ff4c17c": {
 "id": "99717ff4c17c",
 "s": "mef",
@@ -4030,6 +4070,16 @@
 "so": "Manca il 56% della manodopera da assumere. Oltre il 70% in Piemonte, Emilia e Abruzzo",
 "lang": "it",
 "seen": 1797681748
+},
+"bf4a910264a9": {
+"id": "bf4a910264a9",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3RuVTZzZGtST25BM3hNdG0tM29Bczk1SlBWdXVTbXl3d00tYjlyMHZDR05SMFA4Tk9WbzN1TzBNcGtIeFhXNUNfdDlta2FXUFhUWjdGUnhpdGo1M09JM3BERERMdS1kTm1vT3FZMHNjaVNnaTZvcG8tUTlqV01rSHUxTQ?oc=5",
+"d": 1797866741,
+"to": "Sostituti d'imposta – Produttività",
+"so": "",
+"lang": "it",
+"seen": 1797874345
 },
 "bf5eb8de444a": {
 "id": "bf5eb8de444a",

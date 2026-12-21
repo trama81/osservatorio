@@ -2438,6 +2438,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"24f7cebdd11c": {
+"id": "24f7cebdd11c",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+"d": 1797872400,
+"to": "Earendil releases Pi Roam, an open-source agentic operating system",
+"so": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+"lang": "en",
+"seen": 1797874345
+},
 "250fe17bbcbb": {
 "id": "250fe17bbcbb",
 "s": "openai",
@@ -2639,6 +2649,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797850961
+},
+"27448f7f45e7": {
+"id": "27448f7f45e7",
+"s": "hackernews",
+"u": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+"d": 1797855781,
+"to": "Meta Spies on Muse Conversations",
+"so": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 288 Comments: 103",
+"lang": "en",
+"seen": 1797874345
 },
 "27d922a6f4d6": {
 "id": "27d922a6f4d6",
@@ -3086,6 +3106,16 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "sicurezza"
+},
+"2e21697b5612": {
+"id": "2e21697b5612",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTktOWFBbWVRVmlpZHh0WlpGZmEwbEtFcFRTdGVHc2NQekxNT2s2LUI4d1AxNE9DWDJsdWNobGhBQnBCdXp2djR4VUstS2d4bjZER3FKOW5icTZFSEFnWWZsdC1hREJmRkFZZFRkVHlET19IMDh5RXJCOTNzcHp3VGlGSzJZUHhOSHNjSGRod2JoajVoMTZwTXEzNkg4OEZpa193cldwMGEwVEdmVzE5Xw?oc=5",
+"d": 1797847320,
+"to": "EU countries fail again to agree on ‘Made in Europe’ industrial rules",
+"so": "",
+"lang": "en",
+"seen": 1797874345
 },
 "2e2dac42ca91": {
 "id": "2e2dac42ca91",
@@ -7536,6 +7566,16 @@
 "seen": 1797841939,
 "ac": "business"
 },
+"72816117dbf8": {
+"id": "72816117dbf8",
+"s": "googlecloud",
+"u": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+"d": 1797872400,
+"to": "What’s new in AI infrastructure and orchestration in December",
+"so": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit.",
+"lang": "en",
+"seen": 1797874345
+},
 "7331f45a06e5": {
 "id": "7331f45a06e5",
 "s": "simonw",
@@ -7821,6 +7861,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"76f65d017aba": {
+"id": "76f65d017aba",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYlozdVJRY3RKRVZmSVpIZVVENjFONVZXbGE5OUlXWXlIMDh6MUJqLTJCSFItdURVckVNdmV6WXlzaUdTRVlMbUJDakJ6R284bWU4V2Q5dl9TU3AtQmxHaFNnbUhQd3dHbWJyR2RDWXV3TnU3ekxYZXl5U2hKR2FaRjJzY1gySEl6azJIWnJDMDg1U2tWQzBCdi1oNnI1amxUd2VqYUk3VFZmeWtJbEF5cFh6NXZNWkJ3VmZLcWZ6QUViSDZYSmZwZjIxVjE3SVNjMjNaNnNKNzE1TWN2WjFsZDdJR0Zqa08tanJMVDNHRWJzSlZ2ZmxlaXBvQXlISHI1SmVlbDBn0gGGAkFVX3lxTE5iWjN1UlFjdEpFVmZJWkhlVUQ2MU41VldsYTk5SVdZeUgwOHoxQmotMkJIUi11RFVyRU12ZXpZeXNpR1NFWUxtQkNqQnpHbzhtZThXZDl2X1NTcC1CbEdoU2dtSFB3d0dtYnJHZENZdXdOdTd6TFhleXlTaEpHYVpGMnNjWDJISXprMkhackMwODVTa1ZDMEJ2LWg2cjVqbFR3ZWphSTdUVmZ5a0lsQXlwWHo1dk1aQndWZktxZnpBRWJINlhKZnBmMjFWMTdJU2MyM1o2c0o3MTVNY3ZaMWxkN0lHRmprTy1qckxUM0dFYnNKVnZmbGVpcG9BeUhIcjVKZWVsMGc?oc=5",
+"d": 1797867309,
+"to": "Dalla manovra ai trasporti, la Valle d'Aosta punta su investimenti e innovazione",
+"so": "",
+"lang": "it",
+"seen": 1797874345
 },
 "7709711f9abb": {
 "id": "7709711f9abb",
@@ -13618,6 +13668,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"d7185ea5b9e1": {
+"id": "d7185ea5b9e1",
+"s": "hfblog",
+"u": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+"d": 1797872929,
+"to": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+"so": "",
+"lang": "en",
+"seen": 1797874345
+},
 "d742e308beaf": {
 "id": "d742e308beaf",
 "s": "ilpost",
@@ -14644,6 +14704,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "scienza"
+},
+"e93dad7ab594": {
+"id": "e93dad7ab594",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIZVIyYTVVV3lTU0t0alhTeXZCQnpwYUVKZ3Z2OHZXTWhUaHJodlRmRk11cWw0cjdTM01aTWdxWWI5TU5xTm9PZGd4cFpiS1VBQU9sdFJmSTRwdkF5aFhqTzVPTkNOc3MtUEpQVENMX1VCQjA?oc=5",
+"d": 1797873165,
+"to": "Why higher rates might pack less punch for corporate America",
+"so": "",
+"lang": "en",
+"seen": 1797874345
 },
 "e968b26852f7": {
 "id": "e968b26852f7",
