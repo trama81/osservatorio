@@ -3028,6 +3028,16 @@
 "seen": 1797777646,
 "ac": "fisco"
 },
+"999792732e8e": {
+"id": "999792732e8e",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/associazioni-venatorie-scrivono-a-mattarella-riconoscere-la-parte-rurale-del-paese_3db6a236-db8f-43ef-9a9e-a22d247996a1.html",
+"d": 1797860376,
+"to": "Associazioni venatorie scrivono a Mattarella, 'riconoscere la parte rurale del Paese'",
+"so": "Chiedono un richiamo al rispetto nel dibattito sulla riforma della legge per la caccia",
+"lang": "it",
+"seen": 1797861738
+},
 "9aeb6c1a8e9a": {
 "id": "9aeb6c1a8e9a",
 "s": "ivass",
@@ -3329,6 +3339,16 @@
 "t": "Decisioni di politica monetaria della BCE",
 "k": "voto"
 }
+},
+"a98924abe1ad": {
+"id": "a98924abe1ad",
+"s": "mef",
+"u": "http://www.mef.gov.it/agenda-mef?dt=20261221",
+"d": 1797860700,
+"to": "Auguri di Natale del Ministro al contingente GdF in missione Libia, Albania, Montenegro, Tunisia.",
+"so": "",
+"lang": "it",
+"seen": 1797861738
 },
 "aaf56a7cf6f9": {
 "id": "aaf56a7cf6f9",

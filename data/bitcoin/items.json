@@ -743,6 +743,16 @@
 "seen": 1797593707,
 "ac": "policy"
 },
+"18e942346299": {
+"id": "18e942346299",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+"d": 1797861600,
+"to": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+"so": "",
+"lang": "en",
+"seen": 1797861738
+},
 "18ee8d8aeaf9": {
 "id": "18ee8d8aeaf9",
 "s": "bleeping",
@@ -2419,6 +2429,17 @@
 "so": "A missed quorum delayed a vote that could expand capacity for class-share dividends and buybacks at the Bitcoin treasury company. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797773537,
+"ac": "etf"
+},
+"4b0007af11d3": {
+"id": "4b0007af11d3",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797859687,
+"to": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+"so": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+"lang": "en",
+"seen": 1797861738,
 "ac": "etf"
 },
 "4b4996608116": {
@@ -4180,6 +4201,16 @@
 "lang": "en",
 "seen": 1797625037
 },
+"857f8fc366d2": {
+"id": "857f8fc366d2",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/",
+"d": 1797860450,
+"to": "Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
+"so": "A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797861738
+},
 "85a3846f07f3": {
 "id": "85a3846f07f3",
 "s": "hashrateindex",
@@ -5852,6 +5883,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"b9e68d24cae9": {
+"id": "b9e68d24cae9",
+"s": "decrypt",
+"u": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+"d": 1797860136,
+"to": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+"so": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+"lang": "en",
+"seen": 1797861738,
+"ac": "mercato"
 },
 "ba2f5f451199": {
 "id": "ba2f5f451199",
