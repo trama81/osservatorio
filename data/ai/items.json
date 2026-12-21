@@ -270,6 +270,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"03f0f5320e88": {
+"id": "03f0f5320e88",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+"d": 1797881400,
+"to": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+"so": "Pricing will remain the same for both models.",
+"lang": "en",
+"seen": 1797881544,
+"ac": "modelli"
+},
 "04046657de53": {
 "id": "04046657de53",
 "s": "politico",
@@ -4562,6 +4573,16 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
+"4377390698f3": {
+"id": "4377390698f3",
+"s": "hackernews",
+"u": "https://pi.dev/roam",
+"d": 1797872756,
+"to": "Pi Roam",
+"so": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 327 Comments: 104",
+"lang": "en",
+"seen": 1797881544
+},
 "439485f14ad6": {
 "id": "439485f14ad6",
 "s": "simonw",
@@ -6868,6 +6889,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "matematica"
+},
+"667b9dad60c4": {
+"id": "667b9dad60c4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlotN090SkNhT0VoM2o1TklwaHA0R0xBRGFkRUNxOWJLbHdnT05XaDdkdmtnTjVJSFBrcEJxY01DcFBrbFEtTkoyNGtDSlRUMEM3Umk2cWlaeGo4MWxMNC1PaUdLcTJjeTNRdm01VGNGdHF5S0VwT1Q3TVBxNzN6ZGdLSWUycjRfYmt3NVRhd1BBRHBSTWlpc1RIUHdIZHdMaFctQWt1aHhtbmdjT3pvaVBFSGNtNVht?oc=5",
+"d": 1797875921,
+"to": "Settore chip sottotono a Wall Street con ok Senato USA a stretta export",
+"so": "",
+"lang": "it",
+"seen": 1797881544
 },
 "66a22631f353": {
 "id": "66a22631f353",

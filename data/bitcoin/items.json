@@ -202,6 +202,16 @@
 "lang": "en",
 "seen": 1797593960
 },
+"0937d29aa705": {
+"id": "0937d29aa705",
+"s": "decrypt",
+"u": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+"d": 1797879663,
+"to": "Top 10 Best-Performing Crypto Assets of 2026",
+"so": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+"lang": "en",
+"seen": 1797881544
+},
 "094ce3aecce7": {
 "id": "094ce3aecce7",
 "s": "criptovaluta",
@@ -3528,6 +3538,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"676c42a65623": {
+"id": "676c42a65623",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
+"d": 1797880200,
+"to": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
+"so": "A Dec. 18 SEC staff letter addresses a proposed two-way conversion that would let eligible investors keep the same shares, voting rights and rights to distributions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797881544
+},
 "68528779bab4": {
 "id": "68528779bab4",
 "s": "criptovaluta",
@@ -4835,6 +4855,17 @@
 "lang": "en",
 "seen": 1797669143
 },
+"8fc9ec433883": {
+"id": "8fc9ec433883",
+"s": "hashrateindex",
+"u": "https://hashrateindex.com/blog/hashrate-index-roundup-december-21-2026/",
+"d": 1797880655,
+"to": "Hashrate Index Roundup (December 21, 2026)",
+"so": "Your weekly mining metrics.",
+"lang": "en",
+"seen": 1797881544,
+"ac": "mining"
+},
 "90137c6a9b94": {
 "id": "90137c6a9b94",
 "s": "delving",
@@ -5742,6 +5773,17 @@
 "so": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797593707
+},
+"aa581eef09c3": {
+"id": "aa581eef09c3",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/security-cryptographic-design-considerations-for-pq-ai/3898",
+"d": 1797881365,
+"to": "Security/cryptographic design considerations for PQ/AI",
+"so": "i think usually things get clearer and conversations faster and more productive, if people crystalize and articulate their requirements, input assumptions, and architectural considerations.",
+"lang": "en",
+"seen": 1797881544,
+"ac": "protocollo"
 },
 "aaab1943d124": {
 "id": "aaab1943d124",
