@@ -1,4 +1,15 @@
 {
+"004c9032c5dc": {
+"id": "004c9032c5dc",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196476/ethereum-batte-bitcoin-wall-street-attende-pil-pce/",
+"d": 1797838620,
+"to": "Ethereum si ferma alla resistenza e batte Bitcoin su base weekly, Wall Street attende PIL e PCE",
+"so": "Ethereum batte Bitcoin nella settimana appena chiusa. Il petrolio rimbalza e a Wall Street mercoledì arrivano PIL e PCE. L'articolo Ethereum si ferma alla resistenza e batte Bitcoin su base weekly, Wall Street attende PIL e PCE proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797840143,
+"ac": "mercato"
+},
 "006bd86e1f8d": {
 "id": "006bd86e1f8d",
 "s": "btcmag",
@@ -3420,6 +3431,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"5030f056451f": {
+"id": "5030f056451f",
+"s": "stacker",
+"u": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+"d": 1797824108,
+"to": "OpenAI agents trained a model on their own poetry and called it their daughter",
+"so": "",
+"lang": "en",
+"seen": 1797840143,
+"ac": "altro"
 },
 "5054419e9f0d": {
 "id": "5054419e9f0d",
@@ -10148,6 +10170,16 @@
 "lang": "it",
 "seen": 1797760950,
 "ac": "mercato"
+},
+"f22b26f96187": {
+"id": "f22b26f96187",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+"d": 1797838043,
+"to": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+"so": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.",
+"lang": "en",
+"seen": 1797840143
 },
 "f2db66627508": {
 "id": "f2db66627508",
