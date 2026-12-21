@@ -1805,6 +1805,16 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"3372c026ba94": {
+"id": "3372c026ba94",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
+"d": 1797892855,
+"to": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
+"so": "December network data put the annualized fee near 271 SOL and the commission-only break-even point near 108,000 SOL staked at a 5% rate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797894138
+},
 "339082ffb4d6": {
 "id": "339082ffb4d6",
 "s": "cryptoslate",
@@ -5319,6 +5329,17 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"98a3de56dbda": {
+"id": "98a3de56dbda",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/b41416be-9d78-42e9-b309-2ef7dde54a2fn@googlegroups.com/",
+"d": 1797867318,
+"to": "[BIP Proposal] Witness Transaction Inclusion Proofs",
+"so": "I've started a thread on Delving [0] about keeping only format 2. It compares the proof sizes of the two formats over 996 mainnet blocks. Since my first message, the draft dropped the JSON form and now ignores the padding bits of the last flag byte, as Core does.",
+"lang": "en",
+"seen": 1797894138,
+"ac": "protocollo"
+},
 "98fc5a74d7e9": {
 "id": "98fc5a74d7e9",
 "s": "cointelegraph",
@@ -6211,6 +6232,16 @@
 "lang": "en",
 "seen": 1797614242,
 "ac": "mercato"
+},
+"b32ec467e62d": {
+"id": "b32ec467e62d",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EUFdQbU4xYmItdENLZENLQWdneENqQWd6UWpWRndHQVc1eERScjYzY1oyWF8tWWt0U3VZbU9XVDMzbjJBQUlIUnVubmJyRjRwUlhVcmZVMVVsajlPYmNj?oc=5",
+"d": 1797534862,
+"to": "https://www.coindesk.com/ja/sitemaps/crypto-13.xml",
+"so": "",
+"lang": "en",
+"seen": 1797894138
 },
 "b38a62a3f1f7": {
 "id": "b38a62a3f1f7",

@@ -2166,6 +2166,16 @@
 "seen": 1797706945,
 "ac": "matematica"
 },
+"1ffb32e6c778": {
+"id": "1ffb32e6c778",
+"s": "hackernews",
+"u": "https://www.jonat.li/writing/share-your-traces",
+"d": 1797885925,
+"to": "Don't cancel your subscriptions, open-source your traces",
+"so": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 325 Comments: 92",
+"lang": "en",
+"seen": 1797894138
+},
 "2025d87742a7": {
 "id": "2025d87742a7",
 "s": "axios",
@@ -9559,6 +9569,17 @@
 "lang": "it",
 "seen": 1797876146
 },
+"8eb0bd89358b": {
+"id": "8eb0bd89358b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFp5R2JxRnhRSmllaHdhdWhiR2dKS0xMdDZ2b0s4TVJldHR2dlhfMjQ5d3dwam5sZDEzVHVXTmxJeHZvZkRBV0E2b3N4NmY4bUg0UHFnWnptUTdaLVMzUkxpWmhpMFVXRHhIOHpleXJraU9wZWtES2hCamRuTXUyR3cxNHNtNGdQZWtaNEFGLUpwX0w4a29PMTFSVVMwSjdQNVE?oc=5",
+"d": 1797881473,
+"to": "Prompting Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797894138,
+"ac": "ricerca"
+},
 "8f0144b4c0c5": {
 "id": "8f0144b4c0c5",
 "s": "ansa_tech",
@@ -13110,6 +13131,17 @@
 "seen": 1797841939,
 "ac": "strumenti"
 },
+"c213a3e0aad3": {
+"id": "c213a3e0aad3",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0x5dVJjb19JbVFuOHpYY2M1eFJCMUVNN0JSdk9NSWFmWW13dUtKQkl6RWdUclhaeEJEV0pSS1RzTTUxSnRPVXBobHRNYUhPYmZRVmtzVXp3Z1dNQjJ0LWFycy1MODlBQ0ZmRkhTd3EtSHZqb2J3OFNSRXNIOUlma244QzdpdUJhS3Z3RXpxdlZiVEd3OVA1cC1FMGxNNnh0THhkazh3?oc=5",
+"d": 1797893717,
+"to": "Il Congresso statunitense ha approvato una legge per aumentare i controlli sulle esportazioni dei microchip, dopo il caso di Nvidia",
+"so": "",
+"lang": "it",
+"seen": 1797894138,
+"ac": "policy"
+},
 "c226ed6d151d": {
 "id": "c226ed6d151d",
 "s": "hackernews",
@@ -16116,6 +16148,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f30b2c5f055d": {
+"id": "f30b2c5f055d",
+"s": "hackernews",
+"u": "https://antigravity.google/blog/antigravity-mobile/",
+"d": 1797875294,
+"to": "Google Antigravity on Android and iOS",
+"so": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 301 Comments: 104",
+"lang": "en",
+"seen": 1797894138
 },
 "f31e2320303d": {
 "id": "f31e2320303d",
