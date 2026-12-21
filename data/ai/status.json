@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 36,
+  "n": 37,
   "ok": true
  },
  "importai": {
@@ -134,7 +134,7 @@
  "mistral": {
   "down": null,
   "err": null,
-  "n": 90,
+  "n": 89,
   "ok": true
  },
  "mitnews": {
@@ -182,7 +182,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 21,
   "ok": true
  },
  "politico": {
@@ -216,10 +216,10 @@
   "ok": true
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1797838367,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,

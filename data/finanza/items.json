@@ -124,6 +124,16 @@
 "lang": "it",
 "seen": 1797687139
 },
+"0435ca46b72d": {
+"id": "0435ca46b72d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-sotto-i-69-euro-sulla-piazza-ttf-di-amsterdam_335ecf9f-1ab1-45e5-874d-bccd0650dea3.html",
+"d": 1797837056,
+"to": "Il gas scende sotto i 69 euro sulla piazza Ttf di Amsterdam",
+"so": "I contratti future sul mese di gennaio cedono il 4,4%. Venerdì era a 70",
+"lang": "it",
+"seen": 1797838367
+},
 "04b44131a868": {
 "id": "04b44131a868",
 "s": "milano_finanza",
@@ -1049,6 +1059,16 @@
 "seen": 1797681748,
 "ac": "macro"
 },
+"2633b752a312": {
+"id": "2633b752a312",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/prezzo-delloro-in-calo-spot-scambiato-a-3.649-dollari_5c890428-7c9d-45e4-9116-7a08f23bdfd7.html",
+"d": 1797837541,
+"to": "Prezzo dell'oro in calo, Spot scambiato a 3.649 dollari",
+"so": "La quotazione scende dello 0,21%",
+"lang": "it",
+"seen": 1797838367
+},
 "265150cb8e7f": {
 "id": "265150cb8e7f",
 "s": "sole",
@@ -1964,6 +1984,16 @@
 "seen": 1797683539,
 "ac": "casa"
 },
+"4a3d100ccd8e": {
+"id": "4a3d100ccd8e",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/prezzo-del-petrolio-in-lieve-rialzo-wti-a-8083-dollari_95429cef-25f2-4770-80a5-3dc938ef462a.html",
+"d": 1797836965,
+"to": "Prezzo del petrolio in lieve rialzo, Wti a 80,83 dollari",
+"so": "Brent passa di mano a 90,13 dollari al barile",
+"lang": "it",
+"seen": 1797838367
+},
 "4bc4f8bce9a1": {
 "id": "4bc4f8bce9a1",
 "s": "ivass",
@@ -2176,6 +2206,16 @@
 "seen": 1797708744,
 "ac": "altro"
 },
+"51d087e42d18": {
+"id": "51d087e42d18",
+"s": "altroconsumo",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVdBMFlFdjJyNnBQbHF1RFl6UTZNQWxQa1dhckdPaklSZmhhb1NNWEg1cnVicFJTOHZQS0hMQnRWRmdMOU5rOG1fbFZIcTg4U0NhSHlaYlFVSzZGLUVGR0JoNzNLTThMN3YzWVlMZ003WlpZQXpFQTRvWWV4QmJvNg?oc=5",
+"d": 1797612989,
+"to": "Spin Master: la crescita si fa attendere",
+"so": "",
+"lang": "it",
+"seen": 1797838367
+},
 "52126878d5d1": {
 "id": "52126878d5d1",
 "s": "quifinanza",
@@ -2290,6 +2330,17 @@
 "lang": "it",
 "seen": 1797814943,
 "ac": "altro"
+},
+"5668c20aab45": {
+"id": "5668c20aab45",
+"s": "altroconsumo",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFl4ZzBOWk5mbUJ6YlNPZVh1NlM2OE12aWRSMkNIdFE4ZEJBTV84M2dXQXFkY280cXV0NkcyckxXNGJwS0tQMFJwdTgxY3BkVjZicHJOazdySld1ejRkWGEtRUwxQ2VCR3JSY1pmaGJQRFp6aExxUFZPV1RscmhWd01idTZBRGs?oc=5",
+"d": 1797837792,
+"to": "Mercati finanziari 21-25 dicembre: Nuovi indici, rally di Babbo Natale",
+"so": "",
+"lang": "it",
+"seen": 1797838367,
+"ac": ""
 },
 "568759e0106d": {
 "id": "568759e0106d",
@@ -3680,6 +3731,16 @@
 "seen": 1797764560,
 "ac": "casa"
 },
+"84b3da3e7ba9": {
+"id": "84b3da3e7ba9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/euro-poco-mosso-scambiato-a-10682-dollari_492f44bc-6486-451e-8cb7-115c4fbf2bb1.html",
+"d": 1797836525,
+"to": "Euro poco mosso, scambiato a 1,0682 dollari",
+"so": "La moneta unica passa di mano a 172,93 yen",
+"lang": "it",
+"seen": 1797838367
+},
 "84d58f1aaae8": {
 "id": "84d58f1aaae8",
 "s": "ansa_economia",
@@ -4905,6 +4966,16 @@
 "so": "Questioni di economia e finanza N. 1091 - \"I costi della compliance normativa per le imprese\", di Andrea Cintolesi, Sauro Mocetti e Giacomo Roma. \"La regolamentazione, essenziale per correggere fallimenti di mercato e perseguire obiettivi di interesse pubblico, può generare oneri amministrativi che gravano sugli operatori economici\".",
 "lang": "it",
 "seen": 1797681748
+},
+"ad70b13126cd": {
+"id": "ad70b13126cd",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/bff-approva-piano-e-aumento-da-400-milioni-a-cerberus-fino-al-299_ba966dfc-ea73-441d-8e65-c935a645f911.html",
+"d": 1797837856,
+"to": "Bff approva piano e aumento da 400 milioni, a Cerberus fino al 29,9%",
+"so": "Con l'aumento riservato entrano anche Jc Flower al 14,9% e Amco al 9,9%",
+"lang": "it",
+"seen": 1797838367
 },
 "ada60a3c4208": {
 "id": "ada60a3c4208",

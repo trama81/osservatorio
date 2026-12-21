@@ -2,25 +2,25 @@
  "altroconsumo": {
   "down": null,
   "err": null,
-  "n": 15,
+  "n": 16,
   "ok": true
  },
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 11,
+  "n": 16,
   "ok": true
  },
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 11,
+  "n": 15,
   "ok": true
  },
  "consob": {
   "down": null,
   "err": null,
-  "n": 25,
+  "n": 26,
   "ok": true
  },
  "covip": {
@@ -50,7 +50,7 @@
  "ivass": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 10,
   "ok": true
  },
  "mef": {

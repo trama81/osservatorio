@@ -9592,6 +9592,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"e2943dc45fc3": {
+"id": "e2943dc45fc3",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
+"d": 1797838226,
+"to": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+"so": "I’ve set out to analyze the SHRINCS-with-fixed-key + ECC-with-HD-keys combination, from the perspective of HD features and PQ safety. Assumptions: The outputs are based on P2MR, with two distinct spending leaves (one for SHRINCS, one for ECC), according to the current “Waystone” proposal [1].",
+"lang": "en",
+"seen": 1797838367,
+"ac": "protocollo"
+},
 "e2f5b0c8406b": {
 "id": "e2f5b0c8406b",
 "s": "theblock",
