@@ -3766,6 +3766,16 @@
 "lang": "en",
 "seen": 1797613342
 },
+"2161dd935b8d": {
+"id": "2161dd935b8d",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ09LRlV5UUtQTlpoQnpLVWlYOWRxVEFoVmFRVXVBSm5PNXRSLWNUVnQzaHRtUEtfc3NEaG93eTlsZHFVSnR5Z2hiQjBEZTRHMkZuZ2hpdzJFUDFIa093ODkwMWduRHNoM1Z3cW1hZzBWRFJYSHoyU0pDcEV6bzdlS1NmMWdHYlU1VHI3eFltMDVFblJoYlRIMlNxWGJDRXM?oc=5",
+"d": 1797500936,
+"to": "Com’è che l’Italia mantiene il segreto sulle armi date all’Ucraina",
+"so": "",
+"lang": "it",
+"seen": 1797823952
+},
 "2161ea3d7257": {
 "id": "2161ea3d7257",
 "s": "anthropic",
@@ -10084,6 +10094,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"5afbd5626cca": {
+"id": "5afbd5626cca",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVXVmQ2JrNllneF9jQUVTTk5KakNNSWVuSUg5THBmNWgxM25vdVZsOEQtUUZqdFB6SVp3UWNXV1hJbWxMX2lVa2kxZE9ZT05RMUtkZUM1bjQ4S3M3TUZOUUVNQWpVeElMcElNRHNzUlNiYlk3U1hReFBOQi1hNl9uUmdWdDM5YWZhRmxwa1ZqR2FtalE?oc=5",
+"d": 1797750000,
+"to": "Ukraine set for EU bid despite ‘all the challenges,’ says farm minister",
+"so": "",
+"lang": "en",
+"seen": 1797823952
+},
 "5b08f1191efa": {
 "id": "5b08f1191efa",
 "s": "hackernews",
@@ -11338,6 +11358,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797624143
+},
+"68314804d8e3": {
+"id": "68314804d8e3",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcldhSzVQaGVlOGJKbC1BNjJIZ0toQk42QTVUQ0RSTGk0VTNuN1RKNXJVN3ZLNHVnWHBBR3ZzbkJKNWtZUnZYaFVpc2RCX19wWVFQcWV2WVJndkthY19pTk5OVEJ2djhRYmZNcFI4XzNqRjV5N0kwZGZLRnM5Y2Z6UWNJd1prXzFSTVp4UDFwejQ?oc=5",
+"d": 1797822000,
+"to": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+"so": "",
+"lang": "en",
+"seen": 1797823952
 },
 "6839e72f6983": {
 "id": "6839e72f6983",
@@ -12664,6 +12694,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797814943
+},
+"751f72a1a484": {
+"id": "751f72a1a484",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFd3c3bEVGQlc5eXdUQks3T3FkbFprSGFSS0Z3Nzl5S3RVVjQwZHVIV1VYY1Z0dzByRTRVVHN4SkNUREJYME1uR2w2NkpvNUpiTVFvNFBJRU05ZG5JZ1YtQ1BIclQ?oc=5",
+"d": 1797819869,
+"to": "Business / Sales Essentials Accreditation issued by Mistral AI to Marco Marescia",
+"so": "",
+"lang": "en",
+"seen": 1797823952,
+"ac": "business"
 },
 "7541aeeb3414": {
 "id": "7541aeeb3414",
@@ -14997,6 +15038,16 @@
 "lang": "en",
 "seen": 1797652946,
 "ac": "business"
+},
+"8d756623da60": {
+"id": "8d756623da60",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT2haeUQ1TXZQNl8zYWI5Z2F3LXpkc1AyVnR6SkFSdTh0NnF4d2lneWZJUkM5OGZRRjgwOXUzeldXNHJkQnk0TmJ6SFNXNWpQaVRNWjZkWjJ5dUZGMlJyd3IxN010WFpaNllUMVF3eDdaMmdfQjBmVVlaYjVKMl9KU3dscUtOaWg5MlJmZE94NElMY0k?oc=5",
+"d": 1797786000,
+"to": "Europe’s US charm offensive faces reality check",
+"so": "",
+"lang": "en",
+"seen": 1797823952
 },
 "8dbddbec8e9f": {
 "id": "8dbddbec8e9f",
@@ -17881,6 +17932,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"a93e991505fd": {
+"id": "a93e991505fd",
+"s": "hackernews",
+"u": "https://verne.sh/goodbye-anthropic/",
+"d": 1797810636,
+"to": "Goodbye, Anthropic",
+"so": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 349 Comments: 189",
+"lang": "en",
+"seen": 1797823952,
+"ac": "societa"
+},
 "a96eaad49d60": {
 "id": "a96eaad49d60",
 "s": "artificialanalysis",
@@ -17955,6 +18017,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"a9ff6284f667": {
+"id": "a9ff6284f667",
+"s": "wsj",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZG1qcE1tekNWZVM1bnQ2NGdFeDNoRXh3aDFCZmdqQXg3OUczLW9waFllTTJsNGRpc3ZrQlRJRzZUT1lWT1NYcms4ME82VS1TN0lLS1F6ZFNMV0pYN0RvZXRlVThILTdidm5qcnRUdVNLa3c0R01tQ0F5Z1BSVU4wS3pXMWNjR29jWmJRZU13UkxwWDZ5TmwxSGtR?oc=5",
+"d": 1797822098,
+"to": "What Turns Americans Into Entrepreneurs",
+"so": "",
+"lang": "en",
+"seen": 1797823952
 },
 "aa0d81f00cf0": {
 "id": "aa0d81f00cf0",
@@ -19761,6 +19833,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "robotica"
+},
+"ba6c1ebe2a92": {
+"id": "ba6c1ebe2a92",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2dkNWpMYnNDT2xxQmExa3pBVmM0NGhWUXlTc19UWWJ4QlRwTFdUNmJfaHNEVWxDbUdPOWxVUlBocTJpam03RzlaaVVpYTgzZWRHVFFZMy14Ql9wZnpDbEtJSDE0bnU1dk1ZNTByZVZpSlBPWVBOOFBBUnNGYVRVbXd6czlZbWJYbE16Tzh6SUFXTVJoUTZNTXdtODlDS1hXbFgyMnRiMUpOQzVQ?oc=5",
+"d": 1797570000,
+"to": "Turkey’s Russian-built nuclear power plant plagued by delays and equipment shortages",
+"so": "",
+"lang": "en",
+"seen": 1797823952
 },
 "ba90e727b76f": {
 "id": "ba90e727b76f",
@@ -25410,6 +25492,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"edf3baa333ae": {
+"id": "edf3baa333ae",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUFFkLUMxeXM2V1djXzltd04zeE8yOHdfZzQzVXNIVkZ6R1NuUnRrdXVrMXZ5MDNBVGxkMmgxQloyV09Sdzg1dTFWRzlCUkJjVWUtOHloOUVhdDhhRVhTbGxlY1M4ZjRlaEVmdXE1UTU5OVBWcXRjMUVkQlVhLUUxdXd0WUVuT0Zib0xIVU9sZ05MakJFZlJYTlZDczk0dWtVMjN1NTRGQQ?oc=5",
+"d": 1797760800,
+"to": "Santa bringing smart glasses? Privacy authorities have a warning for you.",
+"so": "",
+"lang": "en",
+"seen": 1797823952
+},
 "ee2c9e8b01e6": {
 "id": "ee2c9e8b01e6",
 "s": "artificialanalysis",
@@ -25450,6 +25542,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797627742
+},
+"ee5eaf47404e": {
+"id": "ee5eaf47404e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0w4c0VDYWRtTjZsWlRkNXpBNHVRd05vaWg5X2tQb1huSW95M0hIbEpzRTZVVnNhY1dveDNBYV9oWTJmaDhiUldWeTBFTmtRaFZWb18yaEVPcTk1bnMtSWZzelpzSU5oQjBfbS12Mjg0d3QweWc5Z29hOUdYRi1jbEZ6djFfN1hoY1g5aDltenc1RExyZUF0VU5DMTI?oc=5",
+"d": 1797732676,
+"to": "Per l’intelligence statunitense dietro l’esplosione in Serbia c’è la Russia",
+"so": "",
+"lang": "it",
+"seen": 1797823952
 },
 "ee6ce3a4a412": {
 "id": "ee6ce3a4a412",
