@@ -2033,6 +2033,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"1f11647ec4fa": {
+"id": "1f11647ec4fa",
+"s": "netflix",
+"u": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+"d": 1797877237,
+"to": "Building a Real-Time Ads Entity Graph",
+"so": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances.",
+"lang": "en",
+"seen": 1797879739
+},
 "1f11d6ddf36f": {
 "id": "1f11d6ddf36f",
 "s": "pagellapolitica",
@@ -7038,6 +7048,16 @@
 "seen": 1797670943,
 "ac": "prodotti"
 },
+"699d5a3ca778": {
+"id": "699d5a3ca778",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TWmxMdG1XMUgxcjJ1TVV0Q2ZpWldkZldMaWFJbFRucDdJNGt4d3hzaDE3VDYzWTRGeWlfMWJRVTNNU2tBRWdLZ1FJaVN6MVdUdnBxQ3d2NXM2THR2MEQyUXNXZ3UtMWVZWFA3VC1wbw?oc=5",
+"d": 1797540971,
+"to": "Share artifacts | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797879739
+},
 "69e8023902a6": {
 "id": "69e8023902a6",
 "s": "ansa_tech",
@@ -7288,6 +7308,16 @@
 "so": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 369 Comments: 96",
 "lang": "en",
 "seen": 1797784339
+},
+"6d8b6e7185a4": {
+"id": "6d8b6e7185a4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR3ZpQmdmQ1VqdjJ3VDhHS0hiRjBkOHNCQm02allzQnkzQWJKUDRETTBmcWdvSEFZemJLc1RZdTdIeG9MU2xIODNOQmx3SWxXU0l5c1lLLW5ySEtjUGhyY1NFaHJhVHRPMmd1N1ktWXp4UllIbVZ2MGMxa0VRODdXdFBxOW1XbldWZ2ozRGFjSHBjTzZfTnlmdmZXaHE2QlFvOE05R3ZFQ3RfNk1zZmk2eEZYbjRndFFJVmdEQVQxWWZtbmwwTnZFdEFkcDdTZ3FydDJVbjlwaURwaXhaZ0xWZmczRjBWamNNYk9DREZWSGprTUdGTzJYVzZxLVZ4UQ?oc=5",
+"d": 1797877680,
+"to": "Bisio e Siani premiati dalla Regione Campania alla vigilia di Bentornati al Sud",
+"so": "",
+"lang": "it",
+"seen": 1797879739
 },
 "6d941193a2c2": {
 "id": "6d941193a2c2",
@@ -8979,6 +9009,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"89b9c6506964": {
+"id": "89b9c6506964",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQZEF2VmtERk8tVHgzM1ljcnJmVFdrUEhPQkgyUEtxdzluOGxWWVZIOENSTGVUeUp2NVRxR3E2bjd6WXRUSGJtQXFqTGdWXzU4R0xXNkxkOEpIdHdVaHpKZGh3R0ZXNnBPYVBzMUdJVXN4Y0lKODNDVThKMTduTEU5ZTJCWlJQaFVoUXRFLWRnRWJpUWdxRklVb0xiUWdLWUc3QnpNZjR2eGV4QzBMdmVyRUZ6aGYyZUhTZE55U19tRnZaSTNoUXctT3Y1eW5neXVneFk4TFpLWnN6M1Y0LXZKc2J4TUdicW93TW4xeXFVNndRSlNnNmxzeHdPMnlqTnVBemZGUERFYjV2UjRyazB2anVqeWdDQ2NaWDNRWDdIdG5XV2tFcTF0VV8xZjRlRDNK0gG2AkFVX3lxTE9fRTVWWDdMMjFqWU9pUVdZRklHemd2X3V5UmV6N29oNi1Lc1hnUTZhRjVXWWhrbkxuX3NDSm1vSm1fUjN5a0VoUjBqRVhOS0J6WUtheFhaZ2FBdnhEY3FwRERxb2F4SFlQMEpzODY3TElqc25jdjEwYnI2S01NZzRLUUlQcDNYc2YzYzRleUdxdmJMalkxWEdzdlBYVmR5NTUzVDBYekk5Qk5nQ0dfVzZ2aUdqMkFVT1RDNElGREZLM1VYd2YxZnozV1FrZ3RxVTJNOW1CcnludXRXb2tSWmlCdnpZcTkxX1BLMVpDT2dCd1c0Qy1OZGVRUGFYYmxSY2pTOHdxV2xKNTlxMzJTbkhsUm1uSmQzZ21ONV9TNUhSV09SUkg4RVJIYmFVZ05FQWhDRExSbUE?oc=5",
+"d": 1797851940,
+"to": "Ateneo Pisa, assistente Ia per orientarsi tra didattica, carriera e tasse",
+"so": "",
+"lang": "it",
+"seen": 1797879739
 },
 "89c4a758fc04": {
 "id": "89c4a758fc04",
@@ -14723,6 +14763,16 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "sicurezza"
+},
+"e6ad9baa59b0": {
+"id": "e6ad9baa59b0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVHBiOTBLRE5ST2V2NTUyNEk1dFM0Vm90RHJ4cGdlLV9zQTRmaE1sMS11N0FwSjZ1cjlkT0prNnFmMTNLQnhvRURpczhzdDFXTDF1akZpd0xIcTN0aEVkM2IzNzZNVHZpZHVwUnNnY2FZeUV4bTRMNG51MXNUSGp2VDJSSDBfVXVzX2dLblNkbklYMUZSRS11R1VFNVBBTXdrbWtYRkgzdFhCUHlsVWtEckc0amN5QXZuTHRJLUlBaW5Wa0lZYklzUmhaOEx4SlktMlZ4ZjNpV1FmaS1mWUc4eUhtaU0tT2JZcld0cUFyc29URUpDR2lHaDRfRdIBgAJBVV95cUxQWVZTTTg4emxmWW9CUDVuZjFRMlUtZV9FQjRBVXdReXNlT18wR0dBWnZhVTNyaDFtRElsN3BSaXQ5bVBoU3NOR3ZrZzVXTV80MGtEM1d2V0ZEVXdqT3VOTzEzai1hRDhmbHhJTl9UUV9BS0RJMlFTNUI3VHluNHJ5N2JuUXBpb25Xc1NZR1VNTW94WW1EaTkzZXllZWZRSWJ0M0dZRV92Q051bEtwRGEza2V4bmJjcWpKNFdPdE5lcG1BbHhPRmRSZ3NLMS1wRnI2MEMxbThJbUpFZjBEWXRfWmFhV2VKbXNiVGpCVmdSSEFUTmstWF85d3AyMDVWQmtX?oc=5",
+"d": 1797877260,
+"to": "Rossi (Civici Marche), soddisfazione per Pompei consigliere provinciale a Macerata",
+"so": "",
+"lang": "it",
+"seen": 1797879739
 },
 "e6bb5c51f314": {
 "id": "e6bb5c51f314",

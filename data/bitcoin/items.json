@@ -1691,6 +1691,16 @@
 "lang": "it",
 "seen": 1797856360
 },
+"31472bf1e922": {
+"id": "31472bf1e922",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+"d": 1797875817,
+"to": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+"so": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.",
+"lang": "en",
+"seen": 1797879739
+},
 "314dc65fdfc9": {
 "id": "314dc65fdfc9",
 "s": "coindesk",
@@ -5056,6 +5066,16 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"9559a4de8ece": {
+"id": "9559a4de8ece",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+"d": 1797876584,
+"to": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+"so": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
+"lang": "en",
+"seen": 1797879739
+},
 "95eaea2d6e4a": {
 "id": "95eaea2d6e4a",
 "s": "criptovaluta",
@@ -5207,6 +5227,16 @@
 "so": "Andiamo alla ricerca dei migliori exchange per il trading a margine sul mercato spot (Margin Trading), valutando regolamentazioni, costi e operatività. L'articolo I 3 Migliori Exchange per Margin Trading del 2027 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797868944
+},
+"9adcd3568737": {
+"id": "9adcd3568737",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+"d": 1797878009,
+"to": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+"so": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.",
+"lang": "en",
+"seen": 1797879739
 },
 "9ae98c7a8222": {
 "id": "9ae98c7a8222",
@@ -7712,6 +7742,16 @@
 "t": "Entrata in vigore tasse sui guadagni non realizzati in Olanda",
 "k": "legge"
 }
+},
+"dfc95b7439e7": {
+"id": "dfc95b7439e7",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+"d": 1797879211,
+"to": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+"so": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
+"lang": "en",
+"seen": 1797879739
 },
 "dfcac6862754": {
 "id": "dfcac6862754",
