@@ -134,6 +134,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"0212fc8afda1": {
+"id": "0212fc8afda1",
+"s": "guardian",
+"u": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+"d": 1797890184,
+"to": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+"so": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to…",
+"lang": "en",
+"seen": 1797890539,
+"ac": "policy"
+},
 "02182dc8d46c": {
 "id": "02182dc8d46c",
 "s": "mitnews",
@@ -4195,6 +4206,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3dba3987313e": {
+"id": "3dba3987313e",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+"d": 1797888940,
+"to": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+"so": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+"lang": "en",
+"seen": 1797890539,
+"ac": "modelli"
+},
 "3e4ed8410ecc": {
 "id": "3e4ed8410ecc",
 "s": "pagellapolitica",
@@ -4912,6 +4934,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"475c4963bde3": {
+"id": "475c4963bde3",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BZTBHd1JOSVhjZy16ZHNhRzA0YXBIUU5OQXRnM29USDJVYUlDWTd3OTBrX2FWOXkzYTZURlNGSDB1Q3V6QWR0Rk8xeWNIVTNxQk1zWHFRbV9ueEFBMlZ3UUNiT2t6Q3k4LXYxQl9laXVlUWI3dnRZRTlpbWd6dw?oc=5",
+"d": 1797888618,
+"to": "Biotech's biggest themes heading into JPM '27",
+"so": "",
+"lang": "en",
+"seen": 1797890539
+},
 "478025550611": {
 "id": "478025550611",
 "s": "hfpapers",
@@ -5599,6 +5631,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"516e5e924a59": {
+"id": "516e5e924a59",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnk3TEEtYVZLS0Z3MHNOeVRSajcyMlBPOU5JQWJnMXJVeHJ0WkRoWkk0SGNVOVdhVzJweC1oV09xUXNjSXUwWk1mRnRHVG1XY1JLYmFWWEhVLXo1TllieWRXWHJyN0hWZmQzWkVoSFpTZHVNYXI0eFVKb0llazJDUEhvcjVoZENlRlVwTA?oc=5",
+"d": 1797888799,
+"to": "Modal CEO on the compute knife-fight, and why he doesn't believe in compute marketplaces",
+"so": "",
+"lang": "en",
+"seen": 1797890539
+},
 "51d656a2ffde": {
 "id": "51d656a2ffde",
 "s": "axios",
@@ -5949,6 +5991,16 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "ricerca"
+},
+"564dbf8d1189": {
+"id": "564dbf8d1189",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xb0VvZFkxdG9pSGlVMEhncGlqX19uNGFGWHU4amgxend4OWo1a1VRdVJUQ0N6NHZxWk9NMUxBZ0VIc3BuUC1qMVJSX0RKUzZNLXhKNE9CQzdKNDRzRjFvVGNsYUJEWVJxWFJlby0yMWdaZ3ZMdFgyQ0RFdDNsR2c?oc=5",
+"d": 1797888559,
+"to": "Carbon removal startup Catharos takes a page from Henry Ford's playbook",
+"so": "",
+"lang": "en",
+"seen": 1797890539
 },
 "565e10c5cd71": {
 "id": "565e10c5cd71",
@@ -6471,6 +6523,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"5d7ca07b6cba": {
+"id": "5d7ca07b6cba",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQelZFVlYzSFhwWjVVc05PMVBvdGw1aWE4dmFLeFBaQzRva1pYeDQ5QlZVUnVQbW50bkNUX1hPMWVub0xZSF9XYzU3VUJ0bmsxaVQtWXZnX3c2Z01nTk9zMHFYdFdGVVZQcUNyb1JPakoxbEY5ajE5SjRaRHhyY3N6Zm8xZTRIT3FldFhzVFFLOWZBNldxSUE?oc=5",
+"d": 1797888499,
+"to": "Private equity's SaaSpocalypse hangover",
+"so": "",
+"lang": "en",
+"seen": 1797890539
 },
 "5d85047cbf15": {
 "id": "5d85047cbf15",
@@ -7039,6 +7101,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"67b5f9bd254a": {
+"id": "67b5f9bd254a",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOajhMR3dJMlNhMmVlMVZSWEpzd2NWaUNzZjYtdy04eUdITXNSR1I0OVV5OEVGUk1BRm1IaER5T3NVR09DNmRWUXFuek1yb3RIQUVacnF1VFc5ZFBHaGF3YXZBOHNkWENDTVktWmVaUjR4dV9TUTBBYVcwVjJyYlZUZnR3?oc=5",
+"d": 1797888922,
+"to": "House sends China chip sales crackdown to Trump's desk",
+"so": "",
+"lang": "en",
+"seen": 1797890539
 },
 "67bc54ac341a": {
 "id": "67bc54ac341a",
@@ -7751,6 +7823,17 @@
 "so": "A vision-language model reading a document is routinely handed a localisation hint - a bounding box from an OCR or layout model upstream, or from an annotator - and treats it as evidence it did not verify.",
 "lang": "en",
 "seen": 1797769943,
+"ac": "sicurezza"
+},
+"70e02b673f88": {
+"id": "70e02b673f88",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+"d": 1797890148,
+"to": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+"so": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+"lang": "en",
+"seen": 1797890539,
 "ac": "sicurezza"
 },
 "7182e293116c": {
@@ -9773,6 +9856,17 @@
 "lang": "it",
 "seen": 1797852742
 },
+"937f66906ced": {
+"id": "937f66906ced",
+"s": "arstechnica",
+"u": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+"d": 1797889478,
+"to": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+"so": "Developers are turning free data export into shareable cards.",
+"lang": "en",
+"seen": 1797890539,
+"ac": "strumenti"
+},
 "939bbc4d90d8": {
 "id": "939bbc4d90d8",
 "s": "nature",
@@ -10061,6 +10155,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"976e8f2b71d2": {
+"id": "976e8f2b71d2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3blBpSElmSENEYnpHSkNROXVqR1FvQnNiakRDVldhdVBFcjBFTVZWdkVwYXdSUlRPcU4xM0lkeWZzWEd4TFRJVkdxWVYyS2hjcmk2Rm1YQ1BtMnRnOHdlbG9UNWRCbDBFSXlzSA?oc=5",
+"d": 1797881275,
+"to": "Claude Opus 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797890539,
+"ac": "modelli"
 },
 "977f790c846a": {
 "id": "977f790c846a",
@@ -11588,6 +11693,17 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
+"ae264f8aac17": {
+"id": "ae264f8aac17",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLTRiMkJPT3EyMV9ISHFuX1Zhc2R2VVVIZHRGdnlySUZjeGFjeXd5Qnl2ME9yaWtQdFpxZ0NzVnZwX2ZjZnVZVVpCV1BXejVfbUdPZTloT3FZdFBvTVhkVWpZOFJyOUxnRjVhRHpGbjhpOHl0dFVScUtqMGNQYlpBVDZpNkdOck1fN3pHSC1rV2tVeDdBUW9mZ2p6REo5TGZUOWdhX19YRDROc09xbDFteXpiaGoxdmZUQVN6Z0tQa3ZwVTVCQUhuekFiUmtNYmczMmpSelNYWVRqdDVQYldZbHd5R1dNNWltclV4YdIB8gFBVV95cUxQTGxNd09oTW55b1JLVW5lMlM2NnBVVGRsZzBCdm45d012UUlPcVhzbER1cU1sRUJzN3NmMThaMVBQQlozRmdneVV2dUNlUk9KWXc2bk8yM2ExWmljWVBvWkxyR0hiczBzQnVLYl9vYW9jdlNxNWdBUk9WSU0wY005a0tjS1N1UjIxZmhuRmhCQjZWa2Nsb3A3RGwzd3RBdmlYTFhndXFJN0t4VHZtX3BNc2lxQ2RsUGhCdURlSDhGZE9Rc0k2d19oZ0FnNU4ta0lnUnQ5aXBESnpJdUpUNG56V21BREFDWmpRM1ZIdlBOampXUQ?oc=5",
+"d": 1797890160,
+"to": "Il Congresso Usa approva i controlli per l'export di chip per l'IA",
+"so": "",
+"lang": "it",
+"seen": 1797890539,
+"ac": "policy"
+},
 "ae312d736ad7": {
 "id": "ae312d736ad7",
 "s": "politico",
@@ -12246,6 +12362,17 @@
 "lang": "en",
 "seen": 1797611542
 },
+"b8cf0e397a1f": {
+"id": "b8cf0e397a1f",
+"s": "hackernews",
+"u": "https://openai.com/index/gpt-ada-physics/",
+"d": 1797861381,
+"to": "GPT-Ada helps physicists make progress on decades-old problems",
+"so": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 299 Comments: 133",
+"lang": "en",
+"seen": 1797890539,
+"ac": "scienza"
+},
 "b8d1f6e8c902": {
 "id": "b8d1f6e8c902",
 "s": "anthropic",
@@ -12350,6 +12477,16 @@
 "lang": "en",
 "seen": 1797676337,
 "ac": "evaluation"
+},
+"b9594a0c4055": {
+"id": "b9594a0c4055",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUotclp3eFhYWE5UeUhrMk5yRWJSZW5MdGZtZ1dLZnBZcG1ZUV9zSXVBNmFLb1NjcmJKZ3czQ05ndEFWRHJkZTVRLTlYZE5JSVZFQXRIM1lIeWtrTWF3bGVJaVNES2E1eTNPM0lXcG1VWl9DOUpmY2U2cG8zaHlvbnJxakRqcGo3d3dV?oc=5",
+"d": 1797645099,
+"to": "How can I create and manage projects? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797890539
 },
 "b998739adf02": {
 "id": "b998739adf02",
