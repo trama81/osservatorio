@@ -4466,6 +4466,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"41bb4c6582c4": {
+"id": "41bb4c6582c4",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5",
+"d": 1797875855,
+"to": "Anthropic’s alignment training interventions",
+"so": "",
+"lang": "en",
+"seen": 1797885148,
+"ac": "sicurezza"
+},
 "42212285139a": {
 "id": "42212285139a",
 "s": "politico",
@@ -7703,6 +7714,16 @@
 "k": "aggiornamento"
 }
 },
+"71cca59d6958": {
+"id": "71cca59d6958",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+"d": 1797884871,
+"to": "Datasette Files (Datasette Advent Day 21)",
+"so": "",
+"lang": "en",
+"seen": 1797885148
+},
 "7269235ed2cd": {
 "id": "7269235ed2cd",
 "s": "googleai",
@@ -10029,6 +10050,16 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"996e1b165de6": {
+"id": "996e1b165de6",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTbHp2aWIxN2tIRnZxNWJyc3dmV2lMQmd0RzlwMllRakdHc1F6d2lLMm15bThzRDRlWTRmZ0wwOWkyNkY1M1E?oc=5",
+"d": 1797879668,
+"to": "GPT-Ada",
+"so": "",
+"lang": "en",
+"seen": 1797885148
+},
 "99b93f3e1098": {
 "id": "99b93f3e1098",
 "s": "openai",
@@ -10986,6 +11017,16 @@
 "seen": 1797676337,
 "ac": "ricerca"
 },
+"a81f60136005": {
+"id": "a81f60136005",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyeFBhd3NkQXJsUV9wSTVwZzJsQ0hteDlYQ0lBLWR6T3JoREdyNG82VVRaY21XbFNLcUIzcmlRTFp0S2ZzR0VUeU9n?oc=5",
+"d": 1797669654,
+"to": "POLITICO",
+"so": "",
+"lang": "en",
+"seen": 1797885148
+},
 "a822198e439c": {
 "id": "a822198e439c",
 "s": "ansa_tech",
@@ -11563,6 +11604,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b0e7b232a28f": {
+"id": "b0e7b232a28f",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+"d": 1797884087,
+"to": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+"so": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+"lang": "en",
+"seen": 1797885148,
+"ac": "business"
 },
 "b0f389a7373e": {
 "id": "b0f389a7373e",
@@ -12639,6 +12691,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797876146
+},
+"c06a6952ba5b": {
+"id": "c06a6952ba5b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYTGZFbUlFYWFzOFZwLU5YUXJEZUZUVUxpTEZrQVNUb2JhSGNXSUJqLWVnT2k4TTVYYVM5Ty16ZTlmT2tUZ0pWbjdqcHpvTW9VWUxr?oc=5",
+"d": 1797875251,
+"to": "Training process",
+"so": "",
+"lang": "en",
+"seen": 1797885148,
+"ac": "ricerca"
 },
 "c082269cff0e": {
 "id": "c082269cff0e",
@@ -14445,6 +14508,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"de6449b8e581": {
+"id": "de6449b8e581",
+"s": "hackernews",
+"u": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+"d": 1797876274,
+"to": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+"so": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 376 Comments: 213",
+"lang": "en",
+"seen": 1797885148
+},
 "dee85004bd7f": {
 "id": "dee85004bd7f",
 "s": "guardian",
@@ -15542,6 +15615,17 @@
 "lang": "en",
 "seen": 1797764560,
 "ac": "prodotti"
+},
+"efc1ef40747e": {
+"id": "efc1ef40747e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxTXZseTF4cWRDRXdERGtCNzhHWmdjOVB6RGhSdHRSaFo1SWZaTHB6RGpXdmtqZlpuT3RkSk1HNjBmcE1uQXZzWjVQbnZ6Nm9vX1dR?oc=5",
+"d": 1797875974,
+"to": "Claude’s Constitution",
+"so": "",
+"lang": "en",
+"seen": 1797885148,
+"ac": "sicurezza"
 },
 "eff079ded6a3": {
 "id": "eff079ded6a3",

@@ -2910,6 +2910,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5242f6f7b8bb": {
+"id": "5242f6f7b8bb",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGtiUTVSME1fTGhrRkdXUkJ3SzNxaW85c3ZqTHB1c2M4OXFvWXN4NC1tTzZyZ2UxeExJMmdQSmJDVV9LcE1hazdCazR6cHM2d2JNTEVMa1RkeUhYQjdqR1Z3WjU5UmowbGMtM3FSN1gtbmJWMXVGSHZUdTk3V1MzSWh6bFFnLUNuSm15OWs2Q3dhcnZCaEt0WGx6SDlmYlNoUTI3MGhlU2lNRFl1SEQtVw?oc=5",
+"d": 1797882712,
+"to": "How tokenization reshapes the capital markets; AI agents start trading for retail | CoinDesk Videos",
+"so": "",
+"lang": "en",
+"seen": 1797885148
+},
 "5276f906dc4f": {
 "id": "5276f906dc4f",
 "s": "thn",
@@ -3002,6 +3012,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "governance"
+},
+"54b4ccca9c96": {
+"id": "54b4ccca9c96",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196611/bitcoin-cash-fork-satoshi-nakamoto/",
+"d": 1797882900,
+"to": "Adam Back: lo spostamento dei Bitcoin di Satoshi sarà come ai tempi di BCH",
+"so": "Adam Back torna sul possibile risveglio dei Bitcoin di Satoshi Nakamoto e ricorda quanto accaduto durante il fork di Bitcoin Cash del 2017. L'articolo Adam Back: lo spostamento dei Bitcoin di Satoshi sarà come ai tempi di BCH proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797885148,
+"ac": "mercato"
 },
 "54bd13788b36": {
 "id": "54bd13788b36",
@@ -6088,6 +6109,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797620542
+},
+"b2ec9573283b": {
+"id": "b2ec9573283b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/decentralized-ai-takes-aim-at-big-techs-computing-advantage-with-deepseek-experiment/",
+"d": 1797884411,
+"to": "Decentralized AI takes aim at Big Tech’s computing advantage with DeepSeek experiment",
+"so": "Pluralis Research served DeepSeek V4 Pro over the public internet, with one slow link dragging out the wait for longer prompts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797885148
 },
 "b3010038e9e5": {
 "id": "b3010038e9e5",
