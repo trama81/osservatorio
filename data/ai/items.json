@@ -2058,6 +2058,17 @@
 "lang": "en",
 "seen": 1797638541
 },
+"11f4219ee8c0": {
+"id": "11f4219ee8c0",
+"s": "mistral",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMUllUFdINlpNZGZSTm8yNG9PQlltNlo4eXRYN3VlZVdtRWVqektUZGNFd1pRTW9udVk0c0ROSjFvWm1fOURIZDQ2eWs5OVEwU1NWX2VYd1R4eVFRYW95OGpqT3F0bkJqMUdhSHpoYkdobW95eWV0VTV2elpJY2g3R1NhamVhekoxWWY0R19ZM3pFNlhFN0lIX1pCQUFvdFF6QUVJX3ZRRlJXRHNCZkhSRmRhRQ?oc=5",
+"d": 1796828810,
+"to": "As an admin on Team plan or Enterprise, do I have company-wide controls?",
+"so": "",
+"lang": "en",
+"seen": 1797827541,
+"ac": "strumenti"
+},
 "121212270c06": {
 "id": "121212270c06",
 "s": "nyt",
@@ -4047,6 +4058,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"249fe3cdae14": {
+"id": "249fe3cdae14",
+"s": "artificialanalysis",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWh4NHNMWFlCVnhYbDliWVpGQXpZQ01kSjhjTGI0MlBHdUVwYkpBekdEMW93NXEyR3hib19HQ3UzNDRXM1I5Y3l5Qi1GaEJGV0VQUzVaVTFSNVRNNFJhQk1GWnQ3dUhxZ3dZNVVvNk1KYlFDUWFUY25BN3NRT3p6OFZ3?oc=5",
+"d": 1796679920,
+"to": "MiMo-V2.6-Pro vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison",
+"so": "",
+"lang": "en",
+"seen": 1797827541
+},
 "24a695083ba5": {
 "id": "24a695083ba5",
 "s": "nyt",
@@ -4909,6 +4930,16 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "ricerca"
+},
+"2ca4f11ddfdd": {
+"id": "2ca4f11ddfdd",
+"s": "nyt",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWE3NV9TSUM3cW9xSVlGMUlJSm5UUkFXOXhaeWV4dTFXbThfX2YwRmpUREhHWFJuYU56eU10NWxSRlBDUXBoQjQ2bktqcFFvaXEwLTNUazVlUUpDV2J4T2Y2cHNJR29FQjRzajA2R2lhWXJOWGJxV3pSdmFLSTQzeVk3dE01S0lvdXB4dER5Rm1hb0JUZ256b3dn?oc=5",
+"d": 1797674412,
+"to": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+"so": "",
+"lang": "en",
+"seen": 1797827541
 },
 "2caeab0d1c20": {
 "id": "2caeab0d1c20",
@@ -8918,6 +8949,16 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"511604a8f67e": {
+"id": "511604a8f67e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNjZUYnJVOTlYdEtqcFRaR2lBdFpVZU5vTHl1VnlkanB0angzLWJKVlpuVEd2NjFoX0pPZFVidThuNkJqTmxrN1pSR2xiSnV3aHpjQldRbFlUdWY1eEMyS3czdGl0SUdLMHFzbGNpeGZCSlRCZ2ppc2FxdTBTSWo3VEMxOGFrdkU?oc=5",
+"d": 1797472768,
+"to": "Un colpo di artiglieria israeliano ha ucciso quattro peacekeeper dell’ONU in Siria",
+"so": "",
+"lang": "it",
+"seen": 1797827541
+},
 "51d656a2ffde": {
 "id": "51d656a2ffde",
 "s": "axios",
@@ -10765,6 +10806,16 @@
 "lang": "en",
 "seen": 1797798739
 },
+"622d9b664abb": {
+"id": "622d9b664abb",
+"s": "reuters",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+"d": 1797819854,
+"to": "Dollar retreats from highs as traders prepare to stand down for holidays",
+"so": "",
+"lang": "en",
+"seen": 1797827541
+},
 "625c6e676eff": {
 "id": "625c6e676eff",
 "s": "artificialanalysis",
@@ -12292,6 +12343,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"708d1046f034": {
+"id": "708d1046f034",
+"s": "hackernews",
+"u": "https://twitter.com/hanoverr56/status/2134663585133412667",
+"d": 1797814208,
+"to": "Anthropic's developer backlash has officially broken a GitHub record",
+"so": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 293 Comments: 149",
+"lang": "en",
+"seen": 1797827541,
+"ac": "strumenti"
 },
 "709e4d9194d0": {
 "id": "709e4d9194d0",
@@ -25189,6 +25251,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797712338
+},
+"eac6358bcb59": {
+"id": "eac6358bcb59",
+"s": "hackernews",
+"u": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+"d": 1797813677,
+"to": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+"so": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 294 Comments: 84",
+"lang": "en",
+"seen": 1797827541,
+"ac": "sicurezza"
 },
 "eaebacb5fe9d": {
 "id": "eaebacb5fe9d",
