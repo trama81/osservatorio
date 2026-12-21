@@ -391,6 +391,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0709c648c56e": {
+"id": "0709c648c56e",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+"d": 1797876335,
+"to": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+"so": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+"lang": "en",
+"seen": 1797877939,
+"ac": "modelli"
+},
 "0723d7c23b78": {
 "id": "0723d7c23b78",
 "s": "hfpapers",
@@ -2603,6 +2614,17 @@
 "lang": "it",
 "seen": 1797859943
 },
+"26f65af84593": {
+"id": "26f65af84593",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+"d": 1797876817,
+"to": "Another AI employee leaves Google over frontier pacing concerns",
+"so": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+"lang": "en",
+"seen": 1797877939,
+"ac": "sicurezza"
+},
 "26ffa5fc38c9": {
 "id": "26ffa5fc38c9",
 "s": "anthropic",
@@ -4475,6 +4497,17 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "strumenti"
+},
+"42c75c0a1f3d": {
+"id": "42c75c0a1f3d",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+"d": 1797876202,
+"to": "Updating Claude’s constitution",
+"so": "",
+"lang": "en",
+"seen": 1797877939,
+"ac": "sicurezza"
 },
 "42e75c4eeacc": {
 "id": "42e75c4eeacc",
@@ -7150,6 +7183,17 @@
 "lang": "it",
 "seen": 1797841939
 },
+"6c336884bc29": {
+"id": "6c336884bc29",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeEJWOS1YRUtjaVdROWdjbDUtRk1aNmNQV241c1dWa295UlZBRkJjRjVaam9qb3JTWU50QWx2OTE1VWNUVkh1Q1RDazRhRWFBV2ZhczhveGYyME5TR1lJa3NwQktPc2ctMXVQaTdrMkZsTHVwSThSY09CSUdxVUNyMHlQNlJtZEFfaHhEZFZWM0o3aTZYek1YSllITlZGNUtEaUI0NmIwLVNxM2ZaeFJBclNtMDczR2xnNk9xUzMtUnNOeWh6YmpZUWRzOUU5aUFRcnBYSWNYUEJjbU80Y2tWR0FjdTFnNG96UFAxbm11OVRjSlFjSGFCejNVZXRhbm_SAYQCQVVfeXFMT0FtbnM1NXNLS0FRNjh4bjhNX2t3TnlKUEpIWXhoT3FpZ0pxaTVmdHVEbG0zWXZfVzRmNVgyWHExTzExeVdFYy1YYzhFMTZfcVlMNVBFRjE3TkUyVTJNNTJ3aUhCN05JMllxbjNTNHBYT19oTkQyVkwydzl4dThUYVZCVExuZUFRZ2FFNEcwcW94V0xJUkhkeDRXX2JzZnl2VktDWEQxZVlHQmd0TDBsaHRvaC1KMllxOUM1Z2hoel9qOFRIQU5UckxzR0w1S0hTM3gtNDVjb2t1NDlqMDJaa0h6d2JpSGpFOHdLYWJyVHpIekRYWTVZUzRFdkZqUTJVYjZuZmc?oc=5",
+"d": 1797876180,
+"to": "Intelligenza artificiale a misura d'uomo, a Jesi il comitato scientifico di Human AI",
+"so": "",
+"lang": "it",
+"seen": 1797877939,
+"ac": "societa"
+},
 "6c68edb83f2a": {
 "id": "6c68edb83f2a",
 "s": "mitnews",
@@ -7952,6 +7996,16 @@
 "seen": 1797706945,
 "ac": "strumenti"
 },
+"779f1e39733b": {
+"id": "779f1e39733b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS25GRmlZeURvYXRCQi1EaVhadmFycm9yWUV2bFM5NUNfVXp6eXFlWWFobTZFdFdYVDctd1lJY0g2dVdlS1dkMXNqc09XVFlqd2M4VU0wbHU2ZGxUbjVWUHJBNVdiRmtDYWFmRko5VTUtSElIRGljM3FrdHZNZTQ0NE8yU0luRVhUN1ZES25LSTkxRmJMLVFENGdrTHFTamNzX2tNYmdjT2RHcWFRRFFkUDh4V21aazNQaHQtNndjc180YzRYQkdrQXJ1NXB5ZWR2blBwdnA1X2diUVZRdVhmVFhyYXo0cHBGY0dDbdIB8gFBVV95cUxPRTBkWWFaLWxsZUhEWnFzUGtMTENSVndST1ZHc2xHRU9yTGN5SU9LQmpXal9PVVFlbUEzZlN2elgyTjU0cGFMME0xZkFxX2xvdFFCNC04MlU5aEx5bVpuLWZyRmdKR29OakhRNGZ4bkUweTNCSTFSdzVCZGRnbHFHV0R4amNyUDVxc29zTVZpRHBOZldsMzJsSGlld2RUdVlfcklaRlkwUnpoQmpKZzF0Sk8yT3ZscUNjMGZUMFJOcTU0TndYUjIxWHgtb19UZVVwRXF2SnNsVmdzWDF6emFtRHA4RnZHMkMtTXlITHNpX1VPZw?oc=5",
+"d": 1797876060,
+"to": "A Grottammare dal Presepe Vivente alla Befana, tutti gli eventi delle feste in città",
+"so": "",
+"lang": "it",
+"seen": 1797877939
+},
 "77b29d4cb375": {
 "id": "77b29d4cb375",
 "s": "hackernews",
@@ -8438,6 +8492,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"7efcbf6f8b1b": {
+"id": "7efcbf6f8b1b",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTFvTkNNOFVrekV6aS0zdEJJQTlIbzl3aVFWNk16MFppRnpHTlhJbHhESVZWQnJVUEQ5YW9qcDkwYzZMYmFHU09YMXlKN0VFUmQ0a1BaREhmcXl4eU44QnNMY2hVLUpfWERoNlRUeHVvRk8yaG5IdWlzY1Q5ZXZYY1Fsc3RibHF3X1paWjZjUS1tZw?oc=5",
+"d": 1797877080,
+"to": "German carolers won’t sing for new far-right leader",
+"so": "",
+"lang": "en",
+"seen": 1797877939
 },
 "7f236d16536b": {
 "id": "7f236d16536b",
@@ -10333,6 +10397,17 @@
 "seen": 1797841939,
 "ac": "sicurezza"
 },
+"a1a890e0b687": {
+"id": "a1a890e0b687",
+"s": "hfblog",
+"u": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+"d": 1797876759,
+"to": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+"so": "",
+"lang": "en",
+"seen": 1797877939,
+"ac": "strumenti"
+},
 "a1d4a6e3259d": {
 "id": "a1d4a6e3259d",
 "s": "ansa_tech",
@@ -11203,6 +11278,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797861738
+},
+"adc105042b09": {
+"id": "adc105042b09",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+"d": 1797877541,
+"to": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+"so": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding In Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety researchers are increasingly being heard.",
+"lang": "en",
+"seen": 1797877939,
+"ac": "societa"
 },
 "ae0a19c6982b": {
 "id": "ae0a19c6982b",
