@@ -8,13 +8,13 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 15,
+  "n": 14,
   "ok": true
  },
  "consob": {
   "down": null,
   "err": null,
-  "n": 24,
+  "n": 21,
   "ok": true
  },
  "covip": {

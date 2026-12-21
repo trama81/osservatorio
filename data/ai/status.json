@@ -8,7 +8,7 @@
  "ansa_tech": {
   "down": null,
   "err": null,
-  "n": 43,
+  "n": 100,
   "ok": true
  },
  "anthropic": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 44,
+  "n": 43,
   "ok": true
  },
  "importai": {
