@@ -2007,6 +2007,17 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"3f4f9570cdb3": {
+"id": "3f4f9570cdb3",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKUzZVdGNFakx3YzhXdDZoZ1pxRnZxS2hnaml5SVYzSDZ5VzNMdjlnVjFCeTZ1VW9ORExGVFFIZmV6dG5WRF9KWjY0WkhGdk1TRzF5VXZpaGdKZ2JFZ3JDMENuRWpnSWxpR1JNS04tNUY3ZEM0cmZoVFZLZ2VKUQ?oc=5",
+"d": 1797863394,
+"to": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
+"so": "",
+"lang": "en",
+"seen": 1797863540,
+"ac": "etf"
+},
 "3f7cfb7c7d37": {
 "id": "3f7cfb7c7d37",
 "s": "thn",
@@ -3223,6 +3234,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"6327e56f34f2": {
+"id": "6327e56f34f2",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40U2hGUjJPaEZQY05DZXgxaW1Od3c0ZWRSTjdZWDhrU0hneGYtRzRJbWRRVGd6eF9TbGpoMHhHMU5KMVdqQTRsZGlHVFN3d2c?oc=5",
+"d": 1797860049,
+"to": "ESMA Notification -",
+"so": "",
+"lang": "en",
+"seen": 1797863540
+},
 "6407fb73647a": {
 "id": "6407fb73647a",
 "s": "bleeping",
@@ -4396,6 +4417,17 @@
 "lang": "en",
 "seen": 1797813137,
 "ac": "mercato"
+},
+"8ae148f23c0f": {
+"id": "8ae148f23c0f",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDNPVkRnREZBdTZwbldiaWFoekFBa2hEdGdQSUkwczVLQ3gwWTNqVk9CeUoyQXpXU3RqSWxQOTZYQjRXR3N5ek5NcEw5YU5QVTY0TkE0TjluMVVWM3NQdmJNU2NlaHNZT05Odkp5YXp3NnVPOW1Wa28tdnc0VzVuam42ZUt0d3hrT0xNcHI4YnZSb3lqRmZqY2p3WXFwMURRVmJTX3RDQm82T2MxVEpqWUtRMk1wc1o5OW1XeU5zQ1BZOWxfWGtZLQ?oc=5",
+"d": 1797861570,
+"to": "Bitcoin developers explore a cheaper way to shield BTC from quantum attacks",
+"so": "",
+"lang": "en",
+"seen": 1797863540,
+"ac": "sicurezza"
 },
 "8b11da33e620": {
 "id": "8b11da33e620",
@@ -6907,6 +6939,16 @@
 "so": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account?",
 "lang": "en",
 "seen": 1797595023
+},
+"d2313824ebd3": {
+"id": "d2313824ebd3",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZl9tbUlGSExDZkVQNEVkSjZGVlRIbHBnTGw3bWp2Y2haaHY0cmpRYUhfcS1HUWI0a3RfMkVvb2ZxdmgxTjNzeDRRVU51YTNSTHJGOUl1c3cySFhQc3l3SUJValJtcGFnb05xRFVZNDljblBEWnI5cnJmMHpIYlUySENnUmU4YTJYSGlFSTFmaUNoZw?oc=5",
+"d": 1797863189,
+"to": "MMF stress test parameters now available -",
+"so": "",
+"lang": "en",
+"seen": 1797863540
 },
 "d261e0da22a5": {
 "id": "d261e0da22a5",

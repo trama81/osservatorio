@@ -1334,6 +1334,17 @@
 "k": "scadenza"
 }
 },
+"44a578ea122b": {
+"id": "44a578ea122b",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY09RTEhlZTc4ZUJpR0x4bU8tV090TDF5REQ1MlIwRy02Q0EtaU1RMXZtOHFpLTItSjBBZFNDcE9DYjJxRUVHM1FfSExkbFZQTndnX25pOGc4eEtqcDlzMkFxQVBNdllsbHNzaXJLODQwZDQyYmdxWExnWHJLNG4zVXdHb3hxZEVYVF9oVk5oZ05IY3hFN3pBNG9qUC1iQjdack1MbWV1dHdRYS1PQ01ac2t5TnpZcVZTenkxYzBqSEsxVTc4RjRybjdBY1dwZFNieUtia1YzNElBS1NzUWloVlNjaGRkUlB2akdwcWV3?oc=5",
+"d": 1797408000,
+"to": "COMUNICAZIONE DIFFUSA AL MERCATO DA PININFARINA SPA PER CONTO DI PF HOLDINGS BV",
+"so": "",
+"lang": "it",
+"seen": 1797863540,
+"ac": "tutela"
+},
 "45321387f309": {
 "id": "45321387f309",
 "s": "inps",
@@ -1727,6 +1738,16 @@
 "seen": 1797681748,
 "ac": "risparmio"
 },
+"5892037591b6": {
+"id": "5892037591b6",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.determinazione-del-saggio-degli-interessi-legali-per-il-2027.html",
+"d": 1797854400,
+"to": "Determinazione del saggio degli interessi legali per il 2027",
+"so": "",
+"lang": "it",
+"seen": 1797863540
+},
 "58de6e3f16e4": {
 "id": "58de6e3f16e4",
 "s": "quifinanza",
@@ -2091,6 +2112,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "macro"
+},
+"6f187d82b765": {
+"id": "6f187d82b765",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.conclusi-gli-incontri-di-sensibilizzazione-e-azione-dell-istituto.html",
+"d": 1797854400,
+"to": "Conclusi gli incontri di sensibilizzazione e azione dell'Istituto",
+"so": "",
+"lang": "it",
+"seen": 1797863540
 },
 "6f4108460007": {
 "id": "6f4108460007",
@@ -4438,6 +4469,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "pensioni"
+},
+"e2dd209c5bf0": {
+"id": "e2dd209c5bf0",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.nuove-informazioni-disponibili-per-lo-skillbot-welforyou.html",
+"d": 1797854400,
+"to": "Nuove informazioni disponibili per lo SkillBOT WelForYou",
+"so": "",
+"lang": "it",
+"seen": 1797863540
 },
 "e30d91e00c43": {
 "id": "e30d91e00c43",

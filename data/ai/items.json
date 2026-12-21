@@ -1355,6 +1355,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"161319e6b534": {
+"id": "161319e6b534",
+"s": "openai",
+"u": "https://openai.com/index/gpt-ada-physics",
+"d": 1797832800,
+"to": "GPT-Ada helps physicists make progress on decades-old problems",
+"so": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+"lang": "en",
+"seen": 1797863540,
+"ac": "scienza"
+},
 "1647a1fffd14": {
 "id": "1647a1fffd14",
 "s": "ansa_tech",
@@ -7008,6 +7019,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "robotica"
+},
+"6c6bf9729b70": {
+"id": "6c6bf9729b70",
+"s": "openai",
+"u": "https://openai.com/index/voyager",
+"d": 1797861600,
+"to": "Introducing OpenAI Voyager",
+"so": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+"lang": "en",
+"seen": 1797863540,
+"ac": "strumenti"
 },
 "6c7d117aaa8b": {
 "id": "6c7d117aaa8b",
@@ -15311,6 +15333,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"f63c4d8b71c5": {
+"id": "f63c4d8b71c5",
+"s": "openai",
+"u": "https://openai.com/index/next-generation-game-development",
+"d": 1797831840,
+"to": "The next generation of game development",
+"so": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+"lang": "en",
+"seen": 1797863540,
+"ac": "media"
+},
 "f65bec287a64": {
 "id": "f65bec287a64",
 "s": "anthropic",
@@ -15810,6 +15843,17 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "ricerca"
+},
+"fea60fa75978": {
+"id": "fea60fa75978",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnh3QkRMZmVqN25Lb2J0SHhjS0lRYmpYLWFaaUNZRGpzU3lzMFpYdmR6SGdyTWFmZjZLRFZCUElfNWotSk0zQ0pyZ0JmZEFfaHZWNFFkUjFldV9fZWs2UEdjelZXUEpLenFOUEdFTG9JMnh4MlAwUlQwRVZKMnFaR0dSaXp3Z0E?oc=5",
+"d": 1797863207,
+"to": "I grandi affari di Nvidia nel sud-est asiatico",
+"so": "",
+"lang": "it",
+"seen": 1797863540,
+"ac": "business"
 },
 "fef13349e093": {
 "id": "fef13349e093",
