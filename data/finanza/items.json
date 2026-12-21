@@ -1044,6 +1044,17 @@
 "seen": 1797841939,
 "ac": "investimenti"
 },
+"3b4d6a9b2326": {
+"id": "3b4d6a9b2326",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/confindustria-inflazione-alta-e-tassi-in-rialzo-economia-quasi-ferma_5bb420e1-7bf1-4e7f-bf40-d1c93f698382.html",
+"d": 1797845011,
+"to": "Confindustria: 'Inflazione alta e tassi in rialzo, economia quasi ferma'",
+"so": "'Il Pil italiano atteso fiacco anche nel quarto trimestre'",
+"lang": "it",
+"seen": 1797845561,
+"ac": "macro"
+},
 "3b7e7573c524": {
 "id": "3b7e7573c524",
 "s": "economiapertutti",
@@ -1775,6 +1786,16 @@
 "seen": 1797687139,
 "ac": "risparmio"
 },
+"65a47a28c3cf": {
+"id": "65a47a28c3cf",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Gara-a-procedura-aperta-ai-sensi-del-Codice-per-laffidamento-di-un-Accordo-Quadro-per-la-fornitura-di-personal-computer-portatili-e-servizi-connessi-per-le-Pubbliche-Amministrazioni-ID-3051-CIG-Lotto-1-BE58BE2F1F/",
+"d": 1797842896,
+"to": "Gara a procedura aperta ai sensi del Codice, per l’affidamento di un Accordo Quadro per la fornitura di personal computer portatili e servizi connessi per le Pubbliche Amministrazioni – ID 3051 [CIG: Lotto 1 BE58BE2F1F]",
+"so": "",
+"lang": "it",
+"seen": 1797845561
+},
 "6609cbd3f515": {
 "id": "6609cbd3f515",
 "s": "mef",
@@ -2250,6 +2271,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"8151fb467896": {
+"id": "8151fb467896",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/ad-ansaldo-energia-tre-progetti-in-germania-per-nuova-capacita_ca184917-24a2-4b0f-b5eb-2b12b1bc78f5.html",
+"d": 1797844031,
+"to": "Ad Ansaldo Energia tre progetti in Germania per nuova capacità",
+"so": "Per una generazione complessiva di 2 gigawatt",
+"lang": "it",
+"seen": 1797845561
+},
 "81e1f97e2419": {
 "id": "81e1f97e2419",
 "s": "quifinanza",
@@ -2344,6 +2375,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"84b1a2a51b4d": {
+"id": "84b1a2a51b4d",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/bandi-e-concorsi/concorso-agenzia-entrate-400-posti-lombardia-requisiti-domanda/1028639/",
+"d": 1797844731,
+"to": "Concorso Agenzia delle Entrate, 400 posti in Lombardia: requisiti e domanda",
+"so": "",
+"lang": "it",
+"seen": 1797845561
 },
 "84b3da3e7ba9": {
 "id": "84b3da3e7ba9",
@@ -3115,6 +3156,16 @@
 "so": "Con l'aumento riservato entrano anche Jc Flower al 14,9% e Amco al 9,9%",
 "lang": "it",
 "seen": 1797838367
+},
+"adfce53c3433": {
+"id": "adfce53c3433",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/21/corte-dei-conti-gestione-consob-2023-2025-in-sostanziale-equilibrio-economico_62a35d3c-c322-43ce-ae84-4d1d7db6fe26.html",
+"d": 1797845130,
+"to": "Corte dei Conti, gestione Consob 2023-2025 in sostanziale equilibrio economico",
+"so": "Magistrati, bene interventi modernizzazione. Serve norma per armonizzare nomine vertici",
+"lang": "it",
+"seen": 1797845561
 },
 "ae69f40ee3ed": {
 "id": "ae69f40ee3ed",
