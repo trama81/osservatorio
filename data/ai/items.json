@@ -1066,6 +1066,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"121d1155007e": {
+"id": "121d1155007e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTDJuNWkwOVNvcWJMY1U1Sm5CQ1UxSnZqWndQRllobGNJR1g3ejVMOURodUJJeUt5SF9VaVJUdm1obXlyckt2T0tZYWdkQUgxcWRfdHVPRlR5XzJYV0dIcjltT0s5U2JXOF9PYmphc1E3WlJhcTI1anBZeGtKUUttTEx6VGxGTUp4d1BMRjVrRUpiTDJBaGJTTmpLcE56bVdGS1E2Z3ZJREFiYjRwLVFRYWVVcDZEVms3OVdlbnFZM18xeG5vR3I3cmhFRDFjb1FneXgwR1BpMzBMOTVMSmxCTFBFS09TbUJfNEtVaVZHc2c2YV9FemFpYV9jYlluQ3FDT0FN?oc=5",
+"d": 1797691020,
+"to": "++ Meloni rinnova il Comitato di bioetica, Vescovi confermato presidente, entra Tamaro ++",
+"so": "",
+"lang": "it",
+"seen": 1797856360
+},
 "1225d117e0cb": {
 "id": "1225d117e0cb",
 "s": "anthropic",
@@ -1106,6 +1116,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"12ce2ce351f0": {
+"id": "12ce2ce351f0",
+"s": "arstechnica",
+"u": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+"d": 1797854451,
+"to": "“The answer is no”: What comes next after Americans voted against data centers?",
+"so": "Big AI questions loom for 2027 after Americans beat back data centers.",
+"lang": "en",
+"seen": 1797856360,
+"ac": "societa"
 },
 "13174d0e824e": {
 "id": "13174d0e824e",
@@ -1207,6 +1228,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797663741
+},
+"14bf4e1d96ce": {
+"id": "14bf4e1d96ce",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY0RMVEh1bXpvLXpNNXB2TnNZUWpKQ1M1LTdnbU44OWIycC05UEZCOVVoZHJHYUZMWHA0bVFvUGpHVHUyZVlCV1oyUVBILV9RQkh4OEJ5eHBqMXU2WmU3ZFBLemlIOXYxR1ljeVZ0aVFlN3ZBci0xSU5FVHhLYmxZcVZNR25SczVKT1JzVXZzVWZhUWRtV1ZwYWQ2ZEZLU3pkdEZPT2FFX042cFA3Nnd5S3h2RXJxVlB4eG1FLXdXeFZMdmhDUk5tVw?oc=5",
+"d": 1797851156,
+"to": "Commissione UE valuterà proposta di acquisizione di Hugging Face da parte di NVIDIA",
+"so": "",
+"lang": "it",
+"seen": 1797856360,
+"ac": "policy"
 },
 "14c1ef38b746": {
 "id": "14c1ef38b746",
@@ -5171,6 +5203,16 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"4f7e52462092": {
+"id": "4f7e52462092",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTVBETVVYdmJhX3F5RE1uNmdsb3BMMnVMQmdBc19ZZXB4NF8xRWtiQ0VaWWVSNnRxT0tMOF9YSXZCSE9GV3p4Q1BQcnJ2R3FlU3k1T09kXzVEeU5KR2pjd3UwNmI1bWg4N3VnSnBzS2xFZmx4eldaZy1TZi1ubk5EMk43U2hVMVNjWnhJ?oc=5",
+"d": 1797637050,
+"to": "How do I pay for my Claude API usage? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797856360
+},
 "4fd2cc89ad01": {
 "id": "4fd2cc89ad01",
 "s": "hfblog",
@@ -6108,6 +6150,16 @@
 "so": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 365 Comments: 42",
 "lang": "en",
 "seen": 1797760950
+},
+"5d2d132902bf": {
+"id": "5d2d132902bf",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMERmYmVFaXdDVjh1N3dhdk1yQjNVZGdTYjRDQlZBVl9ObE5kc3JURXJrWGVzblVQM2t3SkNCVDhIcE5UUTN6S2ZOUS11ZlF0aEgwWmloZXU5YzFlNmdmNkVWdExPS3ByOXZWdGtCdDk2d0lRclZsTkR3M3p3eWhIbDN0YkFSWUh3NHlwZTdzUHloQ2FaTklvQW9yaU0yMEhBZk1IaDBhbUU4eWdlTXQtZVhKcWlGaGQ0dGQ1TTFmQXpadjVtNnJXdmJmQTBPZ0FuVGJCeTZrVjhCWEpGRWpEdml4ejI2UFNJYU1BWEs1RWpQM1AxYVF2TENPSlpYNzdfQWNndXhzTEMzeGItaXRxT3N30gGXAkFVX3lxTFBSMHItMlFUQkYyNU9XenUtLUlzSlpKVkxrOU1UNmp1UC1wZmFyTWxIc2dCTzdiNWx4WlBscjJHOXdobGFhSEFKRF9RajcyN2ZNMWpHcDhHZVlzanVpb1ZnRXBwWllESmpMVE9DRXZHM1hPNjl4djJaRzRKYXlfTHZ4b240eWY5VjVKRndZdm56U21URHpITUt1ZmZ2a1hZSEkwUl9hX04ycmZGRHJTdUZhSTVteXBRZFZhWC1kUFpZS2lVRGJvd0tPRnRyWWZlVkdOaGNBUERSbkh3UjR1cEZhRnUyUlFjNHhuZ3BGZUJrZFpTN0hOTnNfRGloTnNwQXp2dFQwcF9PTFVlYnE1U29vaUVZN1FMWQ?oc=5",
+"d": 1797691380,
+"to": "Meloni rinnova il Comitato di bioetica, entra Susanna Tamaro",
+"so": "",
+"lang": "it",
+"seen": 1797856360
 },
 "5d4063a54447": {
 "id": "5d4063a54447",
@@ -13022,6 +13074,16 @@
 "seen": 1797598342,
 "ac": "media"
 },
+"d44017d0ca1c": {
+"id": "d44017d0ca1c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZ0NYVkM2RGN4N19ydXBiS2dmUWV5ckV2UE81RVRTZ1BxUzFOaDdwNXVqRm80ZmNQenczc2NKZlJYTkpZdnRzUmN2aThBVEJHaDBnRUpyU3IwVWhPMTFVMk5VcmU5Rk1vQUlVaGgzVlVvQnY4TjY5aC1abzcxb1ZpZmxMazZ1VlFrRktZdHd4YjdkN2ZsbW1hTkxSSnpPbS1DQy1KcVpfYUhaN0hsbVdXaDl4ZFVUY2k3U2VYTUlyZUZSeU1LNHQxS1R6NXp2aGYwaUFrZHR2RTVXMlVkbHdTSUNSSVB1azJyMm1GNjhjTThrQUNBWVZYV2JldkVJODlnYzlVOGNpZHlLQnFBM1Z5bzRya2NJaVIt0gGeAkFVX3lxTE5tNzZzSTdVcjdxbk1kdVRkQzVZM3JlU3RDU1BSUVdsS1JsSU1mYllpamV2MFg2amZuY0tIaFRqTjB5eUE4cV9QSDlTOEVrbzNNQjFEZHVWUTZ0ZnZ1NUNRT000cnEwcVl6UEd4dk9JNGF4OE9ib2dOclZ4WmMxQ0JmVkNRT0FzTnQzSVltT2tfVkltRl9HOHNMTldCN1ozTFNoZjJzVVdOWTRXYjVRUVkzS3M1ZFA4ekN0d3daQjQxS1BKMXdyQ1hQc2xlS3BTWnVURGJEQjFYeU4wR01jc3BGVVU3bUdvOUZFaGZIUTgtUDBSTFZkUlFRbHk3cDM2YVJTaXRjYm9WUGhNNWlFckZJY0tWc05lc3d5bFRyRFE?oc=5",
+"d": 1797663720,
+"to": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono",
+"so": "",
+"lang": "it",
+"seen": 1797856360
+},
 "d455134b350e": {
 "id": "d455134b350e",
 "s": "latentspace",
@@ -14229,6 +14291,16 @@
 "seen": 1797621439,
 "ac": "policy"
 },
+"e99919155bc6": {
+"id": "e99919155bc6",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWFhwLURtV20zOEJ1aVI3VnUwRDJ3VWE0VUJjUjBlUkpmVUlaYjMwNUhKT0JHbjhmT1BsOENJM0hIMTAwbHM2NkZtdzl6UU9JaEFGUHlCTk9rVFBjaVp4dUJDNDd6TXQ4eFB6djEzMzF2ZWo2S0ctZHEzV2VhRVUwRA?oc=5",
+"d": 1797852040,
+"to": "The 10 biggest Cleveland stories of 2026",
+"so": "",
+"lang": "en",
+"seen": 1797856360
+},
 "e9e709dd7903": {
 "id": "e9e709dd7903",
 "s": "openai",
@@ -14629,6 +14701,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"ef676d38f15d": {
+"id": "ef676d38f15d",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPYWNUWTlXcDJDUHhTbnc4STZYdnN0X3NlRVVHLXc0V1RSSHFlYWZUakpXamQwWS1wOHVITFlmM09WRHJCRmw2amYtVFhVNHhlTXRObllJdEJybDF0clRBaHhPN3lrY0hu?oc=5",
+"d": 1797855595,
+"to": "Wall Street's word of the year",
+"so": "",
+"lang": "en",
+"seen": 1797856360
 },
 "ef8b2414e8b7": {
 "id": "ef8b2414e8b7",
@@ -15145,6 +15227,16 @@
 "t": "Summit UE rimandato al prossimo anno",
 "k": "conferenza"
 }
+},
+"f84bb71e14b2": {
+"id": "f84bb71e14b2",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFlkdDh4MjN5aWxOeEljSHE3S24wN1dGVkltTjVfaURuVU5neElONHpsaWItNkQwVVJpYkY3WkFNbkdISS0wTHZHNVNJb3pQYkdEZ1ZsZ29WRG1vQS1wRGJJUElUSjBIMWdkOW8wZVEwekRNd0FBcHJhUHVoZWJ2WA?oc=5",
+"d": 1797854380,
+"to": "School payments fintech Clad lands up to $100M in debt",
+"so": "",
+"lang": "en",
+"seen": 1797856360
 },
 "f854db43dae2": {
 "id": "f854db43dae2",
