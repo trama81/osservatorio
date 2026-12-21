@@ -18,7 +18,6 @@
     {"id": "decrypt", "name": "Decrypt", "badge": "DEC", "site": "decrypt.co", "url": "https://decrypt.co/feed", "genre": "media", "lang": "en", "filter": true, "cap": 4},
     {"id": "cointelegraph", "name": "Cointelegraph", "badge": "CT", "site": "cointelegraph.com", "url": "https://cointelegraph.com/rss/tag/bitcoin", "genre": "media", "lang": "en", "filter": true, "cap": 5},
     {"id": "cryptoslate", "name": "CryptoSlate", "badge": "CS", "site": "cryptoslate.com", "url": "https://cryptoslate.com/feed/", "genre": "media", "lang": "en", "filter": true, "cap": 4},
-    {"id": "cryptonomist", "name": "The Cryptonomist", "badge": "TC", "site": "it.cryptonomist.ch", "url": "https://it.cryptonomist.ch/feed/", "genre": "media", "lang": "it", "filter": true, "cap": 4},
     {"id": "criptovaluta", "name": "Criptovaluta.it", "badge": "CV", "site": "criptovaluta.it", "url": "https://www.criptovaluta.it/feed", "genre": "media", "lang": "it", "filter": true, "cap": 3},
     {"id": "thn", "name": "The Hacker News", "badge": "THN", "site": "thehackernews.com", "url": "https://feeds.feedburner.com/TheHackersNews", "genre": "media", "lang": "en", "filter": true, "cap": 3, "boost": 1},
     {"id": "bleeping", "name": "BleepingComputer", "badge": "BC", "site": "bleepingcomputer.com", "url": "https://news.google.com/rss/search?q=site:bleepingcomputer.com+(bitcoin+OR+crypto+OR+wallet)+when:7d&hl=en-US&gl=US&ceid=US:en", "genre": "media", "lang": "en", "filter": true, "cap": 3, "boost": 1, "gnews": true},
@@ -33,7 +32,6 @@
     {"id": "esma", "name": "ESMA", "badge": "ESMA", "site": "esma.europa.eu", "url": "https://news.google.com/rss/search?q=site:esma.europa.eu+(crypto+OR+MiCA)+when:30d&hl=en-US&gl=US&ceid=US:en", "genre": "istituzioni", "lang": "en", "filter": true, "cap": 2, "gnews": true, "relevance": "broad"},
     {"id": "consob", "name": "Consob", "badge": "CNSB", "site": "consob.it", "url": "https://news.google.com/rss/search?q=site:consob.it+(cripto+OR+crypto+OR+MiCA)+when:30d&hl=it&gl=IT&ceid=IT:it", "genre": "istituzioni", "lang": "it", "filter": true, "cap": 2, "gnews": true, "relevance": "broad"},
     {"id": "bancaditalia", "name": "Banca d'Italia", "badge": "BdI", "site": "bancaditalia.it", "url": "https://news.google.com/rss/search?q=site:bancaditalia.it+(cripto+OR+crypto+OR+bitcoin)+when:30d&hl=it&gl=IT&ceid=IT:it", "genre": "istituzioni", "lang": "it", "filter": true, "cap": 2, "gnews": true, "relevance": "broad"},
-    {"id": "stacker", "name": "Stacker News", "badge": "SN", "site": "stacker.news", "url": "https://stacker.news/rss", "genre": "community", "lang": "en", "filter": false, "cap": 3},
     {"id": "hackernews", "name": "Hacker News", "badge": "HN", "site": "news.ycombinator.com", "url": "https://hnrss.org/newest?q=bitcoin&points=50", "genre": "community", "lang": "en", "filter": true, "cap": 2, "timeout": 60}
   ]
 }

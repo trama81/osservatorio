@@ -461,6 +461,10 @@ def merge(T, fetched):
         a["to"] = re.sub(r"^(\s*(re|fwd?)\s*:\s*)+", "", a["to"], flags=re.I)
         a["to"] = a["to"].translate(DASHES)
         so = a.get("so", "")
+        # residui tecnici: allegati della mailing list, hash delle release di Bitcoin Core
+        so = re.sub(r"\[-- ?Attachment[^\]]*--\]\s*", "", so, flags=re.I)
+        so = re.sub(r"Tree-SHA512:\s*[0-9a-f]{16,}\s*", "", so, flags=re.I).strip()
+        a["so"] = so
         if len(so) < 25 or norm(so).startswith(norm(a["to"])[:40]):
             a["so"] = ""
     # rimuove fuori finestra o sorgenti eliminate

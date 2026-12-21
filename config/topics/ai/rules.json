@@ -53,10 +53,9 @@
       "why": "Pagina di servizio o documentazione"
     },
     {
-      "rx": "^(use|move|connect|create|edit|compare|organize|organise|dictate|set up|configure|manage|log in|export|find|choose|enable|install|get started|slides$|limits$)\\b|^(present|automate|does claude|how does|what is|can i)\\b| - [a-z0-9-]+\\.mistral\\.ai$|status$",
+      "rx": "^(use|move|connect|create|edit|compare|organize|organise|dictate|set up|configure|manage|log in|export|find|choose|enable|install|get started|slides$|limits$)\\b|^(present|automate|does claude|how does|what is|can i)\\b|status$",
       "src": [
-        "anthropic",
-        "mistral"
+        "anthropic"
       ],
       "why": "Pagina di servizio o documentazione"
     },
