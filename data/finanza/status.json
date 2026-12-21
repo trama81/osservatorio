@@ -1,14 +1,8 @@
 {
- "altroconsumo": {
-  "down": null,
-  "err": null,
-  "n": 16,
-  "ok": true
- },
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 18,
+  "n": 22,
   "ok": true
  },
  "bancaditalia": {
@@ -20,13 +14,13 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 21,
+  "n": 24,
   "ok": true
  },
  "covip": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 2,
   "ok": true
  },
  "ecb": {
@@ -35,10 +29,22 @@
   "n": 15,
   "ok": true
  },
+ "economiapertutti": {
+  "down": null,
+  "err": null,
+  "n": 31,
+  "ok": true
+ },
  "fiscooggi": {
   "down": null,
   "err": null,
   "n": 52,
+  "ok": true
+ },
+ "ilpost_economia": {
+  "down": null,
+  "err": null,
+  "n": 10,
   "ok": true
  },
  "inps": {
@@ -59,22 +65,10 @@
   "n": 10,
   "ok": true
  },
- "milano_finanza": {
-  "down": null,
-  "err": null,
-  "n": 100,
-  "ok": true
- },
  "quifinanza": {
   "down": null,
   "err": null,
   "n": 60,
-  "ok": true
- },
- "sole": {
-  "down": null,
-  "err": null,
-  "n": 100,
   "ok": true
  }
 }

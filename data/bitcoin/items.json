@@ -21,27 +21,6 @@
 "seen": 1797593707,
 "ac": "policy"
 },
-"010dedb3e9e0": {
-"id": "010dedb3e9e0",
-"s": "stacker",
-"u": "https://x.com/patrickc/status/2133992942901813277",
-"d": 1797628299,
-"to": "Chess Was the First to AI-ify. It's Not a Good Model (X, Patrick Collison)",
-"so": "",
-"lang": "en",
-"seen": 1797629542,
-"ac": "altro"
-},
-"017426f6f748": {
-"id": "017426f6f748",
-"s": "stacker",
-"u": "https://fountain.fm/episode/mhSUdpTkQWSvC38vlQoo",
-"d": 1797788519,
-"to": "Stacker Sports Pod • Episode 114: December Football and NBA Trade Season begins",
-"so": "",
-"lang": "en",
-"seen": 1797789741
-},
 "018dffd95b3e": {
 "id": "018dffd95b3e",
 "s": "decrypt",
@@ -52,23 +31,13 @@
 "lang": "en",
 "seen": 1797593707
 },
-"01bc1713eba6": {
-"id": "01bc1713eba6",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/futures-perpetui-di-coinbase/",
-"d": 1797591489,
-"to": "I futures perpetui di Coinbase arrivano ai clienti retail idonei in Australia",
-"so": "I futures perpetui di Coinbase lanciano trading per clienti retail in Australia, offrendo contratti su crypto e azioni con leva specifica.",
-"lang": "it",
-"seen": 1797593707
-},
 "01d0e2ca7662": {
 "id": "01d0e2ca7662",
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/b4bb636b-819b-4039-a7ee-c45886181477n@googlegroups.com/",
 "d": 1797594556,
 "to": "Stateful signatures are the wrong tradeoff for Bitcoin",
-"so": "[-- Attachment 1: Type: text/plain, Size: 4083 bytes --] Hi all, I've wanted to write this for a while. The SHRINCS discussion is a good occasion, but this is about stateful signature schemes in general and not about any one proposal.",
+"so": "Hi all, I've wanted to write this for a while. The SHRINCS discussion is a good occasion, but this is about stateful signature schemes in general and not about any one proposal.",
 "lang": "en",
 "seen": 1797606164,
 "ac": "protocollo"
@@ -90,7 +59,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/4927d6bd-fedd-4b1c-9f74-bd087d4dbc77n@googlegroups.com/",
 "d": 1797592394,
 "to": "[RFC] 36- and 48-word Bitcoin wallet backups and ambiguous restores",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 2986 bytes --] Hi all, Would wallet maintainers be interested in a separate BIP for optional 36- and 48-word recovery phrases? I'd also like to let someone who has memorised a 24-word BIP39 phrase, keep those exact words as the first half of a new backup.",
+"so": "Hi all, Would wallet maintainers be interested in a separate BIP for optional 36- and 48-word recovery phrases? I'd also like to let someone who has memorised a 24-word BIP39 phrase, keep those exact words as the first half of a new backup.",
 "lang": "en",
 "seen": 1797606164,
 "ac": "protocollo"
@@ -105,27 +74,6 @@
 "lang": "en",
 "seen": 1797719537,
 "ac": "mercato"
-},
-"03e962e87539": {
-"id": "03e962e87539",
-"s": "stacker",
-"u": "https://stacker.news/items/1633142",
-"d": 1797619420,
-"to": "France scraps legal obligation for married couples to have sex",
-"so": "",
-"lang": "en",
-"seen": 1797622356,
-"ac": "altro"
-},
-"0409d14fa66d": {
-"id": "0409d14fa66d",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/capitalizzazione-di-anthropic/",
-"d": 1797678866,
-"to": "Anthropic supera i 2.000 miliardi di capitalizzazione prima dell’ingresso nel Nasdaq-100",
-"so": "La capitalizzazione di Anthropic supera i 2 trilioni di dollari con azioni in rialzo del 12% venerdì 18 dicembre, atteso ingresso nel Nasdaq-100.",
-"lang": "it",
-"seen": 1797679939
 },
 "04658a2e621e": {
 "id": "04658a2e621e",
@@ -147,17 +95,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "protocollo"
-},
-"05766215189a": {
-"id": "05766215189a",
-"s": "stacker",
-"u": "https://stacker.news/items/1633442",
-"d": 1797685026,
-"to": "Books & Articles Weekly, #140",
-"so": "",
-"lang": "en",
-"seen": 1797687139,
-"ac": "altro"
 },
 "05c266084c64": {
 "id": "05c266084c64",
@@ -192,23 +129,13 @@
 "seen": 1797628642,
 "ac": "mining"
 },
-"06c4ff78fbb8": {
-"id": "06c4ff78fbb8",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/coinbase-azioni-chiudono-9367-sotto-medie/",
-"d": 1797692851,
-"to": "Le azioni Coinbase chiudono in rialzo dello 0,86% ma restano sotto le tre EMA giornaliere",
-"so": "Le azioni Coinbase chiudono a 93,67 dollari, sotto le medie mobili EMA20 e EMA50. RSI14 giornaliero a 38,37 e MACD positivo a 1,12.",
-"lang": "it",
-"seen": 1797694351
-},
 "0717c9b2d2aa": {
 "id": "0717c9b2d2aa",
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAOuFX62aUQOYAk6FgQ-KkKqxterDMXVGNB-D43feToprdp2PhA@mail.gmail.com/",
 "d": 1797387748,
 "to": "Draft BIPs: P2QOP, a gated Schnorr leaf and a hash-based one-time key in one output",
-"so": "[-- Attachment 1: Type: text/plain, Size: 13297 bytes --] Hi hunterinvariants, This is a good catch. I feel a little silly having missed it. qop.md had the correct definition, and draft 3 brings qop-wallet.md in line with it.",
+"so": "Hi hunterinvariants, This is a good catch. I feel a little silly having missed it. qop.md had the correct definition, and draft 3 brings qop-wallet.md in line with it.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
@@ -255,28 +182,6 @@
 "seen": 1797593707,
 "ac": "etf"
 },
-"0833afe4457a": {
-"id": "0833afe4457a",
-"s": "stacker",
-"u": "https://stacker.news/items/1633096",
-"d": 1797616052,
-"to": "Strategy Daily, Day 6 (Dec 18): mNAV stuck at 1, all eyes on Monday's 8-K",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "etf"
-},
-"083fab60a3e6": {
-"id": "083fab60a3e6",
-"s": "stacker",
-"u": "https://stacker.news/items/1633402",
-"d": 1797678010,
-"to": "This Day on SN: December 19",
-"so": "",
-"lang": "en",
-"seen": 1797678138,
-"ac": "altro"
-},
 "0849dc45a056": {
 "id": "0849dc45a056",
 "s": "cln_rel",
@@ -286,16 +191,6 @@
 "so": "This release has been named by @nGoline . Release Candidate 4 for Core Lightning v26.12 This RC builds upon RC3 , with these changes: Highlights for Users connectd no longer stops reading from a peer after dropping an oversized gossip message. Since v26.06.10 this made nodes disconnect such peers every few minutes.",
 "lang": "en",
 "seen": 1797593707
-},
-"08792ad46255": {
-"id": "08792ad46255",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/azioni-microsoft-45059-dollari-rsi14/",
-"d": 1797621871,
-"to": "Le azioni Microsoft guadagnano il 2,59% in seduta ma restano sotto le medie giornaliere chiave",
-"so": "Le azioni Microsoft hanno un'impostazione giornaliera ribassista nonostante una seduta positiva.",
-"lang": "it",
-"seen": 1797622356
 },
 "08c178eab715": {
 "id": "08c178eab715",
@@ -317,27 +212,6 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "etf"
-},
-"096ce7abb8a2": {
-"id": "096ce7abb8a2",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/darden-restaurants-azioni-24459-dollari/",
-"d": 1797605124,
-"to": "Le azioni Darden Restaurants salgono del 5,65%, ma l’RSI orario è in ipercomprato",
-"so": "Il prezzo delle azioni Darden Restaurants è a 244,59 dollari alle 09:38 ET, in rialzo del 5,65% con RSI14 a 62,52 e EMA20 a 234,62 dollari.",
-"lang": "it",
-"seen": 1797605239
-},
-"09a670a06242": {
-"id": "09a670a06242",
-"s": "stacker",
-"u": "https://stacker.news/items/1633716",
-"d": 1797724789,
-"to": "Endogenizing Reward Category Weights",
-"so": "",
-"lang": "en",
-"seen": 1797726754,
-"ac": "mining"
 },
 "09a92b02333a": {
 "id": "09a92b02333a",
@@ -369,28 +243,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"09e7abc960f0": {
-"id": "09e7abc960f0",
-"s": "stacker",
-"u": "https://thedailyeconomy.org/article/from-cubas-economic-ruins-to-baseballs-biggest-stage/",
-"d": 1797604820,
-"to": "From Cuba's Economic Ruins to Baseball's Biggest Stage",
-"so": "",
-"lang": "en",
-"seen": 1797613342,
-"ac": "adozione"
-},
-"09f4af31a899": {
-"id": "09f4af31a899",
-"s": "stacker",
-"u": "https://stacker.news/items/1633221",
-"d": 1797630450,
-"to": "Market Daily, Day 5 (Dec 18): stocks best week in a month, BTC worst December",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "macro"
-},
 "0a0266c73024": {
 "id": "0a0266c73024",
 "s": "coindesk",
@@ -401,24 +253,13 @@
 "lang": "en",
 "seen": 1797651141
 },
-"0a06241e80de": {
-"id": "0a06241e80de",
-"s": "stacker",
-"u": "https://stacker.news/items/1632944",
-"d": 1797601788,
-"to": "What is your vibe-coding setup?",
-"so": "",
-"lang": "en",
-"seen": 1797605239,
-"ac": "altro"
-},
 "0a17889ddcaa": {
 "id": "0a17889ddcaa",
 "s": "core_rel",
 "u": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
 "d": 1797780556,
 "to": "Bitcoin Core: v31.4: Bitcoin Core 31.4 final",
-"so": "Tree-SHA512: a768325d7a7a824fb5b6a74ad7175b500e5cb3b172fd89ad5cb5a1e76318bdf53d71bed128b552ada3fd95a75e241c2e649601347a650d69b8206d0d6fffaa5a",
+"so": "",
 "lang": "en",
 "seen": 1797780746
 },
@@ -432,17 +273,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
-},
-"0adc52ca7449": {
-"id": "0adc52ca7449",
-"s": "stacker",
-"u": "https://shrincs.review/",
-"d": 1797733080,
-"to": "Any open source project with as many contributions in its first week as shrincs?",
-"so": "",
-"lang": "en",
-"seen": 1797737541,
-"ac": "protocollo"
 },
 "0b1dcc0c961e": {
 "id": "0b1dcc0c961e",
@@ -486,17 +316,6 @@
 "seen": 1797612445,
 "ac": "protocollo"
 },
-"0cd1695d7222": {
-"id": "0cd1695d7222",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/vendite-di-bitcoin-dei-miner/",
-"d": 1797677870,
-"to": "Le vendite di Bitcoin dei miner di MARA e Riot valgono 4,5 miliardi",
-"so": "Le vendite di Bitcoin dei miner nel 2026 mostrano che MARA e Riot hanno incassato insieme circa 4,5 miliardi di dollari.",
-"lang": "it",
-"seen": 1797678138,
-"ac": "mining"
-},
 "0cea1aba462e": {
 "id": "0cea1aba462e",
 "s": "coindesk",
@@ -529,17 +348,6 @@
 "seen": 1797593707,
 "ac": "governance"
 },
-"0d126e2e64ac": {
-"id": "0d126e2e64ac",
-"s": "stacker",
-"u": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-"d": 1797749202,
-"to": "AmericaFest divided on Vance as he lays groundwork for possible presidential run",
-"so": "",
-"lang": "en",
-"seen": 1797782546,
-"ac": "altro"
-},
 "0d1c5e48a83a": {
 "id": "0d1c5e48a83a",
 "s": "coindesk",
@@ -561,22 +369,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"0dd48d4f125a": {
-"id": "0dd48d4f125a",
-"s": "stacker",
-"u": "https://stacker.news/items/1633104",
-"d": 1797616756,
-"to": "Metaplanet Daily, Day 6 (Dec 18): meeting fails on turnout, vote moves to Dec 30",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "etf",
-"ev": {
-"d": "2026-12-30",
-"t": "Voto Metaplanet",
-"k": "voto"
-}
-},
 "0ddb38fc0258": {
 "id": "0ddb38fc0258",
 "s": "criptovaluta",
@@ -587,16 +379,6 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "mining"
-},
-"0dfafff68d3e": {
-"id": "0dfafff68d3e",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/prezzo-di-official-trump-supporto-resistenza-18-dicembre-2026/",
-"d": 1797596394,
-"to": "Il prezzo di Official Trump: supporto a 0,7523 $, resistenza a 0,7593 $",
-"so": "Il prezzo di Official Trump si muove tra supporto e resistenza oraria in un mercato di paura estrema e volatilità elevata. Analisi tecnica aggiornata.",
-"lang": "it",
-"seen": 1797598342
 },
 "0e08de0e49ff": {
 "id": "0e08de0e49ff",
@@ -630,28 +412,6 @@
 "lang": "en",
 "seen": 1797800540,
 "ac": "protocollo"
-},
-"0ea7c791c69a": {
-"id": "0ea7c791c69a",
-"s": "stacker",
-"u": "https://www.chess.com/news/view/2026-chesscom-awards-vote",
-"d": 1797704766,
-"to": "Vote For The 2026 Chess.com Awards And Celebrate Another Great Year Of Chess",
-"so": "",
-"lang": "en",
-"seen": 1797724942,
-"ac": "altro"
-},
-"0ea8565d557e": {
-"id": "0ea8565d557e",
-"s": "stacker",
-"u": "https://x.com/lukedewolf/status/2133921680552570984",
-"d": 1797604568,
-"to": "Choose Your Own Adventure: Bitcoin Upgrade Thoughts\"l - Luke de Wolf",
-"so": "",
-"lang": "en",
-"seen": 1797605239,
-"ac": "governance"
 },
 "0ec9c0d80d11": {
 "id": "0ec9c0d80d11",
@@ -726,17 +486,6 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
-"1014b2d6fc06": {
-"id": "1014b2d6fc06",
-"s": "stacker",
-"u": "https://video.nostr.build/1e83d149b9b5650605532699e8d488ae40ad3658e2c6e27ba2ddd96bd136216e.mp4",
-"d": 1797799722,
-"to": "America's factory jobs (1969-2022)",
-"so": "",
-"lang": "en",
-"seen": 1797802357,
-"ac": "macro"
-},
 "102c1df53d96": {
 "id": "102c1df53d96",
 "s": "coindesk",
@@ -747,16 +496,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"10b4c5975bf8": {
-"id": "10b4c5975bf8",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/21/prezzo-di-chainlink-rimbalzo-resta-sotto-ema50-dollari-21-dicembre-2026/",
-"d": 1797834769,
-"to": "Prezzo di Chainlink: il rimbalzo resta sotto la EMA50 a 8,77 dollari",
-"so": "Prezzo di Chainlink resta sotto le medie mobili a 7,85 dollari in un contesto di paura estrema, segnali di recupero ma ancora cautela tecnica.",
-"lang": "it",
-"seen": 1797836558
-},
 "1144481dc599": {
 "id": "1144481dc599",
 "s": "esma",
@@ -766,16 +505,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"118489fa4a57": {
-"id": "118489fa4a57",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/20/prezzo-di-solana-momentum-migliora-trend-resta-ribassista-20-dicembre-2026/",
-"d": 1797748426,
-"to": "Prezzo di Solana: il momentum migliora, ma il trend resta ribassista",
-"so": "Prezzo di Solana sotto le medie mobili con momentum in miglioramento: analisi tecnica e livelli chiave per un possibile recupero tattico.",
-"lang": "it",
-"seen": 1797750144
 },
 "119908adec74": {
 "id": "119908adec74",
@@ -807,17 +536,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "protocollo"
-},
-"1286f005dacc": {
-"id": "1286f005dacc",
-"s": "stacker",
-"u": "https://stacker.news/items/1632498",
-"d": 1797530780,
-"to": "Strategy Daily, Day 5 (Dec 17): +8% bounce, mNAV back around 1",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "etf"
 },
 "12db1dfe5357": {
 "id": "12db1dfe5357",
@@ -860,27 +578,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"13ec56537b4c": {
-"id": "13ec56537b4c",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/skydive-di-chatgpt/",
-"d": 1797692207,
-"to": "Skydive di ChatGPT controlla il Mac in diretta; su Windows le fonti divergono",
-"so": "Skydive di ChatGPT consente di controllare il computer tramite comandi vocali o testuali, con disponibilità su macOS; sul Windows le fonti divergono.",
-"lang": "it",
-"seen": 1797692542
-},
-"13f28588e6e8": {
-"id": "13f28588e6e8",
-"s": "stacker",
-"u": "https://stacker.news/items/1633458",
-"d": 1797687011,
-"to": "Research in Public #21: WISE 2026 Recap",
-"so": "",
-"lang": "en",
-"seen": 1797687139,
-"ac": "protocollo"
-},
 "13f75e277c3b": {
 "id": "13f75e277c3b",
 "s": "btcmag",
@@ -913,16 +610,6 @@
 "seen": 1797593707,
 "ac": "etf"
 },
-"150fcfb68558": {
-"id": "150fcfb68558",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-zcash-dollari-fatica-confermare-rimbalzo-19-dicembre-2026/",
-"d": 1797660991,
-"to": "A 685,80 dollari, il prezzo di Zcash fatica a confermare il rimbalzo",
-"so": "Prezzo di Zcash stabile sotto le medie giornaliere con segnali divergenti tra grafici brevi e lunghi.",
-"lang": "it",
-"seen": 1797661952
-},
 "154effde1e5b": {
 "id": "154effde1e5b",
 "s": "criptovaluta",
@@ -934,17 +621,6 @@
 "seen": 1797593707,
 "ac": ""
 },
-"155d06cfcbab": {
-"id": "155d06cfcbab",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/deleveraging-sui-derivati-bitcoin/",
-"d": 1797696205,
-"to": "Il deleveraging sui derivati Bitcoin cancella $23 miliardi di open interest",
-"so": "Il deleveraging sui derivati Bitcoin ha portato a perdite significative, cancellando 23 miliardi di open interest tra Binance e CME.",
-"lang": "it",
-"seen": 1797697954,
-"ac": "mercato"
-},
 "15f03ad739c7": {
 "id": "15f03ad739c7",
 "s": "criptovaluta",
@@ -955,28 +631,6 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "sicurezza"
-},
-"15f087c842ba": {
-"id": "15f087c842ba",
-"s": "stacker",
-"u": "https://www.dailymail.com/sciencetech/article-16380077/nasa-ufo-sun-soho-images.html",
-"d": 1797720473,
-"to": "Mysterious UFO spotted by NASA makes baffling maneuver near the sun",
-"so": "",
-"lang": "en",
-"seen": 1797723152,
-"ac": "altro"
-},
-"16063bbb5ad3": {
-"id": "16063bbb5ad3",
-"s": "stacker",
-"u": "https://www.xda-developers.com/linux-gamers-skipping-ubuntu-mint/",
-"d": 1797802639,
-"to": "Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros",
-"so": "",
-"lang": "en",
-"seen": 1797804146,
-"ac": "altro"
 },
 "164868bf65a2": {
 "id": "164868bf65a2",
@@ -1067,17 +721,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"18a4b01d50b8": {
-"id": "18a4b01d50b8",
-"s": "stacker",
-"u": "https://www.wrestlinginc.com/2350712/aew-revolution-2027-shaquille-oneal-teases-possible-return/",
-"d": 1797639348,
-"to": "Shaquille O'Neal Teases Possible AEW Return At Revolution - Wrestling Inc.",
-"so": "",
-"lang": "en",
-"seen": 1797642141,
-"ac": "altro"
-},
 "18dfd5747f14": {
 "id": "18dfd5747f14",
 "s": "btcmag",
@@ -1099,17 +742,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"194cf5c9f8a5": {
-"id": "194cf5c9f8a5",
-"s": "stacker",
-"u": "https://stacker.news/items/1633662",
-"d": 1797715689,
-"to": "UTXO Managment",
-"so": "",
-"lang": "en",
-"seen": 1797726754,
-"ac": "protocollo"
-},
 "19bec707b8d4": {
 "id": "19bec707b8d4",
 "s": "coindesk",
@@ -1119,17 +751,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797789741
-},
-"19cf29834785": {
-"id": "19cf29834785",
-"s": "stacker",
-"u": "https://stacker.news/items/1633700",
-"d": 1797722608,
-"to": "Connor McDavid reaches 1300 points in 832 games",
-"so": "",
-"lang": "en",
-"seen": 1797726754,
-"ac": "altro"
 },
 "1a038a765c08": {
 "id": "1a038a765c08",
@@ -1152,17 +773,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
-},
-"1b248f5f079b": {
-"id": "1b248f5f079b",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/perdite-degli-holder-di-bitcoin/",
-"d": 1797592237,
-"to": "Le perdite degli holder di Bitcoin toccano 17,7 miliardi di dollari al 16 dicembre",
-"so": "Le perdite degli holder di Bitcoin di lungo termine raggiungono 17,7 miliardi di dollari dall'1 al 16 dicembre 2026, più del doppio di novembre.",
-"lang": "it",
-"seen": 1797593707,
-"ac": "mercato"
 },
 "1b77dfbcfb47": {
 "id": "1b77dfbcfb47",
@@ -1217,22 +827,6 @@
 "seen": 1797593707,
 "ac": "adozione"
 },
-"1c7d9c87c7f6": {
-"id": "1c7d9c87c7f6",
-"s": "stacker",
-"u": "https://github.com/ACINQ/phoenix/releases/tag/android-v2.9.0",
-"d": 1797599932,
-"to": "Phoenix 2.9.0 released",
-"so": "",
-"lang": "en",
-"seen": 1797605239,
-"ac": "lightning",
-"ev": {
-"d": "2026-12-18",
-"t": "Rilascio Phoenix 2.9.0",
-"k": "rilascio"
-}
-},
 "1cd01f61ec17": {
 "id": "1cd01f61ec17",
 "s": "btcmag",
@@ -1253,17 +847,6 @@
 "so": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.",
 "lang": "en",
 "seen": 1797595023
-},
-"1d13e41af0e3": {
-"id": "1d13e41af0e3",
-"s": "stacker",
-"u": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-"d": 1797789262,
-"to": "AI Is Both Smart and Stupid, & It Won't Fix/Build What Matters (NYT, Ezra Klein)",
-"so": "",
-"lang": "en",
-"seen": 1797789741,
-"ac": "altro"
 },
 "1d17b7cfa878": {
 "id": "1d17b7cfa878",
@@ -1308,17 +891,6 @@
 "seen": 1797710546,
 "ac": "protocollo"
 },
-"1d95deb6f6d2": {
-"id": "1d95deb6f6d2",
-"s": "stacker",
-"u": "https://www.zerohedge.com/personal-finance/microsoft-ai-boss-says-your-kids-shouldnt-inherit-your-wealth-calls-massive",
-"d": 1797693221,
-"to": "Microsoft AI Boss Calls For Massive Inheritance Tax Hike",
-"so": "",
-"lang": "en",
-"seen": 1797696138,
-"ac": "macro"
-},
 "1dc3fb1466c9": {
 "id": "1dc3fb1466c9",
 "s": "cointelegraph",
@@ -1336,19 +908,9 @@
 "u": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1",
 "d": 1796929184,
 "to": "Bitcoin Core: v31.4rc1: Bitcoin Core 31.4 release candidate 1",
-"so": "Tree-SHA512: 20a4b8ac74bddc41616a353f614e801ba52ec8b6cdc9572e3066ea14d82d8692a399919a3abfe167480ed16af4633446e0ca421605454b9aa3dd7e403fe61941",
+"so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"1e10ba16fd29": {
-"id": "1e10ba16fd29",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/gemini-helium-di-google/",
-"d": 1797679743,
-"to": "Google stima che Gemini Helium riduca del 20-30% alcuni costi di coding",
-"so": "Il modello Gemini Helium di Google abbassa i costi di coding dal 20% al 30%, promettendo un risparmio per programmatori e aziende.",
-"lang": "it",
-"seen": 1797679939
 },
 "1e6ee53bd63e": {
 "id": "1e6ee53bd63e",
@@ -1361,17 +923,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"1ea26e41bec7": {
-"id": "1ea26e41bec7",
-"s": "stacker",
-"u": "https://stacker.news/items/1633224",
-"d": 1797630725,
-"to": "60-day USA Warning, 'We're living on borrowed time' | SNL #255",
-"so": "",
-"lang": "en",
-"seen": 1797635855,
-"ac": "macro"
-},
 "1f0af5385925": {
 "id": "1f0af5385925",
 "s": "decrypt",
@@ -1382,16 +933,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
-},
-"1f5ccdfcb746": {
-"id": "1f5ccdfcb746",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-hyperliquid-recupera-ema50-dollari-frena-19-dicembre-2026/",
-"d": 1797660848,
-"to": "Il prezzo di Hyperliquid recupera, ma la EMA50 a 67,61 dollari frena",
-"so": "Scopri il prezzo di Hyperliquid, con analisi tecnica e livelli di pivot a dicembre per capire il possibile scenario di recupero nel mercato.",
-"lang": "it",
-"seen": 1797661952
 },
 "1f668e9aff70": {
 "id": "1f668e9aff70",
@@ -1460,7 +1001,7 @@
 "u": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
 "d": 1796929842,
 "to": "Bitcoin Core: v32.2rc1: Bitcoin Core 32.2 release candidate 1",
-"so": "Tree-SHA512: 810071899276b02b72195e14f6b70d92611d8ab42231d375165ee8023708727ca38e305df3b9a38f6cf777dce2af0e324fb548b2e9db4b4b18bdb447dc64deaa",
+"so": "",
 "lang": "en",
 "seen": 1797593707
 },
@@ -1480,7 +1021,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/06f69b67-b79e-4684-aa8d-da2228d5dd00n@googlegroups.com/",
 "d": 1797592773,
 "to": "Independent wallet implementations and responsible disclosure",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 1070 bytes --] What is the community's position on independent developers privately developing and validating new wallet security and transaction authorization implementations under existing Bitcoin consensus rules before publicly presenting their research?",
+"so": "What is the community's position on independent developers privately developing and validating new wallet security and transaction authorization implementations under existing Bitcoin consensus rules before publicly presenting their research?",
 "lang": "en",
 "seen": 1797606164,
 "ac": "sicurezza"
@@ -1496,16 +1037,6 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
-"21584984ee80": {
-"id": "21584984ee80",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/ccl-azioni-carnival-30-45-dollari-rialzo/",
-"d": 1797605028,
-"to": "Azioni Carnival in rialzo del 3,78%, con entrambi gli RSI intraday in ipercomprato",
-"so": "Le azioni Carnival mantengono una configurazione giornaliera rialzista.",
-"lang": "it",
-"seen": 1797605239
-},
 "21803cebe0c3": {
 "id": "21803cebe0c3",
 "s": "cln_rel",
@@ -1520,38 +1051,6 @@
 "t": "Rilascio Core Lightning v26.12.1",
 "k": "rilascio"
 }
-},
-"219121f5fe21": {
-"id": "219121f5fe21",
-"s": "stacker",
-"u": "https://www.bbc.com/news/articles/c699eeg377vgo",
-"d": 1797594959,
-"to": "Five countries first to receive cash from UN loss and damage climate fund",
-"so": "",
-"lang": "en",
-"seen": 1797598845,
-"ac": "altro"
-},
-"219c07b85003": {
-"id": "219c07b85003",
-"s": "stacker",
-"u": "https://stacker.news/items/1633870",
-"d": 1797763701,
-"to": "Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️",
-"so": "",
-"lang": "en",
-"seen": 1797777646,
-"ac": "mercato"
-},
-"21b38c3eb015": {
-"id": "21b38c3eb015",
-"s": "stacker",
-"u": "https://stacker.news/items/1633074",
-"d": 1797613036,
-"to": "Episode 308: Psionic Code, Mistral Edition",
-"so": "",
-"lang": "en",
-"seen": 1797613342
 },
 "21badddfa840": {
 "id": "21badddfa840",
@@ -1574,17 +1073,6 @@
 "lang": "en",
 "seen": 1797791545,
 "ac": "mercato"
-},
-"223864660bd3": {
-"id": "223864660bd3",
-"s": "stacker",
-"u": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-"d": 1797607791,
-"to": "Why Does Nature Rhyme?",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "altro"
 },
 "223d3acd6029": {
 "id": "223d3acd6029",
@@ -1611,17 +1099,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797613342
-},
-"228904a5d1dd": {
-"id": "228904a5d1dd",
-"s": "stacker",
-"u": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-"d": 1797585108,
-"to": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": ""
 },
 "22e1685d860c": {
 "id": "22e1685d860c",
@@ -1849,17 +1326,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"27335e8fca5c": {
-"id": "27335e8fca5c",
-"s": "stacker",
-"u": "https://www.therage.co/french-treasury-80-us-government-systems-hacked/",
-"d": 1797340393,
-"to": "French Treasury, 80 US Government Systems Hacked",
-"so": "",
-"lang": "en",
-"seen": 1797599285,
-"ac": "sicurezza"
-},
 "273fb51e8b4b": {
 "id": "273fb51e8b4b",
 "s": "esma",
@@ -1922,27 +1388,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"29b541a4c387": {
-"id": "29b541a4c387",
-"s": "stacker",
-"u": "https://stacker.news/items/1634082",
-"d": 1797795313,
-"to": "[OFFER] I’ll clean one sales CSV for 50,000 sats",
-"so": "",
-"lang": "en",
-"seen": 1797796947,
-"ac": "adozione"
-},
-"2a14819022f9": {
-"id": "2a14819022f9",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/stablecoin-usde-di-ethena/",
-"d": 1797677043,
-"to": "La stablecoin USDe di Ethena: uscire da 1 miliardo può richiedere 21 giorni lavorativi",
-"so": "Ethena può allocare fino a 1 miliardo di dollari a sostegno della stablecoin USDe di Ethena; l'uscita sotto stress potrebbe richiedere 21 giorni lavorativi.",
-"lang": "it",
-"seen": 1797678138
-},
 "2a229334319e": {
 "id": "2a229334319e",
 "s": "esma",
@@ -1962,22 +1407,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797606164
-},
-"2ae4277b430a": {
-"id": "2ae4277b430a",
-"s": "stacker",
-"u": "https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
-"d": 1797745523,
-"to": "Automatic draft registration is set to begin Friday. The rollout remains unclear",
-"so": "",
-"lang": "en",
-"seen": 1797746560,
-"ac": "adozione",
-"ev": {
-"d": "2026-12-25",
-"t": "Inizio registrazione automatica della leva",
-"k": "lancio"
-}
 },
 "2baf7a3d7c80": {
 "id": "2baf7a3d7c80",
@@ -2031,17 +1460,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"2c666a181c77": {
-"id": "2c666a181c77",
-"s": "stacker",
-"u": "https://www.cnn.com/2026/12/20/business/speedx-shipping-deliveries",
-"d": 1797796294,
-"to": "The little-known shippers behind your late packages",
-"so": "",
-"lang": "en",
-"seen": 1797798739,
-"ac": "altro"
-},
 "2d2a14fdf71b": {
 "id": "2d2a14fdf71b",
 "s": "sec",
@@ -2051,39 +1469,6 @@
 "so": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
 "lang": "en",
 "seen": 1797593707
-},
-"2d2eaa65f804": {
-"id": "2d2eaa65f804",
-"s": "stacker",
-"u": "https://www.cockroachlabs.com/blog/source-code-protection/",
-"d": 1797648963,
-"to": "CockroachDB Moves to Private Source Code Development",
-"so": "",
-"lang": "en",
-"seen": 1797661952,
-"ac": "altro"
-},
-"2d4643e743a6": {
-"id": "2d4643e743a6",
-"s": "stacker",
-"u": "https://www.zerohedge.com/geopolitical/1010-smokeshow-israeli-intelligence-asset-tried-honeypot-young-trump-white-house-aide",
-"d": 1797605827,
-"to": "Israeli Intelligence Asset Tried To Honeypot Young Trump Aide | ZeroHedge",
-"so": "",
-"lang": "en",
-"seen": 1797607946,
-"ac": "altro"
-},
-"2de018516cd5": {
-"id": "2de018516cd5",
-"s": "stacker",
-"u": "https://stacker.news/items/1632920",
-"d": 1797598275,
-"to": "Top Animal World Posts Of The Week #61",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": "altro"
 },
 "2df564152885": {
 "id": "2df564152885",
@@ -2105,16 +1490,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"2e17684e9120": {
-"id": "2e17684e9120",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/furti-di-crypto-2/",
-"d": 1797597395,
-"to": "I furti di crypto più che raddoppiati nel 2026: 10 miliardi, dice Chainalysis",
-"so": "Nel 2026, i furti di crypto hanno toccato 10 miliardi di dollari, con oltre 350 attacchi segnalati. Gli hacker nordcoreani rubano quasi 8 miliardi.",
-"lang": "it",
-"seen": 1797598342
-},
 "2e2dc0a2fc94": {
 "id": "2e2dc0a2fc94",
 "s": "cryptoslate",
@@ -2135,16 +1510,6 @@
 "so": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.",
 "lang": "en",
 "seen": 1797595023
-},
-"2e68f597e36c": {
-"id": "2e68f597e36c",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/nike-azioni-nike-32-015-dollari-ribasso/",
-"d": 1797606220,
-"to": "Le azioni Nike perdono il 5,87% e quotano sotto la banda inferiore di Bollinger a 32,17 dollari",
-"so": "Le azioni Nike mostrano una configurazione giornaliera ribassista.",
-"lang": "it",
-"seen": 1797607047
 },
 "2ee988970e18": {
 "id": "2ee988970e18",
@@ -2177,17 +1542,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"2f93639cdd6d": {
-"id": "2f93639cdd6d",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/ether-al-secondo-posto/",
-"d": 1797591162,
-"to": "Ether al secondo posto: capitalizzazione a 175 miliardi, sopra USDt",
-"so": "Ether al secondo posto supera USDt con una capitalizzazione di 175 miliardi di dollari, mentre Bitcoin scende sotto i 45.000 dollari.",
-"lang": "it",
-"seen": 1797593707,
-"ac": "mercato"
-},
 "2fc762963a1d": {
 "id": "2fc762963a1d",
 "s": "galaxy",
@@ -2197,16 +1551,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797719537
-},
-"2ffd2970e024": {
-"id": "2ffd2970e024",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/tool-di-hacking-artex/",
-"d": 1797597633,
-"to": "Una copia del tool di hacking Artex supera 120.000 azioni con 166 istruzioni",
-"so": "Il tool di hacking Artex, ritirato nel 2026, continua a circolare online con 120.000 azioni documentate, segnalato dal National Cyber Security Centre.",
-"lang": "it",
-"seen": 1797598342
 },
 "300bb658f26a": {
 "id": "300bb658f26a",
@@ -2323,28 +1667,6 @@
 "lang": "it",
 "seen": 1797593707
 },
-"347e9ce4c206": {
-"id": "347e9ce4c206",
-"s": "stacker",
-"u": "https://stacker.news/items/1632633",
-"d": 1797545095,
-"to": "Capitalism Book Club #9: CHAPTER 6, a Very Imperfect Perfect Storm",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "altro"
-},
-"354a9e767b0d": {
-"id": "354a9e767b0d",
-"s": "stacker",
-"u": "https://stacker.news/items/1633668",
-"d": 1797717033,
-"to": "Venezuelan Christmas Ham Bread (Zap.cooking)",
-"so": "",
-"lang": "en",
-"seen": 1797719537,
-"ac": "adozione"
-},
 "35880644404a": {
 "id": "35880644404a",
 "s": "cryptoslate",
@@ -2354,17 +1676,6 @@
 "so": "Researchers got 51% of attempted questions right on choices they rated most important, and the chart interval reaches the guessing baseline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797795140
-},
-"36ed18f78bbc": {
-"id": "36ed18f78bbc",
-"s": "stacker",
-"u": "https://x.com/trylolli/status/1983882600512155733",
-"d": 1797712625,
-"to": "Lolli has just acquired Slice",
-"so": "",
-"lang": "en",
-"seen": 1797714141,
-"ac": "adozione"
 },
 "3723009f50ce": {
 "id": "3723009f50ce",
@@ -2474,26 +1785,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"39b641b49362": {
-"id": "39b641b49362",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-morpho-dollari-rsi-orario-serve-cautela-19-dicembre-2026/",
-"d": 1797680840,
-"to": "Prezzo di Morpho a 1,71 dollari: RSI orario a 91,5, serve cautela",
-"so": "Prezzo di Morpho sale a 1,71 $ con RSI orario in ipercomprato, scenario tecnico incerto ma indicazioni di possibile ritracciamento.",
-"lang": "it",
-"seen": 1797681748
-},
-"39bae84ebff3": {
-"id": "39bae84ebff3",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/20/prezzo-di-ethereum-giornaliero-migliora-l-orario-frena-20-dicembre-2026/",
-"d": 1797747728,
-"to": "Prezzo di Ethereum: il giornaliero migliora, ma l’orario frena",
-"so": "Il prezzo di Ethereum rimane intorno a 1.550 dollari con segnali misti su RSI e MACD. Scopri i livelli chiave e le prospettive di breve termine.",
-"lang": "it",
-"seen": 1797748345
-},
 "39d706fb677c": {
 "id": "39d706fb677c",
 "s": "delving",
@@ -2535,16 +1826,6 @@
 "lang": "it",
 "seen": 1797593960
 },
-"3aec85a10592": {
-"id": "3aec85a10592",
-"s": "stacker",
-"u": "https://stacker.news/items/1633242",
-"d": 1797633946,
-"to": "Episode 309: Psionic Code, Free Helium Edition",
-"so": "",
-"lang": "en",
-"seen": 1797634047
-},
 "3b0a398afea4": {
 "id": "3b0a398afea4",
 "s": "btcmag",
@@ -2555,17 +1836,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "policy"
-},
-"3b3e6d3a590e": {
-"id": "3b3e6d3a590e",
-"s": "stacker",
-"u": "http://games.iris.to",
-"d": 1797793000,
-"to": "Iris Games — Ask your coding agent to make a multiplayer game",
-"so": "",
-"lang": "en",
-"seen": 1797796947,
-"ac": "adozione"
 },
 "3b51c663627b": {
 "id": "3b51c663627b",
@@ -2685,17 +1955,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"3e9e9386f6b5": {
-"id": "3e9e9386f6b5",
-"s": "stacker",
-"u": "https://www.cato.org/blog/americas-200-billion-mental-health-question",
-"d": 1797605835,
-"to": "America’s $200 Billion Mental Health Question",
-"so": "",
-"lang": "en",
-"seen": 1797607946,
-"ac": "altro"
-},
 "3eb60bbfaec1": {
 "id": "3eb60bbfaec1",
 "s": "theblock",
@@ -2749,17 +2008,6 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
-"40eb7f5b0d17": {
-"id": "40eb7f5b0d17",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/20/prezzo-di-bitcoin-non-basta-resta-trend-ribassista-20-dicembre-2026/",
-"d": 1797747229,
-"to": "Il +6% non basta: il prezzo di Bitcoin resta in trend ribassista",
-"so": "Prezzo di Bitcoin si mantiene stabile a 46.490 dollari con resistenza a 46.755 e supporto a 46.033 in un mercato incerto.",
-"lang": "it",
-"seen": 1797748345,
-"ac": "mercato"
-},
 "40f78eab3809": {
 "id": "40f78eab3809",
 "s": "btcmag",
@@ -2780,28 +2028,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"418b95ed82e7": {
-"id": "418b95ed82e7",
-"s": "stacker",
-"u": "https://github.com/joinmarket-ng/joinmarket-ng/releases/tag/0.45.0",
-"d": 1797590895,
-"to": "JoinMarket NG 0.45.0: manual maker selection TUI and security hardening",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "lightning"
-},
-"419f74f6edc4": {
-"id": "419f74f6edc4",
-"s": "stacker",
-"u": "https://stacker.news/items/1632866",
-"d": 1797591522,
-"to": "🏈 Sunday Leaders Bounty • 2,100 sats",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "altro"
 },
 "41e95e3584a3": {
 "id": "41e95e3584a3",
@@ -2829,7 +2055,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/000a57e7-eba4-446a-bfec-6e21a3c3bad6n@googlegroups.com/",
 "d": 1797119866,
 "to": "[BIP Proposal] mr() Output Script Descriptors",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 5215 bytes --] BIP 360 0.13.0 [0] runs the leaf script of a depth-zero tree again, so the one rule I hadn't copied from tr() is gone and mr(pk(KEY)) is valid now. That makes four of BIP 360's seven positive construction vectors writable as mr(), up from three.",
+"so": "BIP 360 0.13.0 [0] runs the leaf script of a depth-zero tree again, so the one rule I hadn't copied from tr() is gone and mr(pk(KEY)) is valid now. That makes four of BIP 360's seven positive construction vectors writable as mr(), up from three.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
@@ -2897,16 +2123,6 @@
 "seen": 1797593707,
 "ac": "governance"
 },
-"4463264b4ce7": {
-"id": "4463264b4ce7",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/chainlink-ccip-di-usd-ai/",
-"d": 1797620390,
-"to": "Chainlink CCIP di USD.AI sostituisce LayerZero nei trasferimenti da oltre 1 mld $",
-"so": "Chainlink CCIP di USD.AI gestisce trasferimenti cross-chain di oltre 1 miliardo di dollari in asset, sostituendo LayerZero.",
-"lang": "it",
-"seen": 1797620542
-},
 "446825488431": {
 "id": "446825488431",
 "s": "coindesk",
@@ -2958,17 +2174,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"4664568b96b0": {
-"id": "4664568b96b0",
-"s": "stacker",
-"u": "https://stacker.news/items/1626323",
-"d": 1796495640,
-"to": "The call to action - and a plan.",
-"so": "",
-"lang": "en",
-"seen": 1797609745,
-"ac": "governance"
 },
 "46890366a75d": {
 "id": "46890366a75d",
@@ -3029,17 +2234,6 @@
 "seen": 1797658360,
 "ac": ""
 },
-"4703f8486347": {
-"id": "4703f8486347",
-"s": "stacker",
-"u": "https://youtu.be/PFJg8_-cTds",
-"d": 1797783311,
-"to": "The Year Mathematics Changed Forever | Quanta Magazine",
-"so": "",
-"lang": "en",
-"seen": 1797784339,
-"ac": "altro"
-},
 "470aa0e44381": {
 "id": "470aa0e44381",
 "s": "btcmag",
@@ -3061,17 +2255,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"47bbe93af8c5": {
-"id": "47bbe93af8c5",
-"s": "stacker",
-"u": "https://www.youtube.com/live/B5q3PbqNguc",
-"d": 1797798020,
-"to": "What Would Turn Bitcoin Around? | BMTV Dec. 21, 2026",
-"so": "",
-"lang": "en",
-"seen": 1797816743,
-"ac": "mercato"
-},
 "47dbd3862b2d": {
 "id": "47dbd3862b2d",
 "s": "coindesk",
@@ -3091,37 +2274,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"483d28afab67": {
-"id": "483d28afab67",
-"s": "stacker",
-"u": "https://www.sciencealert.com/a-physicist-has-built-a-quantum-guitar-and-hes-using-it-to-play-metal",
-"d": 1797782628,
-"to": "A Physicist Has Built a Quantum Guitar – And He's Using It to Play Metal",
-"so": "",
-"lang": "en",
-"seen": 1797784339,
-"ac": "altro"
-},
-"4847690073a8": {
-"id": "4847690073a8",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/alphabet-azioni-28262-dollari-rsi14/",
-"d": 1797621497,
-"to": "Le azioni Alphabet quotano a 282,62 dollari alle 14:10 ET, in rialzo dello 0,96%",
-"so": "",
-"lang": "it",
-"seen": 1797622356
-},
-"486480b0eaaf": {
-"id": "486480b0eaaf",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/nvidia-azioni-nvidia-13551-dollari/",
-"d": 1797607010,
-"to": "Azioni NVIDIA in calo dell’1,64%: la forza oraria contrasta con la configurazione ribassista giornaliera",
-"so": "Le azioni NVIDIA quotano a 135,51 dollari in calo dell'1,64%, con RSI14 a 42,68 e pivot giornaliero a 135,53 dollari il 18 dicembre 2026.",
-"lang": "it",
-"seen": 1797607946
 },
 "486c920c9d57": {
 "id": "486c920c9d57",
@@ -3153,17 +2305,6 @@
 "lang": "en",
 "seen": 1797623247,
 "ac": "protocollo"
-},
-"4962c1d9403c": {
-"id": "4962c1d9403c",
-"s": "stacker",
-"u": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because?utm_source=substack&utm_medium=email",
-"d": 1797605956,
-"to": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-"so": "",
-"lang": "en",
-"seen": 1797606164,
-"ac": "altro"
 },
 "4a0e3bff85c2": {
 "id": "4a0e3bff85c2",
@@ -3294,17 +2435,6 @@
 "seen": 1797593707,
 "ac": "mining"
 },
-"4db0f7e9d762": {
-"id": "4db0f7e9d762",
-"s": "stacker",
-"u": "https://stacker.news/items/1632560",
-"d": 1797535734,
-"to": "Market Daily, Day 4 (Dec 17): ECB hikes, BoE blinks, stocks rip",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "macro"
-},
 "4e0bafc498a8": {
 "id": "4e0bafc498a8",
 "s": "coindesk",
@@ -3379,17 +2509,6 @@
 "lang": "en",
 "seen": 1797616039
 },
-"4f524aab29b9": {
-"id": "4f524aab29b9",
-"s": "stacker",
-"u": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-"d": 1797765425,
-"to": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-"so": "",
-"lang": "en",
-"seen": 1797773537,
-"ac": "altro"
-},
 "4f89d3c9719b": {
 "id": "4f89d3c9719b",
 "s": "cln_rel",
@@ -3432,17 +2551,6 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
-"5030f056451f": {
-"id": "5030f056451f",
-"s": "stacker",
-"u": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-"d": 1797824108,
-"to": "OpenAI agents trained a model on their own poetry and called it their daughter",
-"so": "",
-"lang": "en",
-"seen": 1797840143,
-"ac": "altro"
-},
 "5054419e9f0d": {
 "id": "5054419e9f0d",
 "s": "galaxy",
@@ -3475,17 +2583,6 @@
 "seen": 1797593707,
 "ac": "policy"
 },
-"51a142904a17": {
-"id": "51a142904a17",
-"s": "stacker",
-"u": "https://www.economicforces.xyz/p/price-theory-and-exorbitant-privilege",
-"d": 1797618176,
-"to": "[**In-Depth Econ** #2]: Exorbitant Privilege Means Selling Liquidity",
-"so": "",
-"lang": "en",
-"seen": 1797618775,
-"ac": "macro"
-},
 "51b078bf9cfb": {
 "id": "51b078bf9cfb",
 "s": "theblock",
@@ -3495,6 +2592,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"51b9f1883bff": {
+"id": "51b9f1883bff",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5XZ3RsckxjTDhoaWxCbEFfVUtCUkFuWXdNeFlYSThqV25VekFDWE1zTGk5cUFRRXp4OHpjX0huS2E?oc=5",
+"d": 1797685200,
+"to": "CoinDesk Bahasa Indonesia: Berita Bitcoin, Ethereum, dan Kripto",
+"so": "",
+"lang": "en",
+"seen": 1797841939,
+"ac": "altro"
 },
 "51d11151c5c6": {
 "id": "51d11151c5c6",
@@ -3547,17 +2655,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593960
-},
-"53bcd82788bc": {
-"id": "53bcd82788bc",
-"s": "stacker",
-"u": "https://stacker.news/items/1634209",
-"d": 1797812536,
-"to": "Sunday Survey: When will we see cryptographically relevant quantum computers?",
-"so": "",
-"lang": "en",
-"seen": 1797813137,
-"ac": "sicurezza"
 },
 "54130e6e4c2c": {
 "id": "54130e6e4c2c",
@@ -3620,16 +2717,6 @@
 "so": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.",
 "lang": "en",
 "seen": 1797595023
-},
-"5658e0540172": {
-"id": "5658e0540172",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/20/prezzo-di-bnb-momentum-migliora-grafico-resta-ribassista-20-dicembre-2026/",
-"d": 1797747796,
-"to": "Prezzo di BNB, il momentum migliora ma il grafico resta ribassista",
-"so": "Il prezzo di BNB rimane sotto le medie giornaliere ma mostra segnali di recupero con momentum positivo e volumi contrastanti.",
-"lang": "it",
-"seen": 1797748345
 },
 "56a8f2972969": {
 "id": "56a8f2972969",
@@ -3694,16 +2781,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"59dbd15a71bf": {
-"id": "59dbd15a71bf",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/circle-azioni-circle-chiudono-4558/",
-"d": 1797692606,
-"to": "Le azioni Circle salgono dell’1,6% a 45,58 dollari, ma restano sotto le medie mobili giornaliere chiave",
-"so": "Il titolo Circle ha una configurazione giornaliera ribassista.",
-"lang": "it",
-"seen": 1797694351
-},
 "59f071f9a9c0": {
 "id": "59f071f9a9c0",
 "s": "galaxy",
@@ -3720,42 +2797,10 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/e8cb6bee-cbc1-41d6-82c5-f223e85e279a@activediscovery.net/",
 "d": 1797594705,
 "to": "on freezing coins and qday",
-"so": "[-- Attachment 1: Type: text/plain, Size: 2304 bytes --] This community does not believe in \"not my keys, not my coins\"? Then I think Bitcoin is in great danger. Satoshi's coins are his concern, not mine. And certainly not of the concern of any community or institution. The very things Bitcoin was designed to challenge.",
+"so": "This community does not believe in \"not my keys, not my coins\"? Then I think Bitcoin is in great danger. Satoshi's coins are his concern, not mine. And certainly not of the concern of any community or institution. The very things Bitcoin was designed to challenge.",
 "lang": "en",
 "seen": 1797606164,
 "ac": "sicurezza"
-},
-"5a4d2ffe3811": {
-"id": "5a4d2ffe3811",
-"s": "stacker",
-"u": "https://stacker.news/items/1633614",
-"d": 1797707481,
-"to": "My NBA 2K25 Team",
-"so": "",
-"lang": "en",
-"seen": 1797708744,
-"ac": "altro"
-},
-"5a7ea6665a2f": {
-"id": "5a7ea6665a2f",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/alphabet-azioni-alphabet-segnali-contrastanti/",
-"d": 1797691807,
-"to": "Le azioni Alphabet chiudono in rialzo dello 0,92%, ancora sotto l’EMA50 giornaliera a 294,97 dollari",
-"so": "Le azioni Alphabet chiudono a 282,49 dollari con un MACD a 0,81 e RSI14 giornaliero a 49,41, sopra l’EMA20 ma sotto l’EMA50 a 294,97 dollari.",
-"lang": "it",
-"seen": 1797692542
-},
-"5ad0bc9ccf04": {
-"id": "5ad0bc9ccf04",
-"s": "stacker",
-"u": "https://www.latimes.com/world-nation/story/2026-12-19/why-cartels-are-gunning-down-social-media-influencers-in-mexico",
-"d": 1797704578,
-"to": "Why cartels are gunning down social media influencers in Mexico",
-"so": "",
-"lang": "en",
-"seen": 1797706945,
-"ac": "altro"
 },
 "5b3a3639e51b": {
 "id": "5b3a3639e51b",
@@ -3768,16 +2813,6 @@
 "seen": 1797715941,
 "ac": "mercato"
 },
-"5b4a40f87106": {
-"id": "5b4a40f87106",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/broadcom-azioni-broadcom-390/",
-"d": 1797621145,
-"to": "Azioni Broadcom in rialzo dello 0,25% a 390,03 dollari, ma i segnali in seduta sono contrastanti",
-"so": "Le azioni Broadcom sono a 390,03 dollari alle 14:05 ET, con RSI14 a 67,26 e MACD a 7,82 a supporto dello slancio rialzista.",
-"lang": "it",
-"seen": 1797621439
-},
 "5b81129cd3d7": {
 "id": "5b81129cd3d7",
 "s": "esma",
@@ -3788,16 +2823,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"5b9ebc82d7df": {
-"id": "5b9ebc82d7df",
-"s": "stacker",
-"u": "https://stacker.news/items/1634183",
-"d": 1797809848,
-"to": "Episode 310: Psionic Bitcoin Wallet & Sovereign Agents",
-"so": "",
-"lang": "en",
-"seen": 1797811340
-},
 "5c23c34e3191": {
 "id": "5c23c34e3191",
 "s": "decrypt",
@@ -3807,16 +2832,6 @@
 "so": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
 "lang": "en",
 "seen": 1797780746
-},
-"5c48e6e6cde7": {
-"id": "5c48e6e6cde7",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/attacchi-alle-petroliere/",
-"d": 1797593533,
-"to": "Attacchi alle petroliere: otto colpite in 24 ore, il bilancio giornaliero più alto dall’inizio della guerra",
-"so": "Gli attacchi alle petroliere dell'Iran si intensificano: otto colpite in un solo giorno, sollevando preoccupazioni sul commercio nel Golfo.",
-"lang": "it",
-"seen": 1797593707
 },
 "5c51c42002a3": {
 "id": "5c51c42002a3",
@@ -3883,27 +2898,6 @@
 "seen": 1797593707,
 "ac": "mining"
 },
-"5db7a65db477": {
-"id": "5db7a65db477",
-"s": "stacker",
-"u": "https://stacker.news/items/1633416",
-"d": 1797681740,
-"to": "The SN Daily Putt #221: Play, Putt, Score, ZAP!⚡️⛳️",
-"so": "",
-"lang": "en",
-"seen": 1797683539,
-"ac": "lightning"
-},
-"5de4061c96a7": {
-"id": "5de4061c96a7",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/21/prezzo-di-zcash-paura-estrema-pressione-ribassista-breve-21-dicembre-2026/",
-"d": 1797833956,
-"to": "Prezzo di Zcash: paura estrema a 14 e pressione ribassista nel breve",
-"so": "Prezzo di Zcash quota a 653$ con quadro giornaliero neutrale e pressioni ribassiste sui grafici brevi. Scopri livelli chiave e scenari di mercato.",
-"lang": "it",
-"seen": 1797834740
-},
 "5e70f533d805": {
 "id": "5e70f533d805",
 "s": "btcmag",
@@ -3925,23 +2919,13 @@
 "lang": "en",
 "seen": 1797594588
 },
-"5ef4cfe05722": {
-"id": "5ef4cfe05722",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/winnebago-azioni-22-16-dollari-rsi-ipervenduto/",
-"d": 1797605458,
-"to": "Le azioni Winnebago quotano a 22,16 dollari alle 09:42 ET, in calo del 3,61%",
-"so": "Le azioni Winnebago hanno un orientamento ribassista sul grafico giornaliero.",
-"lang": "it",
-"seen": 1797606164
-},
 "5f9b44b80ce3": {
 "id": "5f9b44b80ce3",
 "s": "core_rel",
 "u": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
 "d": 1797780012,
 "to": "Bitcoin Core: v32.2: Bitcoin Core 32.2 final",
-"so": "Tree-SHA512: f00e81550d86775321d45ac101ee6512ad7211f8a07a952b97d7bdc182942218a28c5b476ed4f5d8325c493a7249913a062dbdec3262846313ca95732aed7997",
+"so": "",
 "lang": "en",
 "seen": 1797780746
 },
@@ -3972,7 +2956,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/42973529-dda2-4f6f-bb10-a7e1006369dbn@googlegroups.com/",
 "d": 1797241029,
 "to": "Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54)",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 17237 bytes --] Hi all, I would like to introduce **Golditree** — a modular, non-coercive soft-fork proposal and companion wallet standards suite aimed at hardening Bitcoin's cryptography, cleaning up Taproot's unused complexity and validation quirks, and activating long-overdue consensus fixes…",
+"so": "Hi all, I would like to introduce **Golditree** — a modular, non-coercive soft-fork proposal and companion wallet standards suite aimed at hardening Bitcoin's cryptography, cleaning up Taproot's unused complexity and validation quirks, and activating long-overdue consensus fixes…",
 "lang": "en",
 "seen": 1797595112,
 "ac": "governance"
@@ -3987,17 +2971,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
-},
-"608be61934bb": {
-"id": "608be61934bb",
-"s": "stacker",
-"u": "https://www.youtube.com/live/AzNFq4Pjtok",
-"d": 1797681873,
-"to": "Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)",
-"so": "",
-"lang": "en",
-"seen": 1797687139,
-"ac": "protocollo"
 },
 "60fcd7f64405": {
 "id": "60fcd7f64405",
@@ -4048,20 +3021,10 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAHR1cdXMENdNZxMeb6+rtHEt60yZ-t3+_V91ZYzc8nB1f-So6g@mail.gmail.com/",
 "d": 1797173150,
 "to": "CISA for PQ: Scoped Authorization Delegation",
-"so": "[-- Attachment 1: Type: text/plain, Size: 3598 bytes --] Hi Jeremy, > A single one-time signature can cover a group of inputs when its > digest commits to the intended transaction. Key retirement still > applies to replacements, conflicting transactions and off-chain > signatures. Revealing the paths can link outputs with distinct roots.",
+"so": "Hi Jeremy, > A single one-time signature can cover a group of inputs when its > digest commits to the intended transaction. Key retirement still > applies to replacements, conflicting transactions and off-chain > signatures. Revealing the paths can link outputs with distinct roots.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
-},
-"61c3e388cd92": {
-"id": "61c3e388cd92",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/jensen-huang-e-nvidia/",
-"d": 1797679116,
-"to": "Il Senato vuole chiarimenti sulla sicurezza del ritorno di Jensen Huang alla guida di Nvidia",
-"so": "Jensen Huang e Nvidia registrano un aumento del 17 dicembre mentre il Senato sollecita chiarimenti sulle sue dimissioni e reintegro.",
-"lang": "it",
-"seen": 1797679939
 },
 "61e0cd4a5f29": {
 "id": "61e0cd4a5f29",
@@ -4105,28 +3068,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"624869756dac": {
-"id": "624869756dac",
-"s": "stacker",
-"u": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain",
-"d": 1797536864,
-"to": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain'",
-"so": "",
-"lang": "en",
-"seen": 1797615142,
-"ac": "altro"
-},
-"627583d201b8": {
-"id": "627583d201b8",
-"s": "stacker",
-"u": "https://stacker.news/items/1634026",
-"d": 1797789826,
-"to": "How many times can a clown fail to fail? | The Silk Star outtakes",
-"so": "",
-"lang": "en",
-"seen": 1797804146,
-"ac": "altro"
-},
 "62a49de440a9": {
 "id": "62a49de440a9",
 "s": "thn",
@@ -4157,39 +3098,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"62e74e333cd0": {
-"id": "62e74e333cd0",
-"s": "stacker",
-"u": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-"d": 1797430209,
-"to": "CU scientists discover first new land mammal from the US in 8 decades",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "altro"
-},
-"63738e125434": {
-"id": "63738e125434",
-"s": "stacker",
-"u": "https://stacker.news/items/1633567",
-"d": 1797702525,
-"to": "Secret to success in life- Just lose your phone",
-"so": "",
-"lang": "en",
-"seen": 1797708744,
-"ac": "altro"
-},
-"639be42d4add": {
-"id": "639be42d4add",
-"s": "stacker",
-"u": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?st=Qf5ahg&reflink=desktopwebshare_permalink",
-"d": 1797355278,
-"to": "AI’s ‘Three Mile Island’ Is Coming in 2027 | Peggy Noonan, WSJ",
-"so": "",
-"lang": "en",
-"seen": 1797599285,
-"ac": "altro"
-},
 "6407fb73647a": {
 "id": "6407fb73647a",
 "s": "bleeping",
@@ -4199,16 +3107,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797595023
-},
-"641f2c3cfa2f": {
-"id": "641f2c3cfa2f",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/nvo-azioni-novo-nordisk-rsi14-40-22/",
-"d": 1797606538,
-"to": "Azioni Novo Nordisk in calo del 3,89%, con il prezzo sotto tutte e tre le EMA giornaliere",
-"so": "Le azioni Novo Nordisk sono a 38,65 dollari, con RSI14 a 40,22 e MACD negativo a -0,22 in un quadro tecnico ribassista.",
-"lang": "it",
-"seen": 1797607047
 },
 "642ff535958a": {
 "id": "642ff535958a",
@@ -4241,38 +3139,6 @@
 "seen": 1797708744,
 "ac": "mining"
 },
-"657cbfc1ea4b": {
-"id": "657cbfc1ea4b",
-"s": "stacker",
-"u": "https://stacker.news/items/1630858",
-"d": 1797278005,
-"to": "Review of David Berri's Sports Economics Ch. 4: The Competitive Balance Defense",
-"so": "",
-"lang": "en",
-"seen": 1797688941,
-"ac": "altro"
-},
-"65dfc4bab9d3": {
-"id": "65dfc4bab9d3",
-"s": "stacker",
-"u": "https://github.com/NicolasDorier/bitcoin-ecc",
-"d": 1797776162,
-"to": "Bitcoin cryptography update wiki - NicolasDorier",
-"so": "",
-"lang": "en",
-"seen": 1797777646,
-"ac": "protocollo"
-},
-"65e8f8440926": {
-"id": "65e8f8440926",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/tokenizzazione-delle-azioni-di-bullish/",
-"d": 1797677441,
-"to": "Lo staff SEC apre alla tokenizzazione delle azioni, con diritti intatti",
-"so": "Lo staff SEC concede una lettera no-action alla tokenizzazione delle azioni di Bullish ed Equiniti, per convertire titoli tradizionali e tokenizzati.",
-"lang": "it",
-"seen": 1797678138
-},
 "668edc28c1ef": {
 "id": "668edc28c1ef",
 "s": "cointelegraph",
@@ -4283,16 +3149,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "governance"
-},
-"66a2409b9b6c": {
-"id": "66a2409b9b6c",
-"s": "stacker",
-"u": "https://stacker.news/items/1632807",
-"d": 1797580549,
-"to": "Top 100 math problems solved over time (1975 to 2026)  👀",
-"so": "",
-"lang": "en",
-"seen": 1797593707
 },
 "66b3de3ce1c2": {
 "id": "66b3de3ce1c2",
@@ -4323,16 +3179,6 @@
 "so": "Firme post-quantum per i validator e un meccanismo di emergenza per bloccare i trasferimenti a rischio. L'articolo Anche Bittensor accelera sul post-quantum: arriva l’interruttore per “spegnere” in caso di necessità proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797606164
-},
-"685f95c0da31": {
-"id": "685f95c0da31",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/strategy-azioni-stock-59-15-dollari/",
-"d": 1797692112,
-"to": "Azioni di Strategy in rialzo dello 0,6% a 59,15 dollari in chiusura, ancora sotto le tre EMA giornaliere",
-"so": "Il titolo Strategy ha chiuso venerdì a 59,15 dollari, in rialzo dello 0,6%.",
-"lang": "it",
-"seen": 1797692542
 },
 "68ff4429cb28": {
 "id": "68ff4429cb28",
@@ -4386,28 +3232,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"69fc90d25d53": {
-"id": "69fc90d25d53",
-"s": "stacker",
-"u": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
-"d": 1797765240,
-"to": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-"so": "",
-"lang": "en",
-"seen": 1797766399,
-"ac": "altro"
-},
-"6a9b673ee35e": {
-"id": "6a9b673ee35e",
-"s": "stacker",
-"u": "https://stacker.news/items/1633648",
-"d": 1797712990,
-"to": "SN Saturday Newsletter 12/19/26",
-"so": "",
-"lang": "en",
-"seen": 1797714141,
-"ac": "protocollo"
-},
 "6b74d05672bd": {
 "id": "6b74d05672bd",
 "s": "coindesk",
@@ -4440,17 +3264,6 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
-"6c0ff38d8aac": {
-"id": "6c0ff38d8aac",
-"s": "stacker",
-"u": "https://thimbly.org/blog/big-picture/",
-"d": 1797685431,
-"to": "Lichen, the big picture (human explanation with animated diagrams and no math!)",
-"so": "",
-"lang": "en",
-"seen": 1797687139,
-"ac": "protocollo"
-},
 "6cecad700068": {
 "id": "6cecad700068",
 "s": "btcmag",
@@ -4471,33 +3284,6 @@
 "so": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action.",
 "lang": "en",
 "seen": 1797595023
-},
-"6d5b419c3e2b": {
-"id": "6d5b419c3e2b",
-"s": "stacker",
-"u": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-"d": 1797427400,
-"to": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm's",
-"so": "",
-"lang": "en",
-"seen": 1797599285,
-"ac": "policy",
-"ev": {
-"d": "2027-01-08",
-"t": "Udienza per Roman Storm",
-"k": "udienza"
-}
-},
-"6d692237a366": {
-"id": "6d692237a366",
-"s": "stacker",
-"u": "https://stacker.news/items/1633563",
-"d": 1797701862,
-"to": "Bitcoin Vendor Spotlight: Bloom Audio",
-"so": "",
-"lang": "en",
-"seen": 1797710546,
-"ac": "adozione"
 },
 "6d947a2d87e2": {
 "id": "6d947a2d87e2",
@@ -4525,7 +3311,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/c2d15627-d146-4d9b-8947-199c933e26fd@activediscovery.net/",
 "d": 1797638917,
 "to": "Joint statement on post-quantum signature prioritization",
-"so": "[-- Attachment 1: Type: text/plain, Size: 4908 bytes --] \"Once the network establishes that soft forks can restrict or expire dormant outputs to mitigate external risks, that precedent becomes permanent.",
+"so": "\"Once the network establishes that soft forks can restrict or expire dormant outputs to mitigate external risks, that precedent becomes permanent.",
 "lang": "en",
 "seen": 1797643948,
 "ac": "sicurezza"
@@ -4536,7 +3322,7 @@
 "u": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6rc1",
 "d": 1796928394,
 "to": "Bitcoin Core: v30.6rc1: Bitcoin Core 30.6 release candidate 1",
-"so": "Tree-SHA512: 2891517d9ca89f6c32c92e60e57947a9cb92c58c00a9253bbaf843b963abf572cd2ee35c9eb1585a598bbe5bcef968d850e229d9858f59d287e80d94f165242a",
+"so": "",
 "lang": "en",
 "seen": 1797593707
 },
@@ -4550,28 +3336,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
-},
-"6eea3324faef": {
-"id": "6eea3324faef",
-"s": "stacker",
-"u": "https://stacker.news/items/1632931",
-"d": 1797599746,
-"to": "Bitcoin Beginners Newsletter #129",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": "protocollo"
-},
-"6f289c67d216": {
-"id": "6f289c67d216",
-"s": "stacker",
-"u": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
-"d": 1797341009,
-"to": "How to Take Care of Rabbits",
-"so": "",
-"lang": "en",
-"seen": 1797598538,
-"ac": "altro"
 },
 "6fa3cb180d7e": {
 "id": "6fa3cb180d7e",
@@ -4699,16 +3463,6 @@
 "seen": 1797593707,
 "ac": "mining"
 },
-"718a523b2271": {
-"id": "718a523b2271",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/stablecoin-usd1/",
-"d": 1797592544,
-"to": "La vendita di 2 miliardi di dollari in stablecoin USD1 precede il calo da 5,4 a 2 miliardi",
-"so": "Changpeng Zhao ha venduto 2 miliardi di dollari in stablecoin USD1 prima del crollo del token, passando da 5,4 miliardi a 2 miliardi in mercato.",
-"lang": "it",
-"seen": 1797593707
-},
 "719e087891e2": {
 "id": "719e087891e2",
 "s": "decrypt",
@@ -4718,17 +3472,6 @@
 "so": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
 "lang": "en",
 "seen": 1797603434
-},
-"7207618849fd": {
-"id": "7207618849fd",
-"s": "stacker",
-"u": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8",
-"d": 1797552394,
-"to": "Waystone: Bitcoin cryptography upgrade proposal",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "protocollo"
 },
 "722b21cd1120": {
 "id": "722b21cd1120",
@@ -4768,7 +3511,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAFdBqFF9brx2PVUY6Q0Rv6xSH2BF0ApDrYh1k+616mhTfeqcZQ@mail.gmail.com/",
 "d": 1797266516,
 "to": "Binding post-quantum keys to existing Bitcoin keys, with both signatures required on every spend (draft for review)",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 3122 bytes --] Hi all, Draft 0.4 is attached. Since the draft I posted here on 8 December: 1. The rule is tighter (drafts 0.2 and 0.3). Both signatures on a bound key must commit to the whole transaction. A bound Taproot output needs the post-quantum leg on script-path spends too.",
+"so": "Hi all, Draft 0.4 is attached. Since the draft I posted here on 8 December: 1. The rule is tighter (drafts 0.2 and 0.3). Both signatures on a bound key must commit to the whole transaction. A bound Taproot output needs the post-quantum leg on script-path spends too.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
@@ -4803,17 +3546,6 @@
 "lang": "en",
 "seen": 1797836558,
 "ac": "sicurezza"
-},
-"73789f3159c6": {
-"id": "73789f3159c6",
-"s": "stacker",
-"u": "https://stacker.news/items/1634203",
-"d": 1797811885,
-"to": "Magnus Crushing Nodirbek in the SCC Quarterfinals",
-"so": "",
-"lang": "en",
-"seen": 1797814943,
-"ac": "altro"
 },
 "73b3b35b5d00": {
 "id": "73b3b35b5d00",
@@ -4880,16 +3612,6 @@
 "lang": "en",
 "seen": 1797694351
 },
-"75c5c71400eb": {
-"id": "75c5c71400eb",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/chipotle-azioni-chiudono-35-73/",
-"d": 1797691620,
-"to": "Le azioni Chipotle hanno guadagnato il 3,3% ma hanno chiuso sotto l’EMA20 giornaliera a 36,99 dollari",
-"so": "Le azioni Chipotle presentano una configurazione giornaliera neutrale.",
-"lang": "it",
-"seen": 1797692542
-},
 "763b015dd2f2": {
 "id": "763b015dd2f2",
 "s": "coindesk",
@@ -4916,7 +3638,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAJowKgKAsqMBX4_VnPXQ=9mhhkzUtTQfK7g-seEJhxj4pD_n3g@mail.gmail.com/",
 "d": 1797210624,
 "to": "Keeping the ECC Dream Alive w/ a Bigger Curve for Bitcoin",
-"so": "[-- Attachment 1: Type: text/plain, Size: 2123 bytes --] Hi All, There are rumors of a potential classical weakness in 256-bit ECC. These are, as of today, nothing more than unverified rumors, with no published proofs, weaker-key demonstrations, or other evidence.",
+"so": "Hi All, There are rumors of a potential classical weakness in 256-bit ECC. These are, as of today, nothing more than unverified rumors, with no published proofs, weaker-key demonstrations, or other evidence.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "sicurezza"
@@ -4940,17 +3662,6 @@
 "so": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
 "lang": "en",
 "seen": 1797593707,
-"ac": "altro"
-},
-"7764a6f18031": {
-"id": "7764a6f18031",
-"s": "stacker",
-"u": "https://archive.is/UutlI",
-"d": 1797607044,
-"to": "What Led to 9/11? A 3,000-Page C.I.A. Novel Makes a Case.",
-"so": "",
-"lang": "en",
-"seen": 1797607946,
 "ac": "altro"
 },
 "77bf5850a0be": {
@@ -5095,7 +3806,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CADdN2+SK+kEmZHLP-OyYGCn4jS8sCq1NXnua6Ds2N0GYHnfLRQ@mail.gmail.com/",
 "d": 1797610955,
 "to": "Idea vetting: MSE-1, a migration-safety envelope for post-quantum Bitcoin migration",
-"so": "[-- Attachment 1: Type: text/plain, Size: 1836 bytes --] Hi Eslam, One case I'd like to see in the lifecycle tests. Block A confirms the migration, the wallet reaches RECONCILED, and then a reorg replaces A with block B at the same height. Block B doesn't include the transaction. Field 0x0A gives the auditor a height.",
+"so": "Hi Eslam, One case I'd like to see in the lifecycle tests. Block A confirms the migration, the wallet reaches RECONCILED, and then a reorg replaces A with block B at the same height. Block B doesn't include the transaction. Field 0x0A gives the auditor a height.",
 "lang": "en",
 "seen": 1797625938,
 "ac": "protocollo"
@@ -5110,17 +3821,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
-},
-"79f606e76d7c": {
-"id": "79f606e76d7c",
-"s": "stacker",
-"u": "https://stacker.news/items/1633334",
-"d": 1797658571,
-"to": "What if Satoshi coins aren's \"lost\" rather sitting as pre-signed nLockTime txs",
-"so": "",
-"lang": "en",
-"seen": 1797660144,
-"ac": "protocollo"
 },
 "7a5d9def831f": {
 "id": "7a5d9def831f",
@@ -5153,16 +3853,6 @@
 "lang": "en",
 "seen": 1797603434
 },
-"7b529b686fe8": {
-"id": "7b529b686fe8",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/nbis-azioni-nebius-chiudono-ema20/",
-"d": 1797693021,
-"to": "Le azioni Nebius chiudono in rialzo del 3,74% a 106,17 dollari, ancora sotto le EMA50 e EMA200 giornaliere",
-"so": "Le azioni Nebius chiudono a 106,17 dollari sopra l'EMA20 a 100,77 dollari con RSI14 giornaliero a 49,7 e pivot a 104,37 dollari per la prossima seduta.",
-"lang": "it",
-"seen": 1797694351
-},
 "7b6dd58f2fba": {
 "id": "7b6dd58f2fba",
 "s": "cointelegraph",
@@ -5184,17 +3874,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "policy"
-},
-"7bbd39d1de25": {
-"id": "7bbd39d1de25",
-"s": "stacker",
-"u": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-"d": 1797757675,
-"to": "Don’t Pay Claude API Rates",
-"so": "",
-"lang": "en",
-"seen": 1797782546,
-"ac": "altro"
 },
 "7c66e494ce38": {
 "id": "7c66e494ce38",
@@ -5228,28 +3907,6 @@
 "seen": 1797685342,
 "ac": "mercato"
 },
-"7d2cd47eddb0": {
-"id": "7d2cd47eddb0",
-"s": "stacker",
-"u": "https://x.com/stacker_sports/status/2134454222124925151",
-"d": 1797732542,
-"to": "Scared @Grayruby?",
-"so": "",
-"lang": "en",
-"seen": 1797733939,
-"ac": "altro"
-},
-"7d5ffa44af35": {
-"id": "7d5ffa44af35",
-"s": "stacker",
-"u": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
-"d": 1797614372,
-"to": "To AI or Not to AI, That is the Literary Question (The Atlantic, Gilad Edelman)",
-"so": "",
-"lang": "en",
-"seen": 1797615142,
-"ac": "altro"
-},
 "7df030751b5e": {
 "id": "7df030751b5e",
 "s": "thn",
@@ -5259,17 +3916,6 @@
 "so": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.",
 "lang": "en",
 "seen": 1797595023
-},
-"7eab8499253a": {
-"id": "7eab8499253a",
-"s": "stacker",
-"u": "https://stacker.news/items/1633489",
-"d": 1797688963,
-"to": "The World’s 20 Largest Defense Companies",
-"so": "",
-"lang": "en",
-"seen": 1797690737,
-"ac": "macro"
 },
 "7ee7ea736fa1": {
 "id": "7ee7ea736fa1",
@@ -5398,16 +4044,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"8472821686f6": {
-"id": "8472821686f6",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/sussidi-di-starlink/",
-"d": 1797702391,
-"to": "L’offerta sui sussidi di Starlink può far risparmiare fino a 738 milioni",
-"so": "SpaceX propone di servire 400.000 località senza sussidi federali, risparmiando 738 milioni. Scopri i dettagli dell'accordo sui sussidi di Starlink.",
-"lang": "it",
-"seen": 1797703348
-},
 "8473cb2aadae": {
 "id": "8473cb2aadae",
 "s": "delving",
@@ -5508,7 +4144,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/9ff3224f-38df-4ba6-8654-f9ca61013ea2n@googlegroups.com/",
 "d": 1797608464,
 "to": "[BIP Proposal] Transport Feature Negotiation",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 17915 bytes --] Hi Liam, I put together a PoC to see how this fits into Bitcoin Core's existing V2Transport: https://github.com/bitcoin/bitcoin/compare/master...pseudoramdom:transport-feature-negotiation The implementation covers the negotiation mechanism, with a throwaway commit adding two…",
+"so": "Hi Liam, I put together a PoC to see how this fits into Bitcoin Core's existing V2Transport: https://github.com/bitcoin/bitcoin/compare/master...pseudoramdom:transport-feature-negotiation The implementation covers the negotiation mechanism, with a throwaway commit adding two…",
 "lang": "en",
 "seen": 1797625938,
 "ac": "protocollo"
@@ -5534,27 +4170,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
-},
-"884f570ba06b": {
-"id": "884f570ba06b",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/pagamento-usdc-di-carrefour/",
-"d": 1797595192,
-"to": "Il pagamento USDC di Carrefour testa i trasferimenti di tesoreria oltre confine",
-"so": "Il pagamento USDC di Carrefour segna il primo trasferimento internazionale con stablecoin per ottimizzare le transazioni tra Francia e Asia.",
-"lang": "it",
-"seen": 1797598342
-},
-"88b8f6dcf336": {
-"id": "88b8f6dcf336",
-"s": "stacker",
-"u": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act",
-"d": 1797547608,
-"to": "Cash App Operator Block Charged With Violating The Bank Secrecy Act",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "policy"
 },
 "88f188948268": {
 "id": "88f188948268",
@@ -5664,7 +4279,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/fce255da-6738-49b0-9a83-b1890bd7dbafn@googlegroups.com/",
 "d": 1797217061,
 "to": "Flag, Don't Freeze A Market-Priced Taint for Quantum-Vulnerable Bitcoin",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 2055 bytes --] Hi all, I'd like to share a proposal for discussion on handling quantum-vulnerable outputs (P2PK, reused addresses, exposed pubkeys) after a post-quantum migration deadline. The current debate mostly offers two options: 1. Freeze or sunset unmigrated coins (e.g.",
+"so": "Hi all, I'd like to share a proposal for discussion on handling quantum-vulnerable outputs (P2PK, reused addresses, exposed pubkeys) after a post-quantum migration deadline. The current debate mostly offers two options: 1. Freeze or sunset unmigrated coins (e.g.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "sicurezza"
@@ -5705,16 +4320,6 @@
 "k": "scadenza"
 }
 },
-"8d4b20375aac": {
-"id": "8d4b20375aac",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/20/prezzo-di-xrp-dollari-soglia-chiave-20-dicembre-2026/",
-"d": 1797747979,
-"to": "Prezzo di XRP a 0,7832 dollari: la soglia chiave è 0,7881",
-"so": "Prezzo di XRP sotto tutte le medie mobili, con resistenza sulla EMA20 oraria a 0,7881 dollari. Analisi dettagliata del trend e possibili sviluppi.",
-"lang": "it",
-"seen": 1797748345
-},
 "8db9fcf32252": {
 "id": "8db9fcf32252",
 "s": "btcmag",
@@ -5732,21 +4337,10 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CABiOu2+Du9whpJqSbV592JU8jUA5nmMT7oDSwUCDmG2zi8oSdw@mail.gmail.com/",
 "d": 1797592659,
 "to": "Survey: exposure measurement and combination scoring for post-quantum migration (BIP-360/BIP-361)",
-"so": "[-- Attachment 1: Type: text/plain, Size: 2333 bytes --] Hi all, Following the joint statement on post-quantum signature prioritization, I've published a survey that tries to put the public pieces of the migration discussion in one place, with two contributions that may be useful as input while the January drafts are prepared: 1.",
+"so": "Hi all, Following the joint statement on post-quantum signature prioritization, I've published a survey that tries to put the public pieces of the migration discussion in one place, with two contributions that may be useful as input while the January drafts are prepared: 1.",
 "lang": "en",
 "seen": 1797606164,
 "ac": "protocollo"
-},
-"8e099b8661a0": {
-"id": "8e099b8661a0",
-"s": "stacker",
-"u": "https://stacker.news/items/1632911",
-"d": 1797596325,
-"to": "Triple Witching today: what it is and why it's mostly noise",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "mercato"
 },
 "8e114fe2b69b": {
 "id": "8e114fe2b69b",
@@ -5768,17 +4362,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797593707
-},
-"8f1f7963708c": {
-"id": "8f1f7963708c",
-"s": "stacker",
-"u": "https://stacker.news/items/1632801",
-"d": 1797578886,
-"to": "Avengers: Doomsday - Review",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": ""
 },
 "8f834688ab20": {
 "id": "8f834688ab20",
@@ -5833,16 +4416,6 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
-"902f96ab9051": {
-"id": "902f96ab9051",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-gala-dollari-rimbalzo-non-cambia-trend-19-dicembre-2026/",
-"d": 1797680112,
-"to": "Prezzo di Gala a 0,001012 dollari: il rimbalzo non cambia il trend",
-"so": "Il prezzo di Gala è in una fase di debolezza tecnica con resistenze chiave da superare per un possibile rimbalzo.",
-"lang": "it",
-"seen": 1797681748
-},
 "90a1c15c5cd7": {
 "id": "90a1c15c5cd7",
 "s": "coindesk",
@@ -5873,28 +4446,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"9196f19dfdd7": {
-"id": "9196f19dfdd7",
-"s": "stacker",
-"u": "https://stacker.news/items/1631976",
-"d": 1797445242,
-"to": "UI improvement idea for Stacker News",
-"so": "",
-"lang": "en",
-"seen": 1797721339,
-"ac": "altro"
-},
-"91aee55cb74c": {
-"id": "91aee55cb74c",
-"s": "stacker",
-"u": "https://nsaforkwar.com/#",
-"d": 1797271760,
-"to": "NSAforkwar: where do you stand on the Bitcoin ECC fork?",
-"so": "",
-"lang": "en",
-"seen": 1797607946,
-"ac": "governance"
-},
 "91f1b1ab9f72": {
 "id": "91f1b1ab9f72",
 "s": "criptovaluta",
@@ -5905,17 +4456,6 @@
 "lang": "it",
 "seen": 1797616039,
 "ac": "adozione"
-},
-"9238ee9f83df": {
-"id": "9238ee9f83df",
-"s": "stacker",
-"u": "https://stacker.news/items/1633726",
-"d": 1797726983,
-"to": "A young Irish woman in a Kerry cloak, c. 1890s",
-"so": "",
-"lang": "en",
-"seen": 1797728538,
-"ac": "altro"
 },
 "92a4ba846725": {
 "id": "92a4ba846725",
@@ -5945,7 +4485,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/5d157c91-9f9e-448e-b0fa-11d9103aa67b@activediscovery.net/",
 "d": 1797594686,
 "to": "[RFC] Bitcoin.xp: An Architectural Alternative to Post-Quantum Consensus Deadlock",
-"so": "[-- Attachment 1: Type: text/plain, Size: 5638 bytes --] I have several ideas about 'consensus' and how to continue/improve the decision making about the Bitcoin protocol. For now, related to below e-mail, I have basically only one thing to say: one of the major pillars of Bitcoin is \"my keys, my coins\". That is a Bitcoin law.",
+"so": "I have several ideas about 'consensus' and how to continue/improve the decision making about the Bitcoin protocol. For now, related to below e-mail, I have basically only one thing to say: one of the major pillars of Bitcoin is \"my keys, my coins\". That is a Bitcoin law.",
 "lang": "en",
 "seen": 1797606164,
 "ac": "protocollo"
@@ -5971,15 +4511,15 @@
 "seen": 1797593707,
 "ac": "mining"
 },
-"9411b30a5300": {
-"id": "9411b30a5300",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/sandisk-azioni-sandisk-89-8-dollari/",
-"d": 1797606321,
-"to": "Le azioni Sandisk calano del 6,99% e quotano sotto tutte e tre le EMA giornaliere",
-"so": "Il titolo Sandisk quota a 89,8 dollari alle 09:55 ET di venerdì, in calo del 6,99%.",
-"lang": "it",
-"seen": 1797607047
+"940c93a27412": {
+"id": "940c93a27412",
+"s": "theblock",
+"u": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+"d": 1797841577,
+"to": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+"so": "",
+"lang": "en",
+"seen": 1797841939
 },
 "94301164b8a4": {
 "id": "94301164b8a4",
@@ -6084,16 +4624,6 @@
 "lang": "en",
 "seen": 1797631342
 },
-"965c8b7d89f2": {
-"id": "965c8b7d89f2",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/sicurezza-quantistica-di-bittensor/",
-"d": 1797679395,
-"to": "La rete di Bittensor adotta la sicurezza quantistica: i wallet restano fermi",
-"so": "L'aggiornamento di Bittensor migliora la sicurezza quantistica della rete e protegge chiavi di validator. TAO non deve spostare i wallet.",
-"lang": "it",
-"seen": 1797679939
-},
 "96691c663568": {
 "id": "96691c663568",
 "s": "coindesk",
@@ -6104,49 +4634,6 @@
 "lang": "en",
 "seen": 1797703348,
 "ac": "mercato"
-},
-"968f09849140": {
-"id": "968f09849140",
-"s": "stacker",
-"u": "https://stacker.news/items/1634143",
-"d": 1797801773,
-"to": "Paolo 6 months in our family",
-"so": "",
-"lang": "en",
-"seen": 1797804146,
-"ac": "altro"
-},
-"969c9a9b7f3b": {
-"id": "969c9a9b7f3b",
-"s": "stacker",
-"u": "https://bitcoin-takeover.com/episodes/s17-e58-eric-voskuil-max-hillebrand-libbitcoin/",
-"d": 1797598446,
-"to": "Eric Voskuil & Max Hillebrand: 10h 41m on Libbitcoin v4 RC1 & Core lock-in",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": "protocollo"
-},
-"970cad9a9f62": {
-"id": "970cad9a9f62",
-"s": "stacker",
-"u": "https://stacker.news/items/1632996",
-"d": 1797604920,
-"to": "Biggest Channel Opened Today (1.5 BTC) + New Node Spotlight (0320942e04eac1651…)",
-"so": "",
-"lang": "en",
-"seen": 1797636740,
-"ac": "lightning"
-},
-"9715f616074f": {
-"id": "9715f616074f",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/coreweave-azioni-chiudono-55-51-dollari/",
-"d": 1797692421,
-"to": "Le azioni CoreWeave chiudono in rialzo del 7,56% a 55,51 dollari, con l’RSI orario a 78,25",
-"so": "Le azioni CoreWeave mostrano una configurazione giornaliera cautamente rialzista.",
-"lang": "it",
-"seen": 1797692542
 },
 "97523fa24044": {
 "id": "97523fa24044",
@@ -6173,17 +4660,6 @@
 "k": "aggiornamento"
 }
 },
-"98485e87b11c": {
-"id": "98485e87b11c",
-"s": "stacker",
-"u": "https://www.anthropic.com/conjectures",
-"d": 1797691208,
-"to": "Introducing Claude Conjectures",
-"so": "",
-"lang": "en",
-"seen": 1797701541,
-"ac": "altro"
-},
 "9860a767227d": {
 "id": "9860a767227d",
 "s": "criptovaluta",
@@ -6206,27 +4682,6 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
-"98dac06c70d6": {
-"id": "98dac06c70d6",
-"s": "stacker",
-"u": "https://stacker.news/items/1633425",
-"d": 1797683250,
-"to": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training",
-"so": "",
-"lang": "en",
-"seen": 1797687139,
-"ac": "macro"
-},
-"98e0c7de8c3a": {
-"id": "98e0c7de8c3a",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/anthropic-azioni-15507-dollari-rsi-ipercomprato/",
-"d": 1797691442,
-"to": "Le azioni Anthropic balzano del 12,78%: l’RSI è in ipercomprato su tre orizzonti temporali",
-"so": "Il titolo Anthropic mantiene un orientamento rialzista giornaliero.",
-"lang": "it",
-"seen": 1797692542
-},
 "98fc5a74d7e9": {
 "id": "98fc5a74d7e9",
 "s": "cointelegraph",
@@ -6248,28 +4703,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"999a8c460254": {
-"id": "999a8c460254",
-"s": "stacker",
-"u": "https://stacker.news/items/1632690",
-"d": 1797554442,
-"to": "SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "altro"
-},
-"999f6f38611c": {
-"id": "999f6f38611c",
-"s": "stacker",
-"u": "https://stacker.news/items/1633851",
-"d": 1797754284,
-"to": "Muse Glimmer 1.5 now available in Psionic Code v0.4",
-"so": "",
-"lang": "en",
-"seen": 1797755543,
-"ac": "protocollo"
-},
 "99bafdcbcc2d": {
 "id": "99bafdcbcc2d",
 "s": "btcmag",
@@ -6279,17 +4712,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797672751,
-"ac": "altro"
-},
-"99ccd964cb08": {
-"id": "99ccd964cb08",
-"s": "stacker",
-"u": "https://stacker.news/items/1633909",
-"d": 1797774120,
-"to": "SUNDAY SHARE!!!",
-"so": "",
-"lang": "en",
-"seen": 1797775340,
 "ac": "altro"
 },
 "9ae98c7a8222": {
@@ -6312,17 +4734,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"9b1e0a16e20b": {
-"id": "9b1e0a16e20b",
-"s": "stacker",
-"u": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
-"d": 1797088068,
-"to": "Dario Amodei consults a horse for Anthropic decisions",
-"so": "",
-"lang": "en",
-"seen": 1797598538,
-"ac": "altro"
-},
 "9b620743843a": {
 "id": "9b620743843a",
 "s": "btcmag",
@@ -6332,17 +4743,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797629542,
-"ac": "altro"
-},
-"9ba4527d0ded": {
-"id": "9ba4527d0ded",
-"s": "stacker",
-"u": "https://resident.ngo/lab/writeups/made-in-russia-used-by-the-kgb-how-mobile-criminalist-copies-phones-during-interrogations-in-belarus/",
-"d": 1797555441,
-"to": "Made in Russia, used by the KGB: how Mobile Criminalist copies phones",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
 "ac": "altro"
 },
 "9ba5b22409e9": {
@@ -6458,28 +4858,6 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
-"9f37fb7f5708": {
-"id": "9f37fb7f5708",
-"s": "stacker",
-"u": "https://hashstone.org/",
-"d": 1797725269,
-"to": "Hashstone: just put the opcodes in the bag",
-"so": "",
-"lang": "en",
-"seen": 1797726754,
-"ac": "protocollo"
-},
-"9f48f3779a40": {
-"id": "9f48f3779a40",
-"s": "stacker",
-"u": "https://stacker.news/items/1634210",
-"d": 1797812743,
-"to": "Any Shadowrun Fans Out There?",
-"so": "",
-"lang": "en",
-"seen": 1797814943,
-"ac": "altro"
-},
 "9f7e388d0b48": {
 "id": "9f7e388d0b48",
 "s": "btcmag",
@@ -6516,26 +4894,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"a01d4d065d2d": {
-"id": "a01d4d065d2d",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/data-breach-di-ledger/",
-"d": 1797592715,
-"to": "Il data breach di Ledger espone dati d’acquisto: il phishing può sembrare autentico",
-"so": "Il data breach di Ledger ha coinvolto nomi, email e dettagli degli ordini dei clienti, ma non i wallet. Ledger ha agito per proteggere i dati.",
-"lang": "it",
-"seen": 1797593707
-},
-"a01fc33befb3": {
-"id": "a01fc33befb3",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/21/prezzo-di-hyperliquid-sotto-ema50-serve-chiudere-sopra-21-dicembre-2026/",
-"d": 1797834154,
-"to": "Prezzo di Hyperliquid sotto la EMA50: serve chiudere sopra 67,56 dollari",
-"so": "Il prezzo di Hyperliquid resta sotto la EMA50 a 67,56 dollari. Serve una chiusura giornaliera sopra questo livello per confermare la rottura rialzista.",
-"lang": "it",
-"seen": 1797834740
-},
 "a0384cc18252": {
 "id": "a0384cc18252",
 "s": "esma",
@@ -6545,17 +4903,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"a1437af7dc72": {
-"id": "a1437af7dc72",
-"s": "stacker",
-"u": "https://stacker.news/items/1630555",
-"d": 1797235581,
-"to": "When they start spreadin FUD, you know we've reached the \"then they fight\" stage",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": ""
 },
 "a168de98fd8b": {
 "id": "a168de98fd8b",
@@ -6578,17 +4925,6 @@
 "lang": "en",
 "seen": 1797640343
 },
-"a28b7d2ef05b": {
-"id": "a28b7d2ef05b",
-"s": "stacker",
-"u": "https://stacker.news/items/1633043",
-"d": 1797609505,
-"to": "Ginger Wallet is shutting down. Should you move your UTXOs?",
-"so": "",
-"lang": "en",
-"seen": 1797613342,
-"ac": "sicurezza"
-},
 "a2bfbe9fae63": {
 "id": "a2bfbe9fae63",
 "s": "theblock",
@@ -6610,17 +4946,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
-},
-"a2f174b945a4": {
-"id": "a2f174b945a4",
-"s": "stacker",
-"u": "https://stacker.news/items/1634005",
-"d": 1797788532,
-"to": "Tell me you don't understand Bitcoin without saying you don't understand Bitcoin",
-"so": "",
-"lang": "en",
-"seen": 1797789741,
-"ac": "altro"
 },
 "a325a7c33da2": {
 "id": "a325a7c33da2",
@@ -6706,17 +5031,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"a4e16a8e735f": {
-"id": "a4e16a8e735f",
-"s": "stacker",
-"u": "https://www.wsj.com/arts-culture/books/the-american-way-of-welfare-review-how-not-to-aid-the-poor-9e7c0bf6",
-"d": 1797083654,
-"to": "The American Way of Welfare, Book Review (WSJ, Leslie Lenkowsky)",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "altro"
-},
 "a60b1911d180": {
 "id": "a60b1911d180",
 "s": "delving",
@@ -6781,39 +5095,6 @@
 "seen": 1797593707,
 "ac": "governance"
 },
-"a6d1a7582e28": {
-"id": "a6d1a7582e28",
-"s": "stacker",
-"u": "https://stacker.news/items/1634162",
-"d": 1797806479,
-"to": "What happens when you do a kernel release during the weekend?",
-"so": "",
-"lang": "en",
-"seen": 1797808215,
-"ac": "protocollo"
-},
-"a6da54f3ba2d": {
-"id": "a6da54f3ba2d",
-"s": "stacker",
-"u": "https://video.nostr.build/f3d062127f7af15f916653e2942f15858f34ec5abe1004d2636b5f8fcadcc79b.mp4",
-"d": 1797586476,
-"to": "Electricity Generation Capacitiy by Country (1985-2024) ⚡",
-"so": "",
-"lang": "en",
-"seen": 1797690737,
-"ac": "mining"
-},
-"a75c867081d2": {
-"id": "a75c867081d2",
-"s": "stacker",
-"u": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
-"d": 1797734729,
-"to": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
-"so": "",
-"lang": "en",
-"seen": 1797737541,
-"ac": "adozione"
-},
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
 "s": "coindesk",
@@ -6856,17 +5137,6 @@
 "lang": "it",
 "seen": 1797593707
 },
-"a817828526cd": {
-"id": "a817828526cd",
-"s": "stacker",
-"u": "https://github.com/ESP-DECT/esp-dect",
-"d": 1797771316,
-"to": "ESP-DECT: A DECT base station on a $5 ESP32-S3",
-"so": "",
-"lang": "en",
-"seen": 1797784339,
-"ac": "altro"
-},
 "a82e564db209": {
 "id": "a82e564db209",
 "s": "thn",
@@ -6887,17 +5157,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"a85bab0a8716": {
-"id": "a85bab0a8716",
-"s": "stacker",
-"u": "https://stacker.news/items/1633284",
-"d": 1797640532,
-"to": "Cowboys didn’t need this player",
-"so": "",
-"lang": "en",
-"seen": 1797645741,
-"ac": "altro"
-},
 "a8e97c62e3a6": {
 "id": "a8e97c62e3a6",
 "s": "galaxy",
@@ -6909,16 +5168,6 @@
 "seen": 1797635855,
 "ac": "mercato"
 },
-"a9a3be5d85a4": {
-"id": "a9a3be5d85a4",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/attacco-hacker-a-binance-3/",
-"d": 1797698979,
-"to": "L’attacco hacker a Binance da 6,3 miliardi partì da un test di coding",
-"so": "L'attacco hacker a Binance ha causato un furto di 6,3 miliardi di dollari, perpetrato usando recruiter per ingannare i dipendenti. La Corea del Nord nega.",
-"lang": "it",
-"seen": 1797699741
-},
 "a9bcffbdf052": {
 "id": "a9bcffbdf052",
 "s": "decrypt",
@@ -6928,49 +5177,6 @@
 "so": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
 "lang": "en",
 "seen": 1797593707
-},
-"a9cde95302c0": {
-"id": "a9cde95302c0",
-"s": "stacker",
-"u": "https://stacker.news/items/1633227",
-"d": 1797630832,
-"to": "Six Natural Gas Stocks Betting on the AI Energy Boom",
-"so": "",
-"lang": "en",
-"seen": 1797647545,
-"ac": "macro"
-},
-"aa0451971348": {
-"id": "aa0451971348",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/data-breach-di-deloitte/",
-"d": 1797610769,
-"to": "Il data breach di Deloitte espone dati bancari e previdenziali di 389.450 lavoratori",
-"so": "Il data breach di Deloitte ha esposto i dati di 389.450 dipendenti, tra cui numeri di Social Security e informazioni bancarie.",
-"lang": "it",
-"seen": 1797611542
-},
-"aa2ed14093fc": {
-"id": "aa2ed14093fc",
-"s": "stacker",
-"u": "https://stacker.news/items/1632837",
-"d": 1797587649,
-"to": "Pile on the Pressure... And SAC THE ROOK!",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "altro"
-},
-"aa2f281893c4": {
-"id": "aa2f281893c4",
-"s": "stacker",
-"u": "https://stacker.news/items/1634160",
-"d": 1797806347,
-"to": "The Jets cause me pain even when they win",
-"so": "",
-"lang": "en",
-"seen": 1797808215,
-"ac": "altro"
 },
 "aa3eaa68b399": {
 "id": "aa3eaa68b399",
@@ -6991,16 +5197,6 @@
 "so": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797593707
-},
-"aa9951ecac0f": {
-"id": "aa9951ecac0f",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/21/prezzo-di-cardano-resta-dollari-sotto-medie-ribassiste-21-dicembre-2026/",
-"d": 1797834711,
-"to": "Il prezzo di Cardano resta a 0,1311 dollari sotto le medie ribassiste",
-"so": "Il prezzo di Cardano si mantiene sotto le medie giornaliere con un rimbalzo tecnico incerto. Analisi dettagliata del contesto e livelli chiave.",
-"lang": "it",
-"seen": 1797834740
 },
 "aaab1943d124": {
 "id": "aaab1943d124",
@@ -7093,38 +5289,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"ac93ba71a2e6": {
-"id": "ac93ba71a2e6",
-"s": "stacker",
-"u": "https://stacker.news/items/1633739",
-"d": 1797728517,
-"to": "Daily Accountability Thread",
-"so": "",
-"lang": "en",
-"seen": 1797730344,
-"ac": "altro"
-},
-"ac953ceb90a4": {
-"id": "ac953ceb90a4",
-"s": "stacker",
-"u": "https://github.com/ZeusLN/zeus/releases/tag/v13.2.6-rc1",
-"d": 1797582723,
-"to": "Zeus v13.2.6-rc1: full Tor routing, Cashu recovery fixes, and hardened auth",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": "lightning"
-},
-"aca05fbcb474": {
-"id": "aca05fbcb474",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/exploit-del-bridge-di-gala/",
-"d": 1797676783,
-"to": "GALA perde il 22% dopo le segnalazioni sul sospetto exploit del bridge di GALA",
-"so": "Il token GALA cala del 22% dopo un sospetto exploit del bridge di GALA, che ha creato 1,4 miliardi di token senza autorizzazione.",
-"lang": "it",
-"seen": 1797678138
-},
 "ad41659bcc69": {
 "id": "ad41659bcc69",
 "s": "coindesk",
@@ -7134,27 +5298,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"ae29a08719dc": {
-"id": "ae29a08719dc",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/aggiornamento-quantistico-di-bitcoin/",
-"d": 1797590864,
-"to": "L’aggiornamento quantistico di Bitcoin rende facoltativi i backup resistenti",
-"so": "L'aggiornamento quantistico di Bitcoin introduce Waystone, che elimina i backup obbligatori e le restrizioni di spesa. Proposta di Pieter Wuille.",
-"lang": "it",
-"seen": 1797593707,
-"ac": "governance"
-},
-"af0fab3221d8": {
-"id": "af0fab3221d8",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/bad-debt-di-aave-2/",
-"d": 1797677233,
-"to": "TokenLogic propone fino a 53 milioni per la bad debt di Aave su Ethereum",
-"so": "Aave valuta di saldare 53 milioni di dollari di bad debt su Ethereum dopo un attacco. Fondi e liquidazioni al centro del piano di recupero.",
-"lang": "it",
-"seen": 1797678138
 },
 "af8357d81de8": {
 "id": "af8357d81de8",
@@ -7241,28 +5384,6 @@
 "seen": 1797766399,
 "ac": "etf"
 },
-"b112c292f171": {
-"id": "b112c292f171",
-"s": "stacker",
-"u": "https://stacker.news/items/1633874",
-"d": 1797764405,
-"to": "This Day on SN: December 20",
-"so": "",
-"lang": "en",
-"seen": 1797764560,
-"ac": "altro"
-},
-"b1311e1efeff": {
-"id": "b1311e1efeff",
-"s": "stacker",
-"u": "https://stacker.news/items/1632381",
-"d": 1797518507,
-"to": "Biggest Channel Opened Today (4.5 BTC) + New Node Spotlight (033ebb937c60f860c…)",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "lightning"
-},
 "b134c4e1bd19": {
 "id": "b134c4e1bd19",
 "s": "delving",
@@ -7289,16 +5410,6 @@
 "k": "lancio"
 }
 },
-"b15381ea2566": {
-"id": "b15381ea2566",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/azioni-tokenizzate-su-solana-3/",
-"d": 1797698964,
-"to": "Solana conta 2,35 milioni di indirizzi con azioni tokenizzate; SOL resta vicino ai minimi",
-"so": "Azioni tokenizzate su Solana crescono a 2,35 milioni di indirizzi, mentre il prezzo di SOL rimane sotto pressione.",
-"lang": "it",
-"seen": 1797699741
-},
 "b174e8c3c1a7": {
 "id": "b174e8c3c1a7",
 "s": "delving",
@@ -7319,16 +5430,6 @@
 "so": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
 "lang": "en",
 "seen": 1797593707
-},
-"b1f216196098": {
-"id": "b1f216196098",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/blacklist-usa-di-taiwan/",
-"d": 1797699013,
-"to": "Taiwan controllerà l’export di 10 aziende taiwanesi finite nella blacklist USA",
-"so": "Con la blacklist USA di Taiwan, Taipei imporrà controlli alle 10 aziende coinvolte, con verifiche e visite in loco, dal 19 dicembre 2026.",
-"lang": "it",
-"seen": 1797699741
 },
 "b238c93d052b": {
 "id": "b238c93d052b",
@@ -7371,28 +5472,6 @@
 "lang": "en",
 "seen": 1797620542
 },
-"b2d3162ebbe1": {
-"id": "b2d3162ebbe1",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/flussi-degli-etf-crypto/",
-"d": 1797678052,
-"to": "I flussi degli ETF crypto Usa perdono 842,6 milioni; i fondi Bitcoin 902,4",
-"so": "I flussi degli ETF crypto evidenziano perdite significative per Bitcoin, con 842,6 milioni in uscita e deflussi netti complessivi.",
-"lang": "it",
-"seen": 1797678138,
-"ac": "etf"
-},
-"b2e701ae85ed": {
-"id": "b2e701ae85ed",
-"s": "stacker",
-"u": "https://x.com/bitcoin_bugle/status/2133925590918901962",
-"d": 1797603114,
-"to": "There is only 1 best Bitcoin president: Kim is number 1 by Kraylee",
-"so": "",
-"lang": "en",
-"seen": 1797605239,
-"ac": "altro"
-},
 "b3010038e9e5": {
 "id": "b3010038e9e5",
 "s": "decrypt",
@@ -7430,38 +5509,16 @@
 "k": "rilascio"
 }
 },
-"b3f576e87d6e": {
-"id": "b3f576e87d6e",
-"s": "stacker",
-"u": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-"d": 1797274279,
-"to": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "altro"
-},
 "b4a982594fd6": {
 "id": "b4a982594fd6",
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CADdN2+QDbc=YY_o=S2kJRd=NJevCD7bdjhneARu1MYoWA5P0QQ@mail.gmail.com/",
 "d": 1797119897,
 "to": "Learning Bitcoin from the Command Line v3.0 Released",
-"so": "[-- Attachment 1: Type: text/plain, Size: 4445 bytes --] Hi Shannon, I ran the §18.3 MuSig2 example on a fresh Bitcoin Core 31.1 regtest. The tr(musig(...)) descriptor and both PSBT signing rounds worked, and the finalized transaction was accepted into the mempool. One detail I had to infer was the funding amount.",
+"so": "Hi Shannon, I ran the §18.3 MuSig2 example on a fresh Bitcoin Core 31.1 regtest. The tr(musig(...)) descriptor and both PSBT signing rounds worked, and the finalized transaction was accepted into the mempool. One detail I had to infer was the funding amount.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
-},
-"b4df555d6af3": {
-"id": "b4df555d6af3",
-"s": "stacker",
-"u": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?st=Kwe1Jh&reflink=desktopwebshare_permalink",
-"d": 1797434564,
-"to": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
-"so": "",
-"lang": "en",
-"seen": 1797599285,
-"ac": "altro"
 },
 "b5248c7b5e9f": {
 "id": "b5248c7b5e9f",
@@ -7491,7 +5548,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/aa45cfa2-1a4a-4eea-afc2-51b572dfe52en@googlegroups.com/",
 "d": 1797120027,
 "to": "Post-quantum spend paths for physical bitcoins (Casascius minikeys)",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 8803 bytes --] Tad, Louise, A short update to my count of December 8, with one correction. As of block 979,705 today, 16,937 of the tracker's listed addresses have never been spent from, holding 33,839 BTC.",
+"so": "Tad, Louise, A short update to my count of December 8, with one correction. As of block 979,705 today, 16,937 of the tracker's listed addresses have never been spent from, holding 33,839 BTC.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "sicurezza"
@@ -7565,16 +5622,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"b7c7d3fdf374": {
-"id": "b7c7d3fdf374",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/rischio-defi-di-ethereum/",
-"d": 1797591912,
-"to": "S&P assegna al rischio DeFi di Ethereum il punteggio minimo nei prestiti: 1",
-"so": "Il rischio DeFi di Ethereum nei prestiti è il più basso fra quattro blockchain secondo S&P: punteggio 1 su 6, davanti a Solana, Arbitrum e Base.",
-"lang": "it",
-"seen": 1797593707
-},
 "b7d60e631e42": {
 "id": "b7d60e631e42",
 "s": "criptovaluta",
@@ -7605,38 +5652,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
-},
-"b8665ee0b15b": {
-"id": "b8665ee0b15b",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/rally-di-wall-street/",
-"d": 1797593750,
-"to": "Nvidia balza del 12,06% e l’S&P 500 sale del 3,2% nel rally di Wall Street",
-"so": "Il rally di Wall Street cresce grazie a Nvidia, che balza del 12,06%. L'S&P 500 segna un incremento del 3,2% e il Nasdaq sale del 4,1%.",
-"lang": "it",
-"seen": 1797593960
-},
-"b881312fd830": {
-"id": "b881312fd830",
-"s": "stacker",
-"u": "https://stacker.news/items/1633496",
-"d": 1797689707,
-"to": "A Lodging for Wayfaring Men Book Club: Chapter 6",
-"so": "",
-"lang": "en",
-"seen": 1797690737,
-"ac": "altro"
-},
-"b94320ab8620": {
-"id": "b94320ab8620",
-"s": "stacker",
-"u": "https://editorial.rottentomatoes.com/guide/best-christmas-movies/",
-"d": 1797766055,
-"to": "The 100 Best Christmas Movies of All Time",
-"so": "",
-"lang": "en",
-"seen": 1797773537,
-"ac": "altro"
 },
 "b9c1b222c6e1": {
 "id": "b9c1b222c6e1",
@@ -7743,28 +5758,6 @@
 "lang": "en",
 "seen": 1797832941
 },
-"bb7fdb0f8c13": {
-"id": "bb7fdb0f8c13",
-"s": "stacker",
-"u": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-"d": 1797783188,
-"to": "Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug",
-"so": "",
-"lang": "en",
-"seen": 1797791545,
-"ac": "sicurezza"
-},
-"bbaa128e8b40": {
-"id": "bbaa128e8b40",
-"s": "stacker",
-"u": "https://stacker.news/items/1633914",
-"d": 1797775045,
-"to": "MLB Commissioner Rob Manfred sends memo to clubs, Pride uniforms not allowed",
-"so": "",
-"lang": "en",
-"seen": 1797777646,
-"ac": "altro"
-},
 "bbf2bb77ac4f": {
 "id": "bbf2bb77ac4f",
 "s": "criptovaluta",
@@ -7849,21 +5842,10 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CANJiN3+DEwd3jD+h5x92wOGDwLGdG0G=5AYGjt=NpfafKC=Urg@mail.gmail.com/",
 "d": 1797210641,
 "to": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
-"so": "[-- Attachment 1: Type: text/plain, Size: 5139 bytes --] Two cents on this: cooking a new elliptic curve is not rocket science, but it has many subtle footguns, from degenerate parameters to subtle structures that aid cryptanalysis.",
+"so": "Two cents on this: cooking a new elliptic curve is not rocket science, but it has many subtle footguns, from degenerate parameters to subtle structures that aid cryptanalysis.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
-},
-"bd756f28bee8": {
-"id": "bd756f28bee8",
-"s": "stacker",
-"u": "https://stacker.news/items/1633821",
-"d": 1797743545,
-"to": "Bills poach the Bears 34-28: My Three Takeaways",
-"so": "",
-"lang": "en",
-"seen": 1797744751,
-"ac": "altro"
 },
 "bd8747bc6405": {
 "id": "bd8747bc6405",
@@ -7886,22 +5868,6 @@
 "lang": "en",
 "seen": 1797618775,
 "ac": "mining"
-},
-"bdedafbef320": {
-"id": "bdedafbef320",
-"s": "stacker",
-"u": "https://youtube.com/live/8G-x8um4Am4",
-"d": 1797703071,
-"to": "Libbitcoin v4 RC1 Launch: Eric Voskuil & Max Hillebrand (S17 E58)",
-"so": "",
-"lang": "en",
-"seen": 1797726754,
-"ac": "protocollo",
-"ev": {
-"d": "2026-12-19",
-"t": "Rilascio Libbitcoin v4 RC1",
-"k": "rilascio"
-}
 },
 "be06ad90b514": {
 "id": "be06ad90b514",
@@ -7966,17 +5932,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"bf1bfc257462": {
-"id": "bf1bfc257462",
-"s": "stacker",
-"u": "https://stacker.news/items/1632798",
-"d": 1797578362,
-"to": "+366% revenue, record quarter, stock -6%. Priced for perfection?",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": ""
-},
 "bf297919e1ac": {
 "id": "bf297919e1ac",
 "s": "fidelity",
@@ -8020,17 +5975,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"c1233fcba86a": {
-"id": "c1233fcba86a",
-"s": "stacker",
-"u": "https://stacker.news/items/1634028",
-"d": 1797790009,
-"to": "Sunday NFL Discussion Thread",
-"so": "",
-"lang": "en",
-"seen": 1797791545,
-"ac": "altro"
-},
 "c12dd6dba4f8": {
 "id": "c12dd6dba4f8",
 "s": "coindesk",
@@ -8063,17 +6007,6 @@
 "seen": 1797625938,
 "ac": "governance"
 },
-"c21ba6cd714f": {
-"id": "c21ba6cd714f",
-"s": "stacker",
-"u": "https://stacker.news/items/1632850",
-"d": 1797590040,
-"to": "Daily Stock Discussion ~Stacker_Stocks",
-"so": "",
-"lang": "en",
-"seen": 1797654740,
-"ac": "mercato"
-},
 "c23ae8e672db": {
 "id": "c23ae8e672db",
 "s": "cointelegraph",
@@ -8091,7 +6024,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/729101fc-84c4-42e2-90a6-1262192b4d5cn@googlegroups.com/",
 "d": 1797592146,
 "to": "[BIP Draft] rawnode() and rawleaf() Output Script Descriptors",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 1185 bytes --] Hello everyone, This BIP draft adds two expressions for the script tree of a tr() descriptor: - rawnode(HEX): a node of the tree, given by its 32-byte hash - rawleaf(HEX,VER): a leaf, given by its script and leaf version (VER defaults to c0) Today a tr() descriptor cannot…",
+"so": "Hello everyone, This BIP draft adds two expressions for the script tree of a tr() descriptor: - rawnode(HEX): a node of the tree, given by its 32-byte hash - rawleaf(HEX,VER): a leaf, given by its script and leaf version (VER defaults to c0) Today a tr() descriptor cannot…",
 "lang": "en",
 "seen": 1797606164,
 "ac": "protocollo"
@@ -8105,16 +6038,6 @@
 "so": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
 "lang": "en",
 "seen": 1797593707
-},
-"c32aaa7f097b": {
-"id": "c32aaa7f097b",
-"s": "stacker",
-"u": "https://getfountainofyouth.net",
-"d": 1797723808,
-"to": "[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve",
-"so": "",
-"lang": "en",
-"seen": 1797724942
 },
 "c345e473fdca": {
 "id": "c345e473fdca",
@@ -8146,16 +6069,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"c3c407ff5fe0": {
-"id": "c3c407ff5fe0",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-dogecoin-rimbalza-trend-resta-neutrale-19-dicembre-2026/",
-"d": 1797661264,
-"to": "Il prezzo di Dogecoin rimbalza, ma il trend resta neutrale",
-"so": "Il prezzo di Dogecoin segna un rialzo con una resistenza chiave a 0,04990 dollari. Scopri le prospettive e i fattori tecnici del mercato.",
-"lang": "it",
-"seen": 1797661952
-},
 "c3e0dfbe613e": {
 "id": "c3e0dfbe613e",
 "s": "btcmag",
@@ -8177,17 +6090,6 @@
 "lang": "en",
 "seen": 1797800540,
 "ac": "protocollo"
-},
-"c465ab009c91": {
-"id": "c465ab009c91",
-"s": "stacker",
-"u": "https://stacker.news/items/1634178",
-"d": 1797809107,
-"to": "We really need a nickname for this fella",
-"so": "",
-"lang": "en",
-"seen": 1797827541,
-"ac": "governance"
 },
 "c495e9f0f3a5": {
 "id": "c495e9f0f3a5",
@@ -8349,39 +6251,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"c8674f293dc3": {
-"id": "c8674f293dc3",
-"s": "stacker",
-"u": "https://twitter.com/mark_k/status/2134189805395120497",
-"d": 1797701755,
-"to": "Anthropic is becoming one of the greatest threats to scientific freedom",
-"so": "",
-"lang": "en",
-"seen": 1797705161,
-"ac": "altro"
-},
-"c87ffcecf7e7": {
-"id": "c87ffcecf7e7",
-"s": "stacker",
-"u": "https://www.bloomberg.com/news/features/2026-12-16/-cash-maxxers-chase-banks-and-bonuses-to-avoid-high-rates-risky-assets?srnd=homepage-americas",
-"d": 1797444365,
-"to": "Affluent Cash Maxxers Chase Savings-Account Rates Instead of Stocks - Bloomberg",
-"so": "",
-"lang": "en",
-"seen": 1797638541,
-"ac": "macro"
-},
-"c89b1bad7255": {
-"id": "c89b1bad7255",
-"s": "stacker",
-"u": "https://annas-archive.gd",
-"d": 1797517807,
-"to": "The end of Anna's Archive.",
-"so": "",
-"lang": "en",
-"seen": 1797615142,
-"ac": "altro"
-},
 "c8ae27052736": {
 "id": "c8ae27052736",
 "s": "thn",
@@ -8446,16 +6315,6 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
-"c9e238737912": {
-"id": "c9e238737912",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/fondi-tokenizzati-su-stellar/",
-"d": 1797705496,
-"to": "I fondi tokenizzati su Stellar salgono a 5,04 miliardi: trasferimenti mensili +92,9%",
-"so": "I fondi tokenizzati su Stellar raggiungono 5,04 miliardi di dollari, mentre i trasferimenti di asset reali quasi raddoppiano in un mese.",
-"lang": "it",
-"seen": 1797706945
-},
 "c9fdbdc87ac5": {
 "id": "c9fdbdc87ac5",
 "s": "coindesk",
@@ -8508,42 +6367,6 @@
 "seen": 1797593707,
 "ac": "altro"
 },
-"cac3395173a8": {
-"id": "cac3395173a8",
-"s": "stacker",
-"u": "https://stacker.news/items/1632506",
-"d": 1797531581,
-"to": "Metaplanet Daily, Day 5 (Dec 17): +4.8% into tonight's shareholder vote",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "etf",
-"ev": {
-"d": "2026-12",
-"t": "Voto assemblea azionisti Metaplanet",
-"k": "voto"
-}
-},
-"cac776297c7c": {
-"id": "cac776297c7c",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/data-breach-di-coinbase/",
-"d": 1797676577,
-"to": "Il data breach di Coinbase: l’exchange lascia Au10tix per le verifiche d’identità",
-"so": "Coinbase affronta un data breach che ha interessato i dati dei clienti attraverso Au10tix, salvaguardando fondi e credenziali di accesso.",
-"lang": "it",
-"seen": 1797678138
-},
-"cae207d7b55f": {
-"id": "cae207d7b55f",
-"s": "stacker",
-"u": "https://stacker.news/items/1632796",
-"d": 1797574456,
-"to": "Episode 307: Psionic Code",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "caf4d08e57d1": {
 "id": "caf4d08e57d1",
 "s": "criptovaluta",
@@ -8584,17 +6407,6 @@
 "lang": "en",
 "seen": 1797606164
 },
-"cb68b2ae5c8f": {
-"id": "cb68b2ae5c8f",
-"s": "stacker",
-"u": "https://bitcoin.stackexchange.com/questions/133258/could-shrincs-signature-sizes-affect-lightning-transaction-fees",
-"d": 1797784928,
-"to": "Could SHRINCS signature sizes affect Lightning transaction fees?",
-"so": "",
-"lang": "en",
-"seen": 1797786140,
-"ac": "lightning"
-},
 "cb9dbf64d622": {
 "id": "cb9dbf64d622",
 "s": "btcmag",
@@ -8620,17 +6432,6 @@
 "t": "Aggiornamento Ethereum Glamsterdam",
 "k": "aggiornamento"
 }
-},
-"cbedd0514c66": {
-"id": "cbedd0514c66",
-"s": "stacker",
-"u": "https://stacker.news/items/1633028",
-"d": 1797608567,
-"to": "Don't trust the claims \"cryptography is broken\" - Keep secp256k1",
-"so": "",
-"lang": "en",
-"seen": 1797608841,
-"ac": "sicurezza"
 },
 "cc12fc93e931": {
 "id": "cc12fc93e931",
@@ -8673,16 +6474,6 @@
 "lang": "it",
 "seen": 1797593707
 },
-"cd3cca1eb754": {
-"id": "cd3cca1eb754",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prelievo-di-pepe-da-binance/",
-"d": 1797702234,
-"to": "Il prelievo di PEPE da Binance porta 350 miliardi in un wallet senza ETH",
-"so": "Un prelievo di PEPE da Binance ha trasferito 350 miliardi di token su un wallet Ethereum il 19 dicembre 2026, per un valore di 1,44 milioni di dollari.",
-"lang": "it",
-"seen": 1797703348
-},
 "cd7ff1a92398": {
 "id": "cd7ff1a92398",
 "s": "optech",
@@ -8693,26 +6484,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
-},
-"cdcb16c7c56b": {
-"id": "cdcb16c7c56b",
-"s": "stacker",
-"u": "https://stacker.news/items/1632824",
-"d": 1797582838,
-"to": "Daily Discussion Thread ~Music Saloon!",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
-"cdfa6a34be5d": {
-"id": "cdfa6a34be5d",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-cardano-resistenza-mette-prova-rimbalzo-19-dicembre-2026/",
-"d": 1797662654,
-"to": "Prezzo di Cardano: la resistenza a 0,1362 $ mette alla prova il rimbalzo",
-"so": "Il prezzo di Cardano quota sopra la R1 giornaliera a 0,1341 $ con possibili scenari rialzisti e ribassisti nel breve e medio termine.",
-"lang": "it",
-"seen": 1797663741
 },
 "ce634bfb465f": {
 "id": "ce634bfb465f",
@@ -8734,17 +6505,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797593960
-},
-"cea15ec2c561": {
-"id": "cea15ec2c561",
-"s": "stacker",
-"u": "https://x.com/i/spaces/1OdNAdpYaRBYqy",
-"d": 1797735740,
-"to": "X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone",
-"so": "",
-"lang": "en",
-"seen": 1797737541,
-"ac": "protocollo"
 },
 "cec5620997db": {
 "id": "cec5620997db",
@@ -8777,7 +6537,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/d25d0b73-9f7a-4ea7-b542-7878997201c8n@googlegroups.com/",
 "d": 1797608831,
 "to": "[BIP Proposal] Canonical Form for Output Script Descriptors",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 2049 bytes --] Hello Craig, Thank you for this draft. I wrote a small Rust slice for the annotation layer only — pairs sorted by key (the same order as pair text, since '=' sorts before lowercase letters), every pair kept, checksum recomputed, script text carried through unchanged, so it is not…",
+"so": "Hello Craig, Thank you for this draft. I wrote a small Rust slice for the annotation layer only — pairs sorted by key (the same order as pair text, since '=' sorts before lowercase letters), every pair kept, checksum recomputed, script text carried through unchanged, so it is not…",
 "lang": "en",
 "seen": 1797625938,
 "ac": "protocollo"
@@ -8909,16 +6669,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"d2ece8aa7ee8": {
-"id": "d2ece8aa7ee8",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/modello-ai-di-thinking-machines/",
-"d": 1797593923,
-"to": "Negli USA, il modello AI di Thinking Machines offre fino a 15 demo gratis al giorno",
-"so": "Il modello AI di Thinking Machines è in anteprima pubblica limitata: negli Stati Uniti la demo gratuita consente fino a 15 sessioni al giorno.",
-"lang": "it",
-"seen": 1797594062
-},
 "d30e9a03605b": {
 "id": "d30e9a03605b",
 "s": "decrypt",
@@ -8928,17 +6678,6 @@
 "so": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
 "lang": "en",
 "seen": 1797593707
-},
-"d31087cb47f4": {
-"id": "d31087cb47f4",
-"s": "stacker",
-"u": "https://stacker.news/items/1632925",
-"d": 1797599062,
-"to": "Politics And Law Top Posts Of The Week #48",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": "policy"
 },
 "d360ecb40c57": {
 "id": "d360ecb40c57",
@@ -8961,27 +6700,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"d3c850c8902c": {
-"id": "d3c850c8902c",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-uniswap-resistenza-frena-recupero-19-dicembre-2026/",
-"d": 1797680551,
-"to": "Prezzo di Uniswap: la resistenza a 4,56 $ frena il recupero",
-"so": "Il prezzo di Uniswap quota 4,50 $ sotto la resistenza a 4,56 $. Scenari e indicatori per il mercato del token UNI il 19 dicembre 2026.",
-"lang": "it",
-"seen": 1797681748
-},
-"d3d3987924f7": {
-"id": "d3d3987924f7",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/posizioni-short-su-ibit/",
-"d": 1797593316,
-"to": "JPMorgan segnala un record di posizioni short su IBIT, l’ETF Bitcoin di BlackRock",
-"so": "JPMorgan riporta un record di posizioni short su IBIT, il fondo Bitcoin di BlackRock, con indicatori di un aumento in atto.",
-"lang": "it",
-"seen": 1797593707,
-"ac": "etf"
-},
 "d414c0081811": {
 "id": "d414c0081811",
 "s": "cointelegraph",
@@ -8993,24 +6711,13 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
-"d449ef22e383": {
-"id": "d449ef22e383",
-"s": "stacker",
-"u": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/jane-street-s-us-options-trade-is-good-too",
-"d": 1797542611,
-"to": "Everything Is Gambling, Jane Street Version (Bloomberg, Matt Levine)",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mercato"
-},
 "d45b196e28e3": {
 "id": "d45b196e28e3",
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/8e25530c-78c4-4b8a-9b21-9b313d773fa0n@googlegroups.com/",
 "d": 1797243941,
 "to": "Bitcoin Core 32.2rc1 release candidate is available",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 926 bytes --] Binaries for Bitcoin Core version v32.2rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-32.2/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v32.2rc1 This is a release candidate for a new minor version release.",
+"so": "Binaries for Bitcoin Core version v32.2rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-32.2/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v32.2rc1 This is a release candidate for a new minor version release.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo",
@@ -9073,17 +6780,6 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
-"d608a5b0482f": {
-"id": "d608a5b0482f",
-"s": "stacker",
-"u": "https://github.com/the-shop/mitnc",
-"d": 1797736058,
-"to": "MIT + NO CLAUDE: A permissive license for everyone except Anthropic",
-"so": "",
-"lang": "en",
-"seen": 1797741142,
-"ac": "governance"
-},
 "d684604c9c04": {
 "id": "d684604c9c04",
 "s": "delving",
@@ -9125,17 +6821,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797621439
-},
-"d79e7425fe8b": {
-"id": "d79e7425fe8b",
-"s": "stacker",
-"u": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal?utm_source=firefox-newtab-en-us",
-"d": 1797708486,
-"to": "Are some trees immortal?",
-"so": "",
-"lang": "en",
-"seen": 1797712338,
-"ac": "altro"
 },
 "d7ab0029cc21": {
 "id": "d7ab0029cc21",
@@ -9200,16 +6885,6 @@
 "k": "rilascio"
 }
 },
-"d8b7221f4caf": {
-"id": "d8b7221f4caf",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/vendite-al-dettaglio-uk/",
-"d": 1797594213,
-"to": "GTA VI e Black Friday sostengono le vendite al dettaglio UK, salite dello 0,3%",
-"so": "Le vendite al dettaglio in Uk aumentano dello 0,3% a novembre 2026 grazie a GTA VI e Black Friday, oltrepassando le attese.",
-"lang": "it",
-"seen": 1797594246
-},
 "d90b1e7175d9": {
 "id": "d90b1e7175d9",
 "s": "delving",
@@ -9240,16 +6915,6 @@
 "so": "Cronos perde circa il 63% da inizio 2026 e la scheda previsionale analizza scenari di prezzo, indicatori e dati on-chain della rete. L'articolo Previsioni Cronos (CRO): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
-},
-"d9cf67dfd5a7": {
-"id": "d9cf67dfd5a7",
-"s": "stacker",
-"u": "https://stacker.news/items/1633296",
-"d": 1797646090,
-"to": "Stacker Sports Prepod notes: Episode 114",
-"so": "",
-"lang": "en",
-"seen": 1797651141
 },
 "dabfcc7a8a89": {
 "id": "dabfcc7a8a89",
@@ -9282,16 +6947,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797769943
-},
-"db621cffc41d": {
-"id": "db621cffc41d",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/stablecoin-delle-megabanche-giapponesi/",
-"d": 1797591746,
-"to": "Le megabanche giapponesi chiedono la registrazione per la loro stablecoin in yen",
-"so": "La stablecoin delle megabanche giapponesi in yen: Mizuho, SMBC e MUFG chiedono la registrazione per avviare le transazioni commerciali.",
-"lang": "it",
-"seen": 1797593707
 },
 "dc4eff85b5f4": {
 "id": "dc4eff85b5f4",
@@ -9361,27 +7016,6 @@
 "k": "rilascio"
 }
 },
-"ddd25d62105c": {
-"id": "ddd25d62105c",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-chainlink-dollari-ema50-prossima-barriera-19-dicembre-2026/",
-"d": 1797661771,
-"to": "Prezzo di Chainlink a 8 dollari: la EMA50 a 8,85 è la prossima barriera",
-"so": "Prezzo di Chainlink stabile intorno a 8,00 dollari con un quadro tecnico neutrale e segnali di recupero nel breve periodo.",
-"lang": "it",
-"seen": 1797661952
-},
-"dde770ac4f01": {
-"id": "dde770ac4f01",
-"s": "stacker",
-"u": "https://stacker.news/items/1634223",
-"d": 1797813911,
-"to": "US marines on patrol, South Vietnam, December 1969",
-"so": "",
-"lang": "en",
-"seen": 1797814943,
-"ac": "altro"
-},
 "de13069b75dc": {
 "id": "de13069b75dc",
 "s": "coindesk",
@@ -9412,17 +7046,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"deb2a567e670": {
-"id": "deb2a567e670",
-"s": "stacker",
-"u": "https://www.theparisreview.org/blog/2026/12/16/our-favorite-books-of-2026/",
-"d": 1797602112,
-"to": "[Ked's Picks] Our Favorite Books of 2026 by The Paris Review",
-"so": "",
-"lang": "en",
-"seen": 1797604340,
-"ac": "altro"
 },
 "df12d1a5e2cf": {
 "id": "df12d1a5e2cf",
@@ -9477,7 +7100,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/d83c5507-6908-4f73-b97f-9c95f384ce78n@googlegroups.com/",
 "d": 1797334839,
 "to": "Bitcoin Core 30.6rc1 release candidate is available",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 925 bytes --] Binaries for Bitcoin Core version v30.6rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-30.6/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v30.6rc1 This is a release candidate for a new minor version release.",
+"so": "Binaries for Bitcoin Core version v30.6rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-30.6/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v30.6rc1 This is a release candidate for a new minor version release.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
@@ -9491,17 +7114,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797694351
-},
-"e0f31962dcc4": {
-"id": "e0f31962dcc4",
-"s": "stacker",
-"u": "https://www.bbc.com/news/articles/c3y0x4zqzrplo",
-"d": 1797006745,
-"to": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "altro"
 },
 "e14bd5e23e01": {
 "id": "e14bd5e23e01",
@@ -9536,17 +7148,6 @@
 "seen": 1797609745,
 "ac": "policy"
 },
-"e193ab184c25": {
-"id": "e193ab184c25",
-"s": "stacker",
-"u": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/",
-"d": 1797825724,
-"to": "Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
-"so": "",
-"lang": "en",
-"seen": 1797827541,
-"ac": "altro"
-},
 "e1d8ee8439b6": {
 "id": "e1d8ee8439b6",
 "s": "hackernews",
@@ -9577,21 +7178,6 @@
 "so": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.",
 "lang": "en",
 "seen": 1797595023
-},
-"e238dd8f4aec": {
-"id": "e238dd8f4aec",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/crittografia-post-quantum-di-binance/",
-"d": 1797595828,
-"to": "Gli aggiornamenti infrastrutturali post-quantum di Binance sono all’80%",
-"so": "Crittografia post-quantum di Binance: circa l'80% degli aggiornamenti infrastrutturali è completato, il resto entro il 31 gennaio 2027.",
-"lang": "it",
-"seen": 1797598342,
-"ev": {
-"d": "2027-01",
-"t": "Completamento aggiornamenti post-quantum Binance",
-"k": "aggiornamento"
-}
 },
 "e270fea7b61d": {
 "id": "e270fea7b61d",
@@ -9635,49 +7221,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"e2f73678c302": {
-"id": "e2f73678c302",
-"s": "stacker",
-"u": "https://www.openttd.org/news/2026/12/19/openttd-16-0",
-"d": 1797714935,
-"to": "OpenTTD 16.0 released",
-"so": "",
-"lang": "en",
-"seen": 1797715941,
-"ac": "altro"
-},
-"e32ee038871b": {
-"id": "e32ee038871b",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/micron-azioni-micron-tecnico-misto/",
-"d": 1797605994,
-"to": "Le azioni Micron quotano 782,66 dollari, in calo dell’8,97%, con slancio orario ribassista",
-"so": "Le azioni Micron sono a 782,66 dollari con RSI14 a 52,55 e volatilità centrale. Prezzo sotto EMA50 giornaliera a 789,61 dollari.",
-"lang": "it",
-"seen": 1797606164
-},
-"e3ece5b6fc00": {
-"id": "e3ece5b6fc00",
-"s": "stacker",
-"u": "https://stacker.news/items/1631531",
-"d": 1797375199,
-"to": "Capitalism Book Club #8: CHAPTER 5, Intense Industry...and the Chocolate Theory",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "altro"
-},
-"e5566846bad2": {
-"id": "e5566846bad2",
-"s": "stacker",
-"u": "https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html",
-"d": 1797787819,
-"to": "Nvidia Eroding Our Faith in Capitalism (NYT, Suzanne Nossel)",
-"so": "",
-"lang": "en",
-"seen": 1797789741,
-"ac": "macro"
-},
 "e5adae28d471": {
 "id": "e5adae28d471",
 "s": "cftc",
@@ -9719,17 +7262,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "etf"
-},
-"e64acdacbea3": {
-"id": "e64acdacbea3",
-"s": "stacker",
-"u": "https://stacker.news/items/1632959",
-"d": 1797602974,
-"to": "US population at lowest rate since records began,as more people leave than enter",
-"so": "",
-"lang": "en",
-"seen": 1797603434,
-"ac": "macro"
 },
 "e662493a4196": {
 "id": "e662493a4196",
@@ -9804,39 +7336,6 @@
 "lang": "it",
 "seen": 1797610636
 },
-"e7d3ab9c7f4a": {
-"id": "e7d3ab9c7f4a",
-"s": "stacker",
-"u": "https://stacker.news/items/1633868",
-"d": 1797763331,
-"to": "The SN Daily Putt #222: Play, Putt, Score, ZAP!⚡️⛳️",
-"so": "",
-"lang": "en",
-"seen": 1797777646,
-"ac": "adozione"
-},
-"e7f577dd36b8": {
-"id": "e7f577dd36b8",
-"s": "stacker",
-"u": "https://stacker.news/items/1633678",
-"d": 1797717875,
-"to": "NFL Saturday- Discussion Thread",
-"so": "",
-"lang": "en",
-"seen": 1797719537,
-"ac": ""
-},
-"e87feb46dc8c": {
-"id": "e87feb46dc8c",
-"s": "stacker",
-"u": "https://stacker.news/items/1632844",
-"d": 1797589066,
-"to": "The SN Daily Putt #220: Play, Putt, Score, ZAP!⚡️⛳️",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "altro"
-},
 "e8b7ba9f3184": {
 "id": "e8b7ba9f3184",
 "s": "galaxy",
@@ -9863,20 +7362,10 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/92dc79c9-61cd-4895-a2bc-42264bc0e521n@googlegroups.com/",
 "d": 1797438244,
 "to": "Bitcoin Core 31.4rc1 release candidate is available",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 925 bytes --] Binaries for Bitcoin Core version v31.4rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-31.4/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v31.4rc1 This is a release candidate for a new minor version release.",
+"so": "Binaries for Bitcoin Core version v31.4rc1 are available from: https://bitcoincore.org/bin/bitcoin-core-31.4/test.rc1/ Source code can be found under the signed tag https://github.com/bitcoin/bitcoin/tree/v31.4rc1 This is a release candidate for a new minor version release.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
-},
-"e96ff0a1a978": {
-"id": "e96ff0a1a978",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/prezzo-di-aptos-resta-sotto-pivot-orario-19-dicembre-2026/",
-"d": 1797680303,
-"to": "Il prezzo di Aptos a 0,3825 $ resta sotto il pivot orario",
-"so": "Prezzo di Aptos stabile a 0,3825 $, con segnali tecnici contrastanti e paura estrema nel mercato. Scopri gli scenari e i livelli chiave.",
-"lang": "it",
-"seen": 1797681748
 },
 "e9c215e015a5": {
 "id": "e9c215e015a5",
@@ -10044,17 +7533,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"ee5107cda553": {
-"id": "ee5107cda553",
-"s": "stacker",
-"u": "https://stacker.news/items/1633917",
-"d": 1797775739,
-"to": "Ercot Fuel Mix - Where Texas gets its power (2007 - 2026)",
-"so": "",
-"lang": "en",
-"seen": 1797782546,
-"ac": "mining"
-},
 "eefb6340e29d": {
 "id": "eefb6340e29d",
 "s": "btcmag",
@@ -10072,7 +7550,7 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAMFE_MqQz2A0Y8WXmPqoP17s_pt-nH8rygz13uRggsjc=niFvA@mail.gmail.com/",
 "d": 1797477309,
 "to": "Calendar-slotted stateful signing and role-encoded seed phrases for SHRINCS",
-"so": "[-- Attachment 1: Type: text/plain, Size: 13697 bytes --] Hello all, Apologies in advance: I am a radiologist, not a cryptographer or computer scientist, and would normally not post here.",
+"so": "Hello all, Apologies in advance: I am a radiologist, not a cryptographer or computer scientist, and would normally not post here.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
@@ -10118,17 +7596,6 @@
 "seen": 1797593707,
 "ac": "policy"
 },
-"f10f7ac18e96": {
-"id": "f10f7ac18e96",
-"s": "stacker",
-"u": "https://github.com/r3drun3/loop",
-"d": 1797675821,
-"to": "loop: an agentic offensive framework running on kubernetes",
-"so": "",
-"lang": "en",
-"seen": 1797676337,
-"ac": "altro"
-},
 "f1469dc3e23d": {
 "id": "f1469dc3e23d",
 "s": "coindesk",
@@ -10149,16 +7616,6 @@
 "lang": "it",
 "seen": 1797678138,
 "ac": "mercato"
-},
-"f19e8a14fbbd": {
-"id": "f19e8a14fbbd",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/prezzo-di-zcash-fear-greed-prova-rimbalzare-18-dicembre-2026/",
-"d": 1797595644,
-"to": "Fear & Greed a 10: il prezzo di Zcash prova a rimbalzare",
-"so": "Prezzo di Zcash stabile a 640,50$ con quadro tecnico debole; analisi dettagliata di supporti, resistenze e possibili scenari rialzisti e ribassisti.",
-"lang": "it",
-"seen": 1797598342
 },
 "f1fc3165187c": {
 "id": "f1fc3165187c",
@@ -10181,17 +7638,6 @@
 "lang": "en",
 "seen": 1797840143
 },
-"f2db66627508": {
-"id": "f2db66627508",
-"s": "stacker",
-"u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.xsjl.K-7rou_ZTLc0&smid=url-share",
-"d": 1797709716,
-"to": "U.S. Intelligence Points at Russian Spies for Deadly Serbian Factory Explosions",
-"so": "",
-"lang": "en",
-"seen": 1797710546,
-"ac": "altro"
-},
 "f2e2bbfee681": {
 "id": "f2e2bbfee681",
 "s": "coindesk",
@@ -10209,32 +7655,10 @@
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CADdN2+ST-KS2wXQH_Rh2nWhKffe2zMYrrwRuZG+3oEKY3qdW4A@mail.gmail.com/",
 "d": 1797535853,
 "to": "[BIP Proposal] PSBT Fields for BIP 445 FROST Signing",
-"so": "[-- Attachment 1: Type: text/plain, Size: 3687 bytes --] Hi Jean, Thanks for addressing this and adding the test vectors. Agreed that BIP 370 is the right place for the rule.",
+"so": "Hi Jean, Thanks for addressing this and adding the test vectors. Agreed that BIP 370 is the right place for the rule.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
-},
-"f355000cb8d7": {
-"id": "f355000cb8d7",
-"s": "stacker",
-"u": "https://finito.fit/en",
-"d": 1797786019,
-"to": "Finito – free payment terminal on your phone, QR code payments costs nothing.",
-"so": "",
-"lang": "en",
-"seen": 1797786140,
-"ac": "adozione"
-},
-"f3b1addaa9c4": {
-"id": "f3b1addaa9c4",
-"s": "stacker",
-"u": "https://stacker.news/items/1632522",
-"d": 1797533150,
-"to": "Latest Strikes Comeback - #43 to #50 - October to December",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "adozione"
 },
 "f3ca68c4d2a0": {
 "id": "f3ca68c4d2a0",
@@ -10246,17 +7670,6 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
-},
-"f417f6bbf990": {
-"id": "f417f6bbf990",
-"s": "stacker",
-"u": "https://stacker.news/items/1632734",
-"d": 1797560571,
-"to": "Rough consensus is easy to attack.",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "governance"
 },
 "f447a71664f1": {
 "id": "f447a71664f1",
@@ -10290,17 +7703,6 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
-"f50ac741516b": {
-"id": "f50ac741516b",
-"s": "stacker",
-"u": "https://www.axios.com/2026/12/14/ai-valley-economic-pain",
-"d": 1797608468,
-"to": "The AI valley: Pain now, payoff later",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "altro"
-},
 "f53d04eff9d3": {
 "id": "f53d04eff9d3",
 "s": "decrypt",
@@ -10323,44 +7725,6 @@
 "seen": 1797595023,
 "ac": "sicurezza"
 },
-"f638bde69ac9": {
-"id": "f638bde69ac9",
-"s": "stacker",
-"u": "https://stacker.news/items/1633173",
-"d": 1797623130,
-"to": "Gold Faces Historic Decline as Momentum Shifts Against the Metal",
-"so": "",
-"lang": "en",
-"seen": 1797685342,
-"ac": "macro"
-},
-"f6a07373e18d": {
-"id": "f6a07373e18d",
-"s": "stacker",
-"u": "https://openai.com/index/introducing-gpt-live-1-2/",
-"d": 1797700618,
-"to": "Introducing GPT-Live-1.2 with full-duplex video",
-"so": "",
-"lang": "en",
-"seen": 1797706945,
-"ac": "altro",
-"ev": {
-"d": "2026-12-19",
-"t": "Rilascio di GPT-Live-1.2",
-"k": "rilascio"
-}
-},
-"f6b39336837d": {
-"id": "f6b39336837d",
-"s": "stacker",
-"u": "https://stacker.news/items/1634053",
-"d": 1797792712,
-"to": "Will Manchester United tumble out of the Premier League—or survive? New PREDYX",
-"so": "",
-"lang": "en",
-"seen": 1797793360,
-"ac": "mercato"
-},
 "f6c7f3062396": {
 "id": "f6c7f3062396",
 "s": "criptovaluta",
@@ -10380,16 +7744,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797808215
-},
-"f6f608890897": {
-"id": "f6f608890897",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/aggiornamento-quantistico-di-ethereum/",
-"d": 1797678302,
-"to": "L’aggiornamento quantistico di Ethereum fissa due modifiche per ritirare chiavi",
-"so": "L'aggiornamento quantistico di Ethereum punta a migliorare la sicurezza post-quantum con modifiche alle chiavi ECDSA e scadenze fissate.",
-"lang": "it",
-"seen": 1797679939
 },
 "f70c345b5d5a": {
 "id": "f70c345b5d5a",
@@ -10477,16 +7831,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"f8b3200ab41f": {
-"id": "f8b3200ab41f",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/18/prezzo-di-hyperliquid-pivot-dollari-rimbalzo-confermare-18-dicembre-2026/",
-"d": 1797596756,
-"to": "Il prezzo di Hyperliquid: pivot a 63,96 dollari, rimbalzo da confermare",
-"so": "Il prezzo di Hyperliquid è stabile sotto il pivot a 63,96 dollari, in un mercato dominato dalla paura estrema e segnali tecnici incerti.",
-"lang": "it",
-"seen": 1797598342
-},
 "f973d0962930": {
 "id": "f973d0962930",
 "s": "fidelity",
@@ -10571,17 +7915,6 @@
 "seen": 1797598342,
 "ac": "macro"
 },
-"fae4d6783fcc": {
-"id": "fae4d6783fcc",
-"s": "stacker",
-"u": "https://www.au10tix.com/blog/security-incident-update",
-"d": 1797691044,
-"to": "Coinbase confirms a data breach",
-"so": "",
-"lang": "en",
-"seen": 1797692542,
-"ac": "sicurezza"
-},
 "fae80d6339d6": {
 "id": "fae80d6339d6",
 "s": "coindesk",
@@ -10591,28 +7924,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797594588
-},
-"fb200442fdd1": {
-"id": "fb200442fdd1",
-"s": "stacker",
-"u": "https://sports.yahoo.com/nhl/articles/antti-niemi-goalie-chicago-blackhawks-144600952.html",
-"d": 1797780993,
-"to": "Antti Niemi,  Chicago Blackhawks’ 2010 Stanley Cup goalie, dies at 43",
-"so": "",
-"lang": "en",
-"seen": 1797782546,
-"ac": "altro"
-},
-"fb2428570d5c": {
-"id": "fb2428570d5c",
-"s": "stacker",
-"u": "https://unwall.app/www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7",
-"d": 1797771022,
-"to": "I Let AI Agents Manage My Portfolio. Here’s How They Did (WSJ)",
-"so": "",
-"lang": "en",
-"seen": 1797771741,
-"ac": "mercato"
 },
 "fb7a1aeafc60": {
 "id": "fb7a1aeafc60",
@@ -10624,23 +7935,13 @@
 "lang": "en",
 "seen": 1797665554
 },
-"fb7cefdd0997": {
-"id": "fb7cefdd0997",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/19/attacco-hacker-a-panoptic/",
-"d": 1797678475,
-"to": "Dopo un sospetto attacco hacker a Panoptic, la piattaforma DeFi ferma i mercati V2",
-"so": "Il sospetto attacco hacker a Panoptic ha portato alla sospensione dei mercati V2 e alle indagini degli sviluppatori per il recupero dei fondi.",
-"lang": "it",
-"seen": 1797679939
-},
 "fc2735344a2f": {
 "id": "fc2735344a2f",
 "s": "bitcoindev",
 "u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/e98d6df9-3870-4f14-a413-d0104332d5c3n@googlegroups.com/",
 "d": 1797334834,
 "to": "[BIP Draft] Pay-to-script tree (P2ST) outputs: consensus layer",
-"so": "[-- Attachment 1.1: Type: text/plain, Size: 12927 bytes --] Not sure what you have meant, but there is a dedicated Specification section doing exactly what you said: unrolling iterations and describing the final algorithm in a brief form. Design section defines the goals of the design.",
+"so": "Not sure what you have meant, but there is a dedicated Specification section doing exactly what you said: unrolling iterations and describing the final algorithm in a brief form. Design section defines the goals of the design.",
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
@@ -10687,28 +7988,6 @@
 "lang": "en",
 "seen": 1797593707
 },
-"fd3e79ee65ee": {
-"id": "fd3e79ee65ee",
-"s": "stacker",
-"u": "https://ideal.group/shielded-csv",
-"d": 1797614359,
-"to": "Shielded CSV: Reckless Mainnet Launch - { ideal }",
-"so": "",
-"lang": "en",
-"seen": 1797615142,
-"ac": "protocollo"
-},
-"fd9266c556e3": {
-"id": "fd9266c556e3",
-"s": "stacker",
-"u": "https://dinosaurpictures.org/ancient-earth",
-"d": 1797537365,
-"to": "Ancient Earth: see where your city was during the dinosaurs",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "altro"
-},
 "fda2d82ea4c1": {
 "id": "fda2d82ea4c1",
 "s": "coindesk",
@@ -10718,17 +7997,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"fe412a089f5f": {
-"id": "fe412a089f5f",
-"s": "stacker",
-"u": "https://stacker.news/items/1634047",
-"d": 1797792112,
-"to": "SN BETS: Sabres vs Los Angeles Kings. Five Straight? Game #36 of 84!",
-"so": "",
-"lang": "en",
-"seen": 1797793360,
-"ac": "mercato"
 },
 "fe6515cf2211": {
 "id": "fe6515cf2211",
@@ -10770,16 +8038,6 @@
 "so": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797615142
-},
-"ff4be0b3bab6": {
-"id": "ff4be0b3bab6",
-"s": "cryptonomist",
-"u": "https://cryptonomist.ch/2026/12/21/prezzo-di-dogecoin-rimbalzo-breve-trend-resta-ribassista-21-dicembre-2026/",
-"d": 1797834249,
-"to": "Prezzo di Dogecoin: rimbalzo breve, ma il trend resta ribassista",
-"so": "Il prezzo di Dogecoin resta sotto pressione con segnali di recupero a breve ma un trend giornaliero ancora ribassista nel 2026. Scopri i dettagli.",
-"lang": "it",
-"seen": 1797834740
 },
 "ffd7e91b7ff2": {
 "id": "ffd7e91b7ff2",
