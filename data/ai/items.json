@@ -2524,6 +2524,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"26e317ba0107": {
+"id": "26e317ba0107",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3pkZ29RZnI2MDNFbWdWdzZ2cnhLV2x6X0x2WmFyTDNBYlNud3R2TG8waG1Kb21BbHJRSi1hOVhmVTZZQ1cxMHVsRnd4aUxqMUU2RDlmUm5jV2ctSlVHR3BhVkJxbTI2c0ViUTRXQmVMazJWOHFmMy10bUZkTFRBRGVROFllakUyakt4R2NtOW91MWJESTM4YTNoRlhBY1VvVlBMdmExNlA1WnhxVDUwUUJFRW5WN3gzREgyTzc1bGFHWVVvU1ZyeDNJcE9NODN0cXVGdmpSazlQakV5SElZVVFNaUZOeERxb251TTNTd9IB7wFBVV95cUxNb3pkZ29RZnI2MDNFbWdWdzZ2cnhLV2x6X0x2WmFyTDNBYlNud3R2TG8waG1Kb21BbHJRSi1hOVhmVTZZQ1cxMHVsRnd4aUxqMUU2RDlmUm5jV2ctSlVHR3BhVkJxbTI2c0ViUTRXQmVMazJWOHFmMy10bUZkTFRBRGVROFllakUyakt4R2NtOW91MWJESTM4YTNoRlhBY1VvVlBMdmExNlA1WnhxVDUwUUJFRW5WN3gzREgyTzc1bGFHWVVvU1ZyeDNJcE9NODN0cXVGdmpSazlQakV5SElZVVFNaUZOeERxb251TTNTdw?oc=5",
+"d": 1797852534,
+"to": "Scambio di auguri in Provincia, anno difficile per il giornalismo",
+"so": "",
+"lang": "it",
+"seen": 1797859943
+},
 "26ffa5fc38c9": {
 "id": "26ffa5fc38c9",
 "s": "anthropic",
@@ -3112,6 +3122,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"30159e3bef3b": {
+"id": "30159e3bef3b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM05pcXJ5YU8xRkl5MWZfVmVFZHZCT0ZCQnRyS3NCWV9LbGJ2cTlyV1VhOVl0RnFGYW5ubEpGc2wtLUIxaFlmZDFOZm1sSGg4ZDFPU3VTZk94d21IbkNqcjlndWIzakVkTE9iTk1kUHNkUFgwTW5LNDZlQmI3WVZ4eU5hQzNUUFZHOWlVbm1RSmpURnoxSjc4OTNuMzRLS2JaME54bHVlblFZa1FXckQzalljb2FyNXdoUTlxT294akhtUjJORmJ4SVAwN0ZsMUE1Unk4YU1uRDNzVDR0MEtlTFAyM0RPRkN6TUFDazhMMkhpaWFYRXM4WmJ2UDdOTldWcmfSAYcCQVVfeXFMTjV3ZmxBV3Exd3pmSGs5d3A3S2dUUFJyaUNmUFBYRVM0MlExaEJlbjM2cDROZUtrRmI3OWV1MXR1WUkzS19IQVZhdGNkRjRqSFJ4RmVpcG5wWTVUNVUyQ19ZamNYUG5rV05wTkZvU0ZQWXZNcjBONWV6czFCdzladS04RGljdng2bnVFSXZhQ1Jtbk5WX1llUnoyd0FaT0tFOFI2TTMybHpabmlNeHlza2R4TFhJRk1WdGV3NW1yNjBpcU12bklBMTZUaDRPbmNrZDFpeDB0eWRxdm9ONDduZWNPUWdHZGVXMm5HUHAwN2RXVlVQQnZwNWpHLUhZdkRNX2o5ZUQzNDg?oc=5",
+"d": 1797857640,
+"to": "L'Ue esaminerà l'acquisizione di Hugging Face da parte di Nvidia",
+"so": "",
+"lang": "it",
+"seen": 1797859943,
+"ac": "policy"
 },
 "3032eb2f1af8": {
 "id": "3032eb2f1af8",
@@ -4677,6 +4698,16 @@
 "t": "Rilascio famiglia di modelli Bilge",
 "k": "rilascio"
 }
+},
+"4795dbf4e8f2": {
+"id": "4795dbf4e8f2",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUZBck1HbFQwdVA5ajY3SkJuTnA3TXlBN1VpWTJzV2xXVUUzeVFCMmlFcVQ4RFFReHp1MzRQa0o3TzJQZE9JT0cxRGlGYXdMMGRYeVZKRDVKNE5xU1VsU1RreV9SZWVkQjNNVnJPY2dqUXlLSGNzejd4UlMzOWhVWHU2cU1GZ3lNdzV2dWJfWWg?oc=5",
+"d": 1797859040,
+"to": "Ankeny's $10.4M police technology plan could offset hires",
+"so": "",
+"lang": "en",
+"seen": 1797859943
 },
 "47a6c40d6cbe": {
 "id": "47a6c40d6cbe",
@@ -7926,6 +7957,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "media"
+},
+"7b7733b3e2bc": {
+"id": "7b7733b3e2bc",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXJyakp2X3VRSEh1bGgwZEJRZjU4ZHFwN3pQbHRscXo1OFlCQTd2dkpuWDhmUHZtQ3ZLUW02MnZhelpOTE9ZbVI3VE96WkFjajdkWDNxMkhGTWczQkdhVERRRHh1NXozenRIQWJ6dnVnMUhJa2tGS3VTaEdsR3YwT1pudkJFa0FwMU12MnBSMG1oWEQ2RGNlQlZ1elRyUQ?oc=5",
+"d": 1797500936,
+"to": "Come sta cambiando il piano straordinario per i Campi Flegrei",
+"so": "",
+"lang": "it",
+"seen": 1797859943
 },
 "7b83453e119b": {
 "id": "7b83453e119b",
@@ -11204,6 +11245,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"b42d60a96f8a": {
+"id": "b42d60a96f8a",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZXM4UDVZcWpyd3BKV2d2bTJ6VmMzR094S1VCSU1SdTBDNVZ5cTlaQnREcmxDNHIwRjF3VURiNWtyZENsWlpBTklTWkI5V2FHdHdxZ0xVb05NdDNPcG5Xb1JPTzEwZy1Eb0k4TjRVM2p6MGoyNTB4TnlkbTUwQQ?oc=5",
+"d": 1797300642,
+"to": "Come saranno le nuove banconote degli euro",
+"so": "",
+"lang": "it",
+"seen": 1797859943
 },
 "b4361f16ec2d": {
 "id": "b4361f16ec2d",
@@ -14678,6 +14729,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797823952
+},
+"ee4d13b17de8": {
+"id": "ee4d13b17de8",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2tZVFZvT1c3UHBLbzNfWVFEX29SSVAxMkhHT281MXJscU96ZzlIcHhZSm5uYnZfQ056S3hkbjg1YTJrcjdDUEUzWUhsVlNyeGo5eklQcXNmOFBqTGFqUU1SWl9qZVpFQzg5V2l0andhZU9jQnktbkxkRHhkeTlKNXZ5REJVdGNGTzAtWQ?oc=5",
+"d": 1797859380,
+"to": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
+"so": "",
+"lang": "en",
+"seen": 1797859943
 },
 "ee5eaf47404e": {
 "id": "ee5eaf47404e",

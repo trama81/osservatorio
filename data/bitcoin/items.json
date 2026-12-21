@@ -2164,6 +2164,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"448dec40e642": {
+"id": "448dec40e642",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+"d": 1797855696,
+"to": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+"so": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.",
+"lang": "en",
+"seen": 1797859943
+},
 "44d4ce5377d1": {
 "id": "44d4ce5377d1",
 "s": "thn",
@@ -2970,6 +2980,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"5debfbffc49c": {
+"id": "5debfbffc49c",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196538/ritorno-satoshi-nakamoto/",
+"d": 1797858420,
+"to": "Stanno preparando il ritorno di Satoshi Nakamoto? La sorpresa che potrebbe chiudere tante questioni",
+"so": "Le parole di Adam Back aprono a scenari soltanto pochi giorni fa impensabili. L'articolo Stanno preparando il ritorno di Satoshi Nakamoto? La sorpresa che potrebbe chiudere tante questioni proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797859943,
+"ac": "altro"
 },
 "5e70f533d805": {
 "id": "5e70f533d805",
@@ -4020,6 +4041,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"7ffab38f70cb": {
+"id": "7ffab38f70cb",
+"s": "decrypt",
+"u": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+"d": 1797859668,
+"to": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+"so": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+"lang": "en",
+"seen": 1797859943,
+"ac": "etf"
 },
 "7ffc75949905": {
 "id": "7ffc75949905",
@@ -7384,6 +7416,16 @@
 "so": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
 "lang": "en",
 "seen": 1797593707
+},
+"e28c0645ad00": {
+"id": "e28c0645ad00",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+"d": 1797856194,
+"to": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+"so": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.",
+"lang": "en",
+"seen": 1797859943
 },
 "e2943dc45fc3": {
 "id": "e2943dc45fc3",
