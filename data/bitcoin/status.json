@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 50,
+  "n": 49,
   "ok": true
  },
  "cftc": {
@@ -84,10 +84,10 @@
   "ok": true
  },
  "decrypt": {
-  "down": null,
-  "err": null,
-  "n": 35,
-  "ok": true
+  "down": 1797908543,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "delving": {
   "down": null,
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 43,
+  "n": 42,
   "ok": true
  },
  "fidelity": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 24,
+  "n": 23,
   "ok": true
  },
  "glassnode": {
@@ -121,7 +121,7 @@
  },
  "hackernews": {
   "down": 1797903142,
-  "err": "TimeoutError: The read operation timed out",
+  "err": "URLError: <urlopen error timed out>",
   "n": 0,
   "ok": false
  },
