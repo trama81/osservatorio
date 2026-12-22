@@ -3691,6 +3691,17 @@
 "seen": 1797626841,
 "ac": "protocollo"
 },
+"616e791ce0dc": {
+"id": "616e791ce0dc",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment/3942",
+"d": 1797943642,
+"to": "Washstone: secp160k1/192k1 canary wallets for pre-quantum alignment",
+"so": "Washstone: canary wallets on deliberately weak curves, an early warning for an ECC break Disclaimer first: the code, BIP drafts and website for this proposal were written with an AI model (Claude). None of it has been reviewed by a cryptographer or a Bitcoin Core reviewer. The curves are deliberately weak.",
+"lang": "en",
+"seen": 1797944543,
+"ac": "sicurezza"
+},
 "617cf07176ac": {
 "id": "617cf07176ac",
 "s": "btcmag",
@@ -5865,6 +5876,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"9f1c1f43eb58": {
+"id": "9f1c1f43eb58",
+"s": "decrypt",
+"u": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+"d": 1797944217,
+"to": "Galaxy Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+"so": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+"lang": "en",
+"seen": 1797944543
 },
 "9f42ee94537c": {
 "id": "9f42ee94537c",
