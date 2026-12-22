@@ -3815,6 +3815,16 @@
 "seen": 1797874345,
 "ac": "fisco"
 },
+"9843af5feecd": {
+"id": "9843af5feecd",
+"s": "mef",
+"u": "http://www.mef.gov.it/agenda-mef?dt=20261222",
+"d": 1797946560,
+"to": "Legge di Bilancio",
+"so": "",
+"lang": "it",
+"seen": 1797948150
+},
 "98dcdbacf40a": {
 "id": "98dcdbacf40a",
 "s": "ansa_economia",
@@ -6292,6 +6302,16 @@
 "so": "Il pilota Mercedes ha acquistato una casa a San Marino e un capannone per la sua futura collezione di auto",
 "lang": "it",
 "seen": 1797854540
+},
+"fa18ef43dee5": {
+"id": "fa18ef43dee5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/subsea7-cede-la-nave-seven-borealis-per-agevolare-nozze-con-saipem_60e097fa-8cfb-452c-8e8a-3a030562f9ee.html",
+"d": 1797947865,
+"to": "Subsea7 cede la nave Seven Borealis per agevolare nozze con Saipem",
+"so": "In linea con l'accordo con il Cade brasiliano e per rispondere ai rilievi Ue",
+"lang": "it",
+"seen": 1797948150
 },
 "fa3c77120bf0": {
 "id": "fa3c77120bf0",
