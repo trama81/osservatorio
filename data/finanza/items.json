@@ -2486,6 +2486,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"6dcd3ea28cba": {
+"id": "6dcd3ea28cba",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/orlopp-commerzbank-fa-un-passo-indietro-con-altri-tre-dirigenti_54afb447-f76e-42b8-8bdc-6ba320a5ffac.html",
+"d": 1797926687,
+"to": "Orlopp (Commerzbank) fa un passo indietro con altri tre dirigenti",
+"so": "Orcel (Unicredit), 'transizione attuata in modo costruttivo'",
+"lang": "it",
+"seen": 1797928358
+},
 "6e15e93e1a68": {
 "id": "6e15e93e1a68",
 "s": "inps",
@@ -4148,6 +4158,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"b12e3fad2844": {
+"id": "b12e3fad2844",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/finanza/spread-btp-bund-22-dicembre-2026/1028930/",
+"d": 1797927392,
+"to": "Spread in aumento a 103 punti base, picco dei rendimenti che soffrono il prezzo del petrolio",
+"so": "Lo spread tra Btp e Bund è aumentato a 103 punti base, con i rendimenti italiani ancora una volta sopra 4,20%",
+"lang": "it",
+"seen": 1797928358
+},
 "b1caee436e17": {
 "id": "b1caee436e17",
 "s": "ansa_economia",
@@ -4512,6 +4532,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797746560
+},
+"bfe6d5ee62d7": {
+"id": "bfe6d5ee62d7",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-apre-in-aumento-ftse-mib-062_3de68c25-b75c-4b92-8bb9-9edfc75e6818.html",
+"d": 1797926733,
+"to": "Borsa: Milano apre in aumento, Ftse Mib +0,62%",
+"so": "In crescita anche l'indice Ftse All share, +0,66%",
+"lang": "it",
+"seen": 1797928358
 },
 "bffb8e402595": {
 "id": "bffb8e402595",
@@ -5266,6 +5296,17 @@
 "seen": 1797681748,
 "ac": "fisco"
 },
+"e187b66562e1": {
+"id": "e187b66562e1",
+"s": "quifinanza",
+"u": "https://quifinanza.it/pensioni/rivalutazione-pensioni-2027-inflazione-perdite-945-euro-annui/1028925/",
+"d": 1797927141,
+"to": "Rivalutazioni pensioni al rialzo, ma l’inflazione è più veloce: perdite da 62 a 945 euro l’anno",
+"so": "Manovra 2027, la rivalutazione delle pensioni al 100% si ferma a 1.850 euro netti. Ecco le nuove fasce e quanto si perde sull'assegno.",
+"lang": "it",
+"seen": 1797928358,
+"ac": "pensioni"
+},
 "e1ce93e86043": {
 "id": "e1ce93e86043",
 "s": "inps",
@@ -5718,6 +5759,16 @@
 "lang": "it",
 "seen": 1797890539,
 "ac": "pensioni"
+},
+"f2884b571229": {
+"id": "f2884b571229",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-parte-in-rialzo-londra-05_be302310-ad2f-4390-866e-461b53124bfa.html",
+"d": 1797927204,
+"to": "Borsa: l'Europa parte in rialzo, Londra +0,5%",
+"so": "Toniche Parigi e Madrid (+0,9%), cauta Amsterdam",
+"lang": "it",
+"seen": 1797928358
 },
 "f36e044a0f46": {
 "id": "f36e044a0f46",
