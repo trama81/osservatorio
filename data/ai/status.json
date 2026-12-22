@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 99,
   "ok": true
  },
  "arstechnica": {
@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 67,
+  "n": 68,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 8,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 33,
+  "n": 29,
   "ok": true
  },
  "importai": {
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 19,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 92,
+  "n": 93,
   "ok": true
  },
  "simonw": {

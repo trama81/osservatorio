@@ -580,6 +580,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"1032f477fa0a": {
+"id": "1032f477fa0a",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+"d": 1797970222,
+"to": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+"so": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797971543,
+"ac": "etf"
+},
 "1144481dc599": {
 "id": "1144481dc599",
 "s": "esma",
@@ -1723,6 +1734,17 @@
 "lang": "en",
 "seen": 1797606164
 },
+"2af515c6a192": {
+"id": "2af515c6a192",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGCuQBiffL4FhjqkbxPhHL=oeOB44BPFQ6Jkk-NDC1bS85C9uQ@mail.gmail.com/",
+"d": 1797949969,
+"to": "[BIP draft] Trifold hash-based one-time signatures — request for discussion",
+"so": "Hello, Following my earlier post today on opcode-free hash locks, I would like to request discussion of a separate draft BIP specifying the signature scheme those locks use, so it can be reviewed on its own merits: Trifold: a hash-based one-time signature scheme.",
+"lang": "en",
+"seen": 1797971543,
+"ac": "protocollo"
+},
 "2b203df41501": {
 "id": "2b203df41501",
 "s": "coindesk",
@@ -2433,6 +2455,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"3eba67103926": {
+"id": "3eba67103926",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGsW_23eizm9MXh96nhJtN1g0H-PNnubJ15wdqFjGuSxuDau1Q@mail.gmail.com/",
+"d": 1797950165,
+"to": "Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
+"so": "Hi Laolu, Thanks for sharing this work — the end-to-end RISC-V/TinyGo + risc0 construction for proving BIP-32/BIP-86 derivation of a Taproot output key is clean and well-motivated.",
+"lang": "en",
+"seen": 1797971543,
+"ac": "protocollo"
 },
 "3f4f9570cdb3": {
 "id": "3f4f9570cdb3",
@@ -3643,6 +3676,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5cb7780a0cac": {
+"id": "5cb7780a0cac",
+"s": "fidelity",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0lkdERmd29DMzJGcWF2emVXa2lHTzFJZ05jRUJYRWxyVmR0OExaSjNicXNTREhTRUlyRXRYY1Rqb2xCSjU4YkI5WHp3SG5sbzIteEV5NzBjVTZSUENXS2VHYVFQMEhHdk55MTVBUEI2RHAyWmlpeUdQcG5wM0hRaFIwR0NRbHZzNlBYSjlqWEIxYk5OOERFdGJpb1E2N2dWSDJwYkE4RQ?oc=5",
+"d": 1797961403,
+"to": "Ethereum Look Back: Notable Developments in 2026",
+"so": "",
+"lang": "en",
+"seen": 1797971543
+},
 "5d21b2cf1a70": {
 "id": "5d21b2cf1a70",
 "s": "thn",
@@ -4267,6 +4310,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"6fb381982a1c": {
+"id": "6fb381982a1c",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGCuQBgXyc2F8RBYUrfPYirYp4-U3mThehrFzq_5EkMsB6x9gQ@mail.gmail.com/",
+"d": 1797949984,
+"to": "[BIP drafts] Opcode-free hash locks (consensus) + CADUCEUS capsules (applications) — request for discussion",
+"so": "Hello, I would like to request discussion of a draft BIP proposing a new SegWit witness version whose outputs are spent by satisfying one of a small set of structural, opcode-free lock types, rather than by executing Script: - PKH (0x00): key-hash lock, Schnorr authorization.",
+"lang": "en",
+"seen": 1797971543,
+"ac": "protocollo"
 },
 "6fb6dea601b2": {
 "id": "6fb6dea601b2",
@@ -7231,6 +7285,17 @@
 "seen": 1797861738,
 "ac": "mercato"
 },
+"ba110f95452e": {
+"id": "ba110f95452e",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/fvhja1sEBeIWJUan4PsHKDAhpmK5aQIiMi-NTNyDZX119vsi38xVi498VrIvlxBJ4iUS0q7toag8hrcd_xHVHDsWLOxpWdYsZdFt5QDUefA=@proton.me/",
+"d": 1797949778,
+"to": "A Framework for Bitcoin's Quantum Transition",
+"so": "Hi all, I would like to contribute to the ongoing discussion surrounding Bitcoin's quantum transition by sharing a paper I have written, titled[Solution of Choice: The Ethics of Quantum Migration and Dawn of New…",
+"lang": "en",
+"seen": 1797971543,
+"ac": "sicurezza"
+},
 "ba2f5f451199": {
 "id": "ba2f5f451199",
 "s": "esma",
@@ -8624,6 +8689,17 @@
 "lang": "en",
 "seen": 1797804146,
 "ac": "protocollo"
+},
+"d90b640c6fd7": {
+"id": "d90b640c6fd7",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/1c0befea-c3e1-4301-a8d7-990c57c7f7ccn@googlegroups.com/",
+"d": 1797950788,
+"to": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+"so": "The threat of quantum computing to the elliptic-curve discrete logarithm problem has moved the post-quantum (PQ) migration of Bitcoin’s signature system from a theoretical topic into the community agenda.",
+"lang": "en",
+"seen": 1797971543,
+"ac": "sicurezza"
 },
 "d913f1515852": {
 "id": "d913f1515852",

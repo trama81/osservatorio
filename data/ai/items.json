@@ -1026,6 +1026,17 @@
 "lang": "en",
 "seen": 1797757342
 },
+"0d84953b99e1": {
+"id": "0d84953b99e1",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEJuR3BGUmFCQmxTYTI4SjU4MXhIbDhzWFdvVmFjSlVFblZFZGFERDN0YXFiaWpHZlk0b0c3ellvUFNSX29DZXRwZVpraVdlOVA5bVR0UzBpa080WDdYazRiQWY0VFBSWUtSN241WVdtQ0FNeHkzUVloX2QyeUVOYlRJZ2wwNHhWam56NnV6OGU4NnZ4YW5GdUZsWTRuRDAzMVE?oc=5",
+"d": 1797963674,
+"to": "Thought bubble: 🤖 Health tech's AI reckoning",
+"so": "",
+"lang": "en",
+"seen": 1797971543,
+"ac": "bio"
+},
 "0d9e5ec1d307": {
 "id": "0d9e5ec1d307",
 "s": "hfpapers",
@@ -2475,6 +2486,16 @@
 "so": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 325 Comments: 92",
 "lang": "en",
 "seen": 1797894138
+},
+"2014f4705218": {
+"id": "2014f4705218",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3o4QXlPaFItX1dWcGVRYmQ0NkVQMUVNdlhvZld0cmJzcXozdmxqWDk4SEUwZzlyZkFTWFVTV0ViNlczSGxDRnc1TWpUaXVYajZ1cDdNMk5SQXgtSV8zb0xTOGpramNrajRRM0lwTVJ5RDlkUWVQcUxEX3pBUnF3TmRoejVEdjNHN1dRQ2U3cGRXUURBSzRNWmkxOW5PQQ?oc=5",
+"d": 1797966540,
+"to": "EU runs short of options to fend off US chip export curbs",
+"so": "",
+"lang": "en",
+"seen": 1797971543
 },
 "2025d87742a7": {
 "id": "2025d87742a7",
@@ -5097,6 +5118,17 @@
 "seen": 1797854540,
 "ac": "bio"
 },
+"427134e07f17": {
+"id": "427134e07f17",
+"s": "deepmind",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00R1JjUW9kTjdya2FBWE5VeXRsYU9Fa0U5dUFXRXdueUJzYUMwQUo3eURsU2tRbHBMSDgySWJuSDFOSEE2SXZnUExheE9STlp3S1h5OHhUR1ZLQnN1UmtGY2dFQVBxWEI0VjZHbGV3RG8?oc=5",
+"d": 1797408000,
+"to": "A stateful neuro-symbolic security oversight agent for autonomous coding agents",
+"so": "",
+"lang": "en",
+"seen": 1797971543,
+"ac": "strumenti"
+},
 "4285ac0b5a2b": {
 "id": "4285ac0b5a2b",
 "s": "pagellapolitica",
@@ -7072,6 +7104,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"59a41472e161": {
+"id": "59a41472e161",
+"s": "mitnews",
+"u": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+"d": 1797970500,
+"to": "MIT community members elected to the National Academy of Inventors for 2026",
+"so": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+"lang": "en",
+"seen": 1797971543,
+"ac": "scienza"
 },
 "59bac28ef2a2": {
 "id": "59bac28ef2a2",
@@ -10085,6 +10128,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"817f3317d116": {
+"id": "817f3317d116",
+"s": "hackernews",
+"u": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+"d": 1797960092,
+"to": "Claude Opus 5.6 requires data retention by default",
+"so": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 478 Comments: 225",
+"lang": "en",
+"seen": 1797971543,
+"ac": "modelli"
 },
 "81925b0db228": {
 "id": "81925b0db228",
@@ -18487,6 +18541,16 @@
 "so": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 314 Comments: 81",
 "lang": "en",
 "seen": 1797663741
+},
+"f539cb31020a": {
+"id": "f539cb31020a",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmclF6MWsxZURqUFlua1NWbFl4dGV5TzRmenVBWWZPRkFyaGlPSGRZV0x1Nm5XMTBqX0ZTVlN3U3FubHBmbXZOaWV6V2NwSGpJM1Z5TzNaVUZHaWNTTzl0cHlldHlCTXp6SGc5MGN1ZFl6ZVdOalE?oc=5",
+"d": 1797611859,
+"to": "In difesa dei regali incartati male",
+"so": "",
+"lang": "it",
+"seen": 1797971543
 },
 "f54128ca3bfc": {
 "id": "f54128ca3bfc",
