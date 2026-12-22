@@ -19,6 +19,17 @@
 "lang": "it",
 "seen": 1797890539
 },
+"011e904b4dab": {
+"id": "011e904b4dab",
+"s": "ivass",
+"u": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-177/index.html?com.dotmarketing.htmlpage.language=1",
+"d": 1797938340,
+"to": "Provvedimento IVASS n. 177 del 10 dicembre 2026",
+"so": "Provvedimento recante i parametri di calibrazione degli incentivi/penalizzazioni di cui all'art. 6 del Provvedimento IVASS n. 79 del 14 novembre 2018",
+"lang": "it",
+"seen": 1797939140,
+"ac": "assicurazioni"
+},
 "0129e6720574": {
 "id": "0129e6720574",
 "s": "quifinanza",
@@ -60,6 +71,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "casa"
+},
+"02523e2c6356": {
+"id": "02523e2c6356",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-resta-positiva-in-attesa-della-fiducia-usa-milano-07_7d112c60-e793-497e-83fe-021c87164932.html",
+"d": 1797938583,
+"to": "Borsa: l'Europa resta positiva in attesa della fiducia Usa, Milano +0,7%",
+"so": "Calmo lo spread Btp-Bund, il gas cresce del 2% e torna a quota 70 euro",
+"lang": "it",
+"seen": 1797939140
 },
 "026f31f38a70": {
 "id": "026f31f38a70",
@@ -195,6 +216,17 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": ""
+},
+"085203451a89": {
+"id": "085203451a89",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/groupama-assicurazione-completa-la-fusione-con-ara-1857_0dea3e15-1c02-4e6a-8f47-2165d7ac91b2.html",
+"d": 1797937975,
+"to": "Groupama Assicurazione completa la fusione con Ara 1857",
+"so": "Rafforzata l'offerta per le imprese agricole",
+"lang": "it",
+"seen": 1797939140,
+"ac": "assicurazioni"
 },
 "0864161be478": {
 "id": "0864161be478",
@@ -3577,6 +3609,17 @@
 "lang": "it",
 "seen": 1797766399
 },
+"9190d7c68d4a": {
+"id": "9190d7c68d4a",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUVYc1RIT2JYc1JDQjVRSHNGaUMxT1R3V1ZibFlRbzI4VzFTWERFVERUX3JQOURuTFUwelJJeHNERENUV19aaEdaNW9kN3lhWjRteEM1MXJlNXlBSVlzOHlCQUluMmFTSzUtb1ZET0JoaHdRYVVuTzJ2ZzE2VE1tbm9VbjhvVG1LYTVIWUZ1ajd6Q1lvQmJGMGg2RmQtRi15bVE?oc=5",
+"d": 1797938289,
+"to": "Bonus gasolio autotrasportatori, quali regole per la compensazione",
+"so": "",
+"lang": "it",
+"seen": 1797939140,
+"ac": "fisco"
+},
 "91b77083c463": {
 "id": "91b77083c463",
 "s": "fiscooggi",
@@ -4431,6 +4474,17 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"b37ed733dfda": {
+"id": "b37ed733dfda",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/accordo-vincolante-mcc-credem-su-cessione-bdm-banca-istituto-vale-450_de9fc9e2-e413-4264-9c7c-57930327161f.html",
+"d": 1797938260,
+"to": "Accordo vincolante Mcc-Credem su cessione Bdm Banca, istituto vale 450 milioni",
+"so": "Corispettivo può salire fino a 600 milioni di euro",
+"lang": "it",
+"seen": 1797939140,
+"ac": "banche"
+},
 "b3aeaebb7bac": {
 "id": "b3aeaebb7bac",
 "s": "inps",
@@ -4596,6 +4650,16 @@
 "so": "Dal 20 luglio 2027 le infrazioni stradali perseguibili oltreconfine passano da 8 a 18: a deciderlo una direttiva europea",
 "lang": "it",
 "seen": 1797868944
+},
+"bc49c70ed283": {
+"id": "bc49c70ed283",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/inps-nei-primi-9-mesi-saldo-positivo-596.837-contratti_9b8b066b-784b-4104-b1fd-5594bccc589f.html",
+"d": 1797937603,
+"to": "Inps, nei primi 9 mesi saldo positivo 596.837 contratti",
+"so": "Per i contratti a tempo indeterminato oltre 293mila posti in più",
+"lang": "it",
+"seen": 1797939140
 },
 "bc5e6ee3b82e": {
 "id": "bc5e6ee3b82e",

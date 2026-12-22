@@ -12664,6 +12664,17 @@
 "lang": "it",
 "seen": 1797852742
 },
+"b34f5c0bed28": {
+"id": "b34f5c0bed28",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ29lemxoNGxZaDJoR05pRzF2dXdjaGF1X3A4RHdzMGNuUkVaNkQ0NVMzbXdtU21mdjdaWkxyXzdYU0ZqZnVaRWFpY25aaUtVenl0c3hMZGI3OTg3Si1QMTA2QVVmMHEwZFN5Q2djZ0g5Mkg3b2p0MG8xaHY3MFhZcU9PMjR5Q1ZBeDdmV3VadDlVeDJfODJnc1o0V0ppM1htd0pLRy1JZlktX3pHYlVXYTNocU1hdzZFd2F4a3oyOUhLMHdhZnY2Y3czUTdZUXdP?oc=5",
+"d": 1797937187,
+"to": "Exclusive: AI helps reduce traffic in Philly",
+"so": "",
+"lang": "en",
+"seen": 1797939140,
+"ac": "business"
+},
 "b35b31c9f2de": {
 "id": "b35b31c9f2de",
 "s": "interconnects",
@@ -13342,6 +13353,17 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "ricerca"
+},
+"bd6ac466c54c": {
+"id": "bd6ac466c54c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDI1UlU5bGdZN21xZ2R2M3hzRzU5dGE0MHU4ZW90NFBqTUpUZXJEal81bTQzT3hmV2VtYVQwWDdBWGR5NFg5X0hHNWNuUTF6cHNwVWZKYVd2Y2g2ODBEZllsZTYtem9QS3JsY0gwTU12MWtySDN1MklRam5rXy1idEkzclNtanBiRmhyYXhLSVJ0ZmEwLVFfWW5STlEyMlU?oc=5",
+"d": 1797881393,
+"to": "Handling output that never matches a schema",
+"so": "",
+"lang": "en",
+"seen": 1797939140,
+"ac": "strumenti"
 },
 "bd769828e6bd": {
 "id": "bd769828e6bd",
@@ -17708,6 +17730,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"fe7fa0f0ba5e": {
+"id": "fe7fa0f0ba5e",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
+"d": 1797905777,
+"to": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+"so": "",
+"lang": "en",
+"seen": 1797939140
 },
 "fe881c165309": {
 "id": "fe881c165309",
