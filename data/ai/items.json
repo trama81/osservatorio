@@ -1303,6 +1303,17 @@
 "lang": "en",
 "seen": 1797605239
 },
+"139e0500aea2": {
+"id": "139e0500aea2",
+"s": "hackernews",
+"u": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+"d": 1797905896,
+"to": "DeepSeek prices may be causing Anthropic to influence government regulations",
+"so": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 363 Comments: 150",
+"lang": "en",
+"seen": 1797921140,
+"ac": "business"
+},
 "13fff7672570": {
 "id": "13fff7672570",
 "s": "zvi",
@@ -9514,6 +9525,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"89df51f99ff6": {
+"id": "89df51f99ff6",
+"s": "hackernews",
+"u": "https://twitter.com/littmath/status/2135122318204526837",
+"d": 1797897540,
+"to": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+"so": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 362 Comments: 74",
+"lang": "en",
+"seen": 1797921140
 },
 "89e5db3177a0": {
 "id": "89e5db3177a0",
