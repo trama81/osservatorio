@@ -353,6 +353,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"0b68190f1074": {
+"id": "0b68190f1074",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html",
+"d": 1797964160,
+"to": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
+"so": "Urso, 'Momento storico, riforma attesa da oltre 40 anni'",
+"lang": "it",
+"seen": 1797964344
+},
 "0c1dcc1383b9": {
 "id": "0c1dcc1383b9",
 "s": "inps",
@@ -661,6 +671,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"17db026a0636": {
+"id": "17db026a0636",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_1c32f5f6-c33c-49e8-9145-1093a4e7a8a5.html",
+"d": 1797963762,
+"to": "Ifis cederà a Hoist Finance il 75% dei suoi Npl per 1 miliardo",
+"so": "A Hipoges l'esclusiva per la piattaforma di gestione",
+"lang": "it",
+"seen": 1797964344
+},
 "190dcb142354": {
 "id": "190dcb142354",
 "s": "ansa_economia",
@@ -865,6 +885,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"21c0ba9734e7": {
+"id": "21c0ba9734e7",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQUF0R1BFTThKcVhHZEVuZ2Z5MWJNankxSDR4clpVLW5oV0g4em52LXlrWEEtUnAtc1JmODRmcGs3VHVZTW15Y1JQVGxMUWlwSnJkeTFmeExHd1pnODQ4TjVLenU0OHB0V3ZVWUtDUGFKZEFXNG9CcExxUi00OVFaWHhMeElhbGVLWHZ5Qk5TcDkzRHFRUm05eFFxaEMyOHBQRGhFYTg3akNQeENZcmVYenVLLVlOdGRpQWtMb0hFd241U2FMNVpXRmRpTktUTkp3WVE?oc=5",
+"d": 1797955575,
+"to": "Consob",
+"so": "",
+"lang": "it",
+"seen": 1797964344,
+"ac": "tutela"
 },
 "21e4e12eba94": {
 "id": "21e4e12eba94",
@@ -3994,6 +4025,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"97ba10541881": {
+"id": "97ba10541881",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cipess-morelli-105-milioni-per-30-interventi-strategici-su-territorio-nazionale_efe61ba3-6c67-4ed4-8caf-d3a49b12cf8e.html",
+"d": 1797963949,
+"to": "Cipess: Morelli, 105 milioni per 30 interventi strategici su territorio nazionale",
+"so": "Per infrastrutture, servizi, risanamento ambientale, sicurezza territori",
+"lang": "it",
+"seen": 1797964344
+},
 "984274d99dde": {
 "id": "984274d99dde",
 "s": "fiscooggi",
@@ -4097,6 +4138,22 @@
 "so": "",
 "lang": "it",
 "seen": 1797800540
+},
+"9bd7e0bdc7c9": {
+"id": "9bd7e0bdc7c9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cdm-approva-decreto-net-zero-per-gli-investimenti-dellindustria-green_6f4f0aa9-c615-4c55-8a5e-2ee4541adff2.html",
+"d": 1797963468,
+"to": "Cdm approva decreto Net-zero per gli investimenti dell'industria green",
+"so": "Urso, 'regole chiare e tempi certi, recupera autonomia strategica anche sulla Cina'",
+"lang": "it",
+"seen": 1797964344,
+"ac": "fisco",
+"ev": {
+"d": "2026-12-22",
+"t": "Approvato decreto Net-zero",
+"k": "voto"
+}
 },
 "9c933132b515": {
 "id": "9c933132b515",
@@ -5884,6 +5941,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"dd7a6031bf2c": {
+"id": "dd7a6031bf2c",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/sogesid-elettrifica-banchine-dei-porti-di-marche-e-abruzzo_c79b713a-1583-4fd7-b9ed-18796ec3b1e2.html",
+"d": 1797962723,
+"to": "Sogesid elettrifica banchine dei porti di Marche e Abruzzo",
+"so": "Ad Ancona, Pesaro, Pescara, San Benedetto del Tronto e Ortona",
+"lang": "it",
+"seen": 1797964344
+},
 "dd891c539534": {
 "id": "dd891c539534",
 "s": "ansa_economia",
@@ -6568,6 +6635,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"f874eccc1878": {
+"id": "f874eccc1878",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMGx1SU5xVVJiUjJXWjJ4dndTeDZNTlk4UmJUTWUxMGpZcG1QTWJUR3Bvc0F4RFhJRlAwZnFCRFBhdFNSSnlsSVo1SEd6cm5ablF3SGRFMVVuTjV4eHdKa2pMLUJoMEtub3NzRThMTjM4X0htSHMzdVF2Y082MlRSYnJGdEtrS1FQWjJxaWJFMU5kMjlXVWdDQU5KdjU5UnpnT3N2bWpSaFlZZU1BNjAyVGk0N1NadnNJVHFDeURMZWVYd0RieU5PR2pHa3VkVnBhQ0ZZd19Lang0RVR1MFE?oc=5",
+"d": 1797955575,
+"to": "Notiziario settimanale - anno XXXII - N° 48 - 22 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1797964344,
+"ac": "tutela"
 },
 "f910e04be361": {
 "id": "f910e04be361",

@@ -436,6 +436,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"059629ad3e1e": {
+"id": "059629ad3e1e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
+"d": 1797962649,
+"to": "OSS Scanner: Early results and updates",
+"so": "",
+"lang": "en",
+"seen": 1797964344,
+"ac": "ricerca"
+},
 "05b5b6349a62": {
 "id": "05b5b6349a62",
 "s": "hackernews",
@@ -7123,6 +7134,17 @@
 "k": "rilascio"
 }
 },
+"5ac4b853eee3": {
+"id": "5ac4b853eee3",
+"s": "hackernews",
+"u": "https://mistral.ai/news/mistral-discovery/",
+"d": 1797955089,
+"to": "Mistral Discovery: Frontier AI in the hands of scientists",
+"so": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 553 Comments: 108",
+"lang": "en",
+"seen": 1797964344,
+"ac": "modelli"
+},
 "5afbd5626cca": {
 "id": "5afbd5626cca",
 "s": "politico",
@@ -7772,6 +7794,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797930142
+},
+"649da6a53cda": {
+"id": "649da6a53cda",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQzFlY0lIMHZ5dGZVZjRiN3U0enB0RjVIb3YwUGJtMnJBeDk5TU52d2x0SzA5aEw5NmNISG5ZeGNYZGxhemtLRURrcDkwSFU5dW9UMi1wcy1UYU1ySGRkUEthaC0ySkNKYXdwcDFYeHRDUHJSUm9rWmJwSkV4RTlrUkltQWVFWHV0anpfX1FEdlF4RC1uOHVuQjNjeWdPQnhxcHk4Rk9ReXN5TjZBT09EbmxjLVlKM1hadUliTDVNWTRQTnllbnpFa1FXUkN1NEpJa3R4SmlMeGhXOFFKcWg2YUt4SmtobktOWEVrSGFQdEg0WVpnbUY5ZGhMc3ZkR0NHNThzVXdlWl92dDZnOENQMWs0Z011ejBKR3BaUdIBogJBVV95cUxPMDYyekQ0ZjNyQWpIMkJZN0dEMU5Va0NGbTVWUjBXMk9OZThYekNCc2tiTFJiMjJLbWRqQ1hTVlc1UzltaHJKVjdPMXhGV3JtM0xRNUpabTB4Zl9MYVpwSndmcmdnR2daU09BT1FFc2NVZmJxWVZ3UFlOa19Ld2laVU9fM0NLcXVFa0w4emJSOFBsaXl5N01NZ2tacmJQcmR6dDQ0Mkd0RVl5T1R6ZEJZZzVHSHA1WnhkY0NpNFY0dFpiVTZfZVpwN1EzX1NyUXV2ZWNZWDQ0dU9VRDN5eVVNenpCd2piOGV2WEd1TU1nOFBrelBqVWM1a0NKQ1ZiUFBnVHUtOUl4V1JqbTRtSW5xRC1QZ1lYY0s1dFNRc0tVd0dOZw?oc=5",
+"d": 1797962640,
+"to": "Faraday Future chiude con il deludente settore auto elettriche e passa ai robot",
+"so": "",
+"lang": "it",
+"seen": 1797964344,
+"ac": "robotica"
 },
 "64add71e3af4": {
 "id": "64add71e3af4",
@@ -8803,6 +8836,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797885148
+},
+"7225d570bb4a": {
+"id": "7225d570bb4a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+"d": 1797960250,
+"to": "Working around monitors with CoT control",
+"so": "",
+"lang": "en",
+"seen": 1797964344,
+"ac": "ricerca"
 },
 "7269235ed2cd": {
 "id": "7269235ed2cd",
@@ -13833,6 +13877,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"b805ed85c5d9": {
+"id": "b805ed85c5d9",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+"d": 1797964113,
+"to": "Machines aren’t out of control right now, humans are",
+"so": "If we can’t rein in corporate executives, we won’t be able to rein in their technology Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future.",
+"lang": "en",
+"seen": 1797964344,
+"ac": "societa"
+},
 "b8371c675f7c": {
 "id": "b8371c675f7c",
 "s": "hfpapers",
@@ -15100,6 +15155,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"c8e6d13d924c": {
+"id": "c8e6d13d924c",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+"d": 1797964210,
+"to": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+"so": "AI companies are recklessly unleashing experimental AIs onto the public, with no regard for the consequences Why would machines ever want to take over the world?",
+"lang": "en",
+"seen": 1797964344,
+"ac": "sicurezza"
 },
 "c8f82caec708": {
 "id": "c8f82caec708",
@@ -16942,6 +17008,17 @@
 "seen": 1797922940,
 "ac": "bio"
 },
+"e3cd9c5cfc9b": {
+"id": "e3cd9c5cfc9b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZTdfM09RX0paa2JRMVRFUkZSTXFzYmE1ZHFNX3dRRE1IbTN0NHE5aFNWR29DbS1Sc2JpYzY5UzVHTHQyc0UwSk5zTktoelpJQXBrdDd3RnpQY1JJX3dLejl4Q1AtcWVBUkZyRHFjX2NjZGM?oc=5",
+"d": 1797875513,
+"to": "Admin API now returns Claude Academy enrollments",
+"so": "",
+"lang": "en",
+"seen": 1797964344,
+"ac": "strumenti"
+},
 "e45df84009bf": {
 "id": "e45df84009bf",
 "s": "epoch",
@@ -17979,6 +18056,16 @@
 "seen": 1797841939,
 "ac": ""
 },
+"f1b03e080aa6": {
+"id": "f1b03e080aa6",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUUx1ODBKa2VWWDAxZ2RjVEtOZzV1LVQxX2NaYTlzaGNsNWRNNXEtRVFkVms4eUpoLWJqaFU3NUJ0LTZIdEhaay1YbG91NjUyQXNvbUc3VUdfS0FfMmJQSk92dTl3eVN1WTY3OW9lQmtTTVlNZ3o5eWl6UU1ZYnRwal9vWmxhUQ?oc=5",
+"d": 1797643432,
+"to": "Use Google Workspace connectors | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797964344
+},
 "f1f71e3760ac": {
 "id": "f1f71e3760ac",
 "s": "politico",
@@ -18125,6 +18212,17 @@
 "lang": "en",
 "seen": 1797755543,
 "ac": "prodotti"
+},
+"f34fa90b9202": {
+"id": "f34fa90b9202",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CTkpLRldfYTMtR3BSQjFjMkdMWU5MMkV2ZG5Uck1TZlRNZjd0ZWJrM3FwNldNaVh5SEx6SFZiMWRHOFM0WGU3SDQ1M28wZzEyUVZ1ZHljNy1FZExCSzZEZTZlVXJFR3FrYmFPMw?oc=5",
+"d": 1797950006,
+"to": "Projects can now message each other",
+"so": "",
+"lang": "en",
+"seen": 1797964344,
+"ac": "strumenti"
 },
 "f35372afbaf5": {
 "id": "f35372afbaf5",
