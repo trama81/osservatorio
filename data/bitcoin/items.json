@@ -1012,6 +1012,16 @@
 "seen": 1797710546,
 "ac": "protocollo"
 },
+"1d74cd32766a": {
+"id": "1d74cd32766a",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+"d": 1797940800,
+"to": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+"so": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration…",
+"lang": "en",
+"seen": 1797942744
+},
 "1dc3fb1466c9": {
 "id": "1dc3fb1466c9",
 "s": "cointelegraph",
@@ -4970,6 +4980,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"8823f98bd34d": {
+"id": "8823f98bd34d",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+"d": 1797940864,
+"to": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+"so": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
+"lang": "en",
+"seen": 1797942744
+},
 "88431effcc2f": {
 "id": "88431effcc2f",
 "s": "delving",
@@ -5080,6 +5100,17 @@
 "so": "Cathie Wood ammette che ARK avrebbe dovuto ridurre molto di più l’esposizione verso alcuni titoli crypto su cui puntava meno. L'articolo Cathie Wood ritratta: “Avrei dovuto dimezzare alcune posizioni crypto” | sottovalutato il rischio quantum proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797870742
+},
+"8ac93c3a459a": {
+"id": "8ac93c3a459a",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797940917,
+"to": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+"so": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+"lang": "en",
+"seen": 1797942744,
+"ac": "sicurezza"
 },
 "8ae148f23c0f": {
 "id": "8ae148f23c0f",
@@ -6481,6 +6512,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"b1c6d90e70e5": {
+"id": "b1c6d90e70e5",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
+"d": 1797941442,
+"to": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
+"so": "The beta adds SQLite and PostgreSQL for fresh wallet setups. Operators using a separate signer must choose watch-only mode when creating a SQL wallet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797942744,
+"ac": "lightning"
+},
 "b238c93d052b": {
 "id": "b238c93d052b",
 "s": "coindesk",
@@ -7853,6 +7895,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797595023
+},
+"d189db71fcd9": {
+"id": "d189db71fcd9",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnNNdk9DYk9UaDN2Y3RiNS1OdVhOTDM5Y1B1R3ZLVkpUV2lvdWVKenllalhQVGNGS25kZlhsdnhlVVJCN2ZCN2tDOHV2eFc5ZlN3QjNQWDRnak5hamVmSlg3N0hVWURWa3ZIMXFZUUZUZk1CUXAxTGtObGw4NFVVRVprZTNrTHYzZE9PdzB6VFFMRDVBQjlOTy04MXprTExaeGtaVjFhT0FVUHRtN0xrWWEwY3hSQW9GWjhXQjdsaW5ScDdV?oc=5",
+"d": 1797942201,
+"to": "VanEck, $244 billion asset manager, unveils tokenized money market fund on Ethereum",
+"so": "",
+"lang": "en",
+"seen": 1797942744
 },
 "d1f5042e6de0": {
 "id": "d1f5042e6de0",

@@ -2,19 +2,19 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 46,
+  "n": 49,
   "ok": true
  },
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 14,
+  "n": 13,
   "ok": true
  },
  "consob": {
   "down": null,
   "err": null,
-  "n": 16,
+  "n": 19,
   "ok": true
  },
  "covip": {
@@ -32,13 +32,13 @@
  "economiapertutti": {
   "down": null,
   "err": null,
-  "n": 31,
+  "n": 29,
   "ok": true
  },
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 68,
+  "n": 67,
   "ok": true
  },
  "ilpost_economia": {
