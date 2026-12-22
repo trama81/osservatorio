@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 48,
   "ok": true
  },
  "cftc": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1797957142,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptoslate": {
   "down": null,
@@ -121,7 +121,7 @@
  },
  "hackernews": {
   "down": 1797955342,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "err": "TimeoutError: The read operation timed out",
   "n": 0,
   "ok": false
  },

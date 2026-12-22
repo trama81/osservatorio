@@ -1762,6 +1762,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2da97222042a": {
+"id": "2da97222042a",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+"d": 1797956612,
+"to": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+"so": "",
+"lang": "en",
+"seen": 1797957142
+},
 "2df564152885": {
 "id": "2df564152885",
 "s": "lnd_rel",
@@ -3499,6 +3509,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"5bd08354e8a0": {
+"id": "5bd08354e8a0",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNlVkgwV2hyWS1xeUpQV0pqVTVIV0hjSFhjYUx4YWtNLTBjSEdXNUM3T1JOZTQtZkhJZEV5SV9yelhrRUFrTWt1OWRaWnVKc1gzbm9PQUw5WWt5MEFSazg5c3VoZVVIVlQ4N2VTUFJMeEU5ZU5pT1EyblFnUHk3aHIxcFdrd29ib3pUUQ?oc=5",
+"d": 1797954998,
+"to": "Tom Lee ends Bitmine's ETH buying spree after $11B loss",
+"so": "",
+"lang": "en",
+"seen": 1797957142
+},
 "5c23c34e3191": {
 "id": "5c23c34e3191",
 "s": "decrypt",
@@ -4176,6 +4196,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "etf"
+},
+"6fd20ad1c6f8": {
+"id": "6fd20ad1c6f8",
+"s": "decrypt",
+"u": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+"d": 1797955262,
+"to": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+"so": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+"lang": "en",
+"seen": 1797957142
 },
 "6fddda19db81": {
 "id": "6fddda19db81",
@@ -6651,6 +6681,17 @@
 "seen": 1797766399,
 "ac": "etf"
 },
+"b110841618ec": {
+"id": "b110841618ec",
+"s": "glassnode",
+"u": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+"d": 1797955990,
+"to": "Holiday Range",
+"so": "Bitcoin has moved sideways between $41K and $51K since the crash. Trading is slowing down for the holidays, and we expect the range to hold for now.",
+"lang": "en",
+"seen": 1797957142,
+"ac": "mercato"
+},
 "b134c4e1bd19": {
 "id": "b134c4e1bd19",
 "s": "delving",
@@ -6981,6 +7022,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"b938f7a0f9b2": {
+"id": "b938f7a0f9b2",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHhjVXp3emVSM2dxOURlOF9COEVMeEFza09lNXVqUGhZeTNyUzE5UmpxMTYwc2h5NGNvWXZtNTRna3l5MXdOZXhLWnhCSzJhWnR4MUx1M2RnY3pONmRmNTRnYmJ5bk1CWGZDOHUzNXh0dndOc3doOHA1WU9RMDlhZXRyaVVyQlhta2tBT3NaLTFla0xWTDN6UGZLSTZneTlMajdqelIxZTUyb2lOdGVyRDM1UHYwQlBqV1RGQ0xpYU40ZGF3ZE5iX1dreEZPMERTZldheTFn?oc=5",
+"d": 1797956919,
+"to": "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market",
+"so": "",
+"lang": "en",
+"seen": 1797957142
 },
 "b9c1b222c6e1": {
 "id": "b9c1b222c6e1",

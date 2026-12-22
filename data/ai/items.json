@@ -9913,6 +9913,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"81baaa920958": {
+"id": "81baaa920958",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWVOczZVc1dlU0RQZFh0WVdwSWpyOGMxcjRBdnl1RHh6dTRxdTh0b1VDZFdTT2ZUbFZTN2MyZ0VQTUNUd0pSQ1ZsUlk0MDUtV2p5T2dSUlNndTgxVzN4a3pmekUtX0V0bTZudEl4UDZwT1k4RjdnZ3dRdC1ZZW1XV1lEVENVMmZyZERzUUk1RzJuOTZLMGNUNTBkaEZLZWoyRVE?oc=5",
+"d": 1797616066,
+"to": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+"so": "",
+"lang": "en",
+"seen": 1797957142,
+"ac": "sicurezza"
+},
 "81fe113aa4fa": {
 "id": "81fe113aa4fa",
 "s": "hfpapers",
@@ -17170,6 +17181,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"e90cc7a92e91": {
+"id": "e90cc7a92e91",
+"s": "hackernews",
+"u": "https://aurorasilicon.org/",
+"d": 1797946706,
+"to": "Linux on Apple Silicon M1-M6",
+"so": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 376 Comments: 249",
+"lang": "en",
+"seen": 1797957142
 },
 "e91824f6249a": {
 "id": "e91824f6249a",
