@@ -460,6 +460,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"11c289449636": {
+"id": "11c289449636",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/leuro-e-in-ribasso-su-dollaro-e-yen_ed44deb1-bb3a-4698-bf92-c8577df602b1.html",
+"d": 1797923122,
+"to": "L'euro è in ribasso su dollaro e yen",
+"so": "A 1,0678 dollari e 172,56 yen",
+"lang": "it",
+"seen": 1797924744
+},
 "1227203066f1": {
 "id": "1227203066f1",
 "s": "quifinanza",
@@ -3513,6 +3523,16 @@
 "seen": 1797874345,
 "ac": "fisco"
 },
+"98dcdbacf40a": {
+"id": "98dcdbacf40a",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/il-prezzo-delloro-e-ancora-in-calo-a-3.59306-dollari-loncia_c41447ad-8a60-46c3-9495-fd8bc0006239.html",
+"d": 1797923756,
+"to": "Il prezzo dell'oro è ancora in calo, a 3.593,06 dollari l'oncia",
+"so": "Quotazioni spot perdono lo 0,74%",
+"lang": "it",
+"seen": 1797924744
+},
 "99717ff4c17c": {
 "id": "99717ff4c17c",
 "s": "mef",
@@ -4088,6 +4108,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"b1caee436e17": {
+"id": "b1caee436e17",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/petrolio-in-calo-wti-scende-a-8144-dollari_2e1327db-f38d-414b-8156-b39d0539080a.html",
+"d": 1797923484,
+"to": "Petrolio in calo, Wti scende a 81,44 dollari",
+"so": "Giù anche il Brent, a 90,40 dollari",
+"lang": "it",
+"seen": 1797924744
+},
 "b23728c882ec": {
 "id": "b23728c882ec",
 "s": "ansa_economia",
@@ -4391,6 +4421,17 @@
 "seen": 1797841939,
 "ac": "macro"
 },
+"bec3e3669f17": {
+"id": "bec3e3669f17",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/legge-di-bilancio-2027-tutte-le-misure-cosa-cambia-su-tasse-pensioni-e-sanita/1028909/",
+"d": 1797924321,
+"to": "Legge di bilancio 2027, tutte le misure: cosa cambia su tasse, pensioni e sanità",
+"so": "La Manovra 2027 da 26 miliardi approda in Parlamento: taglio Irpef fino a 55.000 euro, Quota 64, esenzione bollo auto, condoni e sanità.",
+"lang": "it",
+"seen": 1797924744,
+"ac": "fisco"
+},
 "beddab6654c5": {
 "id": "beddab6654c5",
 "s": "ansa_economia",
@@ -4602,6 +4643,22 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"c7b8971a2534": {
+"id": "c7b8971a2534",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/stipendio-conto-cointestato-dietrofront-governo/1028907/",
+"d": 1797923914,
+"to": "Stipendio sul conto cointestato, dietrofront del governo: l’obbligo verso la cancellazione prima di luglio 2027",
+"so": "L'obbligo di ricevere la paga su un conto personale sarebbe rivisto prima di luglio 2027: il governo vuole lasciare la scelta ai lavoratori",
+"lang": "it",
+"seen": 1797924744,
+"ac": "reddito",
+"ev": {
+"d": "2027-07",
+"t": "Cancellazione obbligo stipendio su conto personale",
+"k": "voto"
+}
 },
 "c7d4da7d3a9c": {
 "id": "c7d4da7d3a9c",
@@ -4815,6 +4872,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"cffcad6eb789": {
+"id": "cffcad6eb789",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/partita-iva-online-nuova-procedura/1026817/",
+"d": 1797924630,
+"to": "Partita IVA online, come funziona la nuova procedura dell’Agenzia delle Entrate",
+"so": "Niente più software da scaricare: i professionisti attivano la partita IVA in autonomia dall'area riservata delle Entrate. Requisiti, regole e notifiche su App IO.",
+"lang": "it",
+"seen": 1797924744
 },
 "cffd255ab518": {
 "id": "cffd255ab518",

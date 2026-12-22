@@ -2111,6 +2111,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"3a76888f4393": {
+"id": "3a76888f4393",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/on-ai-llm-assisted-posts/3925",
+"d": 1797924412,
+"to": "On AI/LLM assisted posts",
+"so": "Unsurprisingly to everyone, I’m sure, there are a bunch of people posting LLM content these days. I’m being mostly laiisez-faire about that – half the time LLMs write relatively good content, after all. But for posts that otherwise seem spammy or non-constructive, it’s also an immediate red flag.",
+"lang": "en",
+"seen": 1797924744,
+"ac": "protocollo"
+},
 "3ae866dfddc0": {
 "id": "3ae866dfddc0",
 "s": "thn",
@@ -3167,6 +3178,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "governance"
+},
+"54b358bf666e": {
+"id": "54b358bf666e",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
+"d": 1797923433,
+"to": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+"so": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797924744
 },
 "54b4ccca9c96": {
 "id": "54b4ccca9c96",
@@ -4520,6 +4541,16 @@
 "lang": "en",
 "seen": 1797685342,
 "ac": "mercato"
+},
+"7d36fc135d90": {
+"id": "7d36fc135d90",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BMGk4WFRvMWhmLWRWcWVCOERrcmlVSmR3M2VHa2NleFdHZi16NGh6WGc3SVh4eVAwekZYcEtmTndaU3VzR1NNZHR6RENtUTlGNHZQajlieVlmZGJuT0FaTmk2LU9XZXJ0Ql9GY0xuZURiT2VYTGc?oc=5",
+"d": 1797917728,
+"to": "ESMA_QA_3001 -",
+"so": "",
+"lang": "en",
+"seen": 1797924744
 },
 "7df030751b5e": {
 "id": "7df030751b5e",
