@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 67,
   "ok": true
  },
  "filippo": {
@@ -98,13 +98,13 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 49,
   "ok": true
  },
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }
