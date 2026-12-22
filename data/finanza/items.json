@@ -249,6 +249,17 @@
 "seen": 1797681748,
 "ac": "macro"
 },
+"09d09cdf3b6e": {
+"id": "09d09cdf3b6e",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/zes-unica-credito-imposta-2027-semplificazioni-centro-nord/1028947/",
+"d": 1797934178,
+"to": "ZES Unica, Meloni annuncia 2,4 miliardi nel 2027 e semplificazioni al Centro-Nord",
+"so": "Meloni rilancia la ZES Unica: credito d'imposta a 2,4 miliardi nel 2027 e procedure semplificate estese anche alle imprese del Centro-Nord",
+"lang": "it",
+"seen": 1797935540,
+"ac": "fisco"
+},
 "0a8c983c2b61": {
 "id": "0a8c983c2b61",
 "s": "ivass",
@@ -607,6 +618,17 @@
 "so": "La domanda globale del combustibile fossile più inquinante è aumentata sensibilmente, c'entrano lo stretto di Hormuz e i monsoni",
 "lang": "it",
 "seen": 1797841939
+},
+"1af51201c1ef": {
+"id": "1af51201c1ef",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/bankitalia-nel-2025-prezzo-medio-conti-correnti-in-calo-a-813-euro_06d2a87d-7829-4ef7-8b62-de9d88136fc4.html",
+"d": 1797935164,
+"to": "Bankitalia, nel 2025 prezzo medio conti correnti in calo a 81,3 euro",
+"so": "Riduzione su bonifici online, in aumento canone base gestione",
+"lang": "it",
+"seen": 1797935540,
+"ac": "banche"
 },
 "1b503015cd53": {
 "id": "1b503015cd53",
@@ -1352,6 +1374,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"39ed60deecc2": {
+"id": "39ed60deecc2",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/crediti-deteriorati-mps-assolti-viola-profumo-e-tononi_76e49fc9-906a-4115-a274-7e6580f645b5.html",
+"d": 1797934782,
+"to": "Crediti deteriorati Mps, assolti Viola, Profumo e Tononi",
+"so": "E un ex manager. Giudici Milano: 'Il fatto non sussiste'",
+"lang": "it",
+"seen": 1797935540
+},
 "39f77d1cfaa2": {
 "id": "39f77d1cfaa2",
 "s": "ansa_economia",
@@ -1513,7 +1545,8 @@
 "to": "Bonifici da genitori ai figli: quando scatta il controllo del Fisco e come evitarlo",
 "so": "Ricevere bonifici dai genitori è lecito, ma se si spende più del dichiarato, il Fisco chiede prove: ecco quando scatta l'accertamento.",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "fisco"
 },
 "3f87181fe1c7": {
 "id": "3f87181fe1c7",
@@ -1722,7 +1755,8 @@
 "to": "Patuelli, il rialzo dei tassi non spaventi, il vero pericolo è l'inflazione",
 "so": "Presidente dell'Abi, in Italia mutui a tasso fisso sono il 74%",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "casa"
 },
 "4659a4425d75": {
 "id": "4659a4425d75",
@@ -1932,7 +1966,8 @@
 "to": "Il consiglio della Bce: 'Raddoppiati i cyberattacchi alle banche, tenete una piccola riserva di contanti a casa'",
 "so": "La banchiera Tuominen ad Handelsblatt: 'Il settore bancario è resiliente, ma non abbassare la guardia'",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "tutela"
 },
 "4ee439c0ffd8": {
 "id": "4ee439c0ffd8",
@@ -2368,7 +2403,8 @@
 "to": "Da Intesa finanziamenti in pool per 5 miliardi in 9 mesi in Italia",
 "so": "La divisione Imi coinvolta in operazioni per 55 miliardi a livello globale",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "credito"
 },
 "635da17e8575": {
 "id": "635da17e8575",
@@ -2887,7 +2923,8 @@
 "to": "Video guida per 785mila pensionati che non hanno dichiarato redditi all'Inps",
 "so": "Ma hanno prestazioni legate al reddito che rischiano di essere sospese",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "pensioni"
 },
 "78e299cda5ec": {
 "id": "78e299cda5ec",

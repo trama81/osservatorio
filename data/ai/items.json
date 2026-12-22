@@ -1409,6 +1409,17 @@
 "lang": "en",
 "seen": 1797850961
 },
+"14e4b041f3ac": {
+"id": "14e4b041f3ac",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
+"d": 1797934227,
+"to": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "business"
+},
 "14f96194c0e1": {
 "id": "14f96194c0e1",
 "s": "axios",
@@ -3445,6 +3456,17 @@
 "k": "lancio"
 }
 },
+"2f219fe51284": {
+"id": "2f219fe51284",
+"s": "mitnews",
+"u": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+"d": 1797933600,
+"to": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+"so": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+"lang": "en",
+"seen": 1797935540,
+"ac": "scienza"
+},
 "2f4ca5711e41": {
 "id": "2f4ca5711e41",
 "s": "axios",
@@ -3604,6 +3626,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"31a44a41805e": {
+"id": "31a44a41805e",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-04185-7",
+"d": 1797897600,
+"to": "What is the function of consciousness? The answer could shape AI",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "societa"
 },
 "3234257a61f6": {
 "id": "3234257a61f6",
@@ -4983,7 +5016,8 @@
 "to": "Ecografia per tumori ovarici con intelligenza artificiale al Mauriziano",
 "so": "",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "bio"
 },
 "457556d9e6d2": {
 "id": "457556d9e6d2",
@@ -5412,6 +5446,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"4a40efcd9889": {
+"id": "4a40efcd9889",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-04184-8",
+"d": 1797897600,
+"to": "Journals mustn’t penalize authors who use AI for language support",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "societa"
 },
 "4a44069b5b24": {
 "id": "4a44069b5b24",
@@ -7558,6 +7603,17 @@
 "lang": "en",
 "seen": 1797868944,
 "ac": "business"
+},
+"6aa7677b862f": {
+"id": "6aa7677b862f",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVVdzQ1VNelFTSnRCV3lJUGZsallCU09LVURzdVlER0dESjJGWmxQV0M1TGVqUlJMMjRnWUh2TTN1WjY1cEZtUGJYbm9kemNFa3EydzI4V1RlcnpqRm44T21qWmxTZmc?oc=5",
+"d": 1797934827,
+"to": "When Santa becomes a chatbot",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "societa"
 },
 "6aabe7cba899": {
 "id": "6aabe7cba899",
@@ -11092,7 +11148,8 @@
 "to": "SAP accelera sull’AI. In trattative esclusive per l’acquisizione di Pigment",
 "so": "",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "business"
 },
 "9edb39ee42ea": {
 "id": "9edb39ee42ea",
@@ -11652,7 +11709,8 @@
 "to": "We played OpenAI's \"CRITTERZ\" video game. Here's how it stacks up",
 "so": "",
 "lang": "en",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "prodotti"
 },
 "a78c71162b1b": {
 "id": "a78c71162b1b",
@@ -13368,7 +13426,8 @@
 "to": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
 "so": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 429 Comments: 66",
 "lang": "en",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "sicurezza"
 },
 "bf06e779a013": {
 "id": "bf06e779a013",
@@ -13497,6 +13556,17 @@
 "lang": "en",
 "seen": 1797885148,
 "ac": "ricerca"
+},
+"c0717185499c": {
+"id": "c0717185499c",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03256-x",
+"d": 1797897600,
+"to": "Evaluating variant effect prediction across viruses",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "evaluation"
 },
 "c082269cff0e": {
 "id": "c082269cff0e",
@@ -15758,6 +15828,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"e5501b131ad8": {
+"id": "e5501b131ad8",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03283-8",
+"d": 1797897600,
+"to": "Cellpose4: improved generalization for biological segmentation",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "ricerca"
+},
 "e5726087fcaa": {
 "id": "e5726087fcaa",
 "s": "arstechnica",
@@ -17085,7 +17166,8 @@
 "to": "RT&L ottiene registrazione proprietà intellettuale per piattaforma AI",
 "so": "",
 "lang": "it",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "business"
 },
 "f84bb71e14b2": {
 "id": "f84bb71e14b2",
@@ -17451,6 +17533,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797850961
+},
+"fd3ebe18ddf5": {
+"id": "fd3ebe18ddf5",
+"s": "nature",
+"u": "https://www.nature.com/articles/s42256-026-01366-x",
+"d": 1797897600,
+"to": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
+"so": "",
+"lang": "en",
+"seen": 1797935540,
+"ac": "ricerca"
 },
 "fd4ecec7c508": {
 "id": "fd4ecec7c508",

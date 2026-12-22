@@ -3146,6 +3146,16 @@
 "lang": "it",
 "seen": 1797874345
 },
+"53458d6a74cd": {
+"id": "53458d6a74cd",
+"s": "decrypt",
+"u": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+"d": 1797933907,
+"to": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+"so": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+"lang": "en",
+"seen": 1797935540
+},
 "534818e3f8d0": {
 "id": "534818e3f8d0",
 "s": "criptovaluta",
@@ -3279,7 +3289,8 @@
 "to": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
 "so": "Bitcoin ETFs have given back 13% of their first two years’ inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1797933740
+"seen": 1797933740,
+"ac": "etf"
 },
 "56a8f2972969": {
 "id": "56a8f2972969",
@@ -3374,6 +3385,17 @@
 "lang": "en",
 "seen": 1797606164,
 "ac": "sicurezza"
+},
+"5b30dfbb12f3": {
+"id": "5b30dfbb12f3",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797934455,
+"to": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+"so": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+"lang": "en",
+"seen": 1797935540,
+"ac": "macro"
 },
 "5b3a3639e51b": {
 "id": "5b3a3639e51b",
@@ -5353,6 +5375,16 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"9447e2e7937b": {
+"id": "9447e2e7937b",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXh3clBvcHBGSXRobXdYWHpZaG1YVFhUSEVQeUF6eWpFNjdhendxVUVDdTdrdndJdk1hNkEtLWlPSk9xVHI4N2FHUWUwc0hzeUc5cEJxamJVbDlYTGVmSEdaNXhtQU01cVNjLUxvejBNQkR0V1prVVN0QV84UWFrUWVlbzhlMHNNWHFQNnJMTEpoUERxS0tvSXNLS2RIMFVzSURQMVNWazV4ZWJ3d3fSAbMBQVVfeXFMUHhSZ2JQRmJOR2o2VXlrTXE4NFc3ZkVBTnlsdDRGOHpXR09Nb00yckVCV081TmwwdXJKQWdVeEIwbmYxUFpjX01pZnFtQ2l3b0ptbXhVM2I0OU1mMHlXSm9RS0h0RDBrdjFUTXhCdTNJb2t2aEQ1aG9wZTdkejN2YUNERE1GclRPZ1djbVhPek1NYUQtVUNic2R5TjNCRFBxYVVzZVc0OTNMa0ljM0h0S0twc1k?oc=5",
+"d": 1797933905,
+"to": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+"so": "",
+"lang": "en",
+"seen": 1797935540
+},
 "945176581ec8": {
 "id": "945176581ec8",
 "s": "sec",
@@ -6505,6 +6537,17 @@
 "t": "Rilascio Core Lightning v26.12",
 "k": "rilascio"
 }
+},
+"b4246e46b342": {
+"id": "b4246e46b342",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196690/nic-carter-previsione-bitcoin/",
+"d": 1797934020,
+"to": "Bitcoin: il ritorno di Satoshi Nakamoto può causare un crollo dell’80% secondo Nic Carter",
+"so": "Nic Carter ipotizza vendite importanti e un successivo rally. Dimostrare l'identità di Satoshi non sarebbe però così semplice. L'articolo Bitcoin: il ritorno di Satoshi Nakamoto può causare un crollo dell’80% secondo Nic Carter proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797935540,
+"ac": "mercato"
 },
 "b4a982594fd6": {
 "id": "b4a982594fd6",
