@@ -2364,6 +2364,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"42169fa881ff": {
+"id": "42169fa881ff",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+"d": 1797906388,
+"to": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+"so": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.",
+"lang": "en",
+"seen": 1797910346
+},
 "42629f96d5a3": {
 "id": "42629f96d5a3",
 "s": "bitcoindev",
@@ -6042,6 +6052,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"abccb1d5f0ad": {
+"id": "abccb1d5f0ad",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+"d": 1797906491,
+"to": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+"so": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429.",
+"lang": "en",
+"seen": 1797910346
+},
 "abd3baf5e73f": {
 "id": "abd3baf5e73f",
 "s": "cointelegraph",
@@ -8993,6 +9013,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797594588
+},
+"faf1780da4d8": {
+"id": "faf1780da4d8",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"d": 1797907180,
+"to": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+"so": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
+"lang": "en",
+"seen": 1797910346
 },
 "fb7a1aeafc60": {
 "id": "fb7a1aeafc60",

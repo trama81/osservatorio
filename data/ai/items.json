@@ -313,6 +313,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"040488eeb45b": {
+"id": "040488eeb45b",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3S21DTHNrOEdMakRUQlBwVW9LcUs2RWxJZ3VjazlxVDJvS1ZLQnlnQ3I2dGRZS1d4QUZySl9mSWZYMTFMNnZ0WjhvckktcXc0T19pRmI5eGdLSEZMZ2NfcXd5MnlZNGQ3aTlDcWNpNA?oc=5",
+"d": 1797873720,
+"to": "This tiny country is pushing for global nicotine control",
+"so": "",
+"lang": "en",
+"seen": 1797910346
+},
 "04823947f48a": {
 "id": "04823947f48a",
 "s": "epoch",
@@ -14070,6 +14080,16 @@
 "lang": "it",
 "seen": 1797854540
 },
+"ceef66514b78": {
+"id": "ceef66514b78",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTZRQXdjVktZTXNWYnZRMHFWenhwMkVVdVMyX04wbjhwNmxjc3Z1dWl6bW8zTWVDRmRfUTdTdzc1WEFQaVdDSmJtaUhrVjBCQ3I0bFdnZTdwa0k5R2t6NXJpUmE1V3Y0QndKdWJGSWxBdUg0MUVuUUVjd2FnY28xdktnNUdxWlA5ZGg3dE5tdE9CLU1NRW0zcVQ3Tkl5VXg4eGIyWWg4SU0?oc=5",
+"d": 1797868800,
+"to": "Chinese job recruiters seek Brussels insiders — but the mission may be espionage",
+"so": "",
+"lang": "en",
+"seen": 1797910346
+},
 "cf0b56f85a41": {
 "id": "cf0b56f85a41",
 "s": "politico",
@@ -16250,6 +16270,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"f152510a41c0": {
+"id": "f152510a41c0",
+"s": "latentspace",
+"u": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+"d": 1797909501,
+"to": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+"so": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+"lang": "en",
+"seen": 1797910346,
+"ac": "modelli"
 },
 "f19e92938c7d": {
 "id": "f19e92938c7d",

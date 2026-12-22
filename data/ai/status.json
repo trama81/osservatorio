@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 53,
+  "n": 52,
   "ok": true
  },
  "darioamodei": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 97,
+  "n": 99,
   "ok": true
  },
  "simonw": {
@@ -198,10 +198,10 @@
   "ok": true
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1797910346,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,
