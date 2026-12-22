@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 12,
+  "n": 11,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 94,
+  "n": 93,
   "ok": true
  },
  "cointelegraph": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1797930142,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptoslate": {
   "down": null,
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1797928358,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,

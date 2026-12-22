@@ -14,7 +14,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 18,
+  "n": 19,
   "ok": true
  },
  "covip": {
@@ -32,13 +32,13 @@
  "economiapertutti": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 30,
   "ok": true
  },
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 67,
+  "n": 68,
   "ok": true
  },
  "ilpost_economia": {
@@ -62,7 +62,7 @@
  "mef": {
   "down": null,
   "err": null,
-  "n": 54,
+  "n": 10,
   "ok": true
  },
  "quifinanza": {

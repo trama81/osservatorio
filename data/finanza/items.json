@@ -793,6 +793,16 @@
 "lang": "it",
 "seen": 1797926570
 },
+"22c9cd3209ce": {
+"id": "22c9cd3209ce",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-1-guida-leuropa-bene-stellantis-e-le-banche_07aba84b-30b8-4dd2-ab6f-54c9871d540c.html",
+"d": 1797929281,
+"to": "Borsa: Milano (+1%) guida l'Europa, bene Stellantis e le banche",
+"so": "Positive Unicredit e Commerzbank dopo il passo indietro di Bettina Orlopp",
+"lang": "it",
+"seen": 1797930142
+},
 "22dea08d57cc": {
 "id": "22dea08d57cc",
 "s": "quifinanza",
@@ -1093,6 +1103,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"2f515da5d497": {
+"id": "2f515da5d497",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/nextchem-maire-si-aggiudica-contratti-per-lidrogeno-in-egitto_9a28d9ae-bff2-423a-ad9a-b623619f0b91.html",
+"d": 1797929066,
+"to": "Nextchem (Maire) si aggiudica contratti per l'idrogeno in Egitto",
+"so": "Previsti servizi di tecnologia, ingegneria e digitali per conto di Erc",
+"lang": "it",
+"seen": 1797930142
 },
 "3019f2b5b000": {
 "id": "3019f2b5b000",
@@ -2786,6 +2806,16 @@
 "lang": "it",
 "seen": 1797836558,
 "ac": "assicurazioni"
+},
+"78e299cda5ec": {
+"id": "78e299cda5ec",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/finisce-la-scuola-per-le-feste-192-milioni-di-presenze-nelle-strutture-ricettive_ba7c795f-af0f-457e-83d1-32535aff7dd0.html",
+"d": 1797928774,
+"to": "Finisce la scuola, per le feste 19,2 milioni di presenze nelle strutture ricettive",
+"so": "Assoturismo-Cst, italiani in calo (-1,4%), crescono ancora gli stranieri (+0,6%)",
+"lang": "it",
+"seen": 1797930142
 },
 "792b91c422c9": {
 "id": "792b91c422c9",
@@ -5898,6 +5928,17 @@
 "so": "Il pilota Mercedes ha acquistato una casa a San Marino e un capannone per la sua futura collezione di auto",
 "lang": "it",
 "seen": 1797854540
+},
+"fa56dc241605": {
+"id": "fa56dc241605",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/21/nuove-regole-pensionamento-anticipato-quota-103-e-quota-102/",
+"d": 1797871552,
+"to": "Come funzionano le nuove regole per andare in pensione prima",
+"so": "La legge di bilancio permetterà di farlo a 64 anni, rinunciando però a una quota di soldi: quali sono i requisiti e quanto costerà allo Stato",
+"lang": "it",
+"seen": 1797930142,
+"ac": "pensioni"
 },
 "fabef71f9afe": {
 "id": "fabef71f9afe",
