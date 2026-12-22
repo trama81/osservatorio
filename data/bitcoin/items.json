@@ -948,6 +948,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1b0a9848ed03": {
+"id": "1b0a9848ed03",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+"d": 1797977069,
+"to": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat",
+"so": "",
+"lang": "en",
+"seen": 1797978740,
+"ac": "sicurezza"
+},
 "1b57c73abbc4": {
 "id": "1b57c73abbc4",
 "s": "cryptoslate",
@@ -3364,6 +3375,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797872540
+},
+"52a9f9d4a58b": {
+"id": "52a9f9d4a58b",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5",
+"d": 1797977475,
+"to": "Bitcoin Price Clears $48,000 After Anthropic Quantum Notes",
+"so": "",
+"lang": "en",
+"seen": 1797978740,
+"ac": "sicurezza"
 },
 "5305620928e9": {
 "id": "5305620928e9",
@@ -6559,6 +6581,16 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"a5fb3558f8d7": {
+"id": "a5fb3558f8d7",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeW9wREs0UWNralZ0bmtLNllsTEoyeC01OXRDM2kyWnBkamIyYWFHX2NNZkVxN0xaVWNJN0lmMmpLWFNoVHFOOVV5a05WMm5lWG5GdnNhOGxPczVBeGJIejdIcW5lOHE0N1lsVTN1VG5KTGxxb25sN3FMeGtFVU5TVDJjVWREYkVncF9pU2t0cXZvQnhWY2twdzFhaU5IRkRVOUtzdmVNVkJhcTVKSTVXTkVqb2piLW_SAbwBQVVfeXFMTjN2MjV1UTNRMkZGWXAwQi1nMFI3dTN3T1dzbE5VNkw4b1pCTlVaTFBNdFc0RWZLNUxVT01VdkdEaE02U003WU5yaWV1aS1YRVR4RFQzc3FsbWRJQ0Q0bVo5bHBRSUNRX1NwVnB2VWFZaEN5YVhseGwtVFhENkp1SGE1REFORXVqbkNvTEJjQW11RmFMa0R0aWNnSXMycWpHWWlfeXRmZHBacW9Ib09wRjNBMFBGSXZEQkh6SlY?oc=5",
+"d": 1797866815,
+"to": "Coinbase discloses vendor data breach exposing KYC verification info",
+"so": "",
+"lang": "en",
+"seen": 1797978740
+},
 "a60b1911d180": {
 "id": "a60b1911d180",
 "s": "delving",
@@ -7254,6 +7286,17 @@
 "t": "Decisioni tassi UK e Giappone",
 "k": "voto"
 }
+},
+"b6ab637ad2e0": {
+"id": "b6ab637ad2e0",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYUZxNV9lc210akEtbUxPZXR1SU9od2V3LThyRnlVLWttOEQ3dkZfTm5xckJsMXZrWDJiYm1ldzBRWTlPOWktd0NteHNLcnZiUnpUZ2V4YS1pSTFwWUM5RWNJQ0Fha0tkN1Y5VFJ3RllQaWZSNEk5ZUtkWFVkTGY4WWEyMF9FRElkYUhGMW9HRzU4ZXVQYk9IbjNzWU5mV0lmNnZZcE44QmVHR1NTbmVvLUdqaDhyR0hnbmFBQU1R?oc=5",
+"d": 1797973862,
+"to": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+"so": "",
+"lang": "en",
+"seen": 1797978740,
+"ac": "protocollo"
 },
 "b75bee7d6af1": {
 "id": "b75bee7d6af1",
