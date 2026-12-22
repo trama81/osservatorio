@@ -1054,6 +1054,16 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"1eb5d339d0d6": {
+"id": "1eb5d339d0d6",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196701/usa-blocco-48-domini-truffa-crypto/",
+"d": 1797939420,
+"to": "Gli USA sequestrano 48 domini | Colpiti due schemi piramidali a tema crypto",
+"so": "Il Dipartimento di Giustizia americano interviene contro PO Wealth Sharing e Vantapeak e blocca tutti i domini noti. L'articolo Gli USA sequestrano 48 domini | Colpiti due schemi piramidali a tema crypto proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797940961
+},
 "1f0af5385925": {
 "id": "1f0af5385925",
 "s": "decrypt",
@@ -2435,6 +2445,17 @@
 "so": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.",
 "lang": "en",
 "seen": 1797910346
+},
+"422f870f8d4f": {
+"id": "422f870f8d4f",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797939644,
+"to": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+"so": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
+"lang": "en",
+"seen": 1797940961,
+"ac": "etf"
 },
 "42629f96d5a3": {
 "id": "42629f96d5a3",
@@ -3937,6 +3958,16 @@
 "so": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.",
 "lang": "en",
 "seen": 1797595023
+},
+"6aed06ac9711": {
+"id": "6aed06ac9711",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2czeVZHQzQ3aDd2Z2JvOHppZWV2YTZlQzdYQUtRWHRSenYtVE12alZEaHBfZDFyUWNJdkIyTmZGV2VDWVVjRFZhX1RDTWJKcnZkdUx6Rmd1SWhBNGpsZXNKelZCZ0FTc3RGNWFOQzZCZXU2T2RuVVNZRHFVNWc2dklOai1CQnhzTVRpRmdCZGw2YVZZWFBTdkZhaGcyR0tSV1hBLQ?oc=5",
+"d": 1797940512,
+"to": "BitGo (BTGO) wins $100 million in lawsuit against Galaxy Digital (GLXY)",
+"so": "",
+"lang": "en",
+"seen": 1797940961
 },
 "6b74d05672bd": {
 "id": "6b74d05672bd",

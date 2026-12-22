@@ -4064,6 +4064,16 @@
 "seen": 1797605239,
 "ac": "business"
 },
+"3931c7d45afe": {
+"id": "3931c7d45afe",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnhqV214N1ZVdHRPbzZJbmhUa3JuNVVWcjRKdHVfTEpqTThnaWhxUUZXYlhEbC1qWHE4SU8xQ1o3U1ZvTHJvbldSSlBBcTlGME9xX3NWZ2ZHOGM1ZjlCaVVwRUpBOTlTUzJnUWJmMnlQTG5talZSNlF0ZHYxYXBBdV9vR1JsUjZueEhCTXd5V2tFbkVJS2ZGeTE3eVJ2MTNTQXJGLW11WlRsaDA?oc=5",
+"d": 1797935297,
+"to": "Chip, giù il settore dopo il voto USA su restrizioni all’export",
+"so": "",
+"lang": "it",
+"seen": 1797940961
+},
 "39993740fe20": {
 "id": "39993740fe20",
 "s": "anthropic",
@@ -5689,6 +5699,17 @@
 "so": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 316 Comments: 99",
 "lang": "en",
 "seen": 1797681748,
+"ac": "strumenti"
+},
+"4df21df891e2": {
+"id": "4df21df891e2",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51002896",
+"d": 1797924088,
+"to": "Ask HN: Where did you move to from Claude Code",
+"so": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!",
+"lang": "en",
+"seen": 1797940961,
 "ac": "strumenti"
 },
 "4e35103ceeb0": {
@@ -11261,6 +11282,16 @@
 "lang": "it",
 "seen": 1797598342
 },
+"9f21019da549": {
+"id": "9f21019da549",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkc3UzhfS3VPSUhON3BBNFRTbXI2YVEwOXpfVnl1TTFodk16R3RPN3pOanY4RDcwWTZOWm83ZnExMUZVdDBlNnlvVFpVc3NURTA2cmpxOVIzWE0tTzJ4eW9kUXA0MTdCaFpqOTA0c3NyVlJycDdxSlc0U2RrNG5UU252d3RZaGVDMlBndW5Yb0dhM3pQemRVYzc0cw?oc=5",
+"d": 1797938099,
+"to": "Happy Festivus, Atlanta! We've got grievances",
+"so": "",
+"lang": "en",
+"seen": 1797940961
+},
 "9f83bf810a66": {
 "id": "9f83bf810a66",
 "s": "epoch",
@@ -13206,6 +13237,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"bad67f527efb": {
+"id": "bad67f527efb",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTVFbHJjNlVnV1puQ3h5WFBReE1IdENjTjRyazdRV0xBbnN1MTAtVkFNbzlqWVYwQWxSTERKSTZfLVZGb0t6SjFKZXFiWjlkazBITWtKejRFcHlwZ3N4RGd1bWMwUVlxQ3JydG9BUXhXd2lIMHBaU2EySi1WaUJSUXp6N0dFalNDVTQ1OW5wVFpLTDg?oc=5",
+"d": 1797587304,
+"to": "L’Accademia Vivarium Novum aveva un’ottima reputazione",
+"so": "",
+"lang": "it",
+"seen": 1797940961
+},
 "bae1c5894f70": {
 "id": "bae1c5894f70",
 "s": "pagellapolitica",
@@ -13894,6 +13935,16 @@
 "seen": 1797843738,
 "ac": "policy"
 },
+"c3a5bf918efe": {
+"id": "c3a5bf918efe",
+"s": "pagellapolitica",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2w1bFVQaVNoUHFjdHQyN1Q1aG1abFc0b01HR21NU3hxTjM0aE5feWV3dm10QlVxUUIwZVZYRk1mM1hFVUJsSVA5N2NFM0c1d3Z3RC1WTzAwSmU4STN0NlY0emhnZE5yZWdCNDAxMVZTcjBqSWRlandwbk96eEtnc1dULUpQemlIalNfdlhZTm9QZw?oc=5",
+"d": 1797939589,
+"to": "I matrimoni sono quasi dimezzati in trent’anni",
+"so": "",
+"lang": "it",
+"seen": 1797940961
+},
 "c3cba2bb18c6": {
 "id": "c3cba2bb18c6",
 "s": "epoch",
@@ -14080,6 +14131,16 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "strumenti"
+},
+"c7fee9a9a566": {
+"id": "c7fee9a9a566",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtTHd5UjhJNHBWUlowVHZqaUFsTFgzNkZkUVBSc2x5a0JhSWQ3R1JwTXBnblN3NEdxVWN6MlRQSmRJR2ljQ1pwemRBdUtkSFRwWjUtYTktVG8tNUoxRDFwSjFfY2hyaDlmLU9jRWtBeWY3UXc?oc=5",
+"d": 1797939181,
+"to": "Huang admits hurting \"the American public\" with affairs",
+"so": "",
+"lang": "en",
+"seen": 1797940961
 },
 "c8674f293dc3": {
 "id": "c8674f293dc3",
@@ -15846,6 +15907,16 @@
 "seen": 1797867144,
 "ac": "modelli"
 },
+"e36940214d3d": {
+"id": "e36940214d3d",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nZ3cwRG1ZYng5QzhkbVNBeVE1UzM0dDJGOWhXY0RkNVA2OTVyRkV1S3RQUVI5WUVtRW83WmI5c21wdXdKNUt0Q2h3c3BQdmdvQ0M4djI3RE1ZYnVLWUdzYjFBbEs4eDViMEM5YVJjb21wSW1YX1JOM3FwNy1HbWs?oc=5",
+"d": 1797938405,
+"to": "Richmond's 2026 naughty list, according to locals",
+"so": "",
+"lang": "en",
+"seen": 1797940961
+},
 "e3b6f8b3f8d4": {
 "id": "e3b6f8b3f8d4",
 "s": "ansa_tech",
@@ -15983,6 +16054,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"e61c792cf336": {
+"id": "e61c792cf336",
+"s": "guardian",
+"u": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+"d": 1797940387,
+"to": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+"so": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Israel’s new prime minister, Gadi Eisenkot , will meet with Donald Trump for the first time in Florida later today, in a short visit to discuss security issues and Iran, he told reporters before boarding a plane…",
+"lang": "en",
+"seen": 1797940961,
+"ac": "policy"
 },
 "e63e72b3b61e": {
 "id": "e63e72b3b61e",
