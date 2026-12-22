@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 51,
+  "n": 49,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -198,15 +198,15 @@
   "ok": true
  },
  "yt_karpathy": {
-  "down": 1797917542,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }

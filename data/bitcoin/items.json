@@ -203,6 +203,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"08bfcd3b60b5": {
+"id": "08bfcd3b60b5",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+"d": 1797925399,
+"to": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+"so": "",
+"lang": "en",
+"seen": 1797926570
+},
 "08c178eab715": {
 "id": "08c178eab715",
 "s": "coindesk",
@@ -2204,17 +2214,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797870742
-},
-"3d69814919a3": {
-"id": "3d69814919a3",
-"s": "lynalden",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pcFMzNUFvVHJHNHY3dmxHc0JxZXIxZkRpYW03NXFBTEMtS0VIODJ2cWxzendyYzhWd01VLXJwT3JKV2pSQVl0Szh2Wm85YmU0MWNyb2g3SQ?oc=5",
-"d": 1795334400,
-"to": "Analyzing the Broad Market Sell-Off",
-"so": "",
-"lang": "en",
-"seen": 1797593960,
-"ac": "macro"
 },
 "3d9469740dd4": {
 "id": "3d9469740dd4",
@@ -6794,6 +6793,16 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"bc872b7ed567": {
+"id": "bc872b7ed567",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+"d": 1797924788,
+"to": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+"so": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.",
+"lang": "en",
+"seen": 1797926570
+},
 "bcce8936e7bf": {
 "id": "bcce8936e7bf",
 "s": "thn",
@@ -8479,6 +8488,22 @@
 "lang": "it",
 "seen": 1797610636
 },
+"e87e83cc972f": {
+"id": "e87e83cc972f",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196623/bitcoin-ethereum-in-calo-wall-street-recupera/",
+"d": 1797925020,
+"to": "Bitcoin ed Ethereum ancora in calo mentre Wall Street recupera terreno",
+"so": "Bitcoin ed Ethereum hanno chiuso in rosso la seduta di ieri, mentre Wall Street attende il PCE di domani. L'articolo Bitcoin ed Ethereum ancora in calo mentre Wall Street recupera terreno proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797926570,
+"ac": "mercato",
+"ev": {
+"d": "2026-12-23",
+"t": "Pubblicazione dati PCE USA",
+"k": "rilascio"
+}
+},
 "e8b7ba9f3184": {
 "id": "e8b7ba9f3184",
 "s": "galaxy",
@@ -8615,6 +8640,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797593707
+},
+"ec4af967e28d": {
+"id": "ec4af967e28d",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUtvaFp0UjhEc1lKZUZsOHlHSVR0OElNQUJzaTRRNm9waWZjZ0NjS2NEMERRTGdwMUgxdjNWWlZYMzBIb1ViQXZmeVppMTc5VTdOWm5HcUZ1ak5IdTNqd3dzSE9abk40RHliZVgwZmxwZk1QTjFCQVpnenQ5VksxWHJiZ09OVlJQcXRGRnFGSjFPbnhRYjhtOTVZR1hDNkFQSU9zZFJIVkNjZ0lpMlhwOHhtOTN6VFpGdXEtclNaMTVFTlRfLXR1X0RfV2cwcS02allPcA?oc=5",
+"d": 1797926126,
+"to": "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC",
+"so": "",
+"lang": "en",
+"seen": 1797926570,
+"ac": "etf"
 },
 "ec7ab52d85d4": {
 "id": "ec7ab52d85d4",
