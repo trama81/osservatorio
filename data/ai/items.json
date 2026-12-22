@@ -760,6 +760,17 @@
 "seen": 1797706945,
 "ac": "strumenti"
 },
+"0bffc96d4e1c": {
+"id": "0bffc96d4e1c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVFl4SHhqZWxwa3IzVTlzQ0ZWdEdSbDQyRU05ZEZEaW93bGlvSG5vNGNJd1dCVGZ4bU1EOURSZ3h2UTNnbzJJc3VJamVTWHlNcVJtWTZrUWV0U3BMV2xLZ2lyNzVPX2FTYXdB?oc=5",
+"d": 1797886186,
+"to": "Claude Opus 5.6 requires data retention by default",
+"so": "",
+"lang": "en",
+"seen": 1797899563,
+"ac": "modelli"
+},
 "0c408eb57745": {
 "id": "0c408eb57745",
 "s": "hackernews",
@@ -1098,6 +1109,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"112281aa07ed": {
+"id": "112281aa07ed",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+"d": 1797897803,
+"to": "How AI is changing AI research",
+"so": "",
+"lang": "en",
+"seen": 1797899563,
+"ac": "ricerca"
 },
 "1165f9f4abf0": {
 "id": "1165f9f4abf0",
@@ -5499,6 +5521,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"4edfc664619f": {
+"id": "4edfc664619f",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+"d": 1797897436,
+"to": "Piloting a speed limit on AI self-improvement",
+"so": "",
+"lang": "en",
+"seen": 1797899563,
+"ac": "sicurezza"
 },
 "4eebb9283d71": {
 "id": "4eebb9283d71",

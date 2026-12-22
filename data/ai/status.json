@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -98,13 +98,13 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 49,
+  "n": 47,
   "ok": true
  },
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
