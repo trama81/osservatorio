@@ -8,7 +8,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 12,
+  "n": 14,
   "ok": true
  },
  "consob": {
@@ -32,13 +32,13 @@
  "economiapertutti": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 30,
   "ok": true
  },
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 67,
+  "n": 68,
   "ok": true
  },
  "ilpost_economia": {
@@ -56,7 +56,7 @@
  "ivass": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 10,
   "ok": true
  },
  "mef": {

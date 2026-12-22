@@ -323,6 +323,17 @@
 "lang": "en",
 "seen": 1797910346
 },
+"040fc71a7766": {
+"id": "040fc71a7766",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+"d": 1797937203,
+"to": "US hospitals are pushing AI. Nurses say it makes everything worse",
+"so": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row.",
+"lang": "en",
+"seen": 1797937338,
+"ac": "prodotti"
+},
 "04823947f48a": {
 "id": "04823947f48a",
 "s": "epoch",
@@ -3562,6 +3573,17 @@
 "lang": "en",
 "seen": 1797723152
 },
+"30bba5a56bc3": {
+"id": "30bba5a56bc3",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+"d": 1797937201,
+"to": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
+"so": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too…",
+"lang": "en",
+"seen": 1797937338,
+"ac": "societa"
+},
 "30be574f6391": {
 "id": "30be574f6391",
 "s": "hackernews",
@@ -5382,6 +5404,16 @@
 "lang": "en",
 "seen": 1797804146,
 "ac": "sicurezza"
+},
+"498ab2b8e887": {
+"id": "498ab2b8e887",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajItc3RjRVhJOWhPb2UzVExPSkZsWmFGYWc0UEFNRG5BeV8yQ3JxdUNZdnlVc1VBdXBxc3o2dTJMcHRWRXB4MFZaeTJOYU1WY0EwRTc1eFplbGRGRkhrQVNfeE55azR3eTROVnN0OGZ2emtrWW1aRmp0bVM0RGtKaTdTdDdRVko3dHBSVVNGMEhqekYwZVVFRlhMQUpwNEsyeU9BMURFWUhIekt3eHR3X0ZaRkFzMUFITEJvbFFmVlMyWlVJejRIMGhDQ0hJY21Kc3pxZ0pSQUtFZ0JOTUhietIB4AFBVV95cUxPajItc3RjRVhJOWhPb2UzVExPSkZsWmFGYWc0UEFNRG5BeV8yQ3JxdUNZdnlVc1VBdXBxc3o2dTJMcHRWRXB4MFZaeTJOYU1WY0EwRTc1eFplbGRGRkhrQVNfeE55azR3eTROVnN0OGZ2emtrWW1aRmp0bVM0RGtKaTdTdDdRVko3dHBSVVNGMEhqekYwZVVFRlhMQUpwNEsyeU9BMURFWUhIekt3eHR3X0ZaRkFzMUFITEJvbFFmVlMyWlVJejRIMGhDQ0hJY21Kc3pxZ0pSQUtFZ0JOTUhieg?oc=5",
+"d": 1797930634,
+"to": "Porti, nel 2026 saliti a 242 gli associati a Fedepiloti",
+"so": "",
+"lang": "it",
+"seen": 1797937338
 },
 "4990d8d06407": {
 "id": "4990d8d06407",
@@ -7583,6 +7615,16 @@
 "lang": "it",
 "seen": 1797845561
 },
+"6a337e8854c1": {
+"id": "6a337e8854c1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2xfeFFnUW9mRGV5dEpTVk5HTGx3RG15dFM2QllHODNwbjFVT0xxeTV2UlcyT2Q5NGFGcFdYMy1GWS13UzltU3FTZjN3Z0FBU29ZZWNWbG82ejNWRkthWEVFcGpzUGVVdTBWUWVyN2RLTDFZWXUyTmdrdVBZanJWVGlvY2xzamFEZjItSnBJemF5SVZpM2tud3FidC1jRFFyRlMyVHZmOXBlQQ?oc=5",
+"d": 1797930396,
+"to": "ASML, cala in borsa dopo voto del Congresso USA sul MATCH Act",
+"so": "",
+"lang": "it",
+"seen": 1797937338
+},
 "6a4d6f62e8c9": {
 "id": "6a4d6f62e8c9",
 "s": "ilpost",
@@ -9547,6 +9589,22 @@
 "seen": 1797681748,
 "ac": "scienza"
 },
+"85ab4eca26ce": {
+"id": "85ab4eca26ce",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ21CMTlTYXJWUGxCU0NKQks4ZGxhbWMzMFJ6SjFlSWt4TkM2VmVfSWlRMVRFOHVoNlg4N1VyaUEwaUQyNjVyZENDakZhSFJMYjJWTnQ0TTR3aEZPQ3owanVlLW82Njc0NDVJd2pBdXFrZjNYUDk1WVVQWGpWMUg2ZFoyN3Q3WXdHRFduNi1oVjdieFRlNVVOWU51Z1FHX2N6dlFRMHRnUVN2Tk9tX05kV1ZxSFNxcTJHam1uaEdJdDdhaHRsX0dVeHRQXzExNmRybGxZcTdHcm9FMFNWaWUzc2ZwTEVOU2xTelhESjdSejlTZjY5SGt4OERsWW5mTHVjWTAwRnVZNzHSAY4CQVVfeXFMTlRqbjVrZTh2OGhMTm84LS1LTlI2ZkpWWXdSNWxOU2dmTEtvdDQ0VDFLOEZQeTc1bTktNkY0U01TRy1lak5YTVUzZ2M2dWVMSFQ5WVZ5a0xqc3g1N0duNjJnaUg4d2EyUVZLeDQ1bHhDdDctYWNXNXNkZ1ZQMDNWdmtCSG85czctZE5SRlR4Z19qM3ZZMFdQNmhUcW5qNG9ud2hoQmx1c1Z4dVZscEZpR3MzNU85d3FxSzRTQnMxZ29raDdBa0RKdkZOc3pWcWJpdkdOYW9VSERaOFQ1a2ozak5KYVExRW5sVkxPcVBLQ0JOSFhCSnNJTWtrZTRFay1LRXliU1ExNENEVloycDFB?oc=5",
+"d": 1797936180,
+"to": "Kia porta al Ces 2027 la mobilità del futuro tra veicoli intelligenti, robotica e AI",
+"so": "",
+"lang": "it",
+"seen": 1797937338,
+"ac": "robotica",
+"ev": {
+"d": "2027-01",
+"t": "Kia al CES 2027",
+"k": "conferenza"
+}
+},
 "85f4bae9d77c": {
 "id": "85f4bae9d77c",
 "s": "hackernews",
@@ -11464,6 +11522,16 @@
 "lang": "it",
 "seen": 1797809540
 },
+"a3b0ca3c85de": {
+"id": "a3b0ca3c85de",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXFoS1gxOHp2RjV4c3dyR0xUYVJWSU8yNmNNbFJRY1RsR3JqTG0teFIzcWZiaXlqalpuMnQ0NFoyOGcwR0w5SHg5UWhTMk5TbzJwZVZlc0VXY2Jqb2hjdTVNZHNlQTdxaWxPV2ZVMUdOSnhqSmg3TkdVLWd1S2hNQ0d5R3JMRC1JWVE?oc=5",
+"d": 1797935424,
+"to": "Shoot your shot with these 13 Charlotte singles",
+"so": "",
+"lang": "en",
+"seen": 1797937338
+},
 "a3cd59feee21": {
 "id": "a3cd59feee21",
 "s": "hfpapers",
@@ -12679,6 +12747,17 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"b441cd3bb972": {
+"id": "b441cd3bb972",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51002983",
+"d": 1797924878,
+"to": "I'm canceling my Anthropic Max subscription",
+"so": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 389 Comments: 83",
+"lang": "en",
+"seen": 1797937338,
+"ac": "business"
+},
 "b467db827b47": {
 "id": "b467db827b47",
 "s": "axios",
@@ -13395,6 +13474,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"be82086b4ee9": {
+"id": "be82086b4ee9",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+"d": 1797937202,
+"to": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+"so": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along.",
+"lang": "en",
+"seen": 1797937338,
+"ac": "societa"
 },
 "be9f7ee81b20": {
 "id": "be9f7ee81b20",
@@ -16409,6 +16499,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"eceeb8d3bfcf": {
+"id": "eceeb8d3bfcf",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzJfS1loNFhvVmo5Mzh3a3hBMUNjY2xydDZ5VmwzVS11Nm9lbmRyejVJazB0aWZrZnh4NDFOMjRMZjh6dlloS1haaWxxc0FsWk16VDVKSGpQb1YySnY1SXJqeWlJQS1ic2tWdURzRzFHOXhTQk8xdW9mVzFvUGZRX1hoelpZUi1mQ3FxbUpmMEY0QQ?oc=5",
+"d": 1797935286,
+"to": "Why Sweetgreen wants AI to decide what's for lunch",
+"so": "",
+"lang": "en",
+"seen": 1797937338,
+"ac": "business"
+},
 "ed3731de3a09": {
 "id": "ed3731de3a09",
 "s": "axios",
@@ -16799,6 +16900,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f2f9caaae8ed": {
+"id": "f2f9caaae8ed",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGNSR1Z0MEJwVzMyYU4wNUFwdGdvaGdIR0MxQlBBeUtLWTRNeVdTS3lhQS03eTBpRUlZbHo5bWpLb0xNb0VFb0ZLZjNrVVhsLWpkRVkwdGExQ0g3Z0dvLXNmaThhQjNSVmdrNXJTeVdnTkdST3Z6WC12Q3N1R0JuWVJLVlRGN2FYZE1Tb2YzTTgyNHpHeWRnMDlBQkFIejZCeHVUd1ZPdGQ4YUkyX3VRdUM2QXdMMkJwclVMTXhfQ2xCVHVDbjhqYWhBOGdKNk15Wno3UXpR?oc=5",
+"d": 1797930818,
+"to": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
+"so": "",
+"lang": "it",
+"seen": 1797937338
 },
 "f30b2c5f055d": {
 "id": "f30b2c5f055d",
