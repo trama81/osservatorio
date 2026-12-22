@@ -9530,6 +9530,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"7b5487a37f44": {
+"id": "7b5487a37f44",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd213TjBqSzRuTVZrMENueDlqUWVEY3NCNndTTGF4dlZlR0k0Nm1VSngxUWRXWlBMaWJ1TjV6a09WaExWOHNYMmtKVEVEVDZqaUIwMVFkNndDNld0dzJoc0E0YURMYWs2N0tCaHhDTVdtOFNUWk9TTUh3SUpaZS10aUJQNEl0Q0dqNEUtUXNhcG5oNWVCQjB4ZA?oc=5",
+"d": 1797964057,
+"to": "Safran inks $570M deal for Triumph Geared Solutions",
+"so": "",
+"lang": "en",
+"seen": 1797966143
+},
 "7b5fabd6aff5": {
 "id": "7b5fabd6aff5",
 "s": "hfpapers",
@@ -11032,6 +11042,17 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "matematica"
+},
+"921f33a44e66": {
+"id": "921f33a44e66",
+"s": "metr",
+"u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+"d": 1797926400,
+"to": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+"so": "Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ).",
+"lang": "en",
+"seen": 1797966143,
+"ac": "evaluation"
 },
 "925cf0e505a1": {
 "id": "925cf0e505a1",
