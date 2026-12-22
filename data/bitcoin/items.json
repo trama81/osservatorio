@@ -1162,6 +1162,17 @@
 "k": "rilascio"
 }
 },
+"2191a0057eb7": {
+"id": "2191a0057eb7",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
+"d": 1797906614,
+"to": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+"so": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797906758,
+"ac": "sicurezza"
+},
 "21badddfa840": {
 "id": "21badddfa840",
 "s": "btcmag",
