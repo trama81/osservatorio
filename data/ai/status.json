@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 58,
+  "n": 60,
   "ok": true
  },
  "darioamodei": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 33,
   "ok": true
  },
  "importai": {
@@ -122,7 +122,7 @@
  "metr": {
   "down": null,
   "err": null,
-  "n": 115,
+  "n": 116,
   "ok": true
  },
  "microsoft": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 94,
+  "n": 93,
   "ok": true
  },
  "simonw": {

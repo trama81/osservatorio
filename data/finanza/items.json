@@ -249,6 +249,16 @@
 "seen": 1797777646,
 "ac": "fisco"
 },
+"0893a63f2671": {
+"id": "0893a63f2671",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1ExbkthOWNQV25lNHc1TWExVmZFajIwMUVubUhmenFxSUtGRmFLS3B4VlA1cjJZR0E1U2FGUE1ITFdwV2tmT0VWTFY1UEdlT0NHeFRGcTZZc08zcnI3ZV92SHFlOTQ1Y180RkxmSl9OTW43Z05JQXF2RDNtVDhTUXYwLVlOTEdzWGdvXzZvN2h2cEk5NHFMdWFnOWNqYnpqQmk1YzdLQlhEejAtd2pyOQ?oc=5",
+"d": 1797941548,
+"to": "Caro carburanti autotrasporto, agricoltura e pesca: misure convertite in legge",
+"so": "",
+"lang": "it",
+"seen": 1797949942
+},
 "08c205bf6d52": {
 "id": "08c205bf6d52",
 "s": "ansa_economia",
@@ -1323,6 +1333,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"36bd1bb57750": {
+"id": "36bd1bb57750",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/il-petrolio-in-rialzo-a-new-york-a-8492-dollari_dd31e072-4d7a-4f0b-8598-13190ebba190.html",
+"d": 1797948334,
+"to": "Il petrolio in rialzo a New York a 84,92 dollari",
+"so": "",
+"lang": "it",
+"seen": 1797949942
+},
 "36dbb34a3690": {
 "id": "36dbb34a3690",
 "s": "fiscooggi",
@@ -2164,6 +2184,16 @@
 "lang": "it",
 "seen": 1797849144
 },
+"53dc2ed812cf": {
+"id": "53dc2ed812cf",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/elezioni/elezioni-politiche-30-maggio-2027/1029033/",
+"d": 1797949184,
+"to": "Elezioni politiche 2027, spunta la data del 30 maggio: Meloni e l’ipotesi crisi pilotata",
+"so": "Meloni verso le elezioni anticipate, spunta la data del 30 maggio: perché la premier punta a un unico election day accorpando le amministrative",
+"lang": "it",
+"seen": 1797949942
+},
 "544e4a3f729c": {
 "id": "544e4a3f729c",
 "s": "quifinanza",
@@ -2466,6 +2496,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797872540
+},
+"623036d08a9d": {
+"id": "623036d08a9d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/manovra-marevivo-risorse-sul-mare-solo-per-la-pesca_c08944bb-47ec-48e7-872e-41028d0cf7ba.html",
+"d": 1797949634,
+"to": "Manovra, Marevivo: 'risorse sul mare solo per la pesca'",
+"so": "Giugni, 'Aree marine protette e biodiversità restano fuori'",
+"lang": "it",
+"seen": 1797949942
 },
 "62d52a6b6a42": {
 "id": "62d52a6b6a42",
@@ -3322,6 +3362,16 @@
 "so": "Confcooperative, lo scambio di regali tra colleghi e amici per 9 milioni italiani",
 "lang": "it",
 "seen": 1797687139
+},
+"86cdb4d42eb5": {
+"id": "86cdb4d42eb5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/niel-scommette-su-vodafone-acquista-nuova-tranche-di-opzioni_5febe4b2-d252-423f-85d4-021d5e7b1f70.html",
+"d": 1797949493,
+"to": "Niel scommette su Vodafone, acquista nuova tranche di opzioni",
+"so": "Regolamento in contanti, \"esposizione solo economica\" sul 24,3%",
+"lang": "it",
+"seen": 1797949942
 },
 "876b57d0c888": {
 "id": "876b57d0c888",
@@ -4555,6 +4605,17 @@
 "lang": "it",
 "seen": 1797939140,
 "ac": "banche"
+},
+"b3a1ba31e19f": {
+"id": "b3a1ba31e19f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/aran-nel-2017-2026-retribuzioni-pubblici-181-ma-restano-sotto-inflazione_f3c13768-41e6-4f0b-b4f5-9cbc4420ee0e.html",
+"d": 1797948194,
+"to": "Aran, nel 2017-2026 retribuzioni pubblici +18,1%, ma restano sotto inflazione",
+"so": "Per i prezzi nel decennio aumenti del 25,2%",
+"lang": "it",
+"seen": 1797949942,
+"ac": "reddito"
 },
 "b3aeaebb7bac": {
 "id": "b3aeaebb7bac",

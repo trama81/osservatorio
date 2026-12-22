@@ -4120,6 +4120,17 @@
 "seen": 1797769943,
 "ac": "scienza"
 },
+"3772e470ed6f": {
+"id": "3772e470ed6f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckVLeEJYR0FFNFBLekRGRHFCclBpSGlEX0NZODc1VW4tcFYxYV9Pb3cycVlKei1NUXkwRlV4Q1JOVUg2bWxFRkJ1SW1VUnRrMHI3ZnFmUG1xU3N0ZnExbW5iaU5ocEZwa3FZckloUF9wMk9FQ21GSllBdXFRLVJld2MtYk56SUx5a2xuLWJibUZLVm9tZzZ3Ty1NWVp1WjlYVWttODB0ZUJ5cGhWcllDUm9kZmx3UjRBR3Nz?oc=5",
+"d": 1797943613,
+"to": "Intel, rumour: ottiene importanti ordini dalla Cina per i suoi chip per l’AI",
+"so": "",
+"lang": "it",
+"seen": 1797949942,
+"ac": "business"
+},
 "37e2b0d2c2bf": {
 "id": "37e2b0d2c2bf",
 "s": "googleai",
@@ -9650,6 +9661,17 @@
 "seen": 1797721339,
 "ac": "sicurezza"
 },
+"7f6c50ddae63": {
+"id": "7f6c50ddae63",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41467-026-80864-3",
+"d": 1797897600,
+"to": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
+"so": "",
+"lang": "en",
+"seen": 1797949942,
+"ac": "scienza"
+},
 "7f6c54fd46cc": {
 "id": "7f6c54fd46cc",
 "s": "ansa_tech",
@@ -11210,6 +11232,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"9817edb03f26": {
+"id": "9817edb03f26",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHNWVUdjLTNUOUFwbHowUXNTN0hOQzJyMllKNF9ycjkzTUdIZWlNYlU0a2xyVWV6SFJXRkNMSkF3Wk9PRG9YQmN6cF9pMlY4bkcwV0FOTzBBQlVXTi1BdVNmNEpqTnItNUNGQ0JJX28yYTFJdzA5eTl1bDJwVjhSdGctM2NQNTBPSjhBM0ZWV1NhdW5UTGw0UnNGb1RwenZiZWk3dzhZdUhKNkI5a3FabHRBVTVKaW5ab2ZTMGdYaC02NkRTU05CS1l0bUptdno1Nmsw?oc=5",
+"d": 1797943190,
+"to": "Intelligenza artificiale nel 29,5% delle imprese nel 2026: la formazione accompagna l’adozione",
+"so": "",
+"lang": "it",
+"seen": 1797949942,
+"ac": "business"
 },
 "98236e18d761": {
 "id": "98236e18d761",
@@ -14715,6 +14748,16 @@
 "lang": "en",
 "seen": 1797946346
 },
+"c847838caa6c": {
+"id": "c847838caa6c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlIzUkRkcHVfYTBudlBXNmg1a1VoN2dha3FRdW11Y3NaUkxfSHFGY09TZWlFSUR0TG1YQXAtSUM2SG9jcUhRbmhzcWZrbDd4ZTlZUlJTRW04Y1Z0NUVJcjVXMENWSEg4MFBhUmxyN1ZRUUtGWnJRVjgyVV9ZV1hVQVNzRjB1TDdXNzhPZmpEMFR0V0t4Wk81bVFGUHdnYW5BWXdTRUZMVHRNYU5mU0RkVGxMbDJwcXotNkI0MzdSaGxzdw?oc=5",
+"d": 1797943943,
+"to": "Shell cede ad Apollo intera quota in Silicon Ranch per 1,46 miliardi di dollari",
+"so": "",
+"lang": "it",
+"seen": 1797949942
+},
 "c8674f293dc3": {
 "id": "c8674f293dc3",
 "s": "hackernews",
@@ -16097,6 +16140,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797714141,
+"ac": "ricerca"
+},
+"db1f4c85f82d": {
+"id": "db1f4c85f82d",
+"s": "metr",
+"u": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+"d": 1797926400,
+"to": "Summary of METR's review of evidence regarding Amazon Ergo",
+"so": "Note: Amazon reviewed this post prior to publication and provided feedback around our description of the engagement, which we incorporated. This did not involve redaction of any conclusions or key information.",
+"lang": "en",
+"seen": 1797949942,
 "ac": "ricerca"
 },
 "db316279b185": {
@@ -17782,6 +17836,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"f3e7113f70ed": {
+"id": "f3e7113f70ed",
+"s": "deepmind",
+"u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+"d": 1797948166,
+"to": "Bringing real-time security oversight to AI agents",
+"so": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+"lang": "en",
+"seen": 1797949942,
+"ac": "sicurezza"
 },
 "f3f38a099c0e": {
 "id": "f3f38a099c0e",
