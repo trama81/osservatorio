@@ -1888,6 +1888,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"2e7a91c2b984": {
+"id": "2e7a91c2b984",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5",
+"d": 1797973644,
+"to": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+"so": "",
+"lang": "en",
+"seen": 1797975146,
+"ac": "sicurezza"
+},
 "2ee988970e18": {
 "id": "2ee988970e18",
 "s": "coindesk",
@@ -5004,6 +5015,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"7fd25eb0b0cb": {
+"id": "7fd25eb0b0cb",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+"d": 1797975007,
+"to": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
+"so": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797975146
+},
 "7ffab38f70cb": {
 "id": "7ffab38f70cb",
 "s": "decrypt",
@@ -5173,6 +5194,17 @@
 "lang": "en",
 "seen": 1797608841,
 "ac": "altro"
+},
+"84dc53f964ec": {
+"id": "84dc53f964ec",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+"d": 1797974707,
+"to": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+"so": "",
+"lang": "en",
+"seen": 1797975146,
+"ac": "mercato"
 },
 "85444850620a": {
 "id": "85444850620a",
@@ -7485,6 +7517,16 @@
 "so": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.",
 "lang": "en",
 "seen": 1797595023
+},
+"bcf9ba930858": {
+"id": "bcf9ba930858",
+"s": "optech",
+"u": "https://bitcoinops.org/en/podcast/2026/12/22/",
+"d": 1797897600,
+"to": "Bitcoin Optech Newsletter #436 Recap Podcast",
+"so": "Mark “Murch” Erhardt and Mike Schmidt discuss Newsletter 436: 2026 Year-in-Review Special . The Bitcoin Optech Podcast and transcription content is licensed Creative Commons CC BY-SA 2.0 Download audio January ● BIP3 and BIP editors ( 1:10 1:10 ) ● P2P feature negotiation ( 5:59 5:59 ) ● Co-signer vaults and policies ( 7:30 7:30 ) ●…",
+"lang": "en",
+"seen": 1797975146
 },
 "bd106659f970": {
 "id": "bd106659f970",
