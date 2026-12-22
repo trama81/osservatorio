@@ -1842,6 +1842,17 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"426b22573aac": {
+"id": "426b22573aac",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWWQ2VGpfSktHS05iWm1IV0hZUHJ2VzFOOWEwYVUtY0gxcjJVV2JZbDJxaENJb1VRRDN1b3UtcVYxR0gzUzlQWmRIVXJMQ2N5YWVmUEs4cHpRUWxPelFpNzVQZ2hwUVFVNURFSjVVQy00eHFtV0hvWElma0V4cUx3WjNmbFVZdjNSVElGX21HdGdaVjU5TkRjZFR2dUhjMkNkQ1NzOWVHY1I?oc=5",
+"d": 1797845589,
+"to": "protocollo d'intesa tra banca d'italia e consob in materia di sedi",
+"so": "",
+"lang": "it",
+"seen": 1797969740,
+"ac": "altro"
+},
 "427daddbcda5": {
 "id": "427daddbcda5",
 "s": "ansa_economia",
@@ -4185,6 +4196,16 @@
 "so": "Sima, effetti pesantissimi su ambiente, salute e casse pubbliche",
 "lang": "it",
 "seen": 1797681748
+},
+"9d7ec52ab998": {
+"id": "9d7ec52ab998",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/manovra-2027-voto-finale-camera/1029061/",
+"d": 1797953660,
+"to": "Manovra 2027 approvata alla Camera con 210 voti favorevoli: il racconto della giornata",
+"so": "La Manovra torna alla Camera per l'approvazione definitiva, dopo la fiducia già incassata. Poi tutto passerà al Senato per l'ok definitivo",
+"lang": "it",
+"seen": 1797969740
 },
 "9e45cce6596c": {
 "id": "9e45cce6596c",
