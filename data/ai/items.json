@@ -2419,6 +2419,16 @@
 "seen": 1797841939,
 "ac": "sicurezza"
 },
+"1f6f8cf6778f": {
+"id": "1f6f8cf6778f",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSm54VmRGeVowLXZiUGtLYmRMUHZ6S3ZPRU9hMUN5YjZrWWpzdHFqc1Nvd05mQTlTRXB2TkdsQkJsTlZoR3FfX2tkblJEUnN4TnpTckZXMFc2U0pTc1dWQXVFRmQ4Y2EyendfMFVubXR6cEFTV2R1Y2JJMGU4cE02NDdWZmtIQm94RjJlMFgtQzBIZFZkdVVmcFVR?oc=5",
+"d": 1797975479,
+"to": "Pro Rata Premium: 🩺 Pulse check",
+"so": "",
+"lang": "en",
+"seen": 1797976941
+},
 "1fca07efa889": {
 "id": "1fca07efa889",
 "s": "anthropic",
@@ -2568,6 +2578,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"20a91abe9147": {
+"id": "20a91abe9147",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2RiVjFaM2k5Vk1nUHc3M016c0UxNlV1VVdpbW1JNlRaTU1EN0kxdVE0SHFDSFZRYlhwRUpwYzlJcnE4aHJXSGd4SkVTNV80eC1CeEpGb1dBemJRRm1TSXJuYUpwb1Y4MEVvWVY0NXZkTmhSdlVzbXltLVlCYUlzSjVBbzh5NElDaHJVc2pjLWtDV3dsX3FOdnBGUmM?oc=5",
+"d": 1797638119,
+"to": "Assign a program to workspaces in Claude Console",
+"so": "",
+"lang": "en",
+"seen": 1797976941,
+"ac": "strumenti"
 },
 "20a923da5f83": {
 "id": "20a923da5f83",

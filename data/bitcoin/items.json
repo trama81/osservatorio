@@ -2308,6 +2308,17 @@
 "seen": 1797924744,
 "ac": "protocollo"
 },
+"3a7fbdb21de9": {
+"id": "3a7fbdb21de9",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/waycover-a-stricter-p2mr-wallet-default-for-the-next-few-years/3967",
+"d": 1797975774,
+"to": "Waycover: a stricter P2MR wallet default for the next few years",
+"so": "The Waystone and Hashstone proposals both use pay-to-merkle-root, but they seem to disagree on which elliptic curve an ordinary wallet should rely on. Each treats a different curve as sufficient, and offers the other as an option. waycover.org stays neutral between those proposals.",
+"lang": "en",
+"seen": 1797976941,
+"ac": "protocollo"
+},
 "3ae866dfddc0": {
 "id": "3ae866dfddc0",
 "s": "thn",
@@ -5154,6 +5165,17 @@
 "lang": "it",
 "seen": 1797672751
 },
+"834d0b33be31": {
+"id": "834d0b33be31",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSaHhMY1pTR0dLclF4N1BVQ2E4NmJmeWlYOWdsd3BUQ1VuX3RvSDVoUFdnX0NoM1R0cjF4MklLRFBsaG9nYmxPVml5d0ZFb2lQVk82R0Q2bVI4Y0Q1aXlFZ3ZLbF93MjJ0NmxEN1RzX1pUMV85VEE?oc=5",
+"d": 1797976038,
+"to": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+"so": "",
+"lang": "en",
+"seen": 1797976941,
+"ac": "sicurezza"
+},
 "83eb0f0ef92f": {
 "id": "83eb0f0ef92f",
 "s": "coindesk",
@@ -5987,6 +6009,17 @@
 "t": "Aggiornamento rete Zcash",
 "k": "aggiornamento"
 }
+},
+"97bfb6703cca": {
+"id": "97bfb6703cca",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196777/anthropic-crypto-ricerche-boom-capto/",
+"d": 1797976200,
+"to": "Crypto volano grazie ad Anthropic: intelligenza artificiale da minaccia ad alleata",
+"so": "Bitcoin torna sopra ai 47.000$ e Zcash vola in doppia cifra dopo una pubblicazione di Anthropic. L'articolo Crypto volano grazie ad Anthropic: intelligenza artificiale da minaccia ad alleata proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797976941,
+"ac": "mercato"
 },
 "9860a767227d": {
 "id": "9860a767227d",
