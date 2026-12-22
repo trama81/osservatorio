@@ -85,6 +85,17 @@
 "seen": 1797606164,
 "ac": "protocollo"
 },
+"0374bfee2646": {
+"id": "0374bfee2646",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958",
+"d": 1797962369,
+"to": "Bitcoin Quantum Parachute (BQP): a dormant emergency plan for the quantum transition",
+"so": "What should happen to coins that haven’t moved if Bitcoin’s signatures are shown to be broken before Bitcoin’s own post-quantum upgrade is finished? BQP is a proposal I’ve been working on for that case: a pre-written emergency rule set that stays switched off unless it happens. It doesn’t compete with the consensus process.",
+"lang": "en",
+"seen": 1797962544,
+"ac": "sicurezza"
+},
 "0389acf1451e": {
 "id": "0389acf1451e",
 "s": "coindesk",
@@ -3227,6 +3238,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"520685a4c6d5": {
+"id": "520685a4c6d5",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5U3BPMS03aGxMYTVQc21WbVhrV3I4UVVOblhRaDUzQjJob3pjQ1V4b2ljV1B4SC0wUjJma0hjYTBzc2Q3dHpjM2p1c1g4dDFyWVc5NTRIWk1kNWd0ZnlNNUZjSWdqVlE5ckFLZkJQYw?oc=5",
+"d": 1797959825,
+"to": "State of the Blockchain 2026",
+"so": "",
+"lang": "en",
+"seen": 1797962544
+},
 "5242f6f7b8bb": {
 "id": "5242f6f7b8bb",
 "s": "coindesk",
@@ -6142,6 +6163,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797921140
+},
+"9f5e277a2fd0": {
+"id": "9f5e277a2fd0",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
+"d": 1797962414,
+"to": "Bybit extends KuCoin transfer restrictions beyond the EU",
+"so": "Bybit has restricted transfers to and from KuCoin on its global platform, extending the impact of European Union sanctions to customers outside the bloc. Binance, OKX, Hyperliquid and SwissBorg have also introduced restrictions involving KuCoin since the EU included its global operator in the latest sanctions package against Russia.",
+"lang": "en",
+"seen": 1797962544
 },
 "9f7e388d0b48": {
 "id": "9f7e388d0b48",

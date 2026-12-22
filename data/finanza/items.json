@@ -419,6 +419,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"0e58c6c6aba4": {
+"id": "0e58c6c6aba4",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/icop-si-aggiudica-in-germania-progetto-da-200-milioni-di-euro_c0b9c5b0-6397-45a5-a83c-1833ed7272fd.html",
+"d": 1797961779,
+"to": "Icop si aggiudica in Germania progetto da 200 milioni di euro",
+"so": "\"Isar Crossing\", infrastruttura gas e acqua, in jv con PPS Pipeline Systems",
+"lang": "it",
+"seen": 1797962544
+},
 "0ea892fb6987": {
 "id": "0ea892fb6987",
 "s": "quifinanza",
@@ -6336,6 +6346,17 @@
 "lang": "it",
 "seen": 1797946346,
 "ac": "reddito"
+},
+"ef0fbf56c371": {
+"id": "ef0fbf56c371",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/",
+"d": 1797961635,
+"to": "Cosa è rimasto e cosa no nella legge di bilancio, in sette punti",
+"so": "Come sono cambiate le misure sulle tasse e sui giovani, il condono e tutto il resto: un po' di ordine sulle questioni principali",
+"lang": "it",
+"seen": 1797962544,
+"ac": "fisco"
 },
 "ef3e6fc5c1f5": {
 "id": "ef3e6fc5c1f5",
