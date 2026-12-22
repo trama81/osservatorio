@@ -2017,6 +2017,17 @@
 "lang": "it",
 "seen": 1797849144
 },
+"544e4a3f729c": {
+"id": "544e4a3f729c",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/bce-tenere-contanti-casa-attacchi-informatici-banche/1028941/",
+"d": 1797930242,
+"to": "Attacchi hacker alle banche raddoppiati, la Bce avverte: tenete contanti in casa per le emergenze",
+"so": "La Bce avvisa i clienti delle banche: tenete contanti a casa per le emergenze. Nel 2026 gli attacchi informatici segnalati sono raddoppiati.",
+"lang": "it",
+"seen": 1797931939,
+"ac": "banche"
+},
 "5453a20e7fcf": {
 "id": "5453a20e7fcf",
 "s": "quifinanza",
@@ -2287,6 +2298,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"618217ead47a": {
+"id": "618217ead47a",
+"s": "economiapertutti",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcmtwUWI5Y3FWaE4wODluUWlDR2FZTE4wazJ6b0ZMYWVlWDdqcTVvY1dWODVmSUNqOUt3LUpQblJqVU5YSm1zN2NQcjNCSFFPUzU5R0ozdkpqSGNyR05sQWhpLWM4TC1lakYwNUFFREJIb0ltbkpqajdoWjE0YUxJdnoydnZUWEhpWlZWMVJzb3A4QVBsZkpMMzdXSldhXzBtaDh1NmxJeWo3RE9ib3QwMTA0aFBVeTZhakVDTUtqWWlyQllLaG1yMzNzYW9TQnVMWHgxcngtOU5Vb3NJ?oc=5",
+"d": 1797620754,
+"to": "Quali comportamenti possono essere segnali? - Banca d'Italia",
+"so": "",
+"lang": "it",
+"seen": 1797931939,
+"ac": "tutela"
 },
 "61b05821272f": {
 "id": "61b05821272f",
@@ -3055,6 +3077,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "banche"
+},
+"83caa74863b9": {
+"id": "83caa74863b9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/per-le-agenzie-di-viaggio-il-business-risale-a-natale-egitto-meta-preferita_3a2b062e-d256-41e3-acc2-9c4b0a0ee691.html",
+"d": 1797930575,
+"to": "Per le agenzie di viaggio il business risale, a Natale Egitto meta preferita",
+"so": "Osservatorio Aidit, per le feste meno richieste rispetto a un anno fa, pesano i prezzi",
+"lang": "it",
+"seen": 1797931939
 },
 "845434951b04": {
 "id": "845434951b04",
@@ -4178,6 +4210,17 @@
 "lang": "it",
 "seen": 1797922940
 },
+"b07822f65a1e": {
+"id": "b07822f65a1e",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/campo-largo-patrimoniale-taglio-tasse-lavoro/1028935/",
+"d": 1797931513,
+"to": "Campo largo, accordo sul programma: patrimoniale sugli ultraricchi e taglio delle tasse sul lavoro",
+"so": "Il campo largo trova l'intesa: contributo dell'1,5% sui patrimoni oltre 30 milioni e del 2% sopra i 100 milioni per alleggerire le imposte",
+"lang": "it",
+"seen": 1797931939,
+"ac": "fisco"
+},
 "b11e8aee7ea2": {
 "id": "b11e8aee7ea2",
 "s": "inps",
@@ -5115,6 +5158,16 @@
 "lang": "it",
 "seen": 1797867144
 },
+"d4ba9741bfa5": {
+"id": "d4ba9741bfa5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/al-via-liter-autorizzativo-per-il-progetto-tnb-di-azimut_23102dfc-c588-418c-9cb9-d3ed30ac1085.html",
+"d": 1797930592,
+"to": "Al via l'iter autorizzativo per il progetto Tnb di Azimut",
+"so": "Zambotti, il passaggio ne sottolinea la piena solidità industriale e regolamentare",
+"lang": "it",
+"seen": 1797931939
+},
 "d5febda13e58": {
 "id": "d5febda13e58",
 "s": "ansa_economia",
@@ -5928,6 +5981,22 @@
 "so": "Il pilota Mercedes ha acquistato una casa a San Marino e un capannone per la sua futura collezione di auto",
 "lang": "it",
 "seen": 1797854540
+},
+"fa3c77120bf0": {
+"id": "fa3c77120bf0",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmtyTWpjcUluZzJISXlPazQ2ZGFudkduVnRhZWpQTkg2ZVhCX3lOQXdidzFvVF9hNTdOVzN6bGFQUmo0ajh2ckhfcUp5bkR1bDJNT1ZBQmlidkE3aUJvbzN1REkweEkzYjlydUhaM09Oc1JZQ1Z2ZzlsZG02YmJ6bWxWV2ZycEd3N2dQa2xKelBBV2laUDlnZmlnX0kxVFFpd0pKV0JyR04wZw?oc=5",
+"d": 1797931350,
+"to": "Trust tra vivi, pronto il modello per scegliere la tassazione anticipata",
+"so": "",
+"lang": "it",
+"seen": 1797931939,
+"ac": "fisco",
+"ev": {
+"d": "2026-12-22",
+"t": "Modello trust tra vivi per tassazione anticipata",
+"k": "rilascio"
+}
 },
 "fa56dc241605": {
 "id": "fa56dc241605",

@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": 1797930142,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 40,
+  "ok": true
  },
  "cryptoslate": {
   "down": null,

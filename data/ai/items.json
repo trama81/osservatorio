@@ -3143,6 +3143,16 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
+"2b61c8c52c74": {
+"id": "2b61c8c52c74",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMExmZ3hIb1k0bkJLalVxMDZSRE1EOGxfdGQtTktqejctN2tfeDg0TXhYWE5MYTF6RDNPcVF1MnBEWHJYWjZVVFhucXZTUXB0WFlfMDYxbl9ZUDJDbVMwVHg5bFQxMmVmNUNFSlpJaG5IMkpTSTBtY1M1TldZSzBUOGVDVm91R00?oc=5",
+"d": 1797924240,
+"to": "Acquisti diffusi sugli eurolistini",
+"so": "",
+"lang": "it",
+"seen": 1797931939
+},
 "2b90a1bb4d63": {
 "id": "2b90a1bb4d63",
 "s": "epoch",
@@ -6669,6 +6679,16 @@
 "lang": "en",
 "seen": 1797606164,
 "ac": "bio"
+},
+"5c00821bc420": {
+"id": "5c00821bc420",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQd0x0aXA5b0UwVjNiYjlzblJMM01vVkxEMkI3eHd3cWdCTFlSZ3BJeHpSYTJNR3Yyb091alNSUFpIUlFZMk1qZ24tLXRsQklmcmdUUHdwYjUxcWxOMk1QWTF3cnRiRUVRdmFCLWN4dVlXOHYtZkdxYUNTVVFydDVsdjFQSkdRcU1Dc3BtUGwyblZCTUU3LTJVT2gtTExKWW5ZRnlaSXdxSWNyLTFjeUloZ2lzWkdWZWthZ3FrbEFhTmpQemxIS3I5WmIyMEdWR2NFbVZRRjlKS2pJWmV5enVHSlMtNTlUVk0tVkhoMFdiZzhPcmY3MXRpSkRzbjJEOG_SAYQCQVVfeXFMUE02eDhiblZiamMxSzlaMHUzVzktM05oRVBXaWc3SW4yenh5QlZYX1EtVXk0NU5NSTBCMFE2THF5Y1ZscE9pdG9nX3ZOWVNDQjFYb3dIWFJPZHZLMWJfdGtaSXB6X093V3FmNzRqQi11Qjc1VjhPU2xjUFQ1bWxDMkNMbHpBOC1IaU5QSkttZF9VNVlGNFRBWVFSa0NUQnY2bkZuMnpOU0ZZM1RnTWtJcjFqU09yZ2dwMzYyZHphR25pcWFYMnlGOVhJQ25odzhYRDFGM0xNOENXdHRuODd0LWtybk1mYUZVcm1xSUlod1piM3Z2bllicGFRb2hvU0g2UXFJZ2c?oc=5",
+"d": 1797930060,
+"to": "De Lise (commercialisti), 'nuova strategia per costruire il futuro della professione'",
+"so": "",
+"lang": "it",
+"seen": 1797931939
 },
 "5c1d40599e68": {
 "id": "5c1d40599e68",
@@ -13534,6 +13554,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "strumenti"
+},
+"c20d3e997716": {
+"id": "c20d3e997716",
+"s": "hackernews",
+"u": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+"d": 1797919514,
+"to": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+"so": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 448 Comments: 128",
+"lang": "en",
+"seen": 1797931939,
+"ac": "sicurezza"
 },
 "c213a3e0aad3": {
 "id": "c213a3e0aad3",
