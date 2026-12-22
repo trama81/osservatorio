@@ -4047,6 +4047,17 @@
 "lang": "en",
 "seen": 1797623247
 },
+"3a2098687615": {
+"id": "3a2098687615",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OLVNvQm90MjNsajllcmQyQ21uZmptWllicVEtWThlNmhTajVwejNtWS1CZ0FFRFo3YklvMXFMZ0xLY2w2a0ppTG5sOHlweXo1b2ZDZ09IbVhoaVhkSEZB?oc=5",
+"d": 1797886187,
+"to": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797922940,
+"ac": "strumenti"
+},
 "3a3175c4c7f0": {
 "id": "3a3175c4c7f0",
 "s": "nature",
@@ -8034,6 +8045,16 @@
 "seen": 1797890539,
 "ac": "sicurezza"
 },
+"7158a8f79e3c": {
+"id": "7158a8f79e3c",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVm9PX3ZMc3VyTXNYM2w1azlpUEswXzM5NjNnMTJOQ2VRSWpIT25STTJuX1BpRVFGNGRNTHZaSHVpTWY5YkpqMEhxdFhxblVPWTc4ZEI3U1dURlRpN0tTTEdLRHVPd1Jkc0pfZFk5ekdUR3I1WGw2WjFhbGM3NWpYNXljV2tTdE4yeG1Nbw?oc=5",
+"d": 1797524213,
+"to": "Il governo britannico vuole abolire la Camera dei Lord",
+"so": "",
+"lang": "it",
+"seen": 1797922940
+},
 "7182e293116c": {
 "id": "7182e293116c",
 "s": "anthropic",
@@ -8336,6 +8357,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"7634c330980f": {
+"id": "7634c330980f",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+"d": 1797922859,
+"to": "‘Your data has been leaked.’ Has it really? Just another day in our new tech hellscape, then | Imogen West-Knights",
+"so": "The countless stories about the cybersecurity crisis have finally got to me – and, like everyone else, I’ve realised I’m strapped in for a ride I didn’t want to get on I got an email this week from a Swedish ebook company that I bought an item from eight years ago about a personuppgiftsincident , telling me my data had been leaked.",
+"lang": "en",
+"seen": 1797922940,
+"ac": "sicurezza"
 },
 "763f7b94f118": {
 "id": "763f7b94f118",
@@ -8878,6 +8910,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"7db900b8f714": {
+"id": "7db900b8f714",
+"s": "guardian",
+"u": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+"d": 1797922857,
+"to": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+"so": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the mainstream via Denis Villeneuve’s remarkable film trilogy, but perhaps its most…",
+"lang": "en",
+"seen": 1797922940,
+"ac": "societa"
 },
 "7db99705162a": {
 "id": "7db99705162a",
@@ -13495,6 +13538,17 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"c36d2381c203": {
+"id": "c36d2381c203",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yODRxQ1pHWkQ3Q1BjUFpha0dkMWxlWWV6a3FGRC1mRHJMb3FMdnZsQjZ5SURiaGpOMldpU2ZHZnhGVFRkTVFEMWtaWWlMOXVReGp0bUVhU3RVNmlZeUN0bzZSQQ?oc=5",
+"d": 1797876172,
+"to": "Share your feedback on Claude's constitution",
+"so": "",
+"lang": "en",
+"seen": 1797922940,
+"ac": "sicurezza"
+},
 "c3a52b0ddebd": {
 "id": "c3a52b0ddebd",
 "s": "ansa_tech",
@@ -15043,6 +15097,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"db9b2987234a": {
+"id": "db9b2987234a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSaHRlaER1bVdsS0hQSHIzNnBQRmdJM090VUNPT3BDOXl2YXU0OVcxMmdJVHVIOUg0dkVvSU92QVlGcjBSOEpFOUhKUlZBbFFQTkg1S2hHc1NaMGhTSmsyM3VxNE5NRGViY0hfVkFXWHZUNHc?oc=5",
+"d": 1797886186,
+"to": "Thinking is always on in Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797922940,
+"ac": "modelli"
+},
 "dbac23fc743d": {
 "id": "dbac23fc743d",
 "s": "hackernews",
@@ -15436,6 +15501,17 @@
 "lang": "it",
 "seen": 1797867144,
 "ac": "modelli"
+},
+"e3b6f8b3f8d4": {
+"id": "e3b6f8b3f8d4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOb210QzdnOHlWQ01tRDJZSndTdUQzX2FISUFKTWFWT2paNUNiOUpydldGUzlsYjNOQlVoUWt4VUJhNUZmaGJVekZPRzZ3Zi1sOUJYVUx0dVV2UnNhdjVIZ1g2Snp5cFVNUDkzYWJkdDVONUlOZ0k0bFUtVUc2UWc1M2ZpOXpiOGNocW1qTktHeUM5X3hLRzJpWF9odHNlTllqOHJVLWV4TVNUaWtxdVpQMU5nODZBMVVzVDRyZjBKOUlnc2FIVGtwTW9uZzBnSFFvOEdoZWFza2xENHlOUl9mbmRUU25Dcmwwc2MwdUhfNEhBTHlERUxObHZhUmpiSGUxelpOODEzVWUxT3hHZEh4Rzg2bGk3TTlCclJyWWNjV0VKMHc3bmlBcVIwTdIBsAJBVV95cUxORDZqUzF0VkZ0cFhGYmZ4UEppSUdsWWRWSl9adEJnWjctWk1LVmx4RUtMZ3JWdkZrTE4tY0VpVzJLTVAxVGFyeG9IbFZLdS1QZ1BHUWNuWGpPQ1AxSVllVDF0UkFIckdfV1BNbGIxbm4yRWNiMy1QYTgxbWxuYmJSLUFLQnhlR05heko0clljQnFtZUliUnNCRnV4MG9ONVJaVnBuN2VKU19ia1Mwa3RsdWZoSV9XUHRqZzM2NUViQ3ZDS01tUlNXSWJJczllRndVdDJwUmhwSlItOTFLODFDMnkyVlFDZnpyWndqMU54c3IwM0RkVDZtQnFLN2JXMnFRUXMyMVZpOU93ZTZSMFRkcElNSGRMd0VVSlFnd3Q0X1BfVnFHcDFXQlJtU2p0aVFS?oc=5",
+"d": 1797921212,
+"to": "Dall'IA di Anthropic centinaia di ipotesi sulla biologia, 100 milioni per testarle",
+"so": "",
+"lang": "it",
+"seen": 1797922940,
+"ac": "bio"
 },
 "e45df84009bf": {
 "id": "e45df84009bf",
