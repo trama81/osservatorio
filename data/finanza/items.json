@@ -5191,6 +5191,16 @@
 "seen": 1797841939,
 "ac": "risparmio"
 },
+"cd201f0e21d4": {
+"id": "cd201f0e21d4",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-mercato-del-lavoro-i-dati-aggiornati-a-settembre-2026.html",
+"d": 1797940800,
+"to": "Osservatorio mercato del lavoro: i dati aggiornati a settembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1797946346
+},
 "cde218312fa3": {
 "id": "cde218312fa3",
 "s": "quifinanza",
@@ -5380,6 +5390,22 @@
 "so": "Future Usa positivi, acquisti su Renault e Stellantis, banche in ordine sparso",
 "lang": "it",
 "seen": 1797847342
+},
+"d3d8065c1b9c": {
+"id": "d3d8065c1b9c",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
+"d": 1797940800,
+"to": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
+"so": "",
+"lang": "it",
+"seen": 1797946346,
+"ac": "pensioni",
+"ev": {
+"d": "2026-12-23",
+"t": "Modifiche versamento contributi previdenziali",
+"k": "aggiornamento"
+}
 },
 "d3e3fc547db3": {
 "id": "d3e3fc547db3",
@@ -5942,6 +5968,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"ec2cfd864281": {
+"id": "ec2cfd864281",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+"d": 1797940800,
+"to": "Gestione Postelegrafonici: online bando sussidi scolastici 2025-2026",
+"so": "",
+"lang": "it",
+"seen": 1797946346
+},
 "ecabf76f001d": {
 "id": "ecabf76f001d",
 "s": "inps",
@@ -5992,6 +6028,17 @@
 "lang": "it",
 "seen": 1797926570,
 "ac": "fisco"
+},
+"ef0d9bb00f82": {
+"id": "ef0d9bb00f82",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/sciopero-nei-supermercati-a-marchio-carrefour-presidio-a-carugate_90a6b6a1-3910-4a0e-9b9d-816e760052ac.html",
+"d": 1797946120,
+"to": "Sciopero nei supermercati a marchio Carrefour, presidio a Carugate",
+"so": "Secondo i sindacati \"profonde incertezze\" su investimenti, occupazione e salari",
+"lang": "it",
+"seen": 1797946346,
+"ac": "reddito"
 },
 "ef3e6fc5c1f5": {
 "id": "ef3e6fc5c1f5",
@@ -6214,6 +6261,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"f93129fb2abb": {
+"id": "f93129fb2abb",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmIwTC14aUc4YVpoOGlZbk9icXYwZDhWRWRDZktORXo2UWFfUzBWbE5WVjc0MTl6eVBXMlZWeGRsbWc4MTYyTDJ4ZmkxVWlYUzk4VTNmZkNSckxqYXk1bXl1TGphcXN2QVVBaUEwYzZqOW84VVVTUUc1aTdIUWdyWkFjWUJTbk1NTktsVkFmTGx5YXZfUlNPLURVdm1BZkRTaGpwZ1g1blVfay1zTUE?oc=5",
+"d": 1797945091,
+"to": "Iva, il bilancio della Commissione Ue sui sistemi di gestione e riscossione",
+"so": "",
+"lang": "it",
+"seen": 1797946346,
+"ac": "fisco"
 },
 "f9375e1e54a2": {
 "id": "f9375e1e54a2",

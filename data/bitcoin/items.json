@@ -4601,6 +4601,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"7a69d42e6b78": {
+"id": "7a69d42e6b78",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnR0N2YVlndDVzRlFXalB3dkNERVJFMmc2OGIxTnRJeVB3SWFWTFNKenlWVk5NNEdGRGlmTjE0MGR5bkIzSzhMLWo1Q3pHbkRWSzdKRA?oc=5",
+"d": 1797753600,
+"to": "SN Stock Price Today",
+"so": "",
+"lang": "en",
+"seen": 1797946346
+},
 "7ad7d1ad5b67": {
 "id": "7ad7d1ad5b67",
 "s": "thn",
@@ -6016,6 +6026,17 @@
 "so": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October.",
 "lang": "en",
 "seen": 1797667361
+},
+"a3b6a93d95d1": {
+"id": "a3b6a93d95d1",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
+"d": 1797946234,
+"to": "Bitcoin’s lending market faces a $319 million liquidation cliff",
+"so": "The Bitcoin Credit Stack’s Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue’s own mark. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797946346,
+"ac": "mercato"
 },
 "a3c5d430389f": {
 "id": "a3c5d430389f",
@@ -9213,6 +9234,17 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"f57eeaa0467b": {
+"id": "f57eeaa0467b",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196287/bitcoin-gamma-exposure-gex-mercato-opzioni/",
+"d": 1797945420,
+"to": "Bitcoin e Gamma Exposure (GEX): come leggere le opzioni per individuare accelerazioni e rallentamenti",
+"so": "Ci sono livelli di prezzo che sul grafico non si vedono, ma dove i market maker devono comprare o vendere Bitcoin per restare coperti. Il GEX serve a individuarli. L'articolo Bitcoin e Gamma Exposure (GEX): come leggere le opzioni per individuare accelerazioni e rallentamenti proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797946346,
+"ac": "mercato"
+},
 "f585c5791cb6": {
 "id": "f585c5791cb6",
 "s": "thn",
@@ -9233,6 +9265,16 @@
 "so": "Quasi 300.000$ di profitti illeciti per l'influencer e i suoi due complici. Circa 200 le vittime. L'articolo Corea del Sud: carcere per un influencer crypto | Ha guadagnato da un “rug pull” proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"f6d348bde0e4": {
+"id": "f6d348bde0e4",
+"s": "decrypt",
+"u": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+"d": 1797944809,
+"to": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+"so": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+"lang": "en",
+"seen": 1797946346
 },
 "f6e67e128789": {
 "id": "f6e67e128789",
