@@ -445,6 +445,17 @@
 "seen": 1797800540,
 "ac": "protocollo"
 },
+"0ebbe21d0de7": {
+"id": "0ebbe21d0de7",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/sighash-nofee-safer-signatures-in-a-pqai-world/3916",
+"d": 1797912546,
+"to": "SIGHASH_NOFEE: Safer Signatures in a PQAI world",
+"so": "I’d like think through, as we’re working on new signatures and keytypes for Bitcoin, if we can add a sighash field for fees and SIGHASH_NOFEE to restore legacy behavior. SIGHASH_NOFEE is quite simple. All it does is not commit in the sighash the exact amount of fees in the transaction. Makes anyonecanpay applications safer!",
+"lang": "en",
+"seen": 1797913942,
+"ac": "protocollo"
+},
 "0ec9c0d80d11": {
 "id": "0ec9c0d80d11",
 "s": "btcmag",
