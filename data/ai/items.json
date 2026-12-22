@@ -1928,6 +1928,17 @@
 "lang": "it",
 "seen": 1797822139
 },
+"1c9692f31592": {
+"id": "1c9692f31592",
+"s": "openai",
+"u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+"d": 1797811200,
+"to": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+"so": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+"lang": "en",
+"seen": 1797903142,
+"ac": "business"
+},
 "1c9e81941636": {
 "id": "1c9e81941636",
 "s": "hfpapers",
@@ -6424,6 +6435,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"5a1f9d89ed93": {
+"id": "5a1f9d89ed93",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTI3TFduM0tuNUFsd3RhUlFRWjFPNFUtRkY3TmppRUpnUk1KOEhsR1dLckoyYmR1MlJ2Mzl2X254NWRFeWY4bDFlal9jU2pDLWJxTkpBdzBqbE9VRGFuUmhWU3F4UWY2R19jQjhlVmhZR3JnaWl6enhiMDgyV1lPLUtpY095SERiejJXTExIUXNHOXNaZWVyUV9IQXc3ME9fUGlDTHFTSTVWZ3JvNkdUMV9ncVJBc3hBVUotNVEwU2lMdFpscjYyOXBvRXdMSUtydTc4c2U3V3pMOFdFaklR0gHfAUFVX3lxTE4tMjdMV24zS241QWx3dGFSUVFaMU80VS1GRjdOamlFSmdSTUo4SGxHV0tySjJiZHUyUnYzOXZfbng1ZEV5ZjhsMWVqX2NTakMtYnFOSkF3MGpsT1VEYW5SaFZTcXhRZjZHX2NCOGVWaFlHcmdpaXp6eGIwODJXWU8tS2ljT3lIRGJ6MldMTEhRc0c5c1plZXJRX0hBdzcwT19QaUNMcVNJNVZncm82R1QxX2dxUkFzeEFVSi01UTBTaUx0WmxyNjI5cG9Fd0xJS3J1NzhzZTdXekw4V0VqSVE?oc=5",
+"d": 1797895787,
+"to": "Lanciato lo Starship di Musk",
+"so": "",
+"lang": "it",
+"seen": 1797903142
 },
 "5a3da60e4983": {
 "id": "5a3da60e4983",
@@ -13328,6 +13349,17 @@
 "lang": "en",
 "seen": 1797710546
 },
+"c244609b440c": {
+"id": "c244609b440c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByT2Npb3VKb2lJSFYwcjBEQWdVbkk1VUcwT183akpwTDMxTzdKa2N0MDRvVkNyRWo3dkN1ekpZU21KNTRWTFVYV2Rhc3ZOQ3psU1BBN1NseU0tdV9pa2xj?oc=5",
+"d": 1797887284,
+"to": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797903142,
+"ac": "strumenti"
+},
 "c27498758e96": {
 "id": "c27498758e96",
 "s": "axios",
@@ -16634,6 +16666,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"f8189f33512c": {
+"id": "f8189f33512c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FQUlUclRWMHFYUGpneENuQms2aHRDRmFvTlc5WXRRV0JSMFB5WVZna3FkbVU2UTFDSVU4QlotcUoxWjB5eHB1U3lBT05RVzBmZlVwN3NHaVpkWG5BTzd5NHVOU3VZYjM4eEFOZ2xnWWpGbFpiZE44WFpB?oc=5",
+"d": 1797881472,
+"to": "What’s new in Claude Opus 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797903142,
+"ac": "modelli"
 },
 "f82e2058d3bb": {
 "id": "f82e2058d3bb",
