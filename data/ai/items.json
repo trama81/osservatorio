@@ -1332,6 +1332,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"127c637e4e0e": {
+"id": "127c637e4e0e",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV0ZhOGxvaTk4cTVjd1hONUNkSklmY0hYR2xLd2JXU2tnNUl4X0J1SlBpM01fMjhqcVFFeUV5bmxRRWhsRzRUZ0JFNmNORmoxRklaQkZXcDR1Y0pwTFY0WVZzbzVqNGdLYXlOVjk2TkJfRURfdkE?oc=5",
+"d": 1797958676,
+"to": "How AI's jobs toll is unfolding",
+"so": "",
+"lang": "en",
+"seen": 1797958950,
+"ac": "business"
+},
 "12b6f1952aea": {
 "id": "12b6f1952aea",
 "s": "hfpapers",
@@ -5685,6 +5696,16 @@
 "seen": 1797605239,
 "ac": "business"
 },
+"49b823eb7c46": {
+"id": "49b823eb7c46",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d2pteU9USmFuQ3Q1NmF3dGQxX2Z1STNfYjdCTDM3TnRtUENxODQ5SWZJNjdxaU0zY0FOcVhvX0lxNnR1RHRJSG1lYzZ4TUdHa3E2WFlORnVHdVd4?oc=5",
+"d": 1797957144,
+"to": "SAP agrees to buy Pigment for €3 billion",
+"so": "",
+"lang": "en",
+"seen": 1797958950
+},
 "49d14c1f92e5": {
 "id": "49d14c1f92e5",
 "s": "googleai",
@@ -5960,6 +5981,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "strumenti"
+},
+"4de29b58fa1b": {
+"id": "4de29b58fa1b",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRVdtSExWZmhweEF1TGpzb3FXVnRrTnRSU1RrWWZPUHozTkN4Z2w0Y2xqVVJIanIxOElzeDRTc0x0UFduTmp0YjhuaVh5aWpEQ2JBdVY0R2FGTlBqOFVkVzBjRWViZ2NfNHJvX2U5Nkg5eXRyNE9TY1Z4MkMtZVNncWptenRoQQ?oc=5",
+"d": 1797956862,
+"to": "Cosa fare quando i nostri dati vengono trafugati",
+"so": "",
+"lang": "it",
+"seen": 1797958950
 },
 "4df21df891e2": {
 "id": "4df21df891e2",
@@ -7110,6 +7141,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"5b86b568119d": {
+"id": "5b86b568119d",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUl9neS1FcDhwT1J0T3ZzaHFVSkRqWXo1bEYwMkxGWlNZWXA5NFZNaXB5YnMzUGpEdmt1ZzBYZV9NSXNPb3JBb0pNVEwyeVNkVWNrOERIR1ZOUF94ckw1Z1lvdHlkdm9OSVhveHRhb2ZmdTZSV0NJVVkzVFZldTlBSi10WFhVNDJXUTBrTDBkVnpoUkptSjRlRzQ1QnE?oc=5",
+"d": 1797957840,
+"to": "Zelenskyy picks new ambassadors to US and UK",
+"so": "",
+"lang": "en",
+"seen": 1797958950
 },
 "5be5a88dec88": {
 "id": "5be5a88dec88",
@@ -9838,6 +9879,22 @@
 "lang": "en",
 "seen": 1797624143
 },
+"8100670d07e3": {
+"id": "8100670d07e3",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+"d": 1797957710,
+"to": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+"so": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+"lang": "en",
+"seen": 1797958950,
+"ac": "strumenti",
+"ev": {
+"d": "2026-12-22",
+"t": "Lancio di Devin su iPhone e iPad",
+"k": "lancio"
+}
+},
 "8116b653a2e2": {
 "id": "8116b653a2e2",
 "s": "hfpapers",
@@ -11049,6 +11106,16 @@
 "seen": 1797769943,
 "ac": "ricerca"
 },
+"9442df4cac34": {
+"id": "9442df4cac34",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNnLWkySElJdFpVZmpzcGRueVAyWi1EZm03bndsSG5FeldYVHVzZk1icklzQVVxNk11bEw5elhaRlNqZm5NVHFJOTJfWFV5VUd1U19nOU9CaWVNQzVaSWJyTGN2Ri0talFJTE1hS29lMnl2X3I5WTk1bzUyTDBxOU53SEJ6V2Q5UU9ZQUNmM1ZKWmFZdlE?oc=5",
+"d": 1797958500,
+"to": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+"so": "",
+"lang": "en",
+"seen": 1797958950
+},
 "945597f48594": {
 "id": "945597f48594",
 "s": "hackernews",
@@ -11295,6 +11362,16 @@
 "so": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 434 Comments: 203",
 "lang": "en",
 "seen": 1797604340
+},
+"97413dff08d5": {
+"id": "97413dff08d5",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNUFfTXVFR28zUWVXQTlfLVRBZ283Wlk4cVdTZHZqQmk2VGdYeGliTk5xUlF6Vi0tZll5WHUtLVQ4ZV9wb0t6MzB3Y1k1WDVzT0tzcU5JaE5kVk9hYkhjNW5BVlFSQjlGUlhNaFhGQUhjVVNzSlMtbEtlc1Y2V2JCUGxYX1JUcWJmZDU3MG1aVUVoZ3ZEcTB0ZzRKbW50eVM4WE40QTllMWlrc2V3dlpFTklRMnhIczlkWlh3akFVTmRyN3hoNGYxSHNvQkM1b09JUUhHMkwzeEt2NFZ6SDlVWDhYNHlRUEk3U2hJ0gHwAUFVX3lxTE53N1BaR0YyeWpjbkE2WnQweGt1NzUxeUI0OUVoMjVXX1NKQzBLVUg3QlMwVDgtRUloSE1nbEZlQ3F0ZXVXRWgyN0xTNkpXa2paSWdaZVl4UE4wTFhtZzhsSzh3V0ttaXFoTHFfZVBDM0VkVkJHR3Bnek5ueXAyVnI2QmtMUDFUTk53YkFjM1ltWXQ0aEdZRG5GcHhKQ2N2NDBsLS1DM09oSEY4MlFGeVI4NzlSc2pPb1JlYzVRZVFUMm1YVVBWbFRIbGIxS3B0QzgtUVNNQnk2dWkwSmMya1Fld0Z1ZkNWUFUxQkRQOUpHWA?oc=5",
+"d": 1797958020,
+"to": "Gay, Torino non può puntare solo su Stellantis, serve strategia per la mobilità",
+"so": "",
+"lang": "it",
+"seen": 1797958950
 },
 "975dd90705bc": {
 "id": "975dd90705bc",
@@ -13454,16 +13531,6 @@
 "lang": "en",
 "seen": 1797937338,
 "ac": "business"
-},
-"b467db827b47": {
-"id": "b467db827b47",
-"s": "axios",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSUnBRZkYtOUh3dmN0V3JEcEJGNzZtVmprUGZCZ09ScnB1cG93Mk1yZzNMT2xhT0pCRS1oQWo3c2VyYjFnZUFvWkFiTWM4TWhZUVdibmFMb2E?oc=5",
-"d": 1795366907,
-"to": "Axios CEO Newsletter",
-"so": "",
-"lang": "en",
-"seen": 1797712338
 },
 "b47e3a31d0b1": {
 "id": "b47e3a31d0b1",

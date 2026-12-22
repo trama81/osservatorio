@@ -743,6 +743,16 @@
 "lang": "it",
 "seen": 1797870742
 },
+"1d554cee0525": {
+"id": "1d554cee0525",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-sale-col-banco-azimut-e-nexi-male-i-tecnologici_54bab800-32cd-4386-abb4-aaa78897375b.html",
+"d": 1797958859,
+"to": "Borsa: Milano sale col Banco, Azimut e Nexi, male i tecnologici",
+"so": "Vendite su Stm e Technoprobe, male Bff, corre la Juventus",
+"lang": "it",
+"seen": 1797958950
+},
 "1df8215cd727": {
 "id": "1df8215cd727",
 "s": "quifinanza",
@@ -2184,6 +2194,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"52627b4a8459": {
+"id": "52627b4a8459",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-chiude-in-rialzo-059_224e08ff-08b3-4e85-9959-567606a774ef.html",
+"d": 1797957732,
+"to": "Borsa: Milano chiude in rialzo (+0,59%)",
+"so": "L'indice Ftse Mib sale a 50.635 punti",
+"lang": "it",
+"seen": 1797958950
+},
 "5283b64a426f": {
 "id": "5283b64a426f",
 "s": "quifinanza",
@@ -2297,6 +2317,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "credito"
+},
+"575ae7fc9ce5": {
+"id": "575ae7fc9ce5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/fotovoltaico-vexuvo-vince-gare-fer-x-per-106-megawatt_b4c7fb76-d466-439f-a0a0-3edd5ac3f872.html",
+"d": 1797957144,
+"to": "Fotovoltaico, vexuvo vince gare Fer X per 106 megawatt",
+"so": "Progetti nelle province di Napoli, Modena, Nuoro e Rovigo",
+"lang": "it",
+"seen": 1797958950
 },
 "578c517c6160": {
 "id": "578c517c6160",
@@ -6009,6 +6039,16 @@
 "lang": "it",
 "seen": 1797777646,
 "ac": "investimenti"
+},
+"e6000e4f4fc5": {
+"id": "e6000e4f4fc5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html",
+"d": 1797958032,
+"to": "Borsa: l'Europa chiude in rialzo, Francoforte +0,59%",
+"so": "Parigi sale dello 0,55% e Londra dello 0,45%",
+"lang": "it",
+"seen": 1797958950
 },
 "e66f026b1595": {
 "id": "e66f026b1595",

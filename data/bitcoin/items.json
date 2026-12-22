@@ -599,6 +599,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"123bc7c8fb1e": {
+"id": "123bc7c8fb1e",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953",
+"d": 1797957723,
+"to": "Freestone: opt-in Tripwire per leaf on top of Hashstone?",
+"so": "Hashstone lets wallets choose their keys. Waystone dropped the mandatory Tripwire, but sipa noted that an opt-in version may still be useful. Could the two fit in one P2MR output type? I’ve been calling this idea Freestone. It’s basically Hashstone plus an optional Tripwire per leaf.",
+"lang": "en",
+"seen": 1797958950,
+"ac": "protocollo"
+},
 "127701781b53": {
 "id": "127701781b53",
 "s": "delving",
@@ -682,6 +693,16 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "etf"
+},
+"14f0582cee93": {
+"id": "14f0582cee93",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdVlLa2hVb3dkaV83RnhwT2UxemplQWxKS2MzNlM0ZmRQbFJQR2lwMXNpeTZobWxJRnpYblRkamV4clVGUkgwZGFRZ2wtYWU0WXFHNmxsRWRxZWJ0Y1dDbzU2bE5tQUdzNlRzUy1abTZfeGFYOUpNT0llay11WUxLUGJKNm5SeGxkQXY4THNlV2tsR1pWaVZuLXpURTRCNGV3TG0xekw1UjVRZXMxdWZMNEFIMnd1MUxO?oc=5",
+"d": 1797957128,
+"to": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+"so": "",
+"lang": "en",
+"seen": 1797958950
 },
 "154effde1e5b": {
 "id": "154effde1e5b",
@@ -4986,6 +5007,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"845245efa310": {
+"id": "845245efa310",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/",
+"d": 1797958844,
+"to": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
+"so": "Some ADA holders need a new governance choice to withdraw rewards. Their decisions could also shift Mithril’s Dec. 30 funding vote. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797958950
+},
 "8473cb2aadae": {
 "id": "8473cb2aadae",
 "s": "delving",
@@ -5428,6 +5459,16 @@
 "lang": "en",
 "seen": 1797881544,
 "ac": "mining"
+},
+"8fedcc59847c": {
+"id": "8fedcc59847c",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196757/ethereum-alliance-quantum-bitmine/",
+"d": 1797958740,
+"to": "Ethereum, nasce l’alleanza contro la minaccia quantum: con Bitmine anche Coinbase, Kraken e BNY",
+"so": "Big della finanza e dell'industria crypto uniscono le forze per proteggere Ethereum dai rischi futuri del calcolo quantistico. L'articolo Ethereum, nasce l’alleanza contro la minaccia quantum: con Bitmine anche Coinbase, Kraken e BNY proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797958950
 },
 "90137c6a9b94": {
 "id": "90137c6a9b94",
@@ -7278,6 +7319,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "etf"
+},
+"bdc99af2825d": {
+"id": "bdc99af2825d",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXVhXzZiUTBKakRSM1pWVXAxTVhXUXZQS0ZMUHBibVZqTi14bjhHX1hySmtiSmRaLXlIeGJ1Q0JMZmQzZGY5YUFvcGZNT3phMHhaVEk4Mzl3cFY1YWUzUnkySDd0MjBPNjhhd0d2UWZIQmVYelpUQ2JvZXlyalBBbDYyaXItQTVvNU51eVYzUDRXNV9JSGRuMzA4U0RXMXV1amFYQWRKTFRoTEJScmNJLUlzNTdKOW9RREd4Sk5YZkRMcHFJZk5J?oc=5",
+"d": 1797957560,
+"to": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+"so": "",
+"lang": "en",
+"seen": 1797958950
 },
 "bdec6e360329": {
 "id": "bdec6e360329",
