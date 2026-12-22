@@ -21,6 +21,16 @@
 "seen": 1797840143,
 "ac": "mercato"
 },
+"00656e867468": {
+"id": "00656e867468",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakFJb2ZjQTBRUS1uVjZ6eXlnZm8zQXZiR1NJbFBrZVhQYWVYNHlKbzRHVlRKVG00bVZBcVJJaEtldzZzRDhXR0Q2M0EyUXo3NC1RLWFDQzFiejlWTkI0TFBQTU12YU5jdF80MExHUTlZQXU3eFFBZndGOE5GVkdDUE1VX1MzWkFqc2VoVXdDTVdrOGMwTkF3ZmdScGZuZnRmVXZkS0FYUkpZSTAxc1NvazZOc1g?oc=5",
+"d": 1797860115,
+"to": "Sorry Ransomware (.sorry; README.md) Support Topic - Page 4 - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1797953540
+},
 "006bd86e1f8d": {
 "id": "006bd86e1f8d",
 "s": "btcmag",
@@ -5876,6 +5886,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"9c6c5f8ca0c9": {
+"id": "9c6c5f8ca0c9",
+"s": "decrypt",
+"u": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+"d": 1797952693,
+"to": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+"so": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+"lang": "en",
+"seen": 1797953540,
+"ac": "mercato"
+},
 "9c8295f1c3f9": {
 "id": "9c8295f1c3f9",
 "s": "theblock",
@@ -8472,6 +8493,16 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"dd498285dc99": {
+"id": "dd498285dc99",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+"d": 1797952049,
+"to": "Circle backs Variational with $300 million as Omni moves to Arc",
+"so": "",
+"lang": "en",
+"seen": 1797953540
+},
 "dd8349f73f32": {
 "id": "dd8349f73f32",
 "s": "lnd_rel",
@@ -9419,6 +9450,17 @@
 "lang": "en",
 "seen": 1797593960,
 "ac": "sicurezza"
+},
+"f7a9bb245e38": {
+"id": "f7a9bb245e38",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EakxkNXB5SXFFNTdKM1hfMTVkX251UFJwWnZ5Z0lNb2plLV91Q1JBQjFReU4tczRwc3BUTXBqeXRaVUgyWjI1VzFIUEhmMWdNZ1RFdjNsMUZHTEtXak8zOGVSUnJnNDY2VlcyX1k1Q3RONmxXazB4RA?oc=5",
+"d": 1797952500,
+"to": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
+"so": "",
+"lang": "en",
+"seen": 1797953540,
+"ac": "policy"
 },
 "f7efea7058b2": {
 "id": "f7efea7058b2",
