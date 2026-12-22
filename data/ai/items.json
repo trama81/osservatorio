@@ -2249,6 +2249,17 @@
 "seen": 1797663741,
 "ac": "sicurezza"
 },
+"1e960c35a766": {
+"id": "1e960c35a766",
+"s": "github",
+"u": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+"d": 1797955200,
+"to": "What if your data analytics agent can learn in between requests?",
+"so": "This is a first step toward a self-improving analytics agent.",
+"lang": "en",
+"seen": 1797955342,
+"ac": "strumenti"
+},
 "1eb7c3cc32d9": {
 "id": "1eb7c3cc32d9",
 "s": "nature",
@@ -6907,6 +6918,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"597ca9c7169b": {
+"id": "597ca9c7169b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc0xjaVlxTV96VWI5RVRBeUV4Z19BOUp3WVVCdEItWnIxcWtOcHVpbWtVRk82S3dGSDRHUmktU2NJWVR3cjZYMUlVMWdXSTcySlNDZ1JuQ2oxOGtuT3A1N01ZOEF3dzhXamFBSlJ5MkFzM1FvejMtdmhJRDR6Y0R4ZVl6UmpNTjQ0REd3bUwwY0lvNTFjeWV6cS1NNWJ4VklSSGFSOG1sMmxuZzhLOTd0bVR5eDd2UURXQnp6TW9OaVVTX2xYcUJ2WTdhZ0s0TjBkLWh3aWJkVjVoOHBOc2ZQUmUxTXRPRmJ6ZHZOV1ZGUGxuanp6VHlpb3lqTVRhY08zYmc?oc=5",
+"d": 1797953460,
+"to": "Confindustria Lombardia, nelle sfide delle imprese nel 2027 ci sono ancora i conflitti",
+"so": "",
+"lang": "it",
+"seen": 1797955342
+},
 "598dd0323631": {
 "id": "598dd0323631",
 "s": "politico",
@@ -10165,6 +10186,17 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"86bc29a317fb": {
+"id": "86bc29a317fb",
+"s": "deepmind",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5",
+"d": 1797840000,
+"to": "Real-time security oversight for autonomous AI agents",
+"so": "",
+"lang": "en",
+"seen": 1797955342,
+"ac": "sicurezza"
+},
 "87aec0170444": {
 "id": "87aec0170444",
 "s": "politico",
@@ -13169,6 +13201,16 @@
 "seen": 1797598342,
 "ac": "media"
 },
+"b13883130dea": {
+"id": "b13883130dea",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZDRqWDVLVEdDV3VPZk5lNG5uNVdSSjdzSVBONlI1SnZ5ZmszOHhtcDN2eGktdk1hUEt6ZVBEOU50cE5sTVBONHRZZWFKY2FNMW02RGcxVlpXNnhaUElKNFR6bDBSbzFHTUN6MWRIbW8zbHcwTUQ4V1Z0UndrLUNWLVRrSVRTNGNjaG4yV3pfYWZuZWxMYlo4TEpheDF2NnpLTGs3Y0hRalh6SXVkaVV2NEtKc1cwOXVhQTY3bG41akk5SFJkRUdr?oc=5",
+"d": 1797807600,
+"to": "NOTIZIARIO ANSAMED - Politica - Ansa.it",
+"so": "",
+"lang": "it",
+"seen": 1797955342
+},
 "b140b2e25670": {
 "id": "b140b2e25670",
 "s": "hfpapers",
@@ -15473,6 +15515,17 @@
 "lang": "it",
 "seen": 1797883345
 },
+"d06ce4079344": {
+"id": "d06ce4079344",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+"d": 1797954315,
+"to": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+"so": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+"lang": "en",
+"seen": 1797955342,
+"ac": "prodotti"
+},
 "d0798b9a3b3f": {
 "id": "d0798b9a3b3f",
 "s": "politico",
@@ -16928,6 +16981,17 @@
 "seen": 1797603434,
 "ac": "sicurezza"
 },
+"e6a14622ffbf": {
+"id": "e6a14622ffbf",
+"s": "deepmind",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WEl4aDlGQVFZRkN1S3FMelpSMWhLbU55ekxvZVVOQURLY01xUjJwZ05COGpzNjFoZWZKM3JnemxpT0VsS09kN1V2TkJxZ2VSVzBUZTYxYnJhbnVqVGs2SFVPa3o5Y0lNcEIxbVk1YUR4VENPeGl0aDlXSGEwenc?oc=5",
+"d": 1797408000,
+"to": "Formally Verifying Signal’s Security at the Machine-Code Level",
+"so": "",
+"lang": "en",
+"seen": 1797955342,
+"ac": "sicurezza"
+},
 "e6ad9baa59b0": {
 "id": "e6ad9baa59b0",
 "s": "ansa_tech",
@@ -18187,6 +18251,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"f6b4cd6634bd": {
+"id": "f6b4cd6634bd",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+"d": 1797955207,
+"to": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+"so": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand.",
+"lang": "en",
+"seen": 1797955342,
+"ac": "business"
 },
 "f6eae4611e98": {
 "id": "f6eae4611e98",

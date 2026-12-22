@@ -1343,6 +1343,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"36550826ee76": {
+"id": "36550826ee76",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/22/fonti-governo-slittera-a-fine-2027-ladeguamento-degli-arretrati-dei-magistrati_6788d1fa-2d61-485c-9085-7e16223d05d8.html",
+"d": 1797954263,
+"to": "Fonti governo, slitterà a fine 2027 l'adeguamento degli arretrati dei magistrati",
+"so": "La misura sarà prevista nel decreto Milleproroghe atteso oggi in Cdm",
+"lang": "it",
+"seen": 1797955342
+},
 "36bd1bb57750": {
 "id": "36bd1bb57750",
 "s": "ansa_economia",
@@ -3160,6 +3170,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"7d36fdebddb9": {
+"id": "7d36fdebddb9",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1551/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797955140,
+"to": "N. 1551 - Dai server ai tassi: intelligenza artificiale, capitale ICT e tasso di interesse naturale",
+"so": "Temi di discussione N. 1551 - \"Dai server ai tassi: intelligenza artificiale, capitale ICT e tasso di interesse naturale\", di Giovanni Melina e Stefania Villa.",
+"lang": "it",
+"seen": 1797955342
+},
 "7da0234ad22a": {
 "id": "7da0234ad22a",
 "s": "bancaditalia",
@@ -3660,6 +3680,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"8dc959e1991d": {
+"id": "8dc959e1991d",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1096/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797954960,
+"to": "N. 1096 - L'origine dell'incertezza delle imprese e l'efficacia della politica monetaria",
+"so": "Questioni di economia e finanza N. 1096 - \"L'origine dell'incertezza delle imprese e l'efficacia della politica monetaria\", di Giuseppe Fiori e Filippo Scoccianti. \"Il lavoro esamina il ruolo dell'incertezza nelle decisioni delle imprese, distinguendo quella legata alla domanda da quella relativa ai costi\". [...]",
+"lang": "it",
+"seen": 1797955342
 },
 "8dce37cf991f": {
 "id": "8dce37cf991f",
@@ -4187,6 +4217,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797681748
+},
+"a28d6d711526": {
+"id": "a28d6d711526",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1099/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797955140,
+"to": "N. 1099 - La difesa in Italia: struttura della filiera, dinamiche recenti e impatti macroeconomici di un aumento della spesa",
+"so": "Questioni di economia e finanza N. 1099 - \"La difesa in Italia: struttura della filiera, dinamiche recenti e impatti macroeconomici di un aumento della spesa\", di Marco Bottone, Guido Bulligan, Roberta De Luca, Luca Denis Nota, Roberta Margherita Occhilupo, Fabio Massimo Piersanti e Filippo Scoccianti.",
+"lang": "it",
+"seen": 1797955342
 },
 "a2913bed73bb": {
 "id": "a2913bed73bb",
@@ -4760,6 +4800,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"b9b3f8ba1ec8": {
+"id": "b9b3f8ba1ec8",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1098/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797955080,
+"to": "N. 1098 - Le quote di reddito dei percettori dei redditi più elevati: concetti, metodi ed evidenza empirica",
+"so": "Questioni di economia e finanza N. 1098 - \"Le quote di reddito dei percettori dei redditi più elevati: concetti, metodi ed evidenza empirica\", di Rolf Aaberge e Andrea Brandolini.",
+"lang": "it",
+"seen": 1797955342
+},
 "b9dac658dcf8": {
 "id": "b9dac658dcf8",
 "s": "fiscooggi",
@@ -5322,6 +5372,16 @@
 "lang": "it",
 "seen": 1797946346
 },
+"cd72d28846d5": {
+"id": "cd72d28846d5",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1100/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797955200,
+"to": "N. 1100 - Quando il gas è costoso: la trasmissione all'inflazione nell'area dell'euro nei diversi regimi di prezzo",
+"so": "Questioni di Economia e Finanza N. 1100 - \"Quando il gas è costoso: la trasmissione all'inflazione nell'area dell'euro nei diversi regimi di prezzo\", di Jacopo Tozzo.",
+"lang": "it",
+"seen": 1797955342
+},
 "cde218312fa3": {
 "id": "cde218312fa3",
 "s": "quifinanza",
@@ -5558,6 +5618,22 @@
 "lang": "it",
 "seen": 1797867144
 },
+"d4a857156295": {
+"id": "d4a857156295",
+"s": "ivass",
+"u": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/amministrativi-provv/2026/provv-178-prova-rui/index.html?com.dotmarketing.htmlpage.language=1",
+"d": 1797840000,
+"to": "Provvedimento n. 178 del 10 dicembre 2026",
+"so": "Indizione prova d'idoneità per l'iscrizione nel Registro degli intermediari assicurativi, anche a titolo accessorio, e riassicurativi 2026.",
+"lang": "it",
+"seen": 1797955342,
+"ac": "assicurazioni",
+"ev": {
+"d": "2026-12",
+"t": "Prova d'idoneita intermediari assicurativi 2026",
+"k": "conferenza"
+}
+},
 "d4ba9741bfa5": {
 "id": "d4ba9741bfa5",
 "s": "ansa_economia",
@@ -5567,6 +5643,16 @@
 "so": "Zambotti, il passaggio ne sottolinea la piena solidità industriale e regolamentare",
 "lang": "it",
 "seen": 1797931939
+},
+"d5682d94575f": {
+"id": "d5682d94575f",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1552/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797955200,
+"to": "N. 1552 - Gli Stati Uniti come prestatore internazionale di ultima istanza",
+"so": "Temi di discussione N. 1552 - \"Gli Stati Uniti come prestatore internazionale di ultima istanza\", di Diego Bohorquez. \"Molte banche non statunitensi svolgono un ruolo importante nel mercato del credito internazionale in dollari, anche attraverso il finanziamento di attività a lungo termine con passività a breve scadenza\". [...]",
+"lang": "it",
+"seen": 1797955342
 },
 "d5febda13e58": {
 "id": "d5febda13e58",
@@ -6109,6 +6195,16 @@
 "lang": "it",
 "seen": 1797946346
 },
+"ec79f4c33115": {
+"id": "ec79f4c33115",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1097/index.html?com.dotmarketing.htmlpage.language=102",
+"d": 1797955020,
+"to": "N. 1097 - È vero che le famiglie statunitensi detengono più attività rischiose di quelle europee?",
+"so": "Questioni di economia e finanza N. 1097 - \"È vero che le famiglie statunitensi detengono più attività rischiose di quelle europee?\", di Alfonso Rosolia.",
+"lang": "it",
+"seen": 1797955342
+},
 "ecabf76f001d": {
 "id": "ecabf76f001d",
 "s": "inps",
@@ -6335,6 +6431,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"f6feea36af77": {
+"id": "f6feea36af77",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-voto-finale-camera/1029061/",
+"d": 1797953660,
+"to": "Manovra 2027, oggi il voto finale alla Camera sul testo blindato: le prossime tappe",
+"so": "La Manovra torna alla Camera per l'approvazione definitiva, dopo la fiducia già incassata. Poi tutto passerà al Senato per l'ok definitivo",
+"lang": "it",
+"seen": 1797955342
 },
 "f7183fb57fb7": {
 "id": "f7183fb57fb7",

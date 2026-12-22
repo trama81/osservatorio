@@ -4430,6 +4430,16 @@
 "lang": "en",
 "seen": 1797694351
 },
+"7633dadf49bd": {
+"id": "7633dadf49bd",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+"d": 1797951218,
+"to": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+"so": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.",
+"lang": "en",
+"seen": 1797955342
+},
 "763b015dd2f2": {
 "id": "763b015dd2f2",
 "s": "coindesk",
@@ -5060,6 +5070,16 @@
 "lang": "en",
 "seen": 1797625938,
 "ac": "protocollo"
+},
+"87a8af6126cf": {
+"id": "87a8af6126cf",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196738/vaneck-fondo-stablecoin/",
+"d": 1797954000,
+"to": "VanEck punta sulle stablecoin: fondo tokenizzato che paga dividendi in USDC per gestori e privati",
+"so": "Il nuovo fondo rispetta i requisiti del GENIUS Act. Accesso anche ai privati a partire da 1.000 dollari. L'articolo VanEck punta sulle stablecoin: fondo tokenizzato che paga dividendi in USDC per gestori e privati proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797955342
 },
 "87f7e0864144": {
 "id": "87f7e0864144",
@@ -5814,6 +5834,17 @@
 "lang": "it",
 "seen": 1797948150
 },
+"9ac0af6a7578": {
+"id": "9ac0af6a7578",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/exact-blockspace-lower-bounds-for-mainnet-p2mr-migration-block-961-000-census/3951",
+"d": 1797955299,
+"to": "Exact blockspace lower bounds for mainnet P2MR migration (block 961,000 census)",
+"so": "Summary. We computed exact, block-level minimum completion times for migrating quantum-exposed mainnet outputs to P2MR (BIP-360), using the UTXO set at block 961,000 (2026-08-04 UTC). The headline figures below are best-case, fully sponsored minimums at a 10% blockspace share.",
+"lang": "en",
+"seen": 1797955342,
+"ac": "protocollo"
+},
 "9adcd3568737": {
 "id": "9adcd3568737",
 "s": "thn",
@@ -5916,6 +5947,17 @@
 "so": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
 "lang": "en",
 "seen": 1797593707
+},
+"9d6ca361021c": {
+"id": "9d6ca361021c",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/",
+"d": 1797955234,
+"to": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
+"so": "Bitcoin’s estimated cost basis still fell after CoinGlass filtered internal transfers. Wednesday’s U.S. releases will test whether spot buyers can sustain the rebound. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797955342,
+"ac": "mercato"
 },
 "9da621949d8a": {
 "id": "9da621949d8a",
@@ -9732,6 +9774,17 @@
 "so": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797615142
+},
+"ffa17cf71c15": {
+"id": "ffa17cf71c15",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKUGZiRFFUR3l5N3M2bW5YRGlwMEJFTVZPNDViREFqMHpkNlkzR0M5Y21WVGJiUWpjNWRBUFctMnl5MTFKYk1VZWZRWWcxblBBRXVUTWNBam1zeG52Nm9mM1F3TXljVzFBNkJMN05CaHl6NVhKM2pTRG5SVk1BQQ?oc=5",
+"d": 1797954300,
+"to": "DOJ Seizes 48 Domains Tied To Crypto Ponzi Scheme",
+"so": "",
+"lang": "en",
+"seen": 1797955342,
+"ac": "policy"
 },
 "ffd7e91b7ff2": {
 "id": "ffd7e91b7ff2",
