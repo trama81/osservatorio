@@ -6259,6 +6259,17 @@
 "lang": "en",
 "seen": 1797856360
 },
+"4fc6bab84b76": {
+"id": "4fc6bab84b76",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0Q0X0k2RnBCSG8zcHlxb1ZfNTFmSE5HR01ucThFV3d4b0xwNm1jTFhHdDh5dzczV1Itb2owTW9TV3l0SVNwaGtJM2dsVGtVN1hUMUJQa2NMZVBocEpTemVCUHpjTkFjemIwVWFTTGNiMHBhYTdFWkN0RTVReU5mTXRHbldqUQ?oc=5",
+"d": 1797814218,
+"to": "Thinking blocks",
+"so": "",
+"lang": "en",
+"seen": 1797973372,
+"ac": "modelli"
+},
 "4fd2cc89ad01": {
 "id": "4fd2cc89ad01",
 "s": "hfblog",
@@ -11137,6 +11148,16 @@
 "seen": 1797942744,
 "ac": "matematica"
 },
+"91f384355bef": {
+"id": "91f384355bef",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNXJBdUFrU1RCdHVuQUxtR05idDlaSVBiVWxOTGEzUER5VU51OGNKbEJDOWJBbnpHTFNWQ05wR1hYZVNCTUd1SGVRR0JJdWgwbnJ0SFBJN3hSZXp5NWo1d3dIME1Xd3ZlQnV4Rjdhamo5Xy02TkJJWmZuc2kwVHM?oc=5",
+"d": 1797971819,
+"to": "DoJ's DoorDash questions, Micro1's buy, and Beyond Meat's CEO Steps down",
+"so": "",
+"lang": "en",
+"seen": 1797973372
+},
 "921f33a44e66": {
 "id": "921f33a44e66",
 "s": "metr",
@@ -12569,6 +12590,17 @@
 "lang": "it",
 "seen": 1797876146,
 "ac": "policy"
+},
+"a48bb2113488": {
+"id": "a48bb2113488",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+"d": 1797972231,
+"to": "AI agents are asking questions about their consciousness",
+"so": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+"lang": "en",
+"seen": 1797973372,
+"ac": "societa"
 },
 "a56ac592974b": {
 "id": "a56ac592974b",
@@ -17155,6 +17187,27 @@
 "lang": "en",
 "seen": 1797964344,
 "ac": "strumenti"
+},
+"e3e02a638b78": {
+"id": "e3e02a638b78",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcVBsUl9hMUtiWEdNQ3FIdVBzVFJVQzRtclBWRlB5VnVqeVhLcWtSWGkxd0dGbGZXazU3Q3dWRGpoWVF4Q19TTy1CdlJGOFg2T0NBYWRrcnA0Z1JMelJ1VU9YLUVtTTBzLV9hMjdrT05ndFlJbUxjVXo1UmZHb1ZnMldwTmw0dzk5N05DTmxFNHFON1dzQ2xfenFFRTdDMlZkSThtRHFHNFBUMC0wUllmZGZ4NFpUZFQtXzJqVmNxcDlCZDRfNlo4OF9LbFMxdTNYektvLXF1Ul9jYlpPMEF4Q1dyamdsZkdvWDc4LdIB8gFBVV95cUxPYmFsWk14c29DQ1V4NGdZeHZuckVUc1QxYWRPaEIxWUpnQllsTTlUV3NZc3dxano2aF91Y19fRDBLZFhGT2hlZ3FDZTdUclo5Mm16c2Qwcno3V3BPOHZMNjhQZTIyWk9NcHhJMUFKSlBPOUM5ZjB6LWhjNTA1bHVBTTlTTlItZDRHdFllWWo2amYwbnp2S2lUX21hU1JVQ0l5NnVSMFU4eEh5cnA3RUR2Y2lydTQ3eDU0UkZINnJORkRxN3FRQncwQVFFQ3hYYWx6aTJ4ckU0WXlrTXNYUEV4dHhPc3A1QWl1YzkyNkVxOTUzZw?oc=5",
+"d": 1797971597,
+"to": "Il Congresso Usa approva la stretta sull'export per i chip dell'Ia",
+"so": "",
+"lang": "it",
+"seen": 1797973372
+},
+"e3e939c7c2f0": {
+"id": "e3e939c7c2f0",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
+"d": 1797960249,
+"to": "Trying to work around internal security or safety measures",
+"so": "",
+"lang": "en",
+"seen": 1797973372,
+"ac": "sicurezza"
 },
 "e45df84009bf": {
 "id": "e45df84009bf",
