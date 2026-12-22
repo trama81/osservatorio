@@ -834,6 +834,16 @@
 "seen": 1797841939,
 "ac": "strumenti"
 },
+"0cb95872bfb5": {
+"id": "0cb95872bfb5",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM20wUkg2c3Z1dXBVeElxRm5pLUt0d3BUalFVXzFGeEZDRERaQzNuaDBMZS05TFd1cXdOakE4ekxsbk5Ham9UdTdpSjJDLWhqYnY4X2s0MGdpYzJlYm4tVl9BRklVbDJsU3VEQkhJQUVZUVNwT3JDbWFZX09PWE9oTTJia2tpWWY1WFFqTA?oc=5",
+"d": 1797402647,
+"to": "L’Ucraina è rimasta fuori dalla dichiarazione finale del G20",
+"so": "",
+"lang": "it",
+"seen": 1797897740
+},
 "0ced7659afb6": {
 "id": "0ced7659afb6",
 "s": "nature",
@@ -2762,6 +2772,27 @@
 "so": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 288 Comments: 103",
 "lang": "en",
 "seen": 1797874345
+},
+"2755cdf956c3": {
+"id": "2755cdf956c3",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+"d": 1797897708,
+"to": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+"so": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technology on tax revenues.",
+"lang": "en",
+"seen": 1797897740,
+"ac": "societa"
+},
+"278882d176a5": {
+"id": "278882d176a5",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWFtV2JSUl9Ib2U1S0IzQkIxOFA1VUlMektwM3Y2T0M1aS1IRzBKZXYwQzNhRXZ6Ykd5VFNGRV9jc1ZlVEE0dFdoV3lraFhpQTg0Zmlwck5VR0NNeHJwNDdiWWJNUzlFRTlMam9GbnFOQWlaNTNhWjlHaEZkcGhYd1BlR3BhcDRN?oc=5",
+"d": 1797881825,
+"to": "Get started with Claude 3D Builds | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797897740
 },
 "27d922a6f4d6": {
 "id": "27d922a6f4d6",
@@ -5256,6 +5287,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"4b02d00bcd3b": {
+"id": "4b02d00bcd3b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HbEhKVU9ZMVB6SWxvckZMSUhjUXZZaHVtSjlieFF6d1pJTks5bHlYT3JOWHRZZ2pRQnh3dHRSYlc0ZmY5QlhYbUFpWGJOZC1xRnZ6QzV6bkpnSUxZVC1DN0NLVFF4QUdBQ3YtUF9hbFhwMFAwa0hZbHhHa3Z4QQ?oc=5",
+"d": 1797638604,
+"to": "Set up single sign-on (SSO) | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797897740
 },
 "4b07cb22e097": {
 "id": "4b07cb22e097",
@@ -8866,6 +8907,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"80c258686446": {
+"id": "80c258686446",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa256aGFaVDgwYU94ck1UTTJHWXdQUk8ySFNfaHlER0Rmb2xDQUROMW9rUFhWR0J2NHlqbHNHRlhnTHVZajlPNi1tb1Z6WTI1VFNUUzJWU0JEYTdudm16a0ZsWC1zYUdLdzZxV1I0ZmE0UzhNMl94TnlPa1BYTHNwU0pRUWY1V3M?oc=5",
+"d": 1797890166,
+"to": "Claude Fable models on your plan | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797897740
+},
 "80cef108160e": {
 "id": "80cef108160e",
 "s": "axios",
@@ -9373,6 +9424,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797832941
+},
+"8afd950883a7": {
+"id": "8afd950883a7",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+"d": 1797896859,
+"to": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"so": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities.",
+"lang": "en",
+"seen": 1797897740,
+"ac": "modelli"
 },
 "8b0f41d012e2": {
 "id": "8b0f41d012e2",
@@ -12742,6 +12804,17 @@
 "seen": 1797769943,
 "ac": "evaluation"
 },
+"bd1888c24de1": {
+"id": "bd1888c24de1",
+"s": "hackernews",
+"u": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+"d": 1797857686,
+"to": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+"so": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 306 Comments: 118",
+"lang": "en",
+"seen": 1797897740,
+"ac": "robotica"
+},
 "bd200064755b": {
 "id": "bd200064755b",
 "s": "hfpapers",
@@ -12992,6 +13065,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"c051e19295ca": {
+"id": "c051e19295ca",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+"d": 1797897572,
+"to": "Quoting Artificial Analysis",
+"so": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the 1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+"lang": "en",
+"seen": 1797897740,
+"ac": "evaluation"
 },
 "c053731afdf8": {
 "id": "c053731afdf8",
@@ -14849,17 +14933,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797892342
-},
-"de5cd1a6d51d": {
-"id": "de5cd1a6d51d",
-"s": "openai",
-"u": "https://openai.com/index/perplexity-and-intelligence",
-"d": 1795305600,
-"to": "Perplexity and Intelligence",
-"so": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "evaluation"
 },
 "de6449b8e581": {
 "id": "de6449b8e581",
