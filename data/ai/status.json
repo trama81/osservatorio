@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 99,
+  "n": 98,
   "ok": true
  },
  "arstechnica": {
@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 73,
+  "n": 74,
   "ok": true
  },
  "darioamodei": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 67,
+  "n": 69,
   "ok": true
  },
  "filippo": {
@@ -170,7 +170,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 15,
+  "n": 14,
   "ok": true
  },
  "politico": {
