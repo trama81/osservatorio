@@ -853,6 +853,16 @@
 "seen": 1797865347,
 "ac": "mercato"
 },
+"199b89d492cf": {
+"id": "199b89d492cf",
+"s": "cftc",
+"u": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+"d": 1797951617,
+"to": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+"so": "",
+"lang": "en",
+"seen": 1797951739
+},
 "19bec707b8d4": {
 "id": "19bec707b8d4",
 "s": "coindesk",
@@ -4462,6 +4472,16 @@
 "seen": 1797593707,
 "ac": "altro"
 },
+"77b5b945903b": {
+"id": "77b5b945903b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
+"d": 1797950438,
+"to": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
+"so": "The estimate assumes full redemption on Andromeda and includes three unpaid claims whose tokens have already been burned. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797951739
+},
 "77bf5850a0be": {
 "id": "77bf5850a0be",
 "s": "consob",
@@ -4874,6 +4894,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797607047
+},
+"82e5bea9df33": {
+"id": "82e5bea9df33",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03eHlvZi1seC1HdzFFaGZZRVh0bXVWNkxwd1Y2bjRCRWh5UWF4Y29hRGVtUU1TVE9Ya2JoSEhqWENyUjJnTVZ2Q0p0RTVwR1d4dU5vcFlwV0psanoxM2NRd0tpNkNsQWtSdFRsQzVfLWRYRUoyTHQ4UlU0TlY?oc=5",
+"d": 1797949979,
+"to": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
+"so": "",
+"lang": "en",
+"seen": 1797951739,
+"ac": "mercato"
 },
 "8328f23fe262": {
 "id": "8328f23fe262",
@@ -6856,6 +6887,16 @@
 "so": "Tether afferma di avere un cuscinetto... del cuscinetto, mentre in settimana erano montate polemiche, principalmente sui social. L'articolo Tether: 20 miliardi di investimenti privati possono coprire le riserve proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797789741
+},
+"b7f8511f435a": {
+"id": "b7f8511f435a",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196724/bis-analisi-stablecoin-effetti/",
+"d": 1797949800,
+"to": "Stablecoin: lo studio BIS ribalta le certezze su banche, debito pubblico e dominio del dollaro",
+"so": "Dal costo del debito pubblico alla dollarizzazione globale: cosa emerge dal nuovo studio della BIS. L'articolo Stablecoin: lo studio BIS ribalta le certezze su banche, debito pubblico e dominio del dollaro proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1797951739
 },
 "b7fffa0a5fba": {
 "id": "b7fffa0a5fba",

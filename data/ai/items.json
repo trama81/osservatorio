@@ -3063,6 +3063,16 @@
 "seen": 1797841939,
 "ac": "sicurezza"
 },
+"285029ce2f9c": {
+"id": "285029ce2f9c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVBzOHRoaHN1Rk5vazlEYkYtVlRRMmFENUJOLUlqV2FzVkh5ZzBqcDFjd21pS2FGUklDZ1lkaG5kRDVJRE5walB4QWJtY0VBZS03NXI5QmRzaEtRVkoweTRqdzhVcFcyWEdLYlhqbEJzaHRnMDdoUmZ0dF8yeXU3S2N3SjRjS1pBNmtCcHowMTJ6TVVaNE5aaWVBS0V5MzZ3RndjR0wwaXlmN0FEZ0RkNDln?oc=5",
+"d": 1797888874,
+"to": "Why Claude switched models in your conversation with Opus models | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797951739
+},
 "287420c89c17": {
 "id": "287420c89c17",
 "s": "ansa_tech",
@@ -3114,6 +3124,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"28d968d7b7b0": {
+"id": "28d968d7b7b0",
+"s": "openai",
+"u": "https://openai.com/index/opening-an-openai-office-in-canada",
+"d": 1797897600,
+"to": "Opening an OpenAI Office in Canada",
+"so": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+"lang": "en",
+"seen": 1797951739,
+"ac": "business"
 },
 "28e8020381b2": {
 "id": "28e8020381b2",
@@ -3811,6 +3832,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"32d085039316": {
+"id": "32d085039316",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+"d": 1797950002,
+"to": "AI changed work in 2026 – just not how most predicted",
+"so": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work.",
+"lang": "en",
+"seen": 1797951739,
+"ac": "business"
 },
 "32da4ae97005": {
 "id": "32da4ae97005",
@@ -6482,6 +6514,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"5580c81fc0a2": {
+"id": "5580c81fc0a2",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZEptNlNfQjZQZWRWcG5VZGlzOGhMb3dQUVFTVWRWalRQWUVJYXpCZHQwRXJGV1JnS0J5U25haXVNYlNmYmJUYmpmLThiSlJvMGxVQ25IQmNMaG9aX1pvcUVQalBxbEpNYUo3T2t0b0N6LU94YVZoOUo1cm5LY1VnZERobGJlV2lWSTZxQVpGemw1X0RVcHU2NXZfblRLNkJ2VDZEUG1pRWU1eFBTMUpnZFpTNm1DazQtMXRoeUREX0ZGRk1vWFJDV1RhUEowYUhEQktseDlMdzhSUjBfMnBIR2lDZXFFaUVqaG1kdWt0aWdrQXVKMUkyVNIB_gFBVV95cUxPX3VMWTZubXdYajU3Y3lHSU82UldGXzFKTG9HVFlYMTR4czhSNEVScnlWc0U4U2J2OTBrQngxRHB6R1NnWDBRMDlfMk5QdS1nNTdVcW9MVlhHaXFsTTBFOXhFaWF1VXBFdURkcUNlaEo4UTJmblA0R1czQ21Dakl5cWJGMmZRckJGUUZES0piS2EyaUExQ0JnY0MybV8yREhETkoyUjRULS1Gd1o2ZGFPZm5SMTdhY3I1MjgwNzVaNlFkMWhGa2NZdjNQMU1UUEljRFFISmNiLTl0NXlWRGVUSmZTZXlSLXljNnpYS2lXX0VvVjZ2Z1JkNnVrU0ludw?oc=5",
+"d": 1797946080,
+"to": "Domenicali: 'Antonelli non può non essere obiettivo Ferrari'",
+"so": "",
+"lang": "it",
+"seen": 1797951739
+},
 "559080f172c9": {
 "id": "559080f172c9",
 "s": "ansa_tech",
@@ -7089,6 +7131,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"5ceda6bb6dbb": {
+"id": "5ceda6bb6dbb",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHSm5JUTN1SnNLNTUtYlllY3FJM2xpQ3kzLVZDSWpaUm01U0otZTNnZHA1SVJ0a3RSakxVRnJoZ3Z6ZGozZDlHeFFEZXg1TXE1bTlBal9CRUlDOW1JR2xOM1h3WmRyWGNkRkw0SVVJWQ?oc=5",
+"d": 1797529155,
+"to": "La Sicilia ha introdotto un contributo da 500 euro per i giovani",
+"so": "",
+"lang": "it",
+"seen": 1797951739
 },
 "5d2209092211": {
 "id": "5d2209092211",
@@ -13809,6 +13861,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"bb5b5535dff8": {
+"id": "bb5b5535dff8",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+"d": 1797951600,
+"to": "Are we in the middle of the next crypto war?",
+"so": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+"lang": "en",
+"seen": 1797951739,
+"ac": "sicurezza"
+},
 "bb6dfa4f1b56": {
 "id": "bb6dfa4f1b56",
 "s": "ansa_tech",
@@ -18311,6 +18374,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"fa6b69d94380": {
+"id": "fa6b69d94380",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS01UclItTTVlQTA4WGNZYmdPSXVRT2FnbWdfTDRjVUtiSlpBTHpBeUhEWEc5TFhWcUpfVC1qZU9BdFZKazN2QjVSaUV0RnJDaGxocVA5WkZkU2lWZHRIdUF6NWI5bWN0WkNPZmItSXNSQ20xcW9feThiSi1BdlIxNURmQm9jcFJWTGlYZnpibWhRd0J4aDNWeTA2LUxsYUNFV2ZxR2g3Sm54bW00TzhBcnBDWVk1NUZqS3ZiSWtFUnM4WHJLaVhld1dJSGNNWUZoTUtwS0ttWHEwTlVLYUk5OWVTVGVTQQ?oc=5",
+"d": 1797947745,
+"to": "Data center, capacità produttiva hardware della giapponese Ibiden quasi interamente prenotata fino al 2035",
+"so": "",
+"lang": "it",
+"seen": 1797951739,
+"ac": "business"
 },
 "faabf5bf22a2": {
 "id": "faabf5bf22a2",
