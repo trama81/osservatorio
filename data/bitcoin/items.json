@@ -1033,6 +1033,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"1e4bc0b3f8fe": {
+"id": "1e4bc0b3f8fe",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUpMekFjX3pkbUVMS29oYXFqczhNTVkzZ2FIZ1pNdDh0VFcyRElRSEtvSlAtZjAtZDJzbGJycFY1MUNNemlKdFpXMmZFWlo2U2lSY3ZEQWpFZGVtT3JQWG5CdHo5YVVUbHFDa01VaUY4dy04TjdvUUlnckNPVHpZanZ6U1ZtcUNkZmotSHhUS1BCeHJiWTczT2lvM0F2Z1RpRDVmTVhPVDRILUJXSUNOcWt0SmdsS3NyZzNJeGJJNU9haUR0TzhVNDQtcHVKdUU5VkFKYTlMZUoxYTQ?oc=5",
+"d": 1797931929,
+"to": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+"so": "",
+"lang": "en",
+"seen": 1797933740
+},
 "1e6ee53bd63e": {
 "id": "1e6ee53bd63e",
 "s": "criptovaluta",
@@ -3261,6 +3271,16 @@
 "lang": "en",
 "seen": 1797919343
 },
+"561664eaff03": {
+"id": "561664eaff03",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+"d": 1797933059,
+"to": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+"so": "Bitcoin ETFs have given back 13% of their first two years’ inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797933740
+},
 "56a8f2972969": {
 "id": "56a8f2972969",
 "s": "consob",
@@ -3813,6 +3833,16 @@
 "so": "Firme post-quantum per i validator e un meccanismo di emergenza per bloccare i trasferimenti a rischio. L'articolo Anche Bittensor accelera sul post-quantum: arriva l’interruttore per “spegnere” in caso di necessità proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797606164
+},
+"6897a54dd161": {
+"id": "6897a54dd161",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+"d": 1797929480,
+"to": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+"so": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.",
+"lang": "en",
+"seen": 1797933740
 },
 "68ff4429cb28": {
 "id": "68ff4429cb28",
