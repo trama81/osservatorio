@@ -2423,6 +2423,16 @@
 "lang": "en",
 "seen": 1797616942
 },
+"3f902bcd1332": {
+"id": "3f902bcd1332",
+"s": "decrypt",
+"u": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+"d": 1797958863,
+"to": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+"so": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+"lang": "en",
+"seen": 1797960739
+},
 "3fe43532393c": {
 "id": "3fe43532393c",
 "s": "esma",
@@ -2784,6 +2794,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"4761f6cdb469": {
+"id": "4761f6cdb469",
+"s": "lnd_rel",
+"u": "https://github.com/lightningnetwork/lnd/releases/tag/tor%2Fv1.2.2",
+"d": 1797960577,
+"to": "LND: tor/v1.2.2",
+"so": "",
+"lang": "en",
+"seen": 1797960739
 },
 "47dbd3862b2d": {
 "id": "47dbd3862b2d",
@@ -5831,6 +5851,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "protocollo"
+},
+"9883200c5032": {
+"id": "9883200c5032",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1797959735,
+"to": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+"so": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+"lang": "en",
+"seen": 1797960739,
+"ac": "macro"
 },
 "98a3de56dbda": {
 "id": "98a3de56dbda",
@@ -9815,6 +9846,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"fcbea01a19a5": {
+"id": "fcbea01a19a5",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBneC0xNGVoZEJGTC1BaWQyOWF3N3BMMm5vd05yY0FwWHJaLWVoenEtdTRzSG5Wa0Rtdy1CRVE0RVk1OHhLZFNRT2dkNnBidE5BY1JGYTlUZGszSFdlbV8wSll4OEFLOXFGU1BBN2E2d2VhZw?oc=5",
+"d": 1797960421,
+"to": "KBW Downgrades Coinbase (COIN) On Cryptographic Concerns",
+"so": "",
+"lang": "en",
+"seen": 1797960739,
+"ac": "sicurezza"
 },
 "fd3e4382c66b": {
 "id": "fd3e4382c66b",

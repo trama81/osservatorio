@@ -1445,6 +1445,16 @@
 "seen": 1797820340,
 "ac": "sicurezza"
 },
+"140b21eeedfb": {
+"id": "140b21eeedfb",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0E1c1V5ckFpamEtQjhjRGlfSDNrYURya28zUlp2MWItd0stS3RPNDRaTk8yRFhrbHFXV2xISHpzQnl2R0g5QV93ZWgtdGk5MkZLUERJWC1ENV8ySDdOVDFqMjB1MlRVbkd4aVg0M0FHRHF0a0xIUVJrN0UxWERBRXp3bG4xbFUwU285OVliNEN1cnFnQXRrOFQxU3hvNVBBemZQWExlNFhDeTliTFA4cGtR?oc=5",
+"d": 1797954627,
+"to": "L’azionario europeo chiude in rialzo nonostante le vendite sui chip",
+"so": "",
+"lang": "it",
+"seen": 1797960739
+},
 "14858272fb20": {
 "id": "14858272fb20",
 "s": "hfpapers",
@@ -5706,6 +5716,17 @@
 "lang": "en",
 "seen": 1797958950
 },
+"49c601b8a06c": {
+"id": "49c601b8a06c",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
+"d": 1797959521,
+"to": "Trump bets old laws can contain new AI threats",
+"so": "",
+"lang": "en",
+"seen": 1797960739,
+"ac": "policy"
+},
 "49d14c1f92e5": {
 "id": "49d14c1f92e5",
 "s": "googleai",
@@ -6279,6 +6300,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797890539
+},
+"518e8c5d5b0b": {
+"id": "518e8c5d5b0b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOby1WbEk0RXFDakItOFFVeEpjWU9TYURnVXRmMTVkc3lIVUF1LWJHWjFOMlB2VXhXdUp0cm40M2dIMTdJMmdoclNqdWRzOVBCMktoNm1hZkdSZnNkdVNrYTU3X2tpWVZFTUdGZml5d1pFYzlrUjItdlQ2c2Q0Z2xHMFpCM2xrSEczLW1pZGJGNmJYQnVsRW0wSzZHYWtSWmxCdTZPcE1TZ2JrNndwV2tOQkg0d2VDN3JXLUJ2aWxaYjJ0TlBf?oc=5",
+"d": 1797955388,
+"to": "Bankitalia: con un salto dell’AI il tasso naturale USA salirebbe fino a 0,85 punti",
+"so": "",
+"lang": "it",
+"seen": 1797960739,
+"ac": "business"
 },
 "51d656a2ffde": {
 "id": "51d656a2ffde",
@@ -11181,6 +11213,17 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"952d06fe5520": {
+"id": "952d06fe5520",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlBqZTAtYmpTalVXYzl1SU0tam5VLTlKb2hUdHY0T1cwa0NjMUV5SUdZazNxd2tUN09aLTBJSzRvaE1JRVpoVVpRUEZRS29RUkNFYmxUOWlsczhuYjdfRFpsTk1vZmwzY21sdW9pR2FtNHF6YWhYSXJ6VWN2UGtKTWFYUkpkUnRfUjI5THNoT29QWmJ5aEx6Sm9rX0tfSmJNaXdrUGd5cmFlb1ZLRzg2TmFiZnY4ZTVEcE13?oc=5",
+"d": 1797952560,
+"to": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
+"so": "",
+"lang": "en",
+"seen": 1797960739,
+"ac": "societa"
+},
 "952d3682ee54": {
 "id": "952d3682ee54",
 "s": "ansa_tech",
@@ -11813,6 +11856,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"9d8ed0b9ed91": {
+"id": "9d8ed0b9ed91",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84OUhsb19BY2d3NmI0clNabUc0S0xfN1lGV3MzclY3Sk5RU3NVYVRfUlhNb2tmaXM1UlJUMXotbm9JSkF1VVlPVW8wVFU3Y1lOQkJxSkE5VmpkZThXYUhOQkM1UkFvLVdzTm9USk4zZmpMWGJDRTAzS3lJWQ?oc=5",
+"d": 1797959581,
+"to": "Post-midterms consumer confidence tumbles in December",
+"so": "",
+"lang": "en",
+"seen": 1797960739
 },
 "9dc6c01753d5": {
 "id": "9dc6c01753d5",
@@ -17258,6 +17311,17 @@
 "so": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 376 Comments: 249",
 "lang": "en",
 "seen": 1797957142
+},
+"e910a601dff8": {
+"id": "e910a601dff8",
+"s": "arstechnica",
+"u": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+"d": 1797960026,
+"to": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+"so": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+"lang": "en",
+"seen": 1797960739,
+"ac": "policy"
 },
 "e91824f6249a": {
 "id": "e91824f6249a",

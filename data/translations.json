@@ -202,6 +202,7 @@
 "22f3e4c6096b1bf6": "HOP-CAT: Test di adattamento ad alta definizione per una valutazione multidominica efficiente di LLM",
 "234569776b628347": "L'autodistillazione è emersa come una forte alternativa al rafforzamento dell'apprendimento con ricompense verificabili (RLVR). Un self-teacher con informazioni privilegiate (ad esempio, una soluzione di riferimento) fornisce una supervisione densa di token-level sui problemi duri in cui RLVR raramente riceve una ricompensa positiva.",
 "2348266f8691e3f5": "HiLo-CBCT-LTR Dataset: un insieme completo di dati fantasma CT del fascio del cono ad alta e bassa dose per la ricostruzione tomografica imparata",
+"2380209315069811": "LND: tor/v1.2.2",
 "239a8cfaeda7772d": "ANuC: Un dataset annotato di immagini storiche di test nucleari per il rilevamento e l'analisi del cloud di esplosione",
 "239d13943105c99f": "I ricercatori OpenAI hanno segnato il 51% sulle decisioni Codex che hanno valutato più importante",
 "243f8265529583b1": "Possono i primitivi di livello del protocollo o Layer-2 mitigare la distorsione dei prezzi off-chain e \"carta Bitcoin\"?",
