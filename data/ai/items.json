@@ -4778,6 +4778,16 @@
 "seen": 1797605239,
 "ac": "business"
 },
+"391708f0793d": {
+"id": "391708f0793d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkRLY2JmLTNvSDhjWERUUHRZdzBpX2xiWWpIZjZMME9tYmYxR2ktbV9qRlRybUlLZEVGdWc2X0ZxeHJpTlV2QzdPUjdFdHJub0lNT055VDN1UFcwM3NaRVQ5SGVRVC1OTExJT0haT3hFN2J6OTk1a3l6SE51TE5naEduLVdoNDFo?oc=5",
+"d": 1798036680,
+"to": "Europa resta tonica dopo i dati USA",
+"so": "",
+"lang": "it",
+"seen": 1798043544
+},
 "391b9645b62e": {
 "id": "391b9645b62e",
 "s": "hfpapers",
@@ -19317,6 +19327,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "evaluation"
+},
+"eb57984e46fa": {
+"id": "eb57984e46fa",
+"s": "arstechnica",
+"u": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+"d": 1798041667,
+"to": "US AI regulations, from principles to (a lack of) actions",
+"so": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+"lang": "en",
+"seen": 1798043544,
+"ac": "policy"
 },
 "eb62da0bec4a": {
 "id": "eb62da0bec4a",

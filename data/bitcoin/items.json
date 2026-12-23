@@ -1143,6 +1143,16 @@
 "lang": "it",
 "seen": 1798032738
 },
+"1c023cd4d21f": {
+"id": "1c023cd4d21f",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196962/ethereum-ethbench-ai/",
+"d": 1798042200,
+"to": "Ethereum: nasce EthBench, il banco di prova per l’intelligenza artificiale",
+"so": "La Ethereum Foundation mette alla prova 17 modelli AI con 195 test. I risultati sono pubblicamente consultabili. L'articolo Ethereum: nasce EthBench, il banco di prova per l’intelligenza artificiale proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798043544
+},
 "1c1da06771b3": {
 "id": "1c1da06771b3",
 "s": "bleeping",
@@ -4674,6 +4684,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"6d7963106459": {
+"id": "6d7963106459",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRi1QRG9YaGh3czVWdVJDUVZ4V0pJQTVJcW5tTVV3b1ZyVzZDSlAxc24yVmRDTENWX0VOd1dRNzNYVG14M2RGMWhXYk5WWEV3RFVUcC1CZHFybGJGTXBSY3laaktvdXhvbmsxS0pfOTdhaUtWTVNIcXVhQ2JWa2R4OXpqV2o2OU1RM2UyYUpCZTJjRzVncEkyZ2pDb2dpY2d6NkVyV2tRbGZGQXFlNmpFTEdIVmJaaURIemhZ?oc=5",
+"d": 1798042999,
+"to": "The Price of Permanence: Inside Zcash's Plan to Outlast Halvings and Quantum Computers",
+"so": "",
+"lang": "en",
+"seen": 1798043544,
+"ac": "sicurezza"
+},
 "6d947a2d87e2": {
 "id": "6d947a2d87e2",
 "s": "galaxy",
@@ -5481,6 +5502,17 @@
 "seen": 1798009340,
 "ac": "sicurezza"
 },
+"811d17d237d1": {
+"id": "811d17d237d1",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13bTlaMmViTTFlQjBEUGNBWFdDRlZqV2t1SnRsaVliQnhOZE8xNnFjVzl1dkcyY0NPWjg2aWY3M1BHMThVM25rbEdIdzdOV2szUXVVR1JhVFBSdmwxRjJvWEFzeW0yYk16RjdHWk1vcmdCM05pcnBHaTNhNExaUQ?oc=5",
+"d": 1798041540,
+"to": "Lyn Alden And Nic Carter Say Bitcoin Is In ‘Wartime Mode’",
+"so": "",
+"lang": "en",
+"seen": 1798043544,
+"ac": ""
+},
 "8137b0a71908": {
 "id": "8137b0a71908",
 "s": "decrypt",
@@ -5916,6 +5948,17 @@
 "lang": "en",
 "seen": 1797813137,
 "ac": "mercato"
+},
+"8a40bf86115f": {
+"id": "8a40bf86115f",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/jpeg-resistance-bounds-for-pq-witness-data-ml-dsa-65-slh-dsa-128f-and-shrincs-with-a-consensus-verifiable-ml-dsa-public-key-check/3992",
+"d": 1798042691,
+"to": "JPEG-resistance bounds for PQ witness data: ML-DSA-65, SLH-DSA-128f and SHRINCS, with a consensus-verifiable ML-DSA public-key check",
+"so": "If post-quantum witness bytes get a discount, valid PQ signatures can carry arbitrary data cheaply. Ethan Heilman raised this on Delving ( 1584 ).",
+"lang": "en",
+"seen": 1798043544,
+"ac": "protocollo"
 },
 "8abc49fc9e25": {
 "id": "8abc49fc9e25",
@@ -10124,6 +10167,17 @@
 "so": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it.",
 "lang": "en",
 "seen": 1797595023
+},
+"e7b0555c0d42": {
+"id": "e7b0555c0d42",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVXBla3hLQVU0bnVkcVg3NnNDT0cyVmgzWFVNWWhsSkdYRFpmXzhQNG9fNEU1MGlYVTlHQjB6MGU3MmxRWnNvSnYxSG1rSHVMWlJfdk8wNFhVQm91bWN3YlA2QmR2SWphZGZvUE1fQk5mbHRMcXc?oc=5",
+"d": 1798041600,
+"to": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+"so": "",
+"lang": "en",
+"seen": 1798043544,
+"ac": "policy"
 },
 "e7b2cb3f1d54": {
 "id": "e7b2cb3f1d54",
