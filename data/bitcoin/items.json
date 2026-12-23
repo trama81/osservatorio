@@ -4927,6 +4927,22 @@
 "lang": "en",
 "seen": 1797593707
 },
+"6ea99f7c5c5a": {
+"id": "6ea99f7c5c5a",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0FqYmpEakY3Mk1XTndnUHBMUDhLNlhoc09QNGdDU0I0STdfV2lPZmZBdVRqS09scE5CSHlpamZITHJ5QjQwejIyaTV1ejRNM3pxclp4bFluckFSamEzcHJpZVZZR0ZGYU83al9EdGh0ZFpJSXJQY1ZaV1lTN2dBSjdYWktWRkxwMzJoaTB2SnRsbExOUFd1VGp1TVVLQ3hKbVM4?oc=5",
+"d": 1798064130,
+"to": "Tether’s USDT Launches On The Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+"so": "",
+"lang": "en",
+"seen": 1798068749,
+"ac": "adozione",
+"ev": {
+"d": "2026-12-23",
+"t": "Lancio di USDT sulla rete Bitcoin",
+"k": "lancio"
+}
+},
 "6f07278d24b7": {
 "id": "6f07278d24b7",
 "s": "coindesk",
@@ -10468,6 +10484,16 @@
 "lang": "en",
 "seen": 1797621439,
 "ac": "protocollo"
+},
+"e7575ac24ee5": {
+"id": "e7575ac24ee5",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+"d": 1798068662,
+"to": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+"so": "",
+"lang": "en",
+"seen": 1798068749
 },
 "e783a32bf305": {
 "id": "e783a32bf305",
