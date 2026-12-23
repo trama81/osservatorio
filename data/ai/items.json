@@ -735,6 +735,16 @@
 "seen": 1797841939,
 "ac": "sicurezza"
 },
+"0a77125df0b8": {
+"id": "0a77125df0b8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2dtR2tQVHd1aDdlanB3Ujh2MExNQnpRT3B5TEZzLW92VUxnY3M1Z3pQZ01KVXBNODkybThsNVhRUlIyNk00aEFGb3dJeWNCUlQ1bTJqaHRxU2w1RWM3bGdQc3p6azU0VXpWVldhZXpUMXVtSXVXRV9sa2wtYlptUEpVZzQ3UHNYOVFSaXhiZi1EVFc0MXVESklKbEtxVG9ZRno3U1ZkUWdNS0xIWmNZVnRZNUw2MENhVnpNeWUyUHhqUEpBQ1RGdQ?oc=5",
+"d": 1798032225,
+"to": "Passaggio generazionale, il delicato equilibrio fra tutela del patrimonio e marchio",
+"so": "",
+"lang": "it",
+"seen": 1798038143
+},
 "0aa0e4f7f512": {
 "id": "0aa0e4f7f512",
 "s": "hfpapers",
@@ -3014,6 +3024,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797660144
+},
+"22c4b013f316": {
+"id": "22c4b013f316",
+"s": "latentspace",
+"u": "https://latent.space/p/openai-agentic-modes/",
+"d": 1798038000,
+"to": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+"so": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+"lang": "en",
+"seen": 1798038143
 },
 "22e9eef58145": {
 "id": "22e9eef58145",
@@ -11271,6 +11291,16 @@
 "seen": 1797955342,
 "ac": "sicurezza"
 },
+"86f6fc738b06": {
+"id": "86f6fc738b06",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+"d": 1798036700,
+"to": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+"so": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy.",
+"lang": "en",
+"seen": 1798038143
+},
 "87aec0170444": {
 "id": "87aec0170444",
 "s": "politico",
@@ -16115,6 +16145,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"c3cc66798323": {
+"id": "c3cc66798323",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5",
+"d": 1798037100,
+"to": "Finland shoots down suspected drone flying in its airspace",
+"so": "",
+"lang": "en",
+"seen": 1798038143
+},
 "c3fbe9994d18": {
 "id": "c3fbe9994d18",
 "s": "politico",
@@ -17974,6 +18014,16 @@
 "lang": "en",
 "seen": 1797598538,
 "ac": "ricerca"
+},
+"db812162e119": {
+"id": "db812162e119",
+"s": "mitnews",
+"u": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+"d": 1798036800,
+"to": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+"so": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+"lang": "en",
+"seen": 1798038143
 },
 "db86eb5787e1": {
 "id": "db86eb5787e1",

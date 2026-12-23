@@ -3200,6 +3200,16 @@
 "seen": 1797623247,
 "ac": "protocollo"
 },
+"4939ee90482c": {
+"id": "4939ee90482c",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
+"d": 1798037439,
+"to": "Bitcoin’s January futures premium was just $71 before borrowing costs",
+"so": "JPMorgan Chase and Bank of America avoided higher surcharges. Bitcoin traders are watching whether dollar borrowing costs rise faster than the futures premium. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798038143
+},
 "4a0e3bff85c2": {
 "id": "4a0e3bff85c2",
 "s": "theblock",
@@ -3536,6 +3546,16 @@
 "lang": "en",
 "seen": 1797892342,
 "ac": "sicurezza"
+},
+"4fc10123b4c7": {
+"id": "4fc10123b4c7",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196942/inflazione-bitcoin-borse-analisi/",
+"d": 1798037418,
+"to": "L’inflazione è ancora forte negli States: giù Bitcoin e crypto, titubante il Nasdaq",
+"so": "PCE ancora alto, anche se tutto sommato secondo le previsioni. Ora in tanti si aspettano una Fed hawkish. L'articolo L’inflazione è ancora forte negli States: giù Bitcoin e crypto, titubante il Nasdaq proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798038143
 },
 "4fca75af44e0": {
 "id": "4fca75af44e0",
@@ -6548,6 +6568,16 @@
 "lang": "it",
 "seen": 1797868944
 },
+"9a48867c9b57": {
+"id": "9a48867c9b57",
+"s": "decrypt",
+"u": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+"d": 1798036453,
+"to": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+"so": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+"lang": "en",
+"seen": 1798038143
+},
 "9a9019d1633f": {
 "id": "9a9019d1633f",
 "s": "criptovaluta",
@@ -9351,6 +9381,16 @@
 "so": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected.",
 "lang": "en",
 "seen": 1797595023
+},
+"d85435d8cb4c": {
+"id": "d85435d8cb4c",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+"d": 1798037749,
+"to": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+"so": "",
+"lang": "en",
+"seen": 1798038143
 },
 "d85c0f89782c": {
 "id": "d85c0f89782c",
