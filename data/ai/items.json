@@ -1249,6 +1249,17 @@
 "seen": 1797953540,
 "ac": "bio"
 },
+"113e52f7f09e": {
+"id": "113e52f7f09e",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+"d": 1797983589,
+"to": "llm-anthropic 0.32",
+"so": "Release: llm-anthropic 0.32 Added models and 110 Tags: llm , anthropic , claude",
+"lang": "en",
+"seen": 1797985941,
+"ac": "strumenti"
+},
 "1165f9f4abf0": {
 "id": "1165f9f4abf0",
 "s": "ansa_tech",
@@ -2110,6 +2121,16 @@
 "t": "Rilascio Gemini Agent",
 "k": "rilascio"
 }
+},
+"1bf06950b690": {
+"id": "1bf06950b690",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+"d": 1797828900,
+"to": "Fetching and streaming user-provided URLs with safehttpx",
+"so": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.",
+"lang": "en",
+"seen": 1797985941
 },
 "1bfd07aab824": {
 "id": "1bfd07aab824",
@@ -15324,6 +15345,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"c68a595181fc": {
+"id": "c68a595181fc",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+"d": 1797983840,
+"to": "datasette-export-database 0.3a3",
+"so": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. 8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+"lang": "en",
+"seen": 1797985941,
+"ac": "strumenti"
+},
 "c6dacd8825f0": {
 "id": "c6dacd8825f0",
 "s": "guardian",
@@ -15407,6 +15439,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797946346
+},
+"c83d029d0007": {
+"id": "c83d029d0007",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12YTdQZUxhMC1qT1hSb3dUak9wTndQWkVKYUdXM0xNUXhReUxUZzluajVtcFpMZ2xXNUhWN3RPT0ExUlhvNGRQQ0JXV290bGtGaF80bFRCc1BJQkEtX1JmUms4UEpCTnB3RXoxZVBMb19oUER1dHlVellXb0Y1UQ?oc=5",
+"d": 1797977447,
+"to": "Le canzoni - Sault",
+"so": "",
+"lang": "it",
+"seen": 1797985941
 },
 "c847838caa6c": {
 "id": "c847838caa6c",

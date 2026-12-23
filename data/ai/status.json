@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 99,
+  "n": 98,
   "ok": true
  },
  "arstechnica": {
@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 74,
+  "n": 73,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 8,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 31,
+  "n": 32,
   "ok": true
  },
  "importai": {
