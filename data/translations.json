@@ -1490,6 +1490,7 @@
 "ee7a1e345a5303e0": "Uno studio di archiviazione computazionale richiede più di un modello di flusso eseguibile. I ricercatori devono decidere quali presupposti indagare, organizzare confronti, controllare gli effetti numerici e rivedere le domande come emergono risultati.",
 "ee9c54daba4fcc66": "I flussi di lavoro moderni AI richiedono l'accesso immediato ai dati operativi. All'inizio di quest'anno, Google Cloud ha annunciato Conversational Analytics in Google Data Cloud, portando agenti di dati autonomi e l'esplorazione del linguaggio naturale a AlloyDB per PostgreSQL, BigQuery, Cloud SQL (MySQL e PostgreSQL), Looker e Spanner.",
 "eed54d44c476fd3f": "Processo di formazione",
+"ef27351692e0fb2f": "Magnific Claude caso studio della piattaforma | Claude di Anthropic",
 "ef895c132938eb44": "Modelli di lingua veloce-peso lineare-time comprimere il contesto in uno stato di inferenza fisso $O(1)$, ma la formazione standard backpropagates in tutti i gettoni $L$, incorrendo $O(L)$ memoria di attivazione o multi-pass checkpointing.",
 "ef8ce27754dfe459": "ImmuneCoT: Imparare a ragionare l'immunità via privilegiata on-Policy autodistillazione",
 "efd46f1448fb6a98": "Audizione della sicurezza delle regole di uscita su una soglia di decisione",

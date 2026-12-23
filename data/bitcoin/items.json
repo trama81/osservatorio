@@ -1950,6 +1950,16 @@
 "lang": "en",
 "seen": 1797606164
 },
+"2a45d28e63a0": {
+"id": "2a45d28e63a0",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196858/depositare-crypto-bybit/",
+"d": 1798051020,
+"to": "Come depositare crypto su Bybit EU in pochi passi [Guida 2027]",
+"so": "Guida pratica su come depositare criptovalute su Bybit EU sia tramite modalità web desktop sia tramite l'applicazione per dispositivi mobili (iOS e Android). L'articolo Come depositare crypto su Bybit EU in pochi passi [Guida 2027] proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798052539
+},
 "2af515c6a192": {
 "id": "2af515c6a192",
 "s": "bitcoindev",
@@ -8203,6 +8213,17 @@
 "so": "The Goldilocks Proposal for BTC Quantum Proof SHRINCS required (all bc1z are “safe” on Q-day) (hashed) p256k1 standalone - 18 years battle-tested, cubic reduction is still a century per key cost No shady seed constants (ed448 > 521r1) No edge cases using Decaf448, easy to implement! 1 post - 1 participant Read full topic",
 "lang": "en",
 "seen": 1797733939,
+"ac": "sicurezza"
+},
+"b9dfd656710f": {
+"id": "b9dfd656710f",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
+"d": 1798052433,
+"to": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
+"so": "The model uses an earlier Bitcoin upgrade design, while Claude’s Zcash prototypes show how much larger shielded payment proofs could get. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798052539,
 "ac": "sicurezza"
 },
 "b9e3ba4701ca": {
