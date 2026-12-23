@@ -1079,6 +1079,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"0d1a18a64f2d": {
+"id": "0d1a18a64f2d",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTDQzMDhDanRUTTlnenA5NFgtRVB0eDkwdDZFWEk3UUNURlE5S0hlYkVSWXZwNzZXNDNGaklVLXR5R0szeENRdlU1NGcxRUE3Y0pHSVlqeHFJSHVhUkdaUEJxckZaYjBydE9fcTJwOEhSWlpidUJrWkdySFB4Vk54dXdrSQ?oc=5",
+"d": 1798059950,
+"to": "Cyberhacks are booming. Why isn't cyber funding higher?",
+"so": "",
+"lang": "en",
+"seen": 1798061551
+},
 "0d5f0719e6b2": {
 "id": "0d5f0719e6b2",
 "s": "github",
@@ -2457,17 +2467,6 @@
 "lang": "en",
 "seen": 1797598538,
 "ac": "robotica"
-},
-"1d0c151fefed": {
-"id": "1d0c151fefed",
-"s": "openai",
-"u": "https://openai.com/index/introducing-shirudo",
-"d": 1795468800,
-"to": "OpenAI and Cisco introduce Shirudo",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
 },
 "1d2e8521c9a7": {
 "id": "1d2e8521c9a7",
@@ -3863,6 +3862,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797931939
+},
+"2b9de90666c3": {
+"id": "2b9de90666c3",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFFJU2l5VE51SkZlRFhrdnlXZEZZSE1kVE1vUUFxczYwNFdVOXozb0lLb2RYdnB2bVhCdWdHYmY0YUhMUm1nZVF2UXkyb2pqOEQ4STVEaVAyczh5OTNJd0RqaENmUnR5Rl91azhwN214T3RmVXRHcXZGc2xIQXM3Qjd2bERZY0VfNXJXOWtxczFBVkZ2YXhEWkVfNXdSUkVw?oc=5",
+"d": 1798060970,
+"to": "Pro Rata Premium: 🔓 Breach economics",
+"so": "",
+"lang": "en",
+"seen": 1798061551
 },
 "2ba49f8a5284": {
 "id": "2ba49f8a5284",
@@ -7544,6 +7553,16 @@
 "lang": "en",
 "seen": 1797975146,
 "ac": "prodotti"
+},
+"560df22b599b": {
+"id": "560df22b599b",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDg2UWJmMk1uV0N3VUpRNnQ5OUpDcUZKZXlLRnBORUNILUVLVzBPd2h1OGowQlNGQU1rVl9LQjV0anR6U2htckI5UXllUUc3elZYd1BPVm9yRXVGbEJGOHRuMGx6STd2Sk9hRFlneUJpZUxlUGJTa3BjU0g1S2w2RG1QYUU2UEk?oc=5",
+"d": 1798059890,
+"to": "A health tech funder's holiday wish list",
+"so": "",
+"lang": "en",
+"seen": 1798061551
 },
 "560e7c8e9970": {
 "id": "560e7c8e9970",
@@ -16447,6 +16466,17 @@
 "seen": 1797967945,
 "ac": "sicurezza"
 },
+"c11cf3d64172": {
+"id": "c11cf3d64172",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjAwOEd5SHRiZkZEYkpvZmViZWVqVWxwTWtoOTNOa3R6T2hZbFFIek9pOUFib0tyODQ4S0h5ekRnNTR6YWZ5Mng1d1VQRkNNbHBiZl80dGRsRnBuZ1ZqYUxWX2JnTFZLXzVMWnR5S3RnSEhzcERsaExGemZ3aFk4c0tpb1h5c28?oc=5",
+"d": 1798059950,
+"to": "Autonomous military tech is ripe for dealmaking",
+"so": "",
+"lang": "en",
+"seen": 1798061551,
+"ac": "business"
+},
 "c158f1b969bf": {
 "id": "c158f1b969bf",
 "s": "axios",
@@ -18019,6 +18049,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "media"
+},
+"d42adcb803fc": {
+"id": "d42adcb803fc",
+"s": "hackernews",
+"u": "https://github.com/minimaxir/hacker-news-undocumented",
+"d": 1798031914,
+"to": "Undocumented Hacker News Features",
+"so": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 484 Comments: 148",
+"lang": "en",
+"seen": 1798061551
 },
 "d44017d0ca1c": {
 "id": "d44017d0ca1c",
@@ -20223,6 +20263,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"efacf5abf383": {
+"id": "efacf5abf383",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
+"d": 1798058871,
+"to": "Tools for building a golden library for all of mathematics",
+"so": "",
+"lang": "en",
+"seen": 1798061551,
+"ac": "matematica"
+},
 "efba5ad878b2": {
 "id": "efba5ad878b2",
 "s": "anthropic",
@@ -20914,17 +20965,6 @@
 "lang": "en",
 "seen": 1797903142,
 "ac": "modelli"
-},
-"f82e2058d3bb": {
-"id": "f82e2058d3bb",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-"d": 1795468500,
-"to": "Many languages, one common neural code",
-"so": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
 },
 "f8405211a140": {
 "id": "f8405211a140",

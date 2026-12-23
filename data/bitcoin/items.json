@@ -1154,6 +1154,16 @@
 "lang": "it",
 "seen": 1798032738
 },
+"1bd3f82b0f95": {
+"id": "1bd3f82b0f95",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+"d": 1798060367,
+"to": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+"so": "",
+"lang": "en",
+"seen": 1798061551
+},
 "1c023cd4d21f": {
 "id": "1c023cd4d21f",
 "s": "criptovaluta",
@@ -2399,6 +2409,16 @@
 "so": "La scheda previsionale su Venice (VVV) riunisce scenari di prezzo, supporti e resistenze, con i burn in aumento e le emissioni in calo. L'articolo Previsioni Venice (VVV): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"34d011b617f1": {
+"id": "34d011b617f1",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+"d": 1798060200,
+"to": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+"so": "Beaconchain’s Dec. 23 snapshot put the consolidation queue about 20% above full exits, with different implications for how much ETH becomes liquid. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798061551
 },
 "3558eb8f2181": {
 "id": "3558eb8f2181",
@@ -7517,6 +7537,22 @@
 "lang": "en",
 "seen": 1797593707
 },
+"a9d18c257bcc": {
+"id": "a9d18c257bcc",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196892/bitcoin-scadenza-opzioni-deribit-natale/",
+"d": 1798058220,
+"to": "Bitcoin, scadenza record delle opzioni Deribit a Natale: in gioco 9,2 miliardi di dollari",
+"so": "Natale si colora di opzioni Deribit: venerdì 25 dicembre scadono contratti su Bitcoin per 9,2 miliardi di dollari, mentre la paura sul mercato si raffredda. L'articolo Bitcoin, scadenza record delle opzioni Deribit a Natale: in gioco 9,2 miliardi di dollari proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798061551,
+"ac": "mercato",
+"ev": {
+"d": "2026-12-25",
+"t": "Scadenza opzioni Bitcoin su Deribit",
+"k": "scadenza"
+}
+},
 "aa123315d8e1": {
 "id": "aa123315d8e1",
 "s": "cryptoslate",
@@ -10702,6 +10738,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"ecd83ff9a3f1": {
+"id": "ecd83ff9a3f1",
+"s": "decrypt",
+"u": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+"d": 1798059663,
+"to": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+"so": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+"lang": "en",
+"seen": 1798061551
 },
 "ed0ff3d32ab0": {
 "id": "ed0ff3d32ab0",
