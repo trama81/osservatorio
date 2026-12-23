@@ -3217,6 +3217,17 @@
 "k": "lancio"
 }
 },
+"4c067aeabc10": {
+"id": "4c067aeabc10",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196894/cina-ban-mining-bitcoin-accessori/",
+"d": 1798024620,
+"to": "La Cina vuole un altro ban per il mining Bitcoin: stop a import e produzione di macchine ASIC",
+"so": "La Cina prepara una nuova stretta sul mining Bitcoin. Nel mirino macchinari ASIC, software e mining pool. L'articolo La Cina vuole un altro ban per il mining Bitcoin: stop a import e produzione di macchine ASIC proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798025548,
+"ac": "mining"
+},
 "4c5dec4d7485": {
 "id": "4c5dec4d7485",
 "s": "cryptoslate",
@@ -4836,6 +4847,16 @@
 "so": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
 "lang": "en",
 "seen": 1797593707
+},
+"75247adeab7b": {
+"id": "75247adeab7b",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEZ2bF85M25wQXBsWHBQWjZfTm14bHpRTTh1LUlKTXEtSURXdy1EZkl1Yldpa20wTjcyd3l0Z3BNUy1WZnJwWi1xSmc2R1ZoLXRCMDV6bFdlY0ljUGs0ekpCWWFnSnJzdjRGZTJ0WFJJUFd5LXlKZHpPVkVTeG90aUxrbzItWUJCQ1VqYmNZWjdTaGhBZEktZ2liZU1seWZ6Y1dPWWNacXk0a0pBOXfSAbMBQVVfeXFMT0xic3JKVnBab0l1QmUzQklmc21PRUNCTXRYOC1nbnBUdEMzcmEwT3lhaUI1ODBVZV9NOVVHWFV5dTNpcHZkdnQ0V1oxTllSY05XZEg0bWF6bkxVY25nRTN0dlFMeHhlbjdQU0ttajU1UUNRVm1EZWJEc3AydFN6b3piQVFRQXFvVjU4YV81SkN6RHpweGNwS0UwSzdSeGlpWmwyd1FQTlNYUm8tWUdodXd0eFE?oc=5",
+"d": 1798018457,
+"to": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+"so": "",
+"lang": "en",
+"seen": 1798025548
 },
 "7541aff91f9b": {
 "id": "7541aff91f9b",
@@ -8120,6 +8141,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c2d04a41028e": {
+"id": "c2d04a41028e",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlJLRk01dWhkUGtTS192bnRaNEdoUHdTV3JOZFFtcEZiT1pHTllWMk9BZEQ1SzZScWdEaDNDU1dzMUs3NzZDWEp1X1BvOFRiRVZQRC14cjBGRjUzV3VlaVJxMDI2YnFINlFPMU50clNfTGU4MGVhWDZITjVJNTFsS09FY3RMa2xkcW5WTWpQMGVCTy1JOHhzVHhyeW9nam1QbjJPQlFydWNVdUdqeDZZVmNYdjJDSFFH0gG-AUFVX3lxTE1ZaE9ieTNQNDVmcDh5VkpuWm1Hd25nN2ZXc3hlZlAwRExDclltX2RXTG04d01ZWkNzTXdpeUQ1OVpla3RXdWZQXzVuSnA0dVFmV1BqeVBLYU1JRVhqSDk2YXRKdmdvNVJVd1VYODVuQXM0ak9tQXNSYXJpY3NqbEFlY1dGcmJtM3NacjdBbHg0VTkwRzdkRjB1NmZFeFpEdktOVzFzUGxjUnYtSUlfLXBWX0RrVDBnM1UzQVdPTXc?oc=5",
+"d": 1798022405,
+"to": "Financial services giant Voya discloses data breach affecting advisors",
+"so": "",
+"lang": "en",
+"seen": 1798025548
+},
 "c345e473fdca": {
 "id": "c345e473fdca",
 "s": "lnd_rel",
@@ -8972,6 +9003,22 @@
 "lang": "en",
 "seen": 1797917542
 },
+"d59274c38868": {
+"id": "d59274c38868",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZUFoWksza1djaEIzcUpoWVVBMmhlVUN0XzlIMU1QMERCNl9sMzFUM1hJclA5QXpvUDI2aDFYT3poQkFVRGp2dVRkS0RudFFhdnhjZmU0NzFxX1pWbDNNTVk3ZVVzQldtdU1qdFBRME05OWttZUtxVEVaLVdYdHVWSFJfeE12R0ExZURaODBEQlM5QmFWMlZranVVY3AzSnlOcmRvS21YR0ZDLVZyZGV2QWpPdXVMMktELXdIanZ6SXF3UW8?oc=5",
+"d": 1798023930,
+"to": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+"so": "",
+"lang": "en",
+"seen": 1798025548,
+"ac": "mercato",
+"ev": {
+"d": "2026-12",
+"t": "Scadenza opzioni Bitcoin da 10,6 miliardi",
+"k": "scadenza"
+}
+},
 "d5942b39bff0": {
 "id": "d5942b39bff0",
 "s": "thn",
@@ -9401,6 +9448,27 @@
 "so": "A proposed validator vote would cover blocks with a qualifying proof and their verified ancestors, while new deposits would still need secure signatures and a live network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797593707
+},
+"dfcc1ee8efe0": {
+"id": "dfcc1ee8efe0",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798023600,
+"to": "How to survive a merry little crypto interrogation this Christmas",
+"so": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
+"lang": "en",
+"seen": 1798025548,
+"ac": "altro"
+},
+"dfdc7c5c1790": {
+"id": "dfdc7c5c1790",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
+"d": 1798025442,
+"to": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
+"so": "Variational Research projects more than $200 million in USDC deposits and liquidity, with new Omni accounts expected to settle on Arc first. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798025548
 },
 "dfee031c8b38": {
 "id": "dfee031c8b38",

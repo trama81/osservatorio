@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 77,
+  "n": 79,
   "ok": true
  },
  "darioamodei": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 100,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 63,
   "ok": true
  },
  "filippo": {
@@ -98,13 +98,13 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 25,
+  "n": 26,
   "ok": true
  },
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }

@@ -1293,6 +1293,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"1186b306659f": {
+"id": "1186b306659f",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTNzX1E5NlhVd25xUGVOcVJJVHBrbnZobUJPMEVzVkZwYTRDRWZPbW9xQThpOHFjalBDY0ExNXpwRWp3OUNGbHRfUWNrbmI5ZnFnbGhJLUo1bUtHRk1EcGExZ0dDZS02ZldyaU91MlJnQ0o2NXhnUXZqWGVmcXd2X2tLNVl5ajlHYzBpeVBjQkQ0bzdBejNOYjRlR2NFX0RWNTlHSkFOWmtfTjFnSmc?oc=5",
+"d": 1798024829,
+"to": "North Carolina's 2026 in 6 stories, from Canes to Roy Cooper",
+"so": "",
+"lang": "en",
+"seen": 1798025548
+},
 "118e2ad99456": {
 "id": "118e2ad99456",
 "s": "axios",
@@ -10343,6 +10353,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"80414d2a9dc8": {
+"id": "80414d2a9dc8",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVhwYklYWjBFcWkzbjJMMjlsSUNQanpNYkFKU0p3RXBySDUxY1RxUWliNHZBTjZLbERjWWpDOFhVenBDQWZ6cVBDb3ZyR1NTZ29XLUNoZ0IzV0hEdHNqNTZCQ3I0eEEwMmN0SFpHUVNqa2ktVm54UUpNLTlfQ0VmSnRrTVJTU0lfVnprVXBsdUw?oc=5",
+"d": 1798024806,
+"to": "Year in review: The 2026 stories that shaped Columbus",
+"so": "",
+"lang": "en",
+"seen": 1798025548
+},
 "8097b1cac576": {
 "id": "8097b1cac576",
 "s": "anthropic",
@@ -14478,6 +14498,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"b7f4bbc534f0": {
+"id": "b7f4bbc534f0",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41467-026-80810-3",
+"d": 1797984000,
+"to": "Beyond the training distribution: domain shift in protein machine learning",
+"so": "",
+"lang": "en",
+"seen": 1798025548,
+"ac": "bio"
+},
 "b805ed85c5d9": {
 "id": "b805ed85c5d9",
 "s": "guardian",
@@ -15838,6 +15869,16 @@
 "so": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 521 Comments: 260",
 "lang": "en",
 "seen": 1797598342
+},
+"c8a653ed2b5f": {
+"id": "c8a653ed2b5f",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWndPYWN1Nm43bUI2QVVIVmd2NXdlT3NlVms0c0U1bmtuTjZHNkNaRGlwdkkyb2FvWjZCbWFjYnNLaW5WLVczd2tHck1JSXVLLUw0ek1zdUNORjNEdHNqOTd2TjZMWFhkVFg0dDZQQ2pqU3ZuaGYtLUZoTnZXb1NkY2ZJQkUxaEIxSzUydWotQl9LX1pRbE91em1RaVM?oc=5",
+"d": 1798023611,
+"to": "'Twas the night: A 2026 Philly Christmas story",
+"so": "",
+"lang": "en",
+"seen": 1798025548
 },
 "c8bcd9c70f53": {
 "id": "c8bcd9c70f53",
