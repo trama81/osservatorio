@@ -682,6 +682,27 @@
 "lang": "it",
 "seen": 1797683539
 },
+"1671b71abb50": {
+"id": "1671b71abb50",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/corte-conti-con-spending-review-risparmi-attesi-32-miliardi-nel-2023_429a7282-dc2a-4ccc-90ba-eff17a6deb7a.html",
+"d": 1798015668,
+"to": "Corte Conti, con spending review risparmi attesi 32 miliardi nel 2023-28",
+"so": "Ma valori spesa protezione sociale doppi rispetto a media europea",
+"lang": "it",
+"seen": 1798016541,
+"ac": "macro"
+},
+"168a43d1908f": {
+"id": "168a43d1908f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-btp-bund-a-1047-punti_6fde088e-ac1a-4944-8f82-b20b51f00c2a.html",
+"d": 1798014634,
+"to": "Lo spread Btp-Bund a 104,7 punti",
+"so": "Il titolo italiano rende il 4,29%, quello tedesco il 3,24%",
+"lang": "it",
+"seen": 1798016541
+},
 "17db026a0636": {
 "id": "17db026a0636",
 "s": "ansa_economia",
@@ -2732,6 +2753,16 @@
 "lang": "it",
 "seen": 1797971543
 },
+"61ef00ac19c9": {
+"id": "61ef00ac19c9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/gli-usa-sbloccano-il-dossier-sparkle-via-libera-alla-cessione_e5d72fde-586a-41e0-bf9b-a78abda4e871.html",
+"d": 1798015349,
+"to": "Gli Usa sbloccano il dossier Sparkle, via libera alla cessione",
+"so": "L'Authority americana autorizza il passaggio delle licenze da Tim a Mef e Retelit",
+"lang": "it",
+"seen": 1798016541
+},
 "623036d08a9d": {
 "id": "623036d08a9d",
 "s": "ansa_economia",
@@ -4641,6 +4672,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"a8225d3e193b": {
+"id": "a8225d3e193b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/fattura-semplificata-iva-compilazione-limiti/1026840/",
+"d": 1798015235,
+"to": "Fattura semplificata Iva, quando si può emettere e quali dati inserire nel documento",
+"so": "Fattura semplificata IVA: regole, riferimenti normativi e istruzioni su come compilarla. Tutti i limiti di importo per regime ordinario e forfettario.",
+"lang": "it",
+"seen": 1798016541
+},
 "a8235a0b31c0": {
 "id": "a8235a0b31c0",
 "s": "ecb",
@@ -4890,6 +4931,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"afed3d7fb160": {
+"id": "afed3d7fb160",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Procedura-aperta-per-laffidamento-di-un-Accordo-Quadro-per-la-fornitura-di-PC-Desktop-e-monitor-e-servizi-connessi-per-le-Pubbliche-Amministrazioni-ID-3050-CIG-Lotto-1-BE6836C5B6-Lotto-2-BE6836D689-Lotto-3-BE6836E75C-Lotto-4-BE6836F82F-Lotto-5-BE6837/",
+"d": 1798014758,
+"to": "Procedura aperta per l’affidamento di un Accordo Quadro per la fornitura di PC Desktop e monitor e servizi connessi per le Pubbliche Amministrazioni – ID 3050 [CIG: Lotto 1 BE6836C5B6; Lotto 2 BE6836D689; Lotto 3 BE6836E75C; Lotto 4 BE6836F82F; Lotto 5 BE68370902]",
+"so": "",
+"lang": "it",
+"seen": 1798016541
 },
 "b06e19373c0b": {
 "id": "b06e19373c0b",
@@ -6234,6 +6285,17 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "fisco"
+},
+"e10ae5267eb0": {
+"id": "e10ae5267eb0",
+"s": "ivass",
+"u": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs859.pdf",
+"d": 1798014600,
+"to": "INDUSTRIA FÖRSÄKRINGSAKTIEBOLAG: polizza fideiussoria contraffatta [pdf, 124.4 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798016541,
+"ac": "tutela"
 },
 "e187b66562e1": {
 "id": "e187b66562e1",
