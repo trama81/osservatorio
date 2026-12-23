@@ -4235,17 +4235,6 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
-"3120537bb3c8": {
-"id": "3120537bb3c8",
-"s": "importai",
-"u": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-"d": 1795443077,
-"to": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-"so": "Could the scientific method be emergent?",
-"lang": "en",
-"seen": 1797603434,
-"ac": "scienza"
-},
 "313abc6b9995": {
 "id": "313abc6b9995",
 "s": "latentspace",
@@ -9731,6 +9720,17 @@
 "seen": 1797841939,
 "ac": "business"
 },
+"749cb84cb7c6": {
+"id": "749cb84cb7c6",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEl6UkxhT0lJcnpLX2R1NUVuRlBvMjB1N0s3TXdCQS1hNGhSaERtQzRVNkNQcFh0SkRLX3E3N1FpV2JxcGd3bDJQX2ZZSG1RaVZ5bnIwdzZjMzBnZmYzcVdRNldzRWczd2JOR1MyYzNhMXdwM0tqc2FoZDMzZlZ0ZVRTTjdDVmp0VE9pQ0tn?oc=5",
+"d": 1797881472,
+"to": "Structured outputs on later models",
+"so": "",
+"lang": "en",
+"seen": 1798036345,
+"ac": "strumenti"
+},
 "74ab684e386f": {
 "id": "74ab684e386f",
 "s": "hfpapers",
@@ -13462,17 +13462,6 @@
 "seen": 1797676337,
 "ac": "ricerca"
 },
-"a436e4c384e3": {
-"id": "a436e4c384e3",
-"s": "importai",
-"u": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
-"d": 1795443077,
-"to": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
-"so": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement benchmark:…AscendGYM will help China do its own form of RSI…Researchers with the Shenzhen Loop Area Institute, a Chinese research…",
-"lang": "en",
-"seen": 1797598538,
-"ac": "ricerca"
-},
 "a43ac95337ba": {
 "id": "a43ac95337ba",
 "s": "hfpapers",
@@ -16282,6 +16271,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c5e4bf32dd31": {
+"id": "c5e4bf32dd31",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYXpUX3ZueFIzbVh5VlAyUG9ndTF5U1JsYUhwbU5YbmMxdi1RMG9FMXlBQmswLVZsMUpKT3MzVGN3aUxnYUhtMnFvWFlpbER0NFZwUGMwa0MtYkh3RXFWdndPN1VMZVg0VGk4cFh5VGE3T004cEFERlJlcXBNT2RjUHdZcS1fRU5Cd2hWT28yelJSclVGNDZSRWlWLXZzWmdwcFVib1hrVGtXalViU0VBSFFOYjA?oc=5",
+"d": 1798034995,
+"to": "Seattle's year of big wins, big losses and big changes",
+"so": "",
+"lang": "en",
+"seen": 1798036345
 },
 "c5fd64b3a366": {
 "id": "c5fd64b3a366",

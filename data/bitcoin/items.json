@@ -673,6 +673,16 @@
 "seen": 1797971543,
 "ac": "etf"
 },
+"10651af1d4eb": {
+"id": "10651af1d4eb",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0FLam1ubXJycVVyOVQ0d0MtbDJaTmdfR0RSQ3lMcnZqY3E4aWUyLURBUU1fRGUxUzdob1RPMkowMU04ZkF2SENnVTZ6THBSQXJLdzVfRjd0aGdJLUU2TTZRY1JnUVVCeHpaaXhYSmFFT0daQmItdXg5dEtzcjExckpHOEp6Q2kxS0pWR0lJaV83N1BnR2FyakRNN1U4S0E?oc=5",
+"d": 1797525505,
+"to": "PHP fixes two critical RCE flaws in Apache mod_php",
+"so": "",
+"lang": "en",
+"seen": 1798036345
+},
 "1144481dc599": {
 "id": "1144481dc599",
 "s": "esma",
@@ -4682,17 +4692,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
-},
-"6e1f328535b7": {
-"id": "6e1f328535b7",
-"s": "glassnode",
-"u": "https://research.glassnode.com/btc-market-pulse-week-48-2026/",
-"d": 1795443472,
-"to": "BTC Market Pulse: Week 48",
-"so": "Bitcoin trades near $63k on Monday after a weekly slide of about 6%. Leverage was flushed and ETF outflows hit the heaviest since July, while short-term holders sit at a deep loss and momentum stays oversold.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mercato"
 },
 "6f07278d24b7": {
 "id": "6f07278d24b7",
@@ -9613,6 +9612,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"de8e20b25b52": {
+"id": "de8e20b25b52",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3U2NXljMEJwMjNWWDZlbVhDVFUtZWgwZXd0MW54TEM2YmNfQWZqMmVwVEpxX3hRRkR1X1lKdXczSktGeU5Pa1BlZjBEcDc2MGJ0dVREQ19ET3NmMzJtOXBFWDViSWN1MFFEeXk5S2ZGX1V2aXZzQXBoYWJMVjNtNTVGbWVEWmZ1ZzRJcTFvaFVXY04yS3lBLUR3dkZoanVsSGNWX2xabGJ6VjBJeDlHbmEtZ9IBuAFBVV95cUxQVEYwT2E4UnZKWjBlS1B0YUtRYTdRV0FPb1NYSkNPV0dRNzJxVkpNa1d3WGZDaXNFMWNFLXhHSURVUGV2SFhTWjVPa3hJNmFVVmljTDJfYU5qZWt2YTlYU2w0ZlF2S3BxQmZvU0VCeVpjYXRUVnUyczdpTWxzX1pUNlpQa2JNalVlMjN5bkg0UE1NdDZXUVI5eGNPQWRfVWdHTktrd0U0ejZIdHhrR3lEVjM5bF9FUzIx?oc=5",
+"d": 1798027756,
+"to": "Prep for 10 CompTIA certifications for under $20 in this course deal",
+"so": "",
+"lang": "en",
+"seen": 1798036345
 },
 "df12d1a5e2cf": {
 "id": "df12d1a5e2cf",
