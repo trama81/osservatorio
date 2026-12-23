@@ -1030,6 +1030,7 @@
 "ad6fbe6955321359": "L'attenzione causale rende la generazione efficiente calcolando ogni chiave una volta, dal suo contesto sinistro, e riutilizzandola da una cache KV congelata. Ma la causalità limita solo la query ad ogni passo, non la cache che legge: una chiave precedente può assorbire il suo contesto giusto, i gettoni osservati dopo di esso fino alla query corrente.",
 "adda20903d5e15cd": "Come Intentful utilizza punti per rendere più tempo per la crescita",
 "addf14f4d11e9907": "AI Cancellazione atterra $32M per individuare i ritardi di costruzione",
+"ae51b17edff0a16c": "Modificare il modello, lo sforzo e le impostazioni di pensiero | Claude Help Center",
 "ae5aeb1a66fe5138": "Interruttore di luce a dimmer: Vladimir troy di NVIDIA e warren barkley su data center che funzionano con la griglia",
 "ae9bb947c1f1c1d8": "Gli investitori 40 e oltre compongono circa l'80% delle partecipazioni di cripto in Corea.",
 "aec9e82fc552e272": "Avere Claude trovare i codici di verifica sui piani del Team",

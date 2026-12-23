@@ -2660,6 +2660,17 @@
 "seen": 1797681748,
 "ac": "investimenti"
 },
+"5f37fd38a1f9": {
+"id": "5f37fd38a1f9",
+"s": "ivass",
+"u": "https://www.ivass.it/cyber/siti-abusivi/ordini-di-cessazione/documenti/2026/0286749/index.html?com.dotmarketing.htmlpage.language=1",
+"d": 1798017540,
+"to": "Ordine n. 0286749 del 23 dicembre 2026",
+"so": "Ordine di cessazione dell'attività di intermediazione assicurativa abusiva svolta attraverso i siti internet www.assirofessional.it e assirofessional.it",
+"lang": "it",
+"seen": 1798018344,
+"ac": "tutela"
+},
 "5f72cdb860ef": {
 "id": "5f72cdb860ef",
 "s": "inps",
@@ -3839,6 +3850,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539,
+"ac": "tutela"
+},
+"8a2c98487917": {
+"id": "8a2c98487917",
+"s": "ivass",
+"u": "https://www.ivass.it/cyber/siti-abusivi/ordini-di-cessazione/documenti/2026/0286750/index.html?com.dotmarketing.htmlpage.language=1",
+"d": 1798017780,
+"to": "Ordine n. 0286750 del 23 dicembre 2026",
+"so": "Ordine di cessazione dell'attività di intermediazione assicurativa abusiva svolta attraverso i siti internet www.breve.unipolsaiassitirreno.it e breve.unipolsaiassitirreno.it",
+"lang": "it",
+"seen": 1798018344,
 "ac": "tutela"
 },
 "8a6e73a16407": {
@@ -5639,6 +5661,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "altro"
+},
+"c936821a4551": {
+"id": "c936821a4551",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/antitrust-intesa-restrittiva-concorrenza-sui-farmaci-sulle-patologie-oftalmiche_51fe4b81-41d5-4f0e-802b-bdb981852618.html",
+"d": 1798016500,
+"to": "Antitrust, intesa restrittiva concorrenza sui farmaci sulle patologie oftalmiche",
+"so": "Tra Samsung e Biogen, e Genentech e Novartis, finalizzata alla ripartizione dei mercati",
+"lang": "it",
+"seen": 1798018344
 },
 "c95e5ddfa624": {
 "id": "c95e5ddfa624",

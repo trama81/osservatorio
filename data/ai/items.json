@@ -2457,6 +2457,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"1f2a872a86ba": {
+"id": "1f2a872a86ba",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51016411",
+"d": 1797985683,
+"to": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+"so": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed.",
+"lang": "en",
+"seen": 1798018344,
+"ac": "sicurezza"
+},
 "1f345144a9e4": {
 "id": "1f345144a9e4",
 "s": "guardian",
@@ -13944,6 +13955,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"b23259d8beeb": {
+"id": "b23259d8beeb",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcmJhSGxycHBpM25yWlpiOTF2Zm9Ua1BQbTZ1T2pQNFI3R1lzUHBMMTNYMnJNbFNOVXpWSGhMbVJlUmJ4bFVBRGpIYnVnSzZGd0tmVF80bVVCeWFBUWhlSWd1T3h4a2c1VFJFVFdaQlB5LTlDR2JVcGsxOG5kbmlMMVQycm0xa3FkX1VRT0RTUS1FVVVBaWt1dW1HZGs1aGtMNFdSeEk2ckdSb3B3c3hGcGdYbDJ3UFB4cUFtX3FKYU5NT1g5WU9CelVEcTJ2Z0ZWR3dNN3ZkU0lvRDhQR3A3THQwUE0yanh0YnVFdWRQWkZYVWl3VmhxaTJZaDQ1N3lmc1RCOdIBigJBVV95cUxNYm5oSUgyZWFvblU0b3VvNkxRU2Z5QjJaX2tDMEY3OUxTdkZTc1lfUzdsdGtnRFhubUpvVVowSS1iR1RISVowNmkxbWVOZURXVC1TaW1uUUhMWS04TXJfU2M5TnVHblRsQ1NLbmc5S2ExOTlnTGc0dWcyUUEyOWhNSHhRM1lyZzJ6VDBpenJQUXRhZHM2WVFMNk16ZFFSd2w0OWhHYTI4MGEyamNBNERzejVoSS1vVkhvQVQxZlIwUENkc1YxT0hSSFVXTHUzT0pVZVhtLWtCUExraVVfTFJZUTBacW5mM2M0Y2I3VmpnYlBaZkhSOHExcnJMOWcxS1FzTE52eHVWcWNsZw?oc=5",
+"d": 1798017360,
+"to": "Int (tributaristi), 'nel 2027 nuovo iter formativo sull'intelligenza artificiale'",
+"so": "",
+"lang": "it",
+"seen": 1798018344,
+"ac": "societa"
+},
 "b25cf17518b7": {
 "id": "b25cf17518b7",
 "s": "github",
@@ -15461,6 +15483,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797656539
+},
+"c4cf84b4fe62": {
+"id": "c4cf84b4fe62",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3JyR3RiamhkS3VuaEJTa3JTd25xbVp4a2d3YUxXZ0xMbmVZaG9uc1dxanRQamNJLUZ0ZVdqcHdpUGRaZTZoQ3VvTjJXT3gzV2xrM1VTRkhGR0VqNE9DUWF6cVNIMm9TeS1iUjZmMGtHTF83T3BaaXBIdDBBQkhfUHZZZ3JPLTFIMHJXR0xPaEhmR3V2bDZZ?oc=5",
+"d": 1797886414,
+"to": "Change the model, effort, and thinking settings | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798018344
 },
 "c4e356220cfd": {
 "id": "c4e356220cfd",
