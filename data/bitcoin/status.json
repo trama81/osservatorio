@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 28,
+  "n": 32,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 90,
+  "n": 88,
   "ok": true
  },
  "cointelegraph": {
@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 10,
   "ok": true
  },
  "core_rel": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": 1798030941,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 40,
+  "ok": true
  },
  "cryptoslate": {
   "down": null,
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 52,
+  "n": 51,
   "ok": true
  },
  "fidelity": {

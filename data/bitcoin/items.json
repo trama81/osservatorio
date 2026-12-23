@@ -138,6 +138,16 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"04be8b267edb": {
+"id": "04be8b267edb",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNG15Y1hnWHlQN2t6RnhsMEJqMWg4S0RTQWd2dDZyTTh0a1FBNFhxTEpKdnBmOGhwUXIyWU1FTkJsS2EwTXdibVVFTHhVVnFmSzJ3NE53Sm0wX1V6eG5BNHhsdVNCbWI2dGREZ3lnRllNcHJIeWtZSTRDdG51VnM0Y19SZ2tXdDBLcXlRbG53VE1YVk9tcFhFUjdwWmdsT3czLWhhZEpjV3EzWURBWFdr?oc=5",
+"d": 1797457060,
+"to": "Hostelworld data breach exposes guest bookings, contact details",
+"so": "",
+"lang": "en",
+"seen": 1798032738
+},
 "04d0fe9cb8a2": {
 "id": "04d0fe9cb8a2",
 "s": "btcmag",
@@ -1039,6 +1049,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1a4bf0b8b5f7": {
+"id": "1a4bf0b8b5f7",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmtIR2lJbGlQQ0VzOXF0WUF4bl90RUR3UDJUUGJYYnhOR3E2enc3bVdJSVNFYUZtbmZZSnIyc0VEQmQ4ZXhhaHpGMU52T3pld0hFU2lzd2N5cHM3VkE3UVpWMnVrVG8tNTRESWxpLVZuaC1JSEJPSHFTb21qdUVaWFVsN1ljVHlEMXE1NTlXc2xOa3Q4Y2U1d0hERi1VVjFBTzJXMnRaMWdSQ3NCVElJ?oc=5",
+"d": 1797825234,
+"to": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+"so": "",
+"lang": "en",
+"seen": 1798032738
+},
 "1aab87282378": {
 "id": "1aab87282378",
 "s": "coindesk",
@@ -1102,6 +1122,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"1bcf49cbeee6": {
+"id": "1bcf49cbeee6",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196827/arthur-hayes-torna-bullish-fed-rally-crypto/",
+"d": 1798031400,
+"to": "Arthur Hayes torna bullish per i prossimi 3 mesi | Fed potrebbe innescare un nuovo rally crypto",
+"so": "Arthur Hayes vede una finestra rialzista nel settore crypto per i prossimi tre mesi. I dati on-chain mostrano nuovi acquisti nel comparto altcoin. L'articolo Arthur Hayes torna bullish per i prossimi 3 mesi | Fed potrebbe innescare un nuovo rally crypto proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798032738
 },
 "1c1da06771b3": {
 "id": "1c1da06771b3",
@@ -3434,6 +3464,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797616039
+},
+"4f743fc3ef83": {
+"id": "4f743fc3ef83",
+"s": "decrypt",
+"u": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+"d": 1798031786,
+"to": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+"so": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+"lang": "en",
+"seen": 1798032738
 },
 "4f89d3c9719b": {
 "id": "4f89d3c9719b",
@@ -7035,6 +7075,16 @@
 "seen": 1797593707,
 "ac": "governance"
 },
+"a77292603703": {
+"id": "a77292603703",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUFRsUVhEbHB3SE9MUDc0dVQ5YWt1dnhUSWFpVU5ETG1lSk1NdUNyNEY5dkhrSVNZV2czVmUwcGdGaHdreWJmaDJwcTNYLTN1WHFDNFVoOGVVeGRUZHdiM0lsc2VxQWYtOGl1U01adHAyWWxqTUw0TkhJZGFTMFlMS1o3cEQ4YmdvRVVyTWZwcUVzRDNkdkNpcmYtcFA5YUFRbnpjSjZRamZ2dlBYVVE5SW92a3pzZElNOXJqRjY0TFlRa1Q5eEFob0lVR1lveGs?oc=5",
+"d": 1798024489,
+"to": "Consob, giro di vite sui siti finanziari abusivi: 400 oscuramenti nel 2026, il 24% in più del 2025",
+"so": "",
+"lang": "it",
+"seen": 1798032738
+},
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
 "s": "coindesk",
@@ -7802,6 +7852,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797957142
+},
+"b988450ae807": {
+"id": "b988450ae807",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZW5URGVmYW9lSmZZWjNTcml3SW4tTHdCdVFLUWdONWh0S0VkNGRPNE9kbHR0S2Q4ME5pdHlVYkVaWE91NmFXYnMyOVN2UUxqY1lFZUpEekxOZDZ1VllneVpPbnJ0c3NIQWdrQ3h1OXYxV2FqWVF3UFRmc3FvbGhxODBWUVBEdVdwdG0ta3h3QW1GLTFNbEJiaW5YOENIUdIBowFBVV95cUxPRDFIS0otOGs4QmFlNm4wR3ZxYnIyUmxsMGxoLWpKX0luS3FHM1RvSVhJNjVIbVdacUlVSWd6NDJsUGx0SV9VYjEtRUEtNFJqNEpXYXNleTRuTjUwQjBtYlZRTXFGVmxrV2ZNNkxZMUsyTTRPQkNYOW53dFdrOENsTVpLZmp0UDFNcGtGaGZheFU4TW96a0tMQkxLUHYxeU53eS13?oc=5",
+"d": 1797966441,
+"to": "Get 2TB of encrypted cloud storage for life at $54.97",
+"so": "",
+"lang": "en",
+"seen": 1798032738
 },
 "b9c1b222c6e1": {
 "id": "b9c1b222c6e1",
@@ -10276,6 +10336,16 @@
 "lang": "en",
 "seen": 1797798739
 },
+"f04e2ef8f6ac": {
+"id": "f04e2ef8f6ac",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
+"d": 1797693992,
+"to": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+"so": "",
+"lang": "en",
+"seen": 1798032738
+},
 "f0a4309c33aa": {
 "id": "f0a4309c33aa",
 "s": "esma",
@@ -10403,6 +10473,16 @@
 "lang": "en",
 "seen": 1797858146,
 "ac": "mercato"
+},
+"f38dcccd1509": {
+"id": "f38dcccd1509",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFgzU0tsS1NxdUtjRFpXeXczUllpd1k5NFZVX3R2djc1UzM1eVZNTnNxay1QSko4LXBNd1FpeWcwQlNZdE96MUlrS09PRVc5QkE5Y2I3S1hxZVhxMGdwQUc4RVVHY2dTTU5hUHFqd052NEFBU1djVUxtM0FRNXNvS2pYUWdsbVd3MnNDUndwaXRMT2trdDExbm9mV0dlejdKYjNRS9IBqgFBVV95cUxQT1o2Y1N0eGZYdWdTc3RrSG9wcDNLRUwyQVREUV9McC1Ic0RKVlpOZkx2N2hiUFpyV3VTREpZRUxOazFlMXEzVHhjRXM4eGEyN2pwOHJjZ2luYld2UEVRQmMxUFd1UUZ3X2ZwdW5sdTJjNzhTVkpxU2ZzMDE5dDVwelF2THlnR0dVd0ZXLUQ5eS0wQjhaMkhPaHFQRGxZTnhiRkNPaGdxTzNRQQ?oc=5",
+"d": 1797513888,
+"to": "TikTok fined $2 bilion in Europe over addictive design",
+"so": "",
+"lang": "en",
+"seen": 1798032738
 },
 "f3ca68c4d2a0": {
 "id": "f3ca68c4d2a0",
