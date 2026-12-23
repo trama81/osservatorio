@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 83,
+  "n": 84,
   "ok": true
  },
  "darioamodei": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 79,
+  "n": 80,
   "ok": true
  },
  "simonw": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }
