@@ -3208,7 +3208,8 @@
 "to": "Bitcoin’s January futures premium was just $71 before borrowing costs",
 "so": "JPMorgan Chase and Bank of America avoided higher surcharges. Bitcoin traders are watching whether dollar borrowing costs rise faster than the futures premium. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1798038143
+"seen": 1798038143,
+"ac": "mercato"
 },
 "4a0e3bff85c2": {
 "id": "4a0e3bff85c2",
@@ -3555,7 +3556,8 @@
 "to": "L’inflazione è ancora forte negli States: giù Bitcoin e crypto, titubante il Nasdaq",
 "so": "PCE ancora alto, anche se tutto sommato secondo le previsioni. Ora in tanti si aspettano una Fed hawkish. L'articolo L’inflazione è ancora forte negli States: giù Bitcoin e crypto, titubante il Nasdaq proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1798038143
+"seen": 1798038143,
+"ac": "macro"
 },
 "4fca75af44e0": {
 "id": "4fca75af44e0",
@@ -7401,6 +7403,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"aefd1fcf4ffe": {
+"id": "aefd1fcf4ffe",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQmRPQ1h1Y1A1dWhRUTJDc0RaQmhIU09PN25pSlk3b0NXUXVJTHR2akRwVExOOFRPVXNfQy01YjdUcm4waXZOblFSS1c0VWhUZnh0RHNxT1g1cUlTdUJ2TVViUE1JQml4bGkweE1aa2JDd1FkSm1QZkJB?oc=5",
+"d": 1798039018,
+"to": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
+"so": "",
+"lang": "en",
+"seen": 1798039943,
+"ac": "sicurezza"
 },
 "af8357d81de8": {
 "id": "af8357d81de8",

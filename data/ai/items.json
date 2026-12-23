@@ -1302,6 +1302,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"10e56e1a61e7": {
+"id": "10e56e1a61e7",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzdiMXUyMjJSNWltY0JxVTFtcnlmZlVrZGVhTkZoNHNObnVmME1ldGZ0NzZIMXl0VUxreHVrMDZ5SlhLMmJiNWhfUnRjSUFmeHdod3NFRlRhQUYxeFo4VlZVM1I4MkNUNHhVYVhmelZHd3J5OE96UjF3dDJ1OWZlTXE4aTlnRWdyajRRYXgzNnZoZXZmbHBITTZLN1Bfd1lpMnh0LUUwSlF4ZDA2YmZuZFg1SEEtdw?oc=5",
+"d": 1797970196,
+"to": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
+"so": "",
+"lang": "en",
+"seen": 1798039943
+},
 "112281aa07ed": {
 "id": "112281aa07ed",
 "s": "anthropic",
@@ -3033,7 +3043,8 @@
 "to": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
 "so": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
 "lang": "en",
-"seen": 1798038143
+"seen": 1798038143,
+"ac": "strumenti"
 },
 "22e9eef58145": {
 "id": "22e9eef58145",
@@ -6682,6 +6693,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"4e9583a138c3": {
+"id": "4e9583a138c3",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGNnUFUzM0Z4bmJxenk4dW5jYkZQZzNSTTBBZy1EQk9oaXFFQk82ZW1wSEQwWWtvN0xtX0FwWi1jY0c5clpLVWpicEdjb0JsN0RfRmg4NTdBUG5wUFdpUnJTb2pLWEdfU1BZZVcwa0dNRW9xaGE4cllCcmRJMFNzMHhSVnFwMTZZczBhaXE0d1FhS3ZCNlFxUS1lenFNcjV0MUJDWEhmQTVMTE8zUy1UU05KbTQ2WTBnVDd6RGdXdmVfU2ROVWpfLW9GN1Jpb09aX3huOXFJVEI4T09iRzVDQVVQZkpMVlNnWnfSAe8BQVVfeXFMTWVrYkdoSlhDdW1fZkc2YVNDemFBUWQ1VFhwU2IxMDZRa3l5MXp1UW9LSk9XakFOSW9Ra3p6WUg1VHYtT3ByUXFOc2Z1elZsVW9vdExEd0JtbENZdHRmV283T0NVQlM1QzdybWhRWXFfQ0lWS1B0LWNCXzFPMFZNYVlBaDlaTUpONUZ3UGNjZElRZzZLU3BTN0I2WkNGa1NtdlZCVUlRbWFVX3FMWlpDdkJILUZjZnJPWEJENl93eWpmelNsX1hUMVo3OXBoOVp5Wk82dFpwZU5lc1NEeHpiNURiNW9JTWdYNWMtMU5EcDA?oc=5",
+"d": 1798039380,
+"to": "Trenord fa la Tac ai treni con laser e intelligenza artificiale",
+"so": "",
+"lang": "it",
+"seen": 1798039943,
+"ac": "prodotti"
 },
 "4edfc664619f": {
 "id": "4edfc664619f",
@@ -11115,6 +11137,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"83dab9f91e87": {
+"id": "83dab9f91e87",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQR2M3Zl95bTZscW0ydlNnSDl1UHliM2JHdEUwQmIzWmFURk9TM2JIc1R3SDdkb3dibmRtUE1rQ1g5OUpDaDNjZHpmTmxJSjhlZE82cXFlWDlCZzNqR2lFV2Z3dFRDY3p4LVpaY21vaHZDeEhVT0g4WXVqcVlmRjBhUmF1NklyYTdvRVhpTVFBUUJCRWxZZ0R3dkZHUmFxNFAtb2JFbVFZNTVTNzN0c2w0OUlDUVREaDA2eGJCejlGVGVFOHFkamdPdV94SXR4R1c5SG1EZlNNT2oyNTFBdlF3UzJHMHNheXhnaUpJdDVpVVg?oc=5",
+"d": 1798038600,
+"to": "Reale Group, primo Comitato paritetico sull'Ia nel settore assicurativo",
+"so": "",
+"lang": "it",
+"seen": 1798039943
+},
 "840b3bf8950b": {
 "id": "840b3bf8950b",
 "s": "hfpapers",
@@ -11299,7 +11331,8 @@
 "to": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
 "so": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy.",
 "lang": "en",
-"seen": 1798038143
+"seen": 1798038143,
+"ac": "business"
 },
 "87aec0170444": {
 "id": "87aec0170444",
@@ -12781,6 +12814,16 @@
 "lang": "en",
 "seen": 1797872540,
 "ac": "sicurezza"
+},
+"9bc1f847957d": {
+"id": "9bc1f847957d",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5",
+"d": 1798038780,
+"to": "France changes 2027 presidential election dates",
+"so": "",
+"lang": "en",
+"seen": 1798039943
 },
 "9be5e8e9f3cc": {
 "id": "9be5e8e9f3cc",
@@ -14284,6 +14327,16 @@
 "seen": 1797877939,
 "ac": "societa"
 },
+"add8f29f69c6": {
+"id": "add8f29f69c6",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHR5Qy1QXzZMaTFuX29vZXVfOVpva0hOOURlNVAySk1EaGc1d1V1N1I3ZlVvaFNobVZMSjdXTUl5TUNRRFRhSDZrWU9nNmNPcFV6dDhYNEZyY0xzal91RFcyd0JFLUVXc2tFOTZSaU1ncDBNdk01bTlOYkM3SUstTTF4N1k0RTdFNE5ENTlB?oc=5",
+"d": 1798038973,
+"to": "Chicago's biggest news stories of 2026",
+"so": "",
+"lang": "en",
+"seen": 1798039943
+},
 "ae0a19c6982b": {
 "id": "ae0a19c6982b",
 "s": "hfpapers",
@@ -14952,6 +15005,16 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "policy"
+},
+"b5b280070d87": {
+"id": "b5b280070d87",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUVdqanBySmEwcElhME9ZdFZlTVJTS0xjWUJwdzBvQUJBZGgtcFpndnlDQVVUbDdzM0FEZUExNGRoal9KckQtbjR6bUU2bkVhLVRKRXIyN0licUo2dWdUb3hqVlVNeTlnQkFLRTZ0dTk4TUFjNnI0ZGFDS2hhbVMtMEdId2pjSGpnZkUwV1pSUXRPRzZhZGJoaDRSVjdlMzhvRTlwREVkWFJHS0xQRnJaTFB5eFdDV2VUbG85WEp4THk0RjI2dE55elhJLUgyVkh0N3dQUXNlV0U5bW1aS0tUcHpUUm1qaFJ3cHkwNjFIV2ZSMWFyUkF4ZFZuQ1pOeUY2Q0h4MHB4XzdCS3dFZk9uemJn0gGXAkFVX3lxTE91LWxaUFVLb0xYMDhUT3h5RWNRcElHeXpKWF9JcUxHbkVQOHNBT2o1cFFsN3RQVTBHZlU0Z1pkODJSOTMwRmpCbkRXbDJzRnhJVmFFX3g3cGg5ZUlidThnRTJtbWYxdFBKZWRYckZ1dkhjajRqYk1YUERKNkZIbWh5VnlFaVB6RzZWWFpTdTc2ek95SDFQbjAzRDRvckY1bWxON1lHbUJSdzFQaFNEeDctNV9RdFh3RHNtSE0xdGUtbXhfa0lWZ00zOG51WGNWLS1Cc3VkOGh0M1BlWlpiQU5WQ0ZoSEVSNXE5TU54ZUZUX1R1VDRHS180Sm9aM1A3c0wweUhUeFRKSlhpZDdfYWlsZ3pZMlNXaw?oc=5",
+"d": 1798038540,
+"to": "Toyota aumenta la produzione globale 2027 del 3% a 10 milioni di veicoli",
+"so": "",
+"lang": "it",
+"seen": 1798039943
 },
 "b5bd8a025f35": {
 "id": "b5bd8a025f35",
@@ -17732,6 +17795,16 @@
 "lang": "en",
 "seen": 1798009340
 },
+"d83e0098e139": {
+"id": "d83e0098e139",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZy1ROC1BZjNmRXJiUERlR052bW9TdUxhUEhUd2k4a2hvT0ExVlpjN0tacFhTOXdfOTRQNlhDaWQ2N05mRkxBTXQwM21RbGRpZ0RrMXd3RF9laEdsY1pHX0ZxZER5czJ0SmRRYmNtNk5sYU0yMmttT0U0MGhVZXFqUHdMMmU?oc=5",
+"d": 1797643630,
+"to": "Delete or rename a conversation | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798039943
+},
 "d84e81e695cd": {
 "id": "d84e81e695cd",
 "s": "axios",
@@ -18023,7 +18096,8 @@
 "to": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
 "so": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
 "lang": "en",
-"seen": 1798038143
+"seen": 1798038143,
+"ac": "altro"
 },
 "db86eb5787e1": {
 "id": "db86eb5787e1",
