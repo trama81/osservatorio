@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 31,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 83,
+  "n": 82,
   "ok": true
  },
  "cointelegraph": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": 1798047143,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 40,
+  "ok": true
  },
  "cryptoslate": {
   "down": null,
@@ -84,10 +84,10 @@
   "ok": true
  },
  "decrypt": {
-  "down": null,
-  "err": null,
-  "n": 36,
-  "ok": true
+  "down": 1798050737,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "delving": {
   "down": null,
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 50,
+  "n": 51,
   "ok": true
  },
  "fidelity": {

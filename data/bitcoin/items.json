@@ -3269,6 +3269,16 @@
 "seen": 1798038143,
 "ac": "mercato"
 },
+"4947ed98d761": {
+"id": "4947ed98d761",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196983/one-ondo-collaborazione-etf/",
+"d": 1798048260,
+"to": "Ondo: collaborazione con il gigante giapponese degli ETF One per tokenizzare gli asset",
+"so": "Si parla di accelerare l'adozione degli asset finanziari tokenizzati sul mercato nipponico, anche per gli stranieri. L'articolo Ondo: collaborazione con il gigante giapponese degli ETF One per tokenizzare gli asset proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798050737
+},
 "4a0e3bff85c2": {
 "id": "4a0e3bff85c2",
 "s": "theblock",
@@ -5751,6 +5761,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"83ffac5a8b80": {
+"id": "83ffac5a8b80",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bitcoins-cryptographic-future-preserving-cypherpunk-principles-in-an-age-of-uncertainty-preparing-for-threats-without-sacrificing-privacy-sovereignty-or-independent-verification/3994",
+"d": 1798050306,
+"to": "Bitcoin's Cryptographic Future: Preserving Cypherpunk Principles in an Age of Uncertainty Preparing for threats without sacrificing privacy, sovereignty or independent verification",
+"so": "Hi all, I’ve been a longtime lurker on Delving and have always been hesitant to post. But I thought maybe this was a good time to introduce myself and finally contribute something meaningful. I put together an article, so to speak, examining some of the technical and philosophical trade offs involved in upgrading Bitcoin’s cryptography.",
+"lang": "en",
+"seen": 1798050737,
+"ac": "sicurezza"
+},
 "8415f6db2191": {
 "id": "8415f6db2191",
 "s": "coindesk",
@@ -6899,6 +6920,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"9d020d53460b": {
+"id": "9d020d53460b",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196857/rune-christensen-sky-perde-patrimonio-leva-finanziaria/",
+"d": 1798045620,
+"to": "Rune Christensen, cofondatore di Sky: “Ho perso quasi tutta la mia ricchezza per colpa della leva finanziaria”",
+"so": "Era molto ricco, ma dopo alcune scelte sbagliate ha perso gran parte del suo patrimonio. L'articolo Rune Christensen, cofondatore di Sky: “Ho perso quasi tutta la mia ricchezza per colpa della leva finanziaria” proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798050737
+},
 "9d6ca361021c": {
 "id": "9d6ca361021c",
 "s": "cryptoslate",
@@ -7204,6 +7235,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"a466ed86b738": {
+"id": "a466ed86b738",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIQmJmTVNIZ0l0cmN3dklXRzBuSEVoQVdYS1VfU05hbU9GTjZrcks4d0VQZGFBak01MFFacFlBNG4zdm1QQXVDMFVjc19BNlhMOGkxaUVPY3hHZm0zRjJqTVh3?oc=5",
+"d": 1798022400,
+"to": "Latest Voya Financial news",
+"so": "",
+"lang": "en",
+"seen": 1798050737
 },
 "a46f110a250f": {
 "id": "a46f110a250f",
@@ -8237,17 +8278,6 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "sicurezza"
-},
-"bb4330a7611c": {
-"id": "bb4330a7611c",
-"s": "hashrateindex",
-"u": "https://hashrateindex.com/blog/hashrate-index-roundup-november-23-2026/",
-"d": 1795457567,
-"to": "Hashrate Index Roundup (November 23, 2026)",
-"so": "Your weekly mining metrics.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mining"
 },
 "bb5c29bd5b11": {
 "id": "bb5c29bd5b11",
