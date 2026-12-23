@@ -5405,6 +5405,16 @@
 "seen": 1797951739,
 "ac": "mercato"
 },
+"82fbe1ff0cc8": {
+"id": "82fbe1ff0cc8",
+"s": "decrypt",
+"u": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+"d": 1798025892,
+"to": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+"so": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+"lang": "en",
+"seen": 1798027342
+},
 "8328f23fe262": {
 "id": "8328f23fe262",
 "s": "criptovaluta",
@@ -6181,6 +6191,16 @@
 "so": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.",
 "lang": "en",
 "seen": 1797879739
+},
+"95a65bd248b4": {
+"id": "95a65bd248b4",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BZE1ZYTNnSEt6dFVDaTRueWplR1pKNndRZHRsdnhzQXl2Wmp0ZWt4Z0pjcVFUb1dBdmlpWHE2SzBRU0Z0bFptWURFcG1CcV9FakN1dUhqYldYckdMNmJ1SkJFN2RPeERh?oc=5",
+"d": 1797554929,
+"to": "Download BlueScreenView",
+"so": "",
+"lang": "en",
+"seen": 1798027342
 },
 "95eaea2d6e4a": {
 "id": "95eaea2d6e4a",

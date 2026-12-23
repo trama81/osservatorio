@@ -2,7 +2,7 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 57,
+  "n": 56,
   "ok": true
  },
  "bancaditalia": {
@@ -14,13 +14,13 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 16,
   "ok": true
  },
  "covip": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 1,
   "ok": true
  },
  "ecb": {
@@ -38,7 +38,7 @@
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 59,
+  "n": 60,
   "ok": true
  },
  "ilpost_economia": {
@@ -50,7 +50,7 @@
  "inps": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 62,
   "ok": true
  },
  "ivass": {
@@ -62,7 +62,7 @@
  "mef": {
   "down": null,
   "err": null,
-  "n": 40,
+  "n": 10,
   "ok": true
  },
  "quifinanza": {
