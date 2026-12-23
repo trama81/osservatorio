@@ -9017,6 +9017,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"d99de7097230": {
+"id": "d99de7097230",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+"d": 1798013215,
+"to": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+"so": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in.",
+"lang": "en",
+"seen": 1798014739
+},
 "d9f54efee730": {
 "id": "d9f54efee730",
 "s": "theblock",
@@ -9393,6 +9403,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"e5428efaa32f": {
+"id": "e5428efaa32f",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+"d": 1798014106,
+"to": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+"so": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.",
+"lang": "en",
+"seen": 1798014739
 },
 "e5adae28d471": {
 "id": "e5adae28d471",
@@ -10415,6 +10435,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"fe30ea835246": {
+"id": "fe30ea835246",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY0NNb3dWcDVSRmZVWHByOWlTTnZ4TFZ2OFV2bXBwd0NybWplRGNUQ3BGQ1ZUT1dzSlhaZjlHOE1wVV9DT0RmLWtHQWRWY0dRSDZ3b0JyeHNuMkJxS1pCWXpmMkNSaTRid2dJUWRKTUlTYW9FTEZuNHhrdkhoMU9qTzZvWng1N0ZtVDBUbTV0Y19MblhmMEVZWWZUbHo4Q3huM2hSMWlXLUFyb0lTekdwM253WjdrNlk?oc=5",
+"d": 1797840000,
+"to": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+"so": "",
+"lang": "en",
+"seen": 1798014739,
+"ac": "policy"
 },
 "fe6515cf2211": {
 "id": "fe6515cf2211",

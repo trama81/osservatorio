@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 48,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 91,
+  "n": 92,
   "ok": true
  },
  "cointelegraph": {
@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 8,
+  "n": 9,
   "ok": true
  },
  "core_rel": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 52,
+  "n": 50,
   "ok": true
  },
  "fidelity": {

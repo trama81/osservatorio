@@ -1206,6 +1206,17 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"10168f7d707e": {
+"id": "10168f7d707e",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-04157-x",
+"d": 1797984000,
+"to": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+"so": "",
+"lang": "en",
+"seen": 1798014739,
+"ac": "scienza"
+},
 "1086ee7cb8f0": {
 "id": "1086ee7cb8f0",
 "s": "anthropic",
@@ -4502,6 +4513,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "scienza"
+},
+"39b5160205c1": {
+"id": "39b5160205c1",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSFBHLWN0YURva3ZmTWxHSDdyOXp3Z3F3SnI0SFZQSzZsWEFONlkzY1pZdmdPckJLdTAzR2VIaHNCRm10bUFLS2pxSTJtandnM0VULVgybFhVZENnQ0NHZnpGNElrbjA?oc=5",
+"d": 1798013806,
+"to": "I microchip di Nvidia sono finiti persino in Iran",
+"so": "",
+"lang": "it",
+"seen": 1798014739,
+"ac": "policy"
 },
 "39e3d5d604b0": {
 "id": "39e3d5d604b0",
@@ -13314,6 +13336,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"aac558a9bb14": {
+"id": "aac558a9bb14",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObDYyekhDQnRJM1ZpSGRlNFJOSEZidXl2UER1N1dOLUZUMjQzRHhNYlZQZFRVMGlPSGp0ZE5ZUnM0T2xhTXR3a19wLUs2Y2xtMDR5NjBJWFVZLVo3dnJXcHVqVDVQSVFqODd2RTc2QnY2WXQ4VmtoOXg2TlluM3ZxOWI2UVNCaGtQZVN2alc0S1J1elpzWV9uSjdhVUs?oc=5",
+"d": 1797814219,
+"to": "Refusal categories",
+"so": "",
+"lang": "en",
+"seen": 1798014739,
+"ac": "sicurezza"
+},
 "aad9b850ac68": {
 "id": "aad9b850ac68",
 "s": "hfpapers",
@@ -15324,6 +15357,16 @@
 "lang": "en",
 "seen": 1797922940,
 "ac": "sicurezza"
+},
+"c38f326ed670": {
+"id": "c38f326ed670",
+"s": "hackernews",
+"u": "https://github.com/anomalyco/blood",
+"d": 1797971855,
+"to": "The Blood programming language",
+"so": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 462 Comments: 232",
+"lang": "en",
+"seen": 1798014739
 },
 "c3a52b0ddebd": {
 "id": "c3a52b0ddebd",

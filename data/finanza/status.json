@@ -2,7 +2,7 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 58,
+  "n": 57,
   "ok": true
  },
  "bancaditalia": {
@@ -14,7 +14,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "covip": {

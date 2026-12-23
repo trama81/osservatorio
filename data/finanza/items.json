@@ -2442,6 +2442,17 @@
 "lang": "it",
 "seen": 1797958950
 },
+"57823886f5ea": {
+"id": "57823886f5ea",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/finanza/spread-btp-bund-23-dicembre-2026/1029169/",
+"d": 1798013399,
+"to": "Lo spread balza a 106 punti base, i rendimenti sfiorano il 4,30%",
+"so": "Nell'ultima seduta dei mercati finanziari prima di Natale, lo spread è salito a 106 punti base, con i rendimenti che sono aumentati",
+"lang": "it",
+"seen": 1798014739,
+"ac": "macro"
+},
 "578c517c6160": {
 "id": "578c517c6160",
 "s": "mef",
@@ -2462,6 +2473,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "risparmio"
+},
+"57f429c01c89": {
+"id": "57f429c01c89",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-milano-apre-in-rialzo-079-sugli-scudi-stellantis_7f0c3303-f198-41b3-adb2-0c771bcec307.html",
+"d": 1798014446,
+"to": "Borsa: Milano apre in rialzo (+0,79%), sugli scudi Stellantis",
+"so": "Banche sostengono il listino, in calo Eni -0,6%",
+"lang": "it",
+"seen": 1798014739
 },
 "5822c8adc912": {
 "id": "5822c8adc912",
@@ -2659,6 +2680,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "fisco"
+},
+"614cfa7c2e8b": {
+"id": "614cfa7c2e8b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-europa-in-rialzo-francoforte-087_6d0cafb3-b254-4432-b880-8e6cb5b22c10.html",
+"d": 1798014480,
+"to": "Borsa: Europa in rialzo, Francoforte +0,87%",
+"so": "Londra +0,5%, Parigi +0,68%, bene viaggi e nache, franano i titoli dell'energia",
+"lang": "it",
+"seen": 1798014739
 },
 "61786b782cf1": {
 "id": "61786b782cf1",
