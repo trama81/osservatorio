@@ -14596,6 +14596,17 @@
 "seen": 1797640343,
 "ac": "robotica"
 },
+"accfebce9b94": {
+"id": "accfebce9b94",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51020354",
+"d": 1798016265,
+"to": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+"so": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.",
+"lang": "en",
+"seen": 1798054340,
+"ac": "societa"
+},
 "ace6fbc36dd8": {
 "id": "ace6fbc36dd8",
 "s": "anthropic",

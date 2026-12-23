@@ -1718,6 +1718,16 @@
 "lang": "en",
 "seen": 1797890539
 },
+"2530888ac531": {
+"id": "2530888ac531",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+"d": 1798054262,
+"to": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+"so": "",
+"lang": "en",
+"seen": 1798054340
+},
 "25f04498522f": {
 "id": "25f04498522f",
 "s": "cryptoslate",
@@ -1762,6 +1772,17 @@
 "so": "Aave’s proposed rate changes and Morpho Blue’s fee switch show how pool administrators can reshape returns after users deposit. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797651141
+},
+"264c966ed250": {
+"id": "264c966ed250",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+"d": 1798054201,
+"to": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
+"so": "Bitcoin fell toward $46,000 on Dec. 23 despite underlying US inflation largely matching expectations, exposing lingering concerns about further monetary tightening. The cryptocurrency traded at $47,311 when the Bureau of Economic Analysis released its November inflation report.",
+"lang": "en",
+"seen": 1798054340,
+"ac": "macro"
 },
 "26bf23420961": {
 "id": "26bf23420961",
