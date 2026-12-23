@@ -2,7 +2,7 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 53,
+  "n": 54,
   "ok": true
  },
  "bancaditalia": {
@@ -14,7 +14,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 25,
+  "n": 26,
   "ok": true
  },
  "covip": {
@@ -38,7 +38,7 @@
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 62,
+  "n": 60,
   "ok": true
  },
  "ilpost_economia": {

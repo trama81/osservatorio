@@ -1,4 +1,15 @@
 {
+"002418f5c047": {
+"id": "002418f5c047",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZERWUEstNmk2bk5Vc3NzNTdodU1EbTZoYnVZaWY3d0xEUTFMSmtKU1VwSDNPQnNBVWNSdzR6SXJrX2dyYjVXWVlNSkVpaXR5NVZDaVpaejVGWkhUbTRaUW9hcHpSRU0?oc=5",
+"d": 1798043458,
+"to": "What does Nvidia's Rubin mean for AI compute growth?",
+"so": "",
+"lang": "en",
+"seen": 1798047143,
+"ac": "business"
+},
 "003613e8777d": {
 "id": "003613e8777d",
 "s": "simonw",
@@ -2284,6 +2295,17 @@
 "seen": 1797886943,
 "ac": "business"
 },
+"1ba380494426": {
+"id": "1ba380494426",
+"s": "arstechnica",
+"u": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+"d": 1798046523,
+"to": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+"so": "Feared China crackdown on rare earths could slow chip production globally.",
+"lang": "en",
+"seen": 1798047143,
+"ac": "business"
+},
 "1bdf422fa5b5": {
 "id": "1bdf422fa5b5",
 "s": "epoch",
@@ -2716,6 +2738,16 @@
 "t": "Anteprima modello Thinking Machines",
 "k": "rilascio"
 }
+},
+"1fe61d6974a6": {
+"id": "1fe61d6974a6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTXRWSWs4alcwZzVHU2RYN1RMSGpSOVJZR0lCa0t6aENjejBNZFlxT1NFbmRSdzl1cWI0bUFXcVVrejVaZ0Y5WHVkYlhIZUpMTWFHSkkzdS13ako0RVRMN3RkUGhMcVR5VjlISjBTb1B1VWg0a255dzgwdGs5VGJsYzlCZWtOelp6Z3ZpS0EyVTRlVE1nbnA0X1VmcjlkSGhlWThTendmTW5talJ0ZE91UmhlLWJWdWtBdGd2TFBRLVdhTkVWV1EtR1EzMGFzSVNsNncyM1k4TzVFeUZuNVV6TWVGVlFFS1lmOWd1Q2Y1aVJWd2RjdXM1dUxwVHQ5NTZ0ajlXTmUzbFNqakYwWEE?oc=5",
+"d": 1798044180,
+"to": "Via libera al bilancio di previsione Pesaro 2027-2029, al welfare 38 milioni su 125",
+"so": "",
+"lang": "it",
+"seen": 1798047143
 },
 "1fee6f221105": {
 "id": "1fee6f221105",
@@ -4946,6 +4978,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3a9bcc0b2b7c": {
+"id": "3a9bcc0b2b7c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUVl0TzJYemdMdHBIUkJnTWJFYlA5b2JPX3VEX3ZtWnBwek1feE9HdzV4U3VRMTNFNzJDRkJxWDF0S2FUSjNSdU1UVWNYZ3FabkFwdDJPVFJhQjNpcVNOWUhmZnVpX0luLWU3aldSMXRWN2lka0V3NlJEdGw4eFE4MkRPZEpISjhjNUp0TEpoYm1MOEJkbUZZcDUwQ2VOa0VweDlFRmxSTWV4Y3BtckFlRDlHRGJoZGR4MGJtRVBtWHpTeGRHR3FvQVVVMXREU2pjMmZFeGdtMExORWtaMzl2c0U1aUQ2OWgydGdzZ3ZoNHR4REpEM0pqaHN30gH_AUFVX3lxTFBqWllvSDNIdzZvNnFrUllOcGxrMWltSWYxWEllNTVOUHRKaUtwX3Y5eU10OXV1TFJINmdTVTlHSnNBS3BsdGItQVhzeW5pc21QbGFRX0VVd0pGVzVGTkdYQ0phQUlkNHdic2o3QVVDYmdkeTZOVmNaY3ZJTHZ1NVNpNTJfSG1YcGUxR0UtbHJzQ1BaaUI1ZlBnZ2FRdjJLeEhYRVdERmRnYWNEX2NiRkxBRlgzVnVhajRPUkdzU0tWblRHYkVDaVlhNkUzbmFlaDBubVhKT3RVMXc2TVFGU2w3NU5YZ25LVS00aXB5dVBoUWszRVliaWJTWnNCX2dDUQ?oc=5",
+"d": 1798045140,
+"to": "Asta Terna per accumuli, Cip si aggiudica contratti per 1,2 Gw di potenza",
+"so": "",
+"lang": "it",
+"seen": 1798047143
+},
 "3ac0533e6de7": {
 "id": "3ac0533e6de7",
 "s": "simonw",
@@ -5039,6 +5081,16 @@
 "lang": "en",
 "seen": 1797886943,
 "ac": "modelli"
+},
+"3beceb0f1384": {
+"id": "3beceb0f1384",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVRoc2w2NnFQd1AtT0ZnZ3FVS2tFZTlfNnBkc2c0bnZHZzFnOG42dlcyTWhMT2JPUXlWWnNzZE5UUnpRT0pYczIyTE1iYzBRZzF4dURubWwzUmI1bk1MbElvUDczbXVRZjV3QWpXX2NZanc5UlBnXzNydko2UERCZnAyUDVocXpVeUxwS2JLSHVRbjVfODUtZXhWZjdSZw?oc=5",
+"d": 1798041549,
+"to": "Chiusura in denaro per Milano e il resto dell’Europa",
+"so": "",
+"lang": "it",
+"seen": 1798047143
 },
 "3bf7f4bcfffb": {
 "id": "3bf7f4bcfffb",
@@ -5846,6 +5898,16 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"44934840c5df": {
+"id": "44934840c5df",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQmJIZktXTklfbGdYY3NoQmdreDVTNlVJd0FfRDNQUzVyX0tOZlRoUzVQR3Qyb280dDZrWE1jVFJSaHgzYWcwZmxJQm5lRjlESzFZTjRob3Jxb25zM3BUV1VoUnl4eXl4cDBnaVV1amVNNF9KeW1TTHZYWEFiXzF0eFZja2NZN0NDcXhYMDhMd0lLS3Q1OTRSMkVxNFZNbDZULWp0Y0pUNHhZMm41Nkg0ckJsQ0Q0SHNTQTdkUVZnVWVXN05UdldSdFJwZEViRkNhejRhZTBHOWw3Q3BUSEtlLVN6ZU5JWS1jelAzbHhpUTRpNzNPbTFtMGNB0gH_AUFVX3lxTE5vU3M5bWFURXh2VjhCOEVyLXdVWlhCdmt2bWZ2WGRrN29ndHlMYjA1UEpuRjdKNEJHSmh5OXg4cnVCd3hzMklsd012UGxRN0dZUnJET0F2emU0VW9BU0g1empEQnJIWmF2eG1rSm9tMTExY1U0WkFwY1RIOXJHejlubzFBTjNlN1dYSnlRSDQ1akJDaU0wblBaNzM0MGZHWHZFMHhkQ2N2SjhaakNRdmlPeXBOcTh4N05RbExReVRsSGNWZWt6ZlpRdE02OENWcHVzVlk5YlZ6eVUwamItakx6NFFVRllKTjNUekNtbFdrOXRabnBudG1DXzd4c0U0dw?oc=5",
+"d": 1798026960,
+"to": "Pichetto, disponibilità da Comuni e Regioni a ospitare centrale nucleare",
+"so": "",
+"lang": "it",
+"seen": 1798047143
+},
 "44c207096b14": {
 "id": "44c207096b14",
 "s": "politico",
@@ -6144,6 +6206,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"47c8b3394061": {
+"id": "47c8b3394061",
+"s": "openai",
+"u": "https://openai.com/index/animating-worlds",
+"d": 1797984000,
+"to": "Animating worlds",
+"so": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+"lang": "en",
+"seen": 1798047143,
+"ac": "media"
 },
 "47f44914596d": {
 "id": "47f44914596d",
@@ -7548,6 +7621,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798045357
+},
+"57e54e8d24de": {
+"id": "57e54e8d24de",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQM1pkZngyYzY5VTlZWFJBajZCR0xJaGNPN3lpVm9DcjNURmsxMVRuejIwc2Q2LXlQeDJDVmZCVE5odl8zNEtFWTd0WVNEV1lkZHFZbmZYZEFPMFJVVDc2bC03Y0c0SEhMdnNxNXJhRGJ1SWlxQjlDWlFPWUdwVDg3dTI1by00dHZjb0JaLVU2c0c0QkU3eTlFRjNSVE1CSkVwZWktTVRBc3hmQWhpZFRIVmx0TVQwOTU3Q05TNXRsb0h5a2k5UUEtM3FCT1FZZDJIdTQ3RjNGQjNaNDNkbVNSMnJXUEFvNDh1a2NJcTVKU3lwc1NNTjdqZ0N1RWNmMEVMLVY5UUV0T0ItNFA3TEZnQ0NoWGhUSi1i0gGYAkFVX3lxTFAzWmRmeDJjNjlVOVlYUkFqNkJHTEloY083eWlWb0NyM1RGazExVG56MjBzZDYteVB4MkNWZkJUTmh2XzM0S0VZN3RZU0RXWWRkcVluZlhkQU8wUlVUNzZsLTdjRzRISEx2c3E1cmFEYnVJaXFCOUNaUU9ZR3BUODd1MjVvLTR0dmNvQlotVTZzRzRCRTd5OUVGM1JUTUJKRXBlaS1NVEFzeGZBaGlkVEhWbHRNVDA5NTdDTlM1dGxvSHlraTlRQS0zcUJPUVlkMkh1NDdGM0ZCM1o0M2RtU1IycldQQW80OHVrY0lxNUpTeXBzU01ON2pnQ3VFY2YwRUwtVjlRRXRPQi00UDdMRmdDQ2hYaFRKLWI?oc=5",
+"d": 1798039817,
+"to": "ANSA/ Weekend Cinema, a Natale le commedie di Miniero e Milani sfidano blockbuster Usa",
+"so": "",
+"lang": "it",
+"seen": 1798047143
 },
 "580a30acc89d": {
 "id": "580a30acc89d",
@@ -11117,6 +11200,17 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"8253ca7c32fa": {
+"id": "8253ca7c32fa",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUXFIS1lCSmsxbkZTekNLUTFxTUE1NmE2eHpVclBLY0tMenN5UUlZS2pWSk9XRlF3RTFRalk0MF9QRlhmemU0ZktOa3d3dVhEY25uQWFsdGlkOWxSYkpyYnBkOFVoWlJSX3JLVmZMZzZMSUZadnZxQTAzWTRDUFpTLTgySVNfV19CSi1RYjJXd01COUpGR0hjbWV3MG1IQURhOWdMVUh3UWZURWhqM2hxM01hZm04dmhFYVBWa2M1RTZBM19qdlNKaDFkN2xkREIwZE83dlpkdTZ1UWpKaUNWTk1xMkhJUGU2alNBRmpoN1pTU3RhSlk2RDBFVWlGYThYbmJoVFlqQWF0R2dQODRwb2otOA?oc=5",
+"d": 1797976260,
+"to": "Scientist.com annuncia Agentic Rare Challenge per testare l'AI nella scoperta di farmaci per le malattie rare",
+"so": "",
+"lang": "it",
+"seen": 1798047143,
+"ac": "bio"
+},
 "8255ae5793f0": {
 "id": "8255ae5793f0",
 "s": "politico",
@@ -12979,6 +13073,16 @@
 "lang": "en",
 "seen": 1797617842,
 "ac": "business"
+},
+"9c3c06488194": {
+"id": "9c3c06488194",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeV9PNGhMNkVPNGpUTHVhYlJ6MGVjNE4wZ1dHenZ5dTFjM1RuQlBjQnJpZjNkRlBJbzNGQ3VaZjlHekJvblRaUXJyM0ZuM21fd3lVRUV6NnEzZUMycjRkWkdaOHdwWjFKU2loUTJQdXUxNWpsZlhnTXlkclBVS2RzWEtBRHI3dHgwaWxtcGhXZUptVndacEVtemRPQ3Etb1JSdXo1RGgxSFFhQzRhc0hZTC1fcmFIMTAwWUpfUHFUZGVrbGptWHNyUXJ4Y0ExdW1LMlBSN1NaMW1vV3pnWlhXcXRCNG9RMXF3ZE5TZlY4Z0g3TXF3OWfSAfsBQVVfeXFMT19qY0RManNQaGg2WWhCR2F1RURuSHNqeG1LLU9ja1MzOVliUFRFSlRDNmp0VVZkb2dxRlY3VDhDM1phNHhqcml6YXd5UkNYRG13UXk1aGkwNUJ4YnNTMFpZUzJXWFBFR1EtV082dUdNNFNCYS1sZk1sRFhJZlVna3N5N0JSZXNnYXc5dVE3VWdyRWpnaWswbVFHN0syenNlbFJnc3RrNlVfU1JhTTFhZFlrZXdmRGRabHFrVldfUXhWVUMwQzBBeWtTU2tNZnA5OVpPMmpfbG8yelMxVnVhdmN0S3IxMko0VjNocWtZd2hWTGxmcWo2WEd2MFE?oc=5",
+"d": 1797844560,
+"to": "Confindustria: 'L'economia è quasi ferma fra inflazione e tassi in rialzo'",
+"so": "",
+"lang": "it",
+"seen": 1798047143
 },
 "9c5cdfc8076a": {
 "id": "9c5cdfc8076a",

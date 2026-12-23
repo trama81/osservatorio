@@ -1495,6 +1495,16 @@
 "lang": "it",
 "seen": 1797930142
 },
+"2feeaf9d1e22": {
+"id": "2feeaf9d1e22",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html",
+"d": 1798046807,
+"to": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
+"so": "Il rendimento annuo italiano guadagna 3,8 punti al 4,32%",
+"lang": "it",
+"seen": 1798047143
+},
 "3019f2b5b000": {
 "id": "3019f2b5b000",
 "s": "quifinanza",
@@ -2245,6 +2255,17 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"47fbd908d975": {
+"id": "47fbd908d975",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHhyX1c1bDJOWVRidjhsYzN5aVRtNVFta0Z6MkRFV1FwaEZLb1RZWUstQkNwTDdOTUtEcjgySkpoTEV2T2xlU3NyNDIzZ1YwOWowRDFoWVdpWmhnY3pxcFFuMEEySFluLUprWEp3RzFsN2pIWWp1Y3ZIUzB1U2IteGZfNTRsY1lwMVhJVC1FWUFyc2VEd0dLT2xjT1NvZw?oc=5",
+"d": 1797926400,
+"to": "Comunicazione n. 4/26 del 22 dicembre 2026 Oggetto: Avviso in merito alla conformità agli Orientamenti emanati dall’ESMA in m",
+"so": "",
+"lang": "it",
+"seen": 1798047143,
+"ac": "tutela"
+},
 "48750b801605": {
 "id": "48750b801605",
 "s": "mef",
@@ -2311,6 +2332,16 @@
 "t": "Scadenze fiscali dal 21 al 27 dicembre 2026",
 "k": "scadenza"
 }
+},
+"49954cafc2e0": {
+"id": "49954cafc2e0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/cirio-il-futuro-di-mirafiori-sara-al-centro-del-tavolo-automotive-del-22-gennaio_87403dc8-6b60-487d-bab7-9d91ddc398c9.html",
+"d": 1798045818,
+"to": "Cirio, il futuro di Mirafiori sarà al centro del Tavolo Automotive del 22 gennaio",
+"so": "'Sito centrale in Italia e Ue, fondamentale che con il governo si affronti il rilancio'",
+"lang": "it",
+"seen": 1798047143
 },
 "49f720ff5642": {
 "id": "49f720ff5642",
@@ -2887,6 +2918,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "fisco"
+},
+"5e83beee77e2": {
+"id": "5e83beee77e2",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzcyR3VkNTlEUmluVFUtbkIyTkRUekFINU1iOEtMT0R1OWN5VHItUFIyYXJNaGd3Snc2WGRqNmhaM3dDU2pFVmc5enBZT2liamltZ1M2NTM2eEhtS0t4NWhpSFdyWldaVDM2XzkzdHdGUXpQQlhZQmNPRXVRWmg0Z0dNWkpJS0E?oc=5",
+"d": 1798038603,
+"to": "Comunicato stampa del 23 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798047143
 },
 "5ea58d4860af": {
 "id": "5ea58d4860af",
@@ -7459,6 +7500,16 @@
 "so": "La Cassazione chiarisce quando rifiutare una comunicazione aziendale può diventare grave insubordinazione e giustificare il licenziamento",
 "lang": "it",
 "seen": 1797681748
+},
+"eff415f790a6": {
+"id": "eff415f790a6",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_5ac47af7-a305-4428-a2c3-ff8cc8751f6c.html",
+"d": 1798046852,
+"to": "Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis",
+"so": "Bene Unipol, Fincantieri e Cucinelli, deboli Nexi ed Eni, realizzi su Bff",
+"lang": "it",
+"seen": 1798047143
 },
 "f03efc62d44f": {
 "id": "f03efc62d44f",
