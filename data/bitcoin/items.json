@@ -7035,6 +7035,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"b07d5f878edd": {
+"id": "b07d5f878edd",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
+"d": 1797994725,
+"to": "How much of the UTXO set could pay for its own SHRINCS spend?",
+"so": "In my first topic I asked how much of the stateless signature we could save. In the second I counted what was unspent at block 978,959. I wanted to put those questions together. For someone coming back with a backup and one output to spend, how much difference would a smaller signature actually make?",
+"lang": "en",
+"seen": 1797994937,
+"ac": "protocollo"
+},
 "b0a7f6568d0b": {
 "id": "b0a7f6568d0b",
 "s": "galaxy",
