@@ -8846,6 +8846,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"67479726d629": {
+"id": "67479726d629",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+"d": 1798048571,
+"to": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+"so": "",
+"lang": "en",
+"seen": 1798048941,
+"ac": "sicurezza"
+},
 "67b5f9bd254a": {
 "id": "67b5f9bd254a",
 "s": "axios",
@@ -9931,6 +9942,16 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "business"
+},
+"7496d011af18": {
+"id": "7496d011af18",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUTdhZVk0cTZEbmlVd1FkdURmZW56YURucnFqVUdxSFBjZ3pod0cxUmcxbEZnLWFrZUZ5LWxvSFp5QkVTdjV0azV5UkNSajZiYnFJT1FuVVppQU1NeEtMc213eXNvS3ZfSnFnWGJ3dmI1OXV2ODgwVmh4cXowWnNVUWhSWUpwSkxpSXFNVlpyeU5aV05aVFJaS3owTExYUWlhOFZTdVhQMld4Ny1tZUFrRnBMZk1NalNQVk1hWllSZEwySGY2RUJUbzRXUHU4U2JsVlpkc3RPZHJrTlJkSXZFWG5rQy14MVJWakNvOUZtTmFOd2xVTUE4UFNNbURrNWxKa1lMLUtCQzM?oc=5",
+"d": 1797993900,
+"to": "SLB avvia il programma triennale di intervento ai pozzi in Venezuela",
+"so": "",
+"lang": "it",
+"seen": 1798048941
 },
 "749cb84cb7c6": {
 "id": "749cb84cb7c6",
@@ -14453,6 +14474,16 @@
 "lang": "en",
 "seen": 1797892342
 },
+"ac23729f0a70": {
+"id": "ac23729f0a70",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDl6TzBFcFhOVnVyeWs4VTl2S3RPZ0s5VmZ3V0hWNTRLZ0w1NnFIZzJDSm1RSUR3Ym1tb1JGVkVtamlLbTFxbHh5ejMzeVFLWEd0OXd5SG1MYzZqTGNrdnF0U1ZKYzFFcG4zN0Q4Y1NIeGRzNU5CT3k1RTlpWWpPSFJ3QW5OazVhNnUyOE52c0pOdw?oc=5",
+"d": 1798042831,
+"to": "Nextalia perfeziona la cessione di Digit’Ed",
+"so": "",
+"lang": "it",
+"seen": 1798048941
+},
 "ac41a4c43b88": {
 "id": "ac41a4c43b88",
 "s": "googlecloud",
@@ -17256,6 +17287,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"ccaadf3fd8a3": {
+"id": "ccaadf3fd8a3",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSWR6T1MtVFdXTkgzTVp5UGRsOUJTSU9XVjNrSUdOQUVGcW05eXQyNjVoY3lQWEJsa2c1SWtQVWRWU1d4cTlNbHNsbTY5enBsTnpJOGpremtkMzZ2OGZuTHloRXZLQlZZRUdYNElPNHUwUHYzcmV5cGZrQkJCSVFIR0hoTFFienlUcEdSdENkUTd0YUtjWWI1VFlSUEpLQ1ZjQUhYX1c3aUVDR3U3bVJ5TjI5RFFIaHJNVGFKaG9zUFdTd3Q0MzQ0clJkSUlpM0dyVlRTemdmcUVGZ1NlVU9SNjRCTjJqa3pIR2U1OW1LNmdFQXV4THZWOGxRVU9oUmFvTklIM3ZrZXlHbjBhQTY3NkYzUQ?oc=5",
+"d": 1797983400,
+"to": "SLB annuncia la data della teleconferenza sui risultati del quarto trimestre e dell'intero anno 2026",
+"so": "",
+"lang": "it",
+"seen": 1798048941
 },
 "ccc5f899536c": {
 "id": "ccc5f899536c",
@@ -20076,6 +20117,16 @@
 "seen": 1797841939,
 "ac": ""
 },
+"f1a99f747194": {
+"id": "f1a99f747194",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNX2xWcVIxZkpra21wU0lrdVFIR0xYRUpiemN1UTNyX3JYVjRHeHdfNmJua1VMeVprdXhZQzhPcWxPZ2dGcnhJSjBfV0tSTU9tekVySFd2WjQ4SHVPYkkwOG9DQi1uUDYtRFZoVVlXR1ZPMHB5Z3E2ZExQUXM1ckp5eU5INlF5TzVvVFBGYTFQN3BDWWJFMmlkekV2UFBLSnVqWl9UMmI5ODFLOHlodGZQS1R3c1RFSXE1MVZzdG9ldEY4SHVWLTZVZGFldkNWU3R4cmJaS1U4S0NGUTd0NjJ1eGtZZVJFdWt6NGJFbnVYLURiM2JtZHpDT0FKek5kSzZ6YlBnbENWOHhuZ1JLUnhpRTVBVQ?oc=5",
+"d": 1798047960,
+"to": "'Agricoltura come leva dello sviluppo marchigiano', le misure della Regione",
+"so": "",
+"lang": "it",
+"seen": 1798048941
+},
 "f1b03e080aa6": {
 "id": "f1b03e080aa6",
 "s": "anthropic",
@@ -20970,6 +21021,16 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "ricerca"
+},
+"fbf550c043eb": {
+"id": "fbf550c043eb",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPR3piZkdYNUZxZTBiWWY3eDljb1RRM3l3RWhtT2NjU3FmcW0xMFFTWENlbVdXVjhzR2Nfd1hJOF92ajJUa0tKVVVZZjZzOEVLMFB3Wnl0ZHBSeW5mMGdES1BkMGRqTDdWQzVkSGQwMjljYkUtamxGZUhaYlpwMHd6cDF0VkprN2FjOUx3RGRrQnp5MGQyXzBZeGpicU5Obkp2c3NrWGtpc01WR3hfT1Q3YXNBcmtXRkxmOFI2eF93V293U2xSTjNMSThfdzMxMm5VVHJTWXlOZXI2bDMyOGpxUF90bjlwSkxKNFJXUWZVMkhxUdIB9wFBVV95cUxQeTlaMV9KeXJZcEY1bkdkR0FSaW9JRG1QR3J3TmItMlVqcUNpQzBOWUVDaUdlaF9xZ0hQZU1BX2JOUktqTC1NdzNWc01YS3VseVk1UXc1ZTI1NUwtT3U3a01ORlo1VVBVaFFUZURkRmlXLUVrMG5PNi00MnJjQk5lWVVQOW5UZk1aellZMVNoaThyb3Q0Vm9iN09vVzhTX0JqSGlyaDZUeGZMdndQWmx2WEZPNWRraDZKVlo2TWUta1dnS2ZGd3hrMElTTXpTWTBvM0tYVms2QTV3WFZFQTc5OEFfVXpoeHRiUWM1NlU1WFBkOHNtcTNZ?oc=5",
+"d": 1798046820,
+"to": "Interreg Alcotra, approvati sette nuovi progetti per la Valle d'Aosta",
+"so": "",
+"lang": "it",
+"seen": 1798048941
 },
 "fc141976c77e": {
 "id": "fc141976c77e",

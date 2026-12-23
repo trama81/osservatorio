@@ -419,6 +419,17 @@
 "seen": 1797606164,
 "ac": "mercato"
 },
+"0b62010acfe6": {
+"id": "0b62010acfe6",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798047618,
+"to": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+"so": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+"lang": "en",
+"seen": 1798048941,
+"ac": "macro"
+},
 "0b8bdec0b4f3": {
 "id": "0b8bdec0b4f3",
 "s": "cryptoslate",
@@ -3554,6 +3565,16 @@
 "lang": "en",
 "seen": 1797616039
 },
+"4f0b7c1a5b72": {
+"id": "4f0b7c1a5b72",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcVR4ZVVEQ2pEVkw4YkoxYkxSZ21WX0lITjRRQkhvaW5Ibl9mMWc1TldTd1hxUmhwa1B6MDJiQWxtWEUwNEVTam1pM19RSE1wSXZJNnlCa0Y0VU5XTGhrY2dESjRXNExyODVocE9kbURWcjJwRDBXQUZuUERCUHJUNmFRSnZqRWZfYzF5aGdIRE16Q2g0ZUludjZ5bm5mNVQ4cGF0RmxpT2I1OVnSAbABQVVfeXFMTjFmYWl2VzJSemRWMV83QXFRVm1fcUtIdmQ4elUtc1hMSVNLUUQyVlZNdW9BOVVrT2hRMFlteFRBZDRGQXhHTGs0VDVuMkNfOF9qX01GRzhHNWczaFhmcG9DUVVaa25OMHJ1WTJVOFBJSU5kREE1VGJXamltRHFmbWo3Y3BscklwdS1jc2VEVXMtcmo3MVpMZEtyTlhNTmZhbGhMNi1iUE9INXhCOXVZcmE?oc=5",
+"d": 1797930071,
+"to": "US charges ShinyHunters members with operating BreachForums hacker forum",
+"so": "",
+"lang": "en",
+"seen": 1798048941
+},
 "4f743fc3ef83": {
 "id": "4f743fc3ef83",
 "s": "decrypt",
@@ -3784,6 +3805,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"53115a7dbc41": {
+"id": "53115a7dbc41",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdMejhHTWVYVXMxZ1ZYODhKQnBWUEl3ekNPZlZWWWJ3cE1OR1N2U2NEX3RGekxnWGY5eHpRV3p1dktydTlYOUdUbUpJenAyZHdVMUt6bEhjVDRxb3FqaFRQbXpOY0RhRDZuVmdkOFRyMEd5dDZ6M3dEZkJWUFdReHNUT1VjWGRXNFpXbDhnN1NHdWNjclBDZDA5V042ZUl0TmpJSVkzd1IxSGJrQVNFYg?oc=5",
+"d": 1797780404,
+"to": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+"so": "",
+"lang": "en",
+"seen": 1798048941
 },
 "53233c0ea17f": {
 "id": "53233c0ea17f",
@@ -7016,6 +7047,17 @@
 "so": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio.",
 "lang": "en",
 "seen": 1797595023
+},
+"9fe2155b3246": {
+"id": "9fe2155b3246",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+"d": 1798048806,
+"to": "Bitcoin’s weekly put premium eased while January protection stayed expensive",
+"so": "The premium for protecting against a fall in Bitcoin over Christmas week eased much faster than the premium for protection into January. In its Dec. 21 brief, Laevitas put Bitcoin's seven-day 25-delta options skew at -4.35 volatility points, up from -11.94 a week earlier and close to its 52-week median of -4.52.",
+"lang": "en",
+"seen": 1798048941,
+"ac": "mercato"
 },
 "a0384cc18252": {
 "id": "a0384cc18252",
