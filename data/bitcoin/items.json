@@ -337,6 +337,16 @@
 "lang": "it",
 "seen": 1798021967
 },
+"09d44830e466": {
+"id": "09d44830e466",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+"d": 1798030564,
+"to": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+"so": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.",
+"lang": "en",
+"seen": 1798030941
+},
 "09daa46bdf04": {
 "id": "09daa46bdf04",
 "s": "thn",
@@ -1008,6 +1018,16 @@
 "lang": "en",
 "seen": 1797789741
 },
+"19ffdaa60fbf": {
+"id": "19ffdaa60fbf",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWNzYXVGbmI1a3hGVlVvN2YxN21PMFNMZ05LZ183aFJscnpfQ0l0WV9nd295cUlRZ3V2bUpWaFc3ckxKYXdzanNINl9La01JenlZbmNrbmNQYlZONHppZEpHUUdON0ViN0pDQ3I1VHNZOHhvSmF0b2gzWTMzZklaZ0U5NHlES0NHbTRIOExmcUQ1aUxkMzZOa1Qwa2RyV1dxdmhuRU00OXFCOU1ZX1E?oc=5",
+"d": 1798027741,
+"to": "XRP price news: What next as Ripple-linked token falls 19% in a month",
+"so": "",
+"lang": "en",
+"seen": 1798030941
+},
 "1a038a765c08": {
 "id": "1a038a765c08",
 "s": "delving",
@@ -1450,6 +1470,16 @@
 "lang": "en",
 "seen": 1797613342
 },
+"229df4abb91d": {
+"id": "229df4abb91d",
+"s": "decrypt",
+"u": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+"d": 1798029651,
+"to": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+"so": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+"lang": "en",
+"seen": 1798030941
+},
 "22e1685d860c": {
 "id": "22e1685d860c",
 "s": "consob",
@@ -1605,6 +1635,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"24d7fbda7421": {
+"id": "24d7fbda7421",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/",
+"d": 1798030238,
+"to": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
+"so": "Almost all of the virtual space in the Dec. 23 queue sat in buckets labeled 0.2 sat/vB or lower. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798030941,
+"ac": "mining"
 },
 "24f3c4be421d": {
 "id": "24f3c4be421d",
@@ -2495,6 +2536,16 @@
 "lang": "en",
 "seen": 1797697954,
 "ac": "macro"
+},
+"3bc9f48febe5": {
+"id": "3bc9f48febe5",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5",
+"d": 1797593088,
+"to": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+"so": "",
+"lang": "en",
+"seen": 1798030941
 },
 "3cc5959b7519": {
 "id": "3cc5959b7519",
@@ -3737,6 +3788,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797593707
+},
+"56c3806de4bc": {
+"id": "56c3806de4bc",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+"d": 1798028208,
+"to": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+"so": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack…",
+"lang": "en",
+"seen": 1798030941
 },
 "572322c6aa35": {
 "id": "572322c6aa35",
@@ -5743,6 +5804,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8a1c33de84d9": {
+"id": "8a1c33de84d9",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTE5HUnVuS2NNQUViWDVzZFdyZWFEM0lrV0xBN0xKOFF3cEZ1NHRfV3JHTVc2OU42b0ZNUHBKemk3VWE5ZFBBVFYtVEVZTDZNQ29VdFFxOHUxOVpiaTNiTGphN3FGcW95cE9YU3JMSkI5RkRpbXhJNTg5dmNtVUwwbWFtR2VMQ0FvVW9ZaUFJNngyT1hmSnpud2xUSmJ0Vzl4Y3Axa0hnY0VBWm9zeHpVUGxR?oc=5",
+"d": 1797535440,
+"to": "Redis suffers security breach exposing customer database backups",
+"so": "",
+"lang": "en",
+"seen": 1798030941
+},
 "8a2f5b35a8ae": {
 "id": "8a2f5b35a8ae",
 "s": "coindesk",
@@ -7405,6 +7476,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "lightning"
+},
+"b1dd934f61bb": {
+"id": "b1dd934f61bb",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15ZHcxVGdXaHNNWE00NThsaGwxcUlfWmpQYmpmNUY2RTFXOXBCalJaQ0JKYm92anQ1QUJxMFJlSURhZzJSdUNLbjd6WWVPa0lKUXJ5OXhyeWV0Zw?oc=5",
+"d": 1797606000,
+"to": "Latest Anaconda news",
+"so": "",
+"lang": "en",
+"seen": 1798030941
 },
 "b1e60261cc15": {
 "id": "b1e60261cc15",
@@ -9761,6 +9842,16 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"e6404e48ca25": {
+"id": "e6404e48ca25",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nQUxZRFcwUExycUZsbXphYW5lWlEwbGF5UmtvcnVxNVNFRjhfbDdWOUFLNVYzbUtrdzNCRUpPSldRRE9xTTdRNFNQVGtqYXZGY1Joc25TZUdmQU9kSlE?oc=5",
+"d": 1798018440,
+"to": "Latest AI Platform news",
+"so": "",
+"lang": "en",
+"seen": 1798030941
+},
 "e65ee2897f69": {
 "id": "e65ee2897f69",
 "s": "bleeping",
@@ -10531,6 +10622,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"f8548b41fbc0": {
+"id": "f8548b41fbc0",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+"d": 1798027761,
+"to": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+"so": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.",
+"lang": "en",
+"seen": 1798030941
 },
 "f874eccc1878": {
 "id": "f874eccc1878",

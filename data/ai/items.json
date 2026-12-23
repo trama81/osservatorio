@@ -2449,6 +2449,17 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"1dbe473a8056": {
+"id": "1dbe473a8056",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51019938",
+"d": 1798013228,
+"to": "Tell HN: Claude Is Stopping My Everything",
+"so": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed.",
+"lang": "en",
+"seen": 1798030941,
+"ac": "prodotti"
+},
 "1dc8d0f32fce": {
 "id": "1dc8d0f32fce",
 "s": "latentspace",
@@ -10305,6 +10316,16 @@
 "seen": 1797681748,
 "ac": "media"
 },
+"7b629fade6e4": {
+"id": "7b629fade6e4",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MEY5VGdBYjEzUV9FTTNkNkdFU1c0U0pxYmd5THpUbzdNb0ViYmpiZUZvckJ5Y0h5THZSS2ZNTHFLRzExX1BtaVI3ODhKMTlOaEpwVVY3MHFiYVBKaEkzY2tn?oc=5",
+"d": 1797864984,
+"to": "A nerve-wracking holiday oil surplus",
+"so": "",
+"lang": "en",
+"seen": 1798030941
+},
 "7b7733b3e2bc": {
 "id": "7b7733b3e2bc",
 "s": "ilpost",
@@ -11068,6 +11089,16 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"84cf25d8493e": {
+"id": "84cf25d8493e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTUyendRTHI1SWNnQV9OZms0QkRncHdkMEtXZHNhbXNmU3E5cGFPQ0JodF84NXNwSGlVUTg4TGJMbmlkVUpuSzB3TGMxYnMyVk5PNHpkU1dYOVNsVjhBZ0lyRmg3aDVfMVRxSUZUYTZGNlJuSG5XQWI3XzBPTUVSLUpDM1ZnMTBjVmdYQW5pNjk?oc=5",
+"d": 1797881242,
+"to": "How up-to-date is Claude's training data? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798030941
 },
 "84daa427aff5": {
 "id": "84daa427aff5",
