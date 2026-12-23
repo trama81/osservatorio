@@ -394,6 +394,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"0d4ef73d0043": {
+"id": "0d4ef73d0043",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Servizio-Integrato-Energia-per-le-Pubbliche-Amministrazioni-Centrali-ID-2964-CIG-Lotto-1-BE687E8911-Lotto-2-BE687E99E4-Lotto-3-BE687EAAB7-Lotto-4-BE687EBB8A-Lotto-5-BE687ECC5D/",
+"d": 1798016646,
+"to": "Servizio Integrato Energia per le Pubbliche Amministrazioni Centrali – ID 2964 [CIG: Lotto 1 BE687E8911; Lotto 2 BE687E99E4; Lotto 3 BE687EAAB7; Lotto 4 BE687EBB8A; Lotto 5 BE687ECC5D]",
+"so": "",
+"lang": "it",
+"seen": 1798020142
+},
 "0d6ae731f330": {
 "id": "0d6ae731f330",
 "s": "ansa_economia",
@@ -742,6 +752,16 @@
 "so": "Parte campagna social Ismea. Tutti i prodotti nel Rapporto con Qualivita e sul sito Masaf",
 "lang": "it",
 "seen": 1797681748
+},
+"1a2153cf082b": {
+"id": "1a2153cf082b",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Procedura-aperta-per-laffidamento-di-un-accordo-quadro-avente-ad-oggetto-la-fornitura-di-tecnlogie-server-infrastrutture-di-supporto-e-dei-relativi-servizi-connessi-ID-3029-CIG-Lotto-1-BE68D682FE-Lotto-2-BE68D693D1-Lotto-3-BE68D6A4A4-Lotto-4-BE68D6B5/",
+"d": 1798016004,
+"to": "Procedura aperta per l'affidamento di un accordo quadro avente ad oggetto la fornitura di tecnlogie server, infrastrutture di supporto e dei relativi servizi connessi – ID 3029 [CIG: Lotto 1 BE68D682FE; Lotto 2 BE68D693D1; Lotto 3 BE68D6A4A4; Lotto 4 BE68D6B577]",
+"so": "",
+"lang": "it",
+"seen": 1798020142
 },
 "1a580f8b0c03": {
 "id": "1a580f8b0c03",
@@ -3951,6 +3971,17 @@
 "k": "scadenza"
 }
 },
+"8cbbca5f4830": {
+"id": "8cbbca5f4830",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-senato-misure-saltate-confermate/1029165/",
+"d": 1798019081,
+"to": "Manovra 2027 alla prova del Senato: cosa è saltato alla Camera e cosa resta nel testo",
+"so": "La Manovra 2027 arriva al Senato senza aumento Ires, spalma-crediti Superbonus e tagli alla scuola: cosa resta su Irpef, pensioni e famiglie.",
+"lang": "it",
+"seen": 1798020142,
+"ac": "fisco"
+},
 "8ce3a4752727": {
 "id": "8ce3a4752727",
 "s": "bancaditalia",
@@ -5141,6 +5172,17 @@
 "lang": "it",
 "seen": 1797681748
 },
+"b558c214a122": {
+"id": "b558c214a122",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/transizione-5.0-in-trentino-alto-adige-prenotati-investimenti-per-oltre-600_7a7c8589-bc93-4f48-9d0a-78916eed95c1.html",
+"d": 1798018983,
+"to": "Transizione 5.0, in Trentino-Alto Adige prenotati investimenti per oltre 600 milioni",
+"so": "Complessivamente sono state oltre 2.000 le istanze presentate da quasi 1.400 imprese",
+"lang": "it",
+"seen": 1798020142,
+"ac": "altro"
+},
 "b6d1ab1e321b": {
 "id": "b6d1ab1e321b",
 "s": "fiscooggi",
@@ -5381,6 +5423,22 @@
 "lang": "it",
 "seen": 1797681748
 },
+"bef42788fc38": {
+"id": "bef42788fc38",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-misure-movita/1029183/",
+"d": 1798019777,
+"to": "Manovra approvata alla Camera: le 10 misure che cambiano il portafoglio dal 2027",
+"so": "La Camera approva la Manovra 2027, ora attesa al Senato. Tra le novità il taglio Irpef, Quota 64, l'esenzione dal bollo auto, i bonus per le famiglie",
+"lang": "it",
+"seen": 1798020142,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Entrata in vigore Manovra 2027",
+"k": "legge"
+}
+},
 "bf16dc8b60d8": {
 "id": "bf16dc8b60d8",
 "s": "ansa_economia",
@@ -5431,6 +5489,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797841939,
+"ac": "tutela"
+},
+"c035bf6c106f": {
+"id": "c035bf6c106f",
+"s": "ivass",
+"u": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs860.pdf",
+"d": 1798018380,
+"to": "L'IVASS ordina l'oscuramento di 2 siti internet abusivi   [pdf, 107.3 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798020142,
 "ac": "tutela"
 },
 "c0c78fcb8a11": {
@@ -6050,6 +6119,16 @@
 "so": "Gallazzi, 'vogliamo restituirgli stabilità, fiducia e crescita'. Mercoledì la firma",
 "lang": "it",
 "seen": 1797867144
+},
+"d470e5e60661": {
+"id": "d470e5e60661",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/bff-bank-moodys-prolunga-lo-studio-sul-rating-guardando-allaumento-di-capitale_8b040223-dad4-4017-9a07-40e8987ac6e5.html",
+"d": 1798019259,
+"to": "Bff Bank, Moody's prolunga lo studio sul rating guardando all'aumento di capitale",
+"so": "Da aprile è in corso la 'review for downgrade'. Analisti: 'operazione indispensabile'",
+"lang": "it",
+"seen": 1798020142
 },
 "d4a857156295": {
 "id": "d4a857156295",
@@ -6906,6 +6985,17 @@
 "lang": "it",
 "seen": 1797876146,
 "ac": "fisco"
+},
+"f522338d8082": {
+"id": "f522338d8082",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/fondo-italiano-dinvestimento-scommette-sul-pesto-di-pra-acquisito-il-60_016a348e-454f-4cd2-ae89-86d2412b1c48.html",
+"d": 1798019662,
+"to": "Fondo Italiano d'Investimento scommette sul Pesto di Pra', acquisito il 60%",
+"so": "Nuove serre hi-tech e stabilimento per ampliare produzione, accelera su estero",
+"lang": "it",
+"seen": 1798020142,
+"ac": "altro"
 },
 "f5d5301b1049": {
 "id": "f5d5301b1049",
