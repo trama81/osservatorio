@@ -8127,6 +8127,17 @@
 "lang": "en",
 "seen": 1797958950
 },
+"5bc965fbf3e5": {
+"id": "5bc965fbf3e5",
+"s": "hackernews",
+"u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+"d": 1797968855,
+"to": "Google got Gemini back to the frontier",
+"so": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 477 Comments: 249",
+"lang": "en",
+"seen": 1798065173,
+"ac": "modelli"
+},
 "5be5a88dec88": {
 "id": "5be5a88dec88",
 "s": "axios",
@@ -8563,6 +8574,17 @@
 "so": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast.",
 "lang": "en",
 "seen": 1797841939,
+"ac": "sicurezza"
+},
+"626fed2e93d7": {
+"id": "626fed2e93d7",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+"d": 1798063379,
+"to": "How Not To Torture Minds",
+"so": "There are many debates going on about how to approach alignment, in various senses.",
+"lang": "en",
+"seen": 1798065173,
 "ac": "sicurezza"
 },
 "6276ecf02783": {
@@ -14906,6 +14928,17 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"afb5de3acfc7": {
+"id": "afb5de3acfc7",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+"d": 1798064378,
+"to": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+"so": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+"lang": "en",
+"seen": 1798065173,
+"ac": "policy"
+},
 "afbe3cf73912": {
 "id": "afbe3cf73912",
 "s": "axios",
@@ -17806,6 +17839,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797883345
+},
+"d02118ce6060": {
+"id": "d02118ce6060",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYVZaTnlrWXVQdVlsaU1iUXZhM0RtUWNmSi1VWktESHBHTEVUMV9DVDkzSlBqcV9YUDNsVkRuYzQ1SDk4R2ZidHBTRmRxREZCano2ODZRM3JsX1BaZzdtaUQwc01XSERDaVBFWmkxWG1wSFFzMUg5WXVYMzJ2c0ZWaVVyMndFVm5pMDVYdUhJd0Q0bXFVaFR0X2JB?oc=5",
+"d": 1798063803,
+"to": "Argentina uses Milei’s chainsaw to free AI",
+"so": "",
+"lang": "en",
+"seen": 1798065173,
+"ac": "policy"
 },
 "d06ce4079344": {
 "id": "d06ce4079344",

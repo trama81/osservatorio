@@ -26,7 +26,7 @@
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 48,
+  "n": 49,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 81,
+  "n": 83,
   "ok": true
  },
  "cointelegraph": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "glassnode": {

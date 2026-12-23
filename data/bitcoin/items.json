@@ -2120,6 +2120,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"2d2ad4d48861": {
+"id": "2d2ad4d48861",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWpSYmNTdWo3U3lxR0x2NlV3RThiUXhlTnIxUGU5VlhKT0RkMUw4bW5uUzBqU2M4a01iQnFOUFM0NDlwWXlCdGQ1LTB4dFA2M3l0NDVvWkVMREtSV25Velpqb0RVU1Y2SFEyVFpVNTltdklwNHN4MXA2TEhGNlMwRjZSWXFiMDVsOTg5VEZnSTYwcjgxZmpPMFVQVmg?oc=5",
+"d": 1797408000,
+"to": "Newsletter November & Decemeber 2026 -",
+"so": "",
+"lang": "en",
+"seen": 1798065173
+},
 "2da97222042a": {
 "id": "2da97222042a",
 "s": "theblock",
@@ -3499,6 +3509,16 @@
 "so": "About $55 million in USDT remained on Dec. 20, and two local pools show how differently the alternatives trade. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797868944
+},
+"4cc9e2727b04": {
+"id": "4cc9e2727b04",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFNJY1dKVFpWZ2ZIMjFqcUE5YkNjVjYxNEtDaElrMjZQV21vRHpJaGxQWVo3eURXZFQ2Y0RSTWg0WjhVejRNN2Y5OG53REltS1N5eVRZTkt4bnJIUmpZdkc0NUw0aGxYa3ZxMm1TLUFDZV9qYXBJRmdqdVAzR0d0ejZQZ2IxaEI1Y2FR?oc=5",
+"d": 1798055415,
+"to": "Why Ether beats Hyperliquid in 2027",
+"so": "",
+"lang": "en",
+"seen": 1798065173
 },
 "4cd0fd91af37": {
 "id": "4cd0fd91af37",
@@ -5524,6 +5544,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"7b789a600c11": {
+"id": "7b789a600c11",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+"d": 1798065003,
+"to": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+"so": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM’s reliability requirement for 2029–30. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798065173
 },
 "7b8b9265b130": {
 "id": "7b8b9265b130",
@@ -8883,6 +8913,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c63fee9225c8": {
+"id": "c63fee9225c8",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWc1Zmw1bmduS19sRDRyT1pGVUd1dGgxdXNKSl9HRHJ0bzRWNklBZUE0UXBwNUU5WGllVnNJWWVVWEUwZGMzZnd0c0ZSREJXazFzaUl3MDU4NkVxaVpMMGh4dHdIQzBUZk43TE5qb1I4b3gwTHhFVVpSVGZicGc3MDBWNGcwWDcwQmljWk9IQWJIdHA4UFNuRnpya3RrWWxYaC04LVJXMlFDZFlXN2luQk4xbVNSMk0wemZuUGdSNA?oc=5",
+"d": 1798064296,
+"to": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+"so": "",
+"lang": "en",
+"seen": 1798065173,
+"ac": "etf"
+},
 "c67452b5d4fc": {
 "id": "c67452b5d4fc",
 "s": "bitcoindev",
@@ -11206,6 +11247,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"f840a7447200": {
+"id": "f840a7447200",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997",
+"d": 1798064341,
+"to": "Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
+"so": "Hashstone and Waystone both add a 521-bit curve as the large-ECC fallback, and both pick NIST P-521. I’d like to propose a different curve for that slot: satp521d1 , y ² = x ³ − 3 x + 167884 over the same field, p = 2⁵²¹ − 1.",
+"lang": "en",
+"seen": 1798065173,
+"ac": "protocollo"
 },
 "f84d6f95fd3b": {
 "id": "f84d6f95fd3b",
