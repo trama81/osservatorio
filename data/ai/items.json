@@ -1408,6 +1408,17 @@
 "seen": 1797856360,
 "ac": "societa"
 },
+"12f1c68ad8a6": {
+"id": "12f1c68ad8a6",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DSTJ0TW81cXBkOEp3RHVnNmFfdUp5aUYtMmdSMEU2WFUxRDRJT1FmUEx6RjItTTRZLVNLNVlJM2x4cFg4TThnZFNsakw?oc=5",
+"d": 1797528990,
+"to": "About Claude Conjectures",
+"so": "",
+"lang": "en",
+"seen": 1798007540,
+"ac": "ricerca"
+},
 "12fa84cadbd1": {
 "id": "12fa84cadbd1",
 "s": "anthropic",
@@ -3919,6 +3930,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"30b45b9a52d2": {
+"id": "30b45b9a52d2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14TlpzNWJOa2YwWnFidjRzZ1lXckhIeHU4T2FBQXE0QXFtaFRRTDR0QTllNjI0WWlablVrQnhrN1BLSXVLam9qdFFTb2xHak9GalNB?oc=5",
+"d": 1797528348,
+"to": "Grants FAQ",
+"so": "",
+"lang": "en",
+"seen": 1798007540,
+"ac": "strumenti"
+},
 "30b80ff6b772": {
 "id": "30b80ff6b772",
 "s": "axios",
@@ -4921,6 +4943,17 @@
 "so": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 Comments: 251",
 "lang": "en",
 "seen": 1797643948
+},
+"3e7cba8236c1": {
+"id": "3e7cba8236c1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uS2FKM0JxZHM0bFc5R29rdEdEaWJMMGZjRmpseDhiN2FCZHlOU01RUHpnRDFrM1FQNjEwZ3hlNFNVckNwZ0E?oc=5",
+"d": 1797526197,
+"to": "Claude Conjectures: an open catalog of candidate discoveries in biology",
+"so": "",
+"lang": "en",
+"seen": 1798007540,
+"ac": "bio"
 },
 "3eee911a2187": {
 "id": "3eee911a2187",
@@ -7879,6 +7912,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"62094afd5160": {
+"id": "62094afd5160",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kLW1IVXJIeGRLeFFnRTJlTzRCZWoycm1ieGFNWFhmYWFvQ05WVXFjVU5FTmc4T1dwMFBnYTRpTXNxQm55REVYdWhGcTZnUGU3dFhxWWJuYw?oc=5",
+"d": 1797526907,
+"to": "Genome Gazing",
+"so": "",
+"lang": "en",
+"seen": 1798007540,
+"ac": "bio"
+},
 "62177fdd3168": {
 "id": "62177fdd3168",
 "s": "guardian",
@@ -10232,6 +10276,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"8097b1cac576": {
+"id": "8097b1cac576",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RQ01aQ2M0SEJMWXNScmhLSUVNRU5HNFc3Qk1HdWhSa1A3dkFqcDM5S0k0TnhSVU1OdXFobGpHcDBwUFJOZlNmQkliNkZ2R3RldmtsVg?oc=5",
+"d": 1797528870,
+"to": "Program terms",
+"so": "",
+"lang": "en",
+"seen": 1798007540,
+"ac": "strumenti"
 },
 "80b0db01ef43": {
 "id": "80b0db01ef43",
@@ -14987,6 +15042,17 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"bf891ca9f94f": {
+"id": "bf891ca9f94f",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41598-026-84659-w",
+"d": 1797984000,
+"to": "Automated EEG-based classification of nonclinical depressive states via the integration of automatic speech recognition and a pretrained language model",
+"so": "",
+"lang": "en",
+"seen": 1798007540,
+"ac": "bio"
+},
 "bff02f9eb3ab": {
 "id": "bff02f9eb3ab",
 "s": "hfpapers",
@@ -15780,6 +15846,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "ricerca"
+},
+"ca51326d986c": {
+"id": "ca51326d986c",
+"s": "hackernews",
+"u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+"d": 1797990163,
+"to": "Clint Eastwood has died",
+"so": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 478 Comments: 124",
+"lang": "en",
+"seen": 1798007540
 },
 "ca5228d76293": {
 "id": "ca5228d76293",
