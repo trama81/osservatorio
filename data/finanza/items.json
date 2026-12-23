@@ -1,4 +1,15 @@
 {
+"002a479654b6": {
+"id": "002a479654b6",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/fincantieri-e-bei-annunciano-finanziamento-da-40-milioni-per-digitale-e-innovazione_6e1214be-c8da-4156-b1e5-97e27ed5d644.html",
+"d": 1798028172,
+"to": "Fincantieri e BEI annunciano finanziamento da 40 milioni per digitale e innovazione",
+"so": "Accelerare la trasformazione digitale e la tecnologia del settore navale",
+"lang": "it",
+"seen": 1798029139,
+"ac": ""
+},
 "0085e122ed7e": {
 "id": "0085e122ed7e",
 "s": "fiscooggi",
@@ -722,6 +733,16 @@
 "so": "Il titolo italiano rende il 4,29%, quello tedesco il 3,24%",
 "lang": "it",
 "seen": 1798016541
+},
+"1730316a6566": {
+"id": "1730316a6566",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/artigiancassa-vara-nuovo-piano-piu-credito-e-vicinanza-ad-artigiani_416c749b-6d9d-45ec-b262-114764c9ae58.html",
+"d": 1798028663,
+"to": "Artigiancassa vara nuovo piano, più credito e vicinanza ad artigiani",
+"so": "Nel quadriennio 2027-2030 previste erogazioni per oltre 700 milioni di euro.",
+"lang": "it",
+"seen": 1798029139
 },
 "17db026a0636": {
 "id": "17db026a0636",
@@ -3092,6 +3113,16 @@
 "lang": "it",
 "seen": 1797984145,
 "ac": "tutela"
+},
+"69f58cf447d4": {
+"id": "69f58cf447d4",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/sondaggi-politici-23-dicembre-2026/1029079/",
+"d": 1798027779,
+"to": "Sondaggi politici, Meloni recupera sul Campo largo: il distacco si riduce a 1 punto",
+"so": "Secondo gli ultimi sondaggi elettorali, il centrosinistra è al 44,6% contro il 43,6% del centrodestra. FdI resta il primo partito",
+"lang": "it",
+"seen": 1798029139
 },
 "6bba17d959ac": {
 "id": "6bba17d959ac",
@@ -7571,6 +7602,17 @@
 "lang": "it",
 "seen": 1797760950,
 "ac": "tutela"
+},
+"fe15b84928ff": {
+"id": "fe15b84928ff",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/23/stipendio-conto-corrente-cointestato-divieto-legge-di-bilancio-2027/",
+"d": 1798012811,
+"to": "La storia del divieto di accreditare lo stipendio su un conto cointestato, dall’inizio",
+"so": "Una misura per l'indipendenza finanziaria delle donne aveva messo d'accordo tutti i partiti, poi ci hanno tutti ripensato",
+"lang": "it",
+"seen": 1798029139,
+"ac": "reddito"
 },
 "fe32ab347101": {
 "id": "fe32ab347101",

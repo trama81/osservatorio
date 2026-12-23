@@ -1102,6 +1102,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"0ddba7424e54": {
+"id": "0ddba7424e54",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41N0hjTVQzbU5WZ1ItdTFycFVsZU1LazNiRi1YT1BPRi1URVBjczV0bmhXTGRCZlpOYktRdnp2RXpHcnd1N2plaVo2YmZPTW5Y?oc=5",
+"d": 1798023338,
+"to": "Claude Opus 5.6",
+"so": "",
+"lang": "en",
+"seen": 1798029139
+},
 "0deced105bc8": {
 "id": "0deced105bc8",
 "s": "yt_aiexplained",
@@ -1494,6 +1504,17 @@
 "lang": "en",
 "seen": 1798007540,
 "ac": "ricerca"
+},
+"12f20d59dd2d": {
+"id": "12f20d59dd2d",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjMxUm5PVVpQQVVsdXhpWFgwVW1wMXFtZ0JrUTVkdDIzVVlaMXZialBXdDZFWm9FNUhPV2RLUW9GNjhqdGlkcmNndTlXcndDQWdUMjY3c2VsTEFFSUJQOTIyb3JqdUU5X2NqeTY3QUZzZEdhRlJ1T3oyU3NPZVlOZWx4MGVyR25UalE?oc=5",
+"d": 1798028419,
+"to": "What to do when your kid asks a chatbot about Santa",
+"so": "",
+"lang": "en",
+"seen": 1798029139,
+"ac": "societa"
 },
 "12fa84cadbd1": {
 "id": "12fa84cadbd1",
@@ -2810,7 +2831,8 @@
 "to": "FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs",
 "so": "Micro-expression recognition (MER) requires resolving subtle facial dynamics that are difficult for general-purpose multimodal large language models (MLLMs) to infer directly from onset-apex images, while existing large-model-based methods typically require domain-specific training or adaptation.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "media"
 },
 "20b1071df53a": {
 "id": "20b1071df53a",
@@ -3880,6 +3902,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"2d9b0958f59b": {
+"id": "2d9b0958f59b",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+"d": 1798027791,
+"to": "Trump warns China chip curbs could force trade war, hinting at veto",
+"so": "",
+"lang": "en",
+"seen": 1798029139
 },
 "2dca75d021ad": {
 "id": "2dca75d021ad",
@@ -5725,6 +5757,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"44f1be7fcc66": {
+"id": "44f1be7fcc66",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ1d1Qlk0V1hiS2NtekpFZzNJR2VhNW0zR3JDcGo1YzZZMjRvMFgweDNKaWxTcExxMXEtQ0dMaVRISmlQYjl2a25VdmgzcHZTaVhIN2NMdlUzdTVxNnJKOEd3VU1uaFhKWTRaenZMdDZPSVZUcEpURWI0X1Zka2c2MA?oc=5",
+"d": 1798027560,
+"to": "Ukraine hit by ‘massive’ Russian attack before Christmas ceasefire",
+"so": "",
+"lang": "en",
+"seen": 1798029139
+},
 "450ff3a4c8b6": {
 "id": "450ff3a4c8b6",
 "s": "hfpapers",
@@ -5829,7 +5871,8 @@
 "to": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
 "so": "Rank-R1 trains Setwise LLM rerankers with Group Relative Policy Optimization (GRPO) so that they reason before selecting the most relevant document.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "ricerca"
 },
 "4643f2a621ee": {
 "id": "4643f2a621ee",
@@ -7234,7 +7277,8 @@
 "to": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
 "so": "Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "sicurezza"
 },
 "560831b9404a": {
 "id": "560831b9404a",
@@ -9384,6 +9428,16 @@
 "seen": 1797890539,
 "ac": "sicurezza"
 },
+"7110e2e5b741": {
+"id": "7110e2e5b741",
+"s": "hackernews",
+"u": "https://openrouter.ai/blog/announcements/verified-zdr/",
+"d": 1797971611,
+"to": "Verified ZDR",
+"so": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 493 Comments: 216",
+"lang": "en",
+"seen": 1798029139
+},
 "71177b8c63a9": {
 "id": "71177b8c63a9",
 "s": "hfpapers",
@@ -9441,6 +9495,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797885148
+},
+"71f4bf0b2fab": {
+"id": "71f4bf0b2fab",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51WTJGU1AyWUhqdzU0YUM5SHlVU2lXbTZIR0pfcDJjdDg0STRWNmJwWnJkRGpmNHlrUkxfc0liWU51b3Q4S0ctbXRNVjdiNDI2YVpIelEwamJmbXNJN2dITmN5ajZVUms?oc=5",
+"d": 1798028120,
+"to": "Taiwanese chip exports and orders surge",
+"so": "",
+"lang": "en",
+"seen": 1798029139
 },
 "7225d570bb4a": {
 "id": "7225d570bb4a",
@@ -9643,7 +9707,8 @@
 "to": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
 "so": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "scienza"
 },
 "74d502ecc319": {
 "id": "74d502ecc319",
@@ -9943,7 +10008,8 @@
 "to": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
 "so": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. For reasoning calibration, vectors extracted from one domain can transfer to others, but the geometric basis of this transfer, its dependence on the model, and the benefits of pooling extraction data across domains…",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "ricerca"
 },
 "77f48dc5bf22": {
 "id": "77f48dc5bf22",
@@ -10524,7 +10590,8 @@
 "to": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
 "so": "Effective medical consultation requires clinicians to elicit key information across multiple turns. Both clinicians and medical large language models (LLMs) can repeat questions, overlook relevant evidence, or reach a diagnosis prematurely.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "bio"
 },
 "7e6839d5edf4": {
 "id": "7e6839d5edf4",
@@ -11032,6 +11099,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "scienza"
+},
+"858f24eb9bae": {
+"id": "858f24eb9bae",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+"d": 1798028820,
+"to": "Pension provider Fidelity says customer data stolen in cyber-attack",
+"so": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly The pension provider Fidelity International has become the latest major corporate business to suffer a cyber-attack after it said customer data had been stolen by hackers.",
+"lang": "en",
+"seen": 1798029139,
+"ac": "sicurezza"
 },
 "85ab4eca26ce": {
 "id": "85ab4eca26ce",
@@ -13417,7 +13495,8 @@
 "to": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
 "so": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators and construct poisoning sequences using target-oriented next-item predictions.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "sicurezza"
 },
 "a56ac592974b": {
 "id": "a56ac592974b",
@@ -14222,7 +14301,8 @@
 "to": "VE-Coder: Harnessing Coding Agents for Video Editing",
 "so": "Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places a general-purpose coding agent at the center of an adaptive workflow combining video-generation models with task-specific programs.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "media"
 },
 "af0a190300dd": {
 "id": "af0a190300dd",
@@ -18134,7 +18214,8 @@
 "to": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
 "so": "Large-scale probabilistic adequacy studies, particularly chronological simulations, are computationally costly, which motivates machine-learning surrogates that predict loss-of-load hours (LOLH), loss-of-load expectation (LOLE) and expected energy not supplied (EENS) rapidly.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "scienza"
 },
 "e141c222dd5c": {
 "id": "e141c222dd5c",
@@ -18336,7 +18417,8 @@
 "to": "Augmented Projection Pursuit for Debiased High-Dimensional Causal Inference",
 "so": "High-dimensional causal inference is often complicated by nuisance estimation errors that propagate into first-order bias in the target estimator.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "ricerca"
 },
 "e3b6f8b3f8d4": {
 "id": "e3b6f8b3f8d4",
@@ -19843,6 +19925,17 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"f57f31f9fe20": {
+"id": "f57f31f9fe20",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-04021-y",
+"d": 1797984000,
+"to": "Lost in the machine: what AI still can’t translate",
+"so": "",
+"lang": "en",
+"seen": 1798029139,
+"ac": "societa"
+},
 "f581d7e5a434": {
 "id": "f581d7e5a434",
 "s": "ansa_tech",
@@ -20354,7 +20447,8 @@
 "to": "Identifying Semantic Changes Across Arbitrary Resolutions",
 "so": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images.",
 "lang": "en",
-"seen": 1798027342
+"seen": 1798027342,
+"ac": "ricerca"
 },
 "fc141976c77e": {
 "id": "fc141976c77e",

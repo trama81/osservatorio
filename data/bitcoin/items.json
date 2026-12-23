@@ -276,6 +276,16 @@
 "lang": "en",
 "seen": 1797593960
 },
+"08dce0da6b43": {
+"id": "08dce0da6b43",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+"d": 1798026184,
+"to": "Why Helpdesk Verification Has to Work Both Ways",
+"so": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?",
+"lang": "en",
+"seen": 1798029139
+},
 "0937d29aa705": {
 "id": "0937d29aa705",
 "s": "decrypt",
@@ -3459,6 +3469,16 @@
 "seen": 1797593707,
 "ac": "policy"
 },
+"519f96845a14": {
+"id": "519f96845a14",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+"d": 1798026077,
+"to": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+"so": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.",
+"lang": "en",
+"seen": 1798029139
+},
 "51b078bf9cfb": {
 "id": "51b078bf9cfb",
 "s": "theblock",
@@ -6058,6 +6078,16 @@
 "seen": 1797606164,
 "ac": "protocollo"
 },
+"93711a21a2cb": {
+"id": "93711a21a2cb",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjRld1RVQ1NHVVgyNVZmZ0Q3cTNRaUlHOHhkTUJraWtrRUxacV8wMzFGYXYwMmNaWDhka3N6WVE2MjlYTktpa18yb1NxaFNKa3hsbXpsNGVZejNIUFhTdWJnSURvM0h4WXpXTFBCV2RGYy1aSEIwRXZKcko2NTFUdEhsMExWR0RNbmVfR2VuTlItTVI1eF9ZeXM0X0VWRTlIaENtUDZjOEtobHZ5b01oNllKMlh1aUE?oc=5",
+"d": 1797538763,
+"to": "Booking.com warns of third-party breach exposing ID verification data",
+"so": "",
+"lang": "en",
+"seen": 1798029139
+},
 "9381a719dcc6": {
 "id": "9381a719dcc6",
 "s": "thn",
@@ -7609,6 +7639,17 @@
 "lang": "en",
 "seen": 1797978740,
 "ac": "protocollo"
+},
+"b6cb9d7681be": {
+"id": "b6cb9d7681be",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
+"d": 1798028093,
+"to": "Bitcoin short squeeze faded as spot sellers took the lead",
+"so": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798029139,
+"ac": "mercato"
 },
 "b75bee7d6af1": {
 "id": "b75bee7d6af1",
