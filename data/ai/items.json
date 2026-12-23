@@ -5661,6 +5661,16 @@
 "lang": "en",
 "seen": 1797625938
 },
+"483bd3d7255d": {
+"id": "483bd3d7255d",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+"d": 1797983366,
+"to": "asgi-gzip 0.4",
+"so": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.",
+"lang": "en",
+"seen": 1797984145
+},
 "483d25d1ef9b": {
 "id": "483d25d1ef9b",
 "s": "hfpapers",
@@ -8702,6 +8712,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6e44bf7139e2": {
+"id": "6e44bf7139e2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92OEE3UmRubHNOSDRHVUZDWWVmYkJSaktqdE45REQ4SzU4clU1TGVhZmhDZ1Uxb0E0SnBoejRmQUo2ZFlkUUhhSlNVQV9KMUhxSUVMRVdEcG9PbnR0MTE0eTBxbUd1c19LWFUxdjI0Ti1iaHFmYk02Yg?oc=5",
+"d": 1797973750,
+"to": "What is a limit reset? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1797984145
+},
 "6e4d828cf113": {
 "id": "6e4d828cf113",
 "s": "axios",
@@ -8892,17 +8912,6 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "bio"
-},
-"6fd4c32fe34a": {
-"id": "6fd4c32fe34a",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/agentic-evals",
-"d": 1795392000,
-"to": "How to build and maintain an agentic evaluation",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "evaluation"
 },
 "6fe16156192a": {
 "id": "6fe16156192a",

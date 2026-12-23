@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 8,
   "ok": true
  },
  "epoch": {
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 13,
+  "n": 12,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 95,
+  "n": 94,
   "ok": true
  },
  "simonw": {
