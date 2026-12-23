@@ -11873,6 +11873,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"9860aca1658f": {
+"id": "9860aca1658f",
+"s": "hackernews",
+"u": "https://developer.bosch-homecomfortgroup.com/",
+"d": 1797939366,
+"to": "Bosch launches official heat pump APIs for local and remote access",
+"so": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 469 Comments: 245",
+"lang": "en",
+"seen": 1797991346
+},
 "98a186685887": {
 "id": "98a186685887",
 "s": "hfpapers",
@@ -15974,6 +15984,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797854540
+},
+"cec3d1baed06": {
+"id": "cec3d1baed06",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51008888",
+"d": 1797956161,
+"to": "Tell HN: Upvote interesting stories on /newest",
+"so": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early.",
+"lang": "en",
+"seen": 1797991346
 },
 "ceef66514b78": {
 "id": "ceef66514b78",

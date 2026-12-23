@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 70,
+  "n": 72,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 8,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 32,
+  "n": 31,
   "ok": true
  },
  "importai": {
