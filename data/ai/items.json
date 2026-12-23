@@ -2039,6 +2039,17 @@
 "lang": "en",
 "seen": 1797616942
 },
+"1a3baed36e9f": {
+"id": "1a3baed36e9f",
+"s": "nature",
+"u": "https://www.nature.com/articles/s42003-026-11312-7",
+"d": 1797984000,
+"to": "A dataset and competition to automatically find flagellar motors",
+"so": "",
+"lang": "en",
+"seen": 1798023746,
+"ac": "scienza"
+},
 "1a77568fee49": {
 "id": "1a77568fee49",
 "s": "axios",
@@ -11184,6 +11195,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"8e29701309f2": {
+"id": "8e29701309f2",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNN3FsalVoWjlwLUtaNURZalZXZF9LV0F2bE5DdVRjaEIzSDBvdTJGMkhlVDE0SXhYZnNySXZ6c3o5VTRFa1Y2QWFUcS1HaWxoNWduSzNzaTFBNWMxZGFuSTU1TGZkZ1JyRy1PS1gwR3RVVjlxYWhDQU1acWlDMlFyUWRORXpjNFJwUWJ3OHJyRDRGVnZrc3hnZFZHcFh5OWtBb0pDZGgwSmczMHBGaEZDY2FqT3R6M3dJcnUyQXBJS0ZOLWVaNlZtZkNSMEVaS3BiaEdaRHRBMGlVSnBFaFl6MmJlREU4MnNjY0l2YlJmM2J4THRjWlktZnJEUnpOV01B0gGGAkFVX3lxTE5hU2pobjloNWY2LUJoQUpheWppX29MLVhaMUtqbVNiVmZ1N3cyNV9QVjhCcUdScExfNU5FTUdmam42N3RIbEhQQ1ZNTXZLSWpHbUZKZzd4VmxZejdsb2tJYlhYa3BaTGJxdEJKZ1plYm9jVzZqMlZUQ09kMW9XMW5DZDZlUlI4SFBVSDlLUTJRTThzT2RoQU5qVXBzTmlyQzcyVmZjYnlLcEIydWZLMkdWMnhwaFN3bnhXSlJsVUJMMHV2T2NOYWVFczdCVndpdXNBdHltN19FOVFITTRaZ3loYi1ES0FMVVNiVVRuRjYwdFZZYXBlX1lITVRuTGRoVkhDNnZEc3c?oc=5",
+"d": 1798021203,
+"to": "Regali, trend meno oggetti più emozioni. Idee per Natale 2026",
+"so": "",
+"lang": "it",
+"seen": 1798023746
+},
 "8e3f2f011327": {
 "id": "8e3f2f011327",
 "s": "anthropic",
@@ -15893,6 +15914,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"c9800ce6f6fc": {
+"id": "c9800ce6f6fc",
+"s": "nature",
+"u": "https://www.nature.com/articles/s44220-026-00761-y",
+"d": 1797984000,
+"to": "A hundred reflective years of subtyping research navigating heterogeneity in schizophrenia",
+"so": "",
+"lang": "en",
+"seen": 1798023746,
+"ac": "bio"
+},
 "c9bde492268c": {
 "id": "c9bde492268c",
 "s": "hfpapers",
@@ -17366,6 +17398,17 @@
 "seen": 1797598342,
 "ac": "policy"
 },
+"dc4efb87ed77": {
+"id": "dc4efb87ed77",
+"s": "nature",
+"u": "https://www.nature.com/articles/s42256-026-01346-1",
+"d": 1797984000,
+"to": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+"so": "",
+"lang": "en",
+"seen": 1798023746,
+"ac": "bio"
+},
 "dc955f0de454": {
 "id": "dc955f0de454",
 "s": "hackernews",
@@ -17672,6 +17715,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"e2eafe43b7ad": {
+"id": "e2eafe43b7ad",
+"s": "nature",
+"u": "https://www.nature.com/articles/s41592-026-03350-0",
+"d": 1797984000,
+"to": "Comprehensive atomic-scale 3D viral–host protein interactomes dissect key mechanisms of viral pathogenesis",
+"so": "",
+"lang": "en",
+"seen": 1798023746,
+"ac": "bio"
 },
 "e31852d10bf7": {
 "id": "e31852d10bf7",

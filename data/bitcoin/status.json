@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 94,
+  "n": 92,
   "ok": true
  },
  "cointelegraph": {
@@ -86,7 +86,7 @@
  "decrypt": {
   "down": null,
   "err": null,
-  "n": 35,
+  "n": 36,
   "ok": true
  },
  "delving": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 51,
+  "n": 53,
   "ok": true
  },
  "fidelity": {

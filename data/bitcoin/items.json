@@ -2241,6 +2241,17 @@
 "lang": "en",
 "seen": 1797795140
 },
+"363b895fcfa6": {
+"id": "363b895fcfa6",
+"s": "decrypt",
+"u": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+"d": 1798022630,
+"to": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+"so": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+"lang": "en",
+"seen": 1798023746,
+"ac": "sicurezza"
+},
 "3663a1923b5d": {
 "id": "3663a1923b5d",
 "s": "theblock",
@@ -6850,6 +6861,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"a6a7ee3ff325": {
+"id": "a6a7ee3ff325",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+"d": 1798020046,
+"to": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+"so": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.",
+"lang": "en",
+"seen": 1798023746
 },
 "a6b2bdbe694a": {
 "id": "a6b2bdbe694a",
