@@ -184,6 +184,17 @@
 "seen": 1797852742,
 "ac": "macro"
 },
+"0506bf26ca04": {
+"id": "0506bf26ca04",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/intermarine-e-leonardo-vendono-il-sesto-cacciamine-alla-marina-militare_39bf31dc-1e68-467c-bb97-6105e13e1a34.html",
+"d": 1798012514,
+"to": "Intermarine e Leonardo vendono il sesto 'cacciamine' alla Marina Militare",
+"so": "Navi specializzate nella bonifica delle aree minate e sorveglianza infrastrutture critiche",
+"lang": "it",
+"seen": 1798012939,
+"ac": "altro"
+},
 "051381f3ad4a": {
 "id": "051381f3ad4a",
 "s": "mef",
@@ -1229,6 +1240,16 @@
 "seen": 1797867144,
 "ac": "reddito"
 },
+"2bfee1ef649b": {
+"id": "2bfee1ef649b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-asia-in-calo-teme-restrizioni-usa-sui-chip_512284b9-ac73-48d3-9e4e-9d15710e0076.html",
+"d": 1798011735,
+"to": "Borsa: Asia in calo, teme restrizioni Usa sui chip",
+"so": "Tokyo -1,3%, controcorrente Hong Kong puntando su Tencent e Alibaba",
+"lang": "it",
+"seen": 1798012939
+},
 "2c0a63bf5fef": {
 "id": "2c0a63bf5fef",
 "s": "ivass",
@@ -1699,17 +1720,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797847342
-},
-"3d4f4dc2f931": {
-"id": "3d4f4dc2f931",
-"s": "economiapertutti",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeThFa2xLVUk5eWdmellleDRoemo5YmJoSE1BMFZoQW9UcXV3ZjI2cUNQR2ozYUpZRndSNzM2UV9LNjRkOGRFa0t3aTY0X09XSnZZQ09jRWcwN0EyWndfYVhpNjMwQ3FBYmhicmFrRlUtVEJBMFowMUlybWxNbEpnNmxsOUEzQmI4QTJMN0J0SzhVSjgtNDlXazFsS2sxd3JlcUdrcy1mZFdGXzRmOHo5aFNycXdWNGdoUGFvYnl6aVotSm5ZR295UEh5cmtTTmd2TUd5SnM1Z2FVZkFwQmVkZw?oc=5",
-"d": 1795420800,
-"to": "In viaggio con la Banca d'Italia a Palermo: difenderci da truffe e altri rischi - Banca d'Italia",
-"so": "",
-"lang": "it",
-"seen": 1797841939,
-"ac": "tutela"
 },
 "3d54e4549216": {
 "id": "3d54e4549216",
@@ -4126,6 +4136,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"95e807f767d0": {
+"id": "95e807f767d0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/i-futures-su-gas-a-70-euro-seduta-volatile_dfab6c73-8249-4485-b1ab-9849fbd33b39.html",
+"d": 1798012801,
+"to": "I futures su gas a 70 euro, seduta volatile",
+"so": "Oscilla il prezzo del gas naturale ad Amsterdam",
+"lang": "it",
+"seen": 1798012939
+},
 "964b7ea7a00e": {
 "id": "964b7ea7a00e",
 "s": "fiscooggi",
@@ -5391,6 +5411,16 @@
 "lang": "it",
 "seen": 1797755543,
 "ac": "reddito"
+},
+"c324847e93ab": {
+"id": "c324847e93ab",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/milleproroghe-2027-multe-congelate-scudo-medici-carta-docente/1029167/",
+"d": 1798012908,
+"to": "Via libera al Milleproroghe 2027: multe congelate, proroga a Carta docente e scudo penale per i medici",
+"so": "Via libera al decreto Milleproroghe 2027: multe congelate, carta d'identità cartacea salva, scudo medici e 55 milioni per la Carta docente.",
+"lang": "it",
+"seen": 1798012939
 },
 "c3be0a791110": {
 "id": "c3be0a791110",

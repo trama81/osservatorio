@@ -1472,16 +1472,6 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
-"1386d176b48f": {
-"id": "1386d176b48f",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iWUVKUVpwMkFxQ1ViUGtiN21MMmFnM0tLOU14YTkzTFJzNVlSMk9uaTRuSDBScmlaM0Z1YXdIRHRPVG5TTXE5dDJpRTRuT09FSnBWSHF3NVFNRWg0VWNjOVdkckI5THRaUDA3VXotdVFZZw?oc=5",
-"d": 1795420800,
-"to": "QTS Cedar Rapids",
-"so": "",
-"lang": "en",
-"seen": 1797605239
-},
 "139e0500aea2": {
 "id": "139e0500aea2",
 "s": "hackernews",
@@ -1758,17 +1748,6 @@
 "so": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).",
 "lang": "en",
 "seen": 1797598342
-},
-"16ae389db48b": {
-"id": "16ae389db48b",
-"s": "aisi",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2dpTVpKVEhMcHBCSFdrbkVOd1BXdG43cnUtQ0ZBLWxESy05NXMxTlZVUm1zZ29sUmhaRnZ5eDFnWFp2eG4ySUE5SUpQTHpybVRtNTVSdjhneDdjX3c4NzBHQnVpVlNHdVZ0S0htcnljUC1CRy1pbDNSNHJvdHB0ZjBJOS1naTlFdHlQZUhiVmxEMmNrZUNj?oc=5",
-"d": 1795420800,
-"to": "Attack policy selection can make monitor evaluations misleading",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
 },
 "16b402df928c": {
 "id": "16b402df928c",
@@ -3522,16 +3501,6 @@
 "lang": "it",
 "seen": 1797931939
 },
-"2b90a1bb4d63": {
-"id": "2b90a1bb4d63",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91NnZoTi1VcHlmNko3d2dKdDlLeXJvazlreVhEZmViOVZ4QU5pdkRqaEwwQkNtT28yVldUV04xVklvbmZ6WWsxQzctUlZtZU1DTjZ4TmJTS0RoNThUWkJEY1FFelpBVE9yWmFRMlJsdEh6TEM0?oc=5",
-"d": 1795420800,
-"to": "Meta Bowling Green",
-"so": "",
-"lang": "en",
-"seen": 1797605239
-},
 "2ba49f8a5284": {
 "id": "2ba49f8a5284",
 "s": "axios",
@@ -4197,16 +4166,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
-},
-"34370cf30412": {
-"id": "34370cf30412",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13bHJJM282QVpaWF91NXhaWXJMcXIwd2EtLXdBUG5NMGhOY3AyakxDM1FpdHktSDFCeWF2MTRHdnZsTVdLZWhKUm9tS2xQVi0wQ2lFZ3Bmaw?oc=5",
-"d": 1795420800,
-"to": "PostTrainBench v1.1",
-"so": "",
-"lang": "en",
-"seen": 1797852742
 },
 "343fba944a43": {
 "id": "343fba944a43",
@@ -8357,17 +8316,6 @@
 "lang": "it",
 "seen": 1797876146
 },
-"680b35173b97": {
-"id": "680b35173b97",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-"d": 1795420800,
-"to": "Richpanel helps companies automate 50% of support in 30 days",
-"so": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
-},
 "68314804d8e3": {
 "id": "68314804d8e3",
 "s": "politico",
@@ -11641,6 +11589,17 @@
 "seen": 1797888743,
 "ac": "modelli"
 },
+"946ebcf3b0f9": {
+"id": "946ebcf3b0f9",
+"s": "latentspace",
+"u": "https://latent.space/p/ainews-openhands-micro1/",
+"d": 1798011851,
+"to": "[AINews] The $100M market for your company's data",
+"so": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+"lang": "en",
+"seen": 1798012939,
+"ac": "business"
+},
 "949f2f475846": {
 "id": "949f2f475846",
 "s": "politico",
@@ -12497,16 +12456,6 @@
 "lang": "en",
 "seen": 1797628642,
 "ac": "sicurezza"
-},
-"9f1d14288b6f": {
-"id": "9f1d14288b6f",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY2h1QWZoeVpFUVhVLU5udUV5Vm5VMUIyOHhRaVRtOE16WHZJQlpmZkdQZzh6djEyX3VnX0ozWUlhVXYyX3p1a3hEZ0p6N3RyS1VBMUlTelk0V21mWFZjd3J0TVFrNkNLUTQ1OEpiOTVFWWxuT3duMklJZS1GSWtlQ3htVkdGUVFiZmtHWFg1VFZNZ2Y5WE9IcThZTEFJVjE0aXlQaA?oc=5",
-"d": 1795420800,
-"to": "La famiglia più comune in Italia? Un adulto che vive da solo",
-"so": "",
-"lang": "it",
-"seen": 1797598342
 },
 "9f21019da549": {
 "id": "9f21019da549",
@@ -13426,16 +13375,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
-},
-"ab7bebb63b66": {
-"id": "ab7bebb63b66",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RXpreHVYM0VOQXZ5WUhONWhJX0htc2Y4SXBoZkE2NjlXLXNzdEhlbzhNUTA5dVBlUFFZZWFfOGNuNTJ0NGJra2NqV0Q2VUFSNGx1aUdsSmd1S3VmQzVSSkQwdmF2Zk1v?oc=5",
-"d": 1795420800,
-"to": "Goodnight | AI data centers",
-"so": "",
-"lang": "en",
-"seen": 1797605239
 },
 "abaa7c72254b": {
 "id": "abaa7c72254b",
@@ -16241,17 +16180,6 @@
 "lang": "en",
 "seen": 1797978740
 },
-"cf1cc1eadb3d": {
-"id": "cf1cc1eadb3d",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWlBydWZ0cXN3dGV1TGxreWtoMnFHQmZqckFSanJaRjhlZU1ZN3BFOUgtWFBsNjl6cEZyRnNoeVBsaEdwN0VuWkhEbmI5dUY4X1dlQmZmUXVLdw?oc=5",
-"d": 1795420800,
-"to": "HLE-Diamond – Benchmark review",
-"so": "",
-"lang": "en",
-"seen": 1797676337,
-"ac": "evaluation"
-},
 "cf4c73d79350": {
 "id": "cf4c73d79350",
 "s": "openai",
@@ -16824,16 +16752,6 @@
 "so": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back.",
 "lang": "en",
 "seen": 1797598342
-},
-"d7135e950c54": {
-"id": "d7135e950c54",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Zmd2TFZHQ1ZVLU52YVFuaDNGS0MyUlRvV1FrQ3ZaTDFWV1RrQVBhVWNlNlh1YXhwQmRmMzVZb1QzMjhQbmIxdk9nNFFHeXp0NFlFLUlXRE5KNkM0ZDU2RTBXVWZYZFJG?oc=5",
-"d": 1795420800,
-"to": "YTL Johor | AI data centers",
-"so": "",
-"lang": "en",
-"seen": 1797605239
 },
 "d7185ea5b9e1": {
 "id": "d7185ea5b9e1",
@@ -19414,17 +19332,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
-},
-"f8a4e02f4212": {
-"id": "f8a4e02f4212",
-"s": "openai",
-"u": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-"d": 1795420800,
-"to": "Connected intelligence for in-house legal",
-"so": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
 },
 "f8d00e1bb975": {
 "id": "f8d00e1bb975",
