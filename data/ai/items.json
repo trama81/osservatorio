@@ -6775,6 +6775,17 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"54f6ea144f05": {
+"id": "54f6ea144f05",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UVDJSOTUyMkQ1dXRmMmRSN3R0TUxiMGFMaTdSMlpLaUdjSVNzSmVDT2ljZEpRUHJ3UFd1dkd4TFNHS2c0RjFwRGdOQ2RtME5JS1R3T3dyanNWQUtJRmpfNVU5eTlmbi1FWUp4YUlWWnVFQ3hOaTRuMlhB?oc=5",
+"d": 1797894260,
+"to": "Reach your goals with projects · Claude 101",
+"so": "",
+"lang": "en",
+"seen": 1797987745,
+"ac": "strumenti"
+},
 "550e879ddd76": {
 "id": "550e879ddd76",
 "s": "openai",
@@ -12562,6 +12573,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"a3020c32e904": {
+"id": "a3020c32e904",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51010756",
+"d": 1797963238,
+"to": "Ask HN: Are you going to stop using Claude at work?",
+"so": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.",
+"lang": "en",
+"seen": 1797987745,
+"ac": "business"
+},
 "a31394aa3d64": {
 "id": "a31394aa3d64",
 "s": "ansa_tech",
@@ -17289,6 +17311,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"e31852d10bf7": {
+"id": "e31852d10bf7",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+"d": 1797986936,
+"to": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+"so": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed.",
+"lang": "en",
+"seen": 1797987745,
+"ac": "sicurezza"
 },
 "e3286339478f": {
 "id": "e3286339478f",
