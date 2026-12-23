@@ -1138,6 +1138,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"1df22492c6c0": {
+"id": "1df22492c6c0",
+"s": "theblock",
+"u": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+"d": 1798005600,
+"to": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+"so": "",
+"lang": "en",
+"seen": 1798005741,
+"ac": "mercato"
+},
 "1df643e0b18c": {
 "id": "1df643e0b18c",
 "s": "core_rel",
