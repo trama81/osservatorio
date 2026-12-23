@@ -1859,6 +1859,16 @@
 "lang": "en",
 "seen": 1797903142
 },
+"280c9be8135b": {
+"id": "280c9be8135b",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+"d": 1798042140,
+"to": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+"so": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.",
+"lang": "en",
+"seen": 1798045357
+},
 "281469818a15": {
 "id": "281469818a15",
 "s": "coindesk",
@@ -1939,6 +1949,22 @@
 "lang": "en",
 "seen": 1797971543,
 "ac": "protocollo"
+},
+"2b18fb584987": {
+"id": "2b18fb584987",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
+"d": 1798045231,
+"to": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
+"so": "From Jan. 1, eligible applicants need exchange records for hosted accounts and sworn histories for coins they held themselves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798045357,
+"ac": "policy",
+"ev": {
+"d": "2027-01-01",
+"t": "Nuove regole fiscali francesi per detessori di Bitcoin",
+"k": "legge"
+}
 },
 "2b203df41501": {
 "id": "2b203df41501",
@@ -2565,6 +2591,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "policy"
+},
+"3b122337ad8a": {
+"id": "3b122337ad8a",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BeU53LWxMOVN1Q1NJbUpaeXY5eDNYZlJGMklQRG1iQlJZbk9nSE5CQ0JRRjJMYm9NTzQyTG5RcnRkUmxEbUJMWnZzUTVtRXRQOTRSdGltRjdITUNyUTJOZHA4bnlEU3JUOHVZdXhQTnk0Z3FIaXpTMlZqc18walk?oc=5",
+"d": 1798044192,
+"to": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
+"so": "",
+"lang": "en",
+"seen": 1798045357,
+"ac": "sicurezza"
 },
 "3b51c663627b": {
 "id": "3b51c663627b",
@@ -4185,6 +4222,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"5e83beee77e2": {
+"id": "5e83beee77e2",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzcyR3VkNTlEUmluVFUtbkIyTkRUekFINU1iOEtMT0R1OWN5VHItUFIyYXJNaGd3Snc2WGRqNmhaM3dDU2pFVmc5enBZT2liamltZ1M2NTM2eEhtS0t4NWhpSFdyWldaVDM2XzkzdHdGUXpQQlhZQmNPRXVRWmg0Z0dNWkpJS0E?oc=5",
+"d": 1798038603,
+"to": "Comunicato stampa del 23 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798045357
 },
 "5ea1ad1b0fce": {
 "id": "5ea1ad1b0fce",
@@ -6036,6 +6083,16 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"8c199f247f37": {
+"id": "8c199f247f37",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+"d": 1798044651,
+"to": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+"so": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.",
+"lang": "en",
+"seen": 1798045357
+},
 "8c426ca99bb2": {
 "id": "8c426ca99bb2",
 "s": "coindesk",
@@ -7416,6 +7473,17 @@
 "so": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
 "lang": "en",
 "seen": 1797753762
+},
+"ac1f8d45fbcd": {
+"id": "ac1f8d45fbcd",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQby1oRWVpWFZOclprWmlLOWtUdHFqYUI2bTNycVhjZXp3MUlZdlIzbklfM1NPSmxaTTRkUzA5Y1lVb09YWjhOdlBXb0o4Qnp1S1RubmJ1dzRab2lab1JWMHNET3BaMGVBaWVDSlY4dmIzY3p2V1dua1dlaEd1T0IydElEbWF0bzljcjNaXy1mdGVPLXM2RDljdk1IYXl2czQ0RW82bkFybXNHR0JCcDZqRFRYU0wteFJsaEthTkNIUW10QQ?oc=5",
+"d": 1798044396,
+"to": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+"so": "",
+"lang": "en",
+"seen": 1798045357,
+"ac": "mercato"
 },
 "ac4f430f7017": {
 "id": "ac4f430f7017",

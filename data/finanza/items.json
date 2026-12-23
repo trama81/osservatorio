@@ -683,6 +683,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"14076085d85b": {
+"id": "14076085d85b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/asta-terna-per-accumuli-cip-si-aggiudica-contratti-per-12-gw-di-potenza_1df34799-de52-43f5-a2d7-2a32759f0860.html",
+"d": 1798045212,
+"to": "Asta Terna per accumuli, Cip si aggiudica contratti per 1,2 Gw di potenza",
+"so": "Per dieci progetti a batterie nel Nord Italia",
+"lang": "it",
+"seen": 1798045357
+},
 "1451c6bec806": {
 "id": "1451c6bec806",
 "s": "fiscooggi",
@@ -2660,6 +2670,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"56adac88bacd": {
+"id": "56adac88bacd",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-leuropa-sale-in-chiusura-parigi-107-londra-097_3a52c9cd-e6ae-4ba0-b70c-76d942dc491f.html",
+"d": 1798044521,
+"to": "Borsa: l'Europa sale in chiusura, Parigi +1,07%, Londra +0,97%",
+"so": "In rialzo anche Francoforte (+1,41%) e Madrid (+0,95%)",
+"lang": "it",
+"seen": 1798045357
 },
 "56ee51d28a53": {
 "id": "56ee51d28a53",
@@ -5651,6 +5671,16 @@
 "seen": 1797870742,
 "ac": "fisco"
 },
+"b6f590b22cf0": {
+"id": "b6f590b22cf0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-europa-positiva-nel-finale-insieme-a-wall-street-milano-115_e1853f2a-f9ad-4e15-b35e-65f3c81d0933.html",
+"d": 1798043622,
+"to": "Borsa: Europa positiva nel finale insieme a Wall Street, Milano +1,15%",
+"so": "Greggio e calo in gas dopo le rassicurazioni di Trump sull'Iran",
+"lang": "it",
+"seen": 1798045357
+},
 "b820130298f4": {
 "id": "b820130298f4",
 "s": "fiscooggi",
@@ -6663,6 +6693,17 @@
 "lang": "it",
 "seen": 1797931939
 },
+"d4ee8d8c3700": {
+"id": "d4ee8d8c3700",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-mobile-entra-nel-vivo-al-via-la-campagna-pubblicitaria.html",
+"d": 1798027200,
+"to": "INPS Mobile entra nel vivo: al via la campagna pubblicitaria",
+"so": "",
+"lang": "it",
+"seen": 1798045357,
+"ac": "banche"
+},
 "d5682d94575f": {
 "id": "d5682d94575f",
 "s": "bancaditalia",
@@ -6712,6 +6753,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"d6517eb7339f": {
+"id": "d6517eb7339f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-milano-chiude-in-rialzo-prima-del-natale-11_f3c7cdbd-7f4c-43fd-9c2c-2ffc54d0fe89.html",
+"d": 1798043856,
+"to": "Borsa: Milano chiude in rialzo prima del Natale, +1,1%",
+"so": "Indice Ftse Mib a quota 51.191 punti",
+"lang": "it",
+"seen": 1798045357
 },
 "d653d8bae819": {
 "id": "d653d8bae819",
@@ -7079,6 +7130,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"e7751ed5677a": {
+"id": "e7751ed5677a",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-prestazioni-a-sostegno-della-famiglia-dati-2021-2025.html",
+"d": 1798027200,
+"to": "Osservatorio prestazioni a sostegno della famiglia: dati 2021-2025",
+"so": "",
+"lang": "it",
+"seen": 1798045357
 },
 "e7833bff5181": {
 "id": "e7833bff5181",

@@ -2352,6 +2352,16 @@
 "lang": "it",
 "seen": 1797822139
 },
+"1c43f743339b": {
+"id": "1c43f743339b",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0JsUVc0OHVtd1ViVU5pLXhlcWtFNG5wRlJSSll1RDZfaERKODV3U2k2OFhfZ3JidFpZX1ZNZGpzZEtHUHZHM0ZxYzBhNnFYck43NUZwckU5cFVxSHI0Um5JUEpyZnV6ZHJxckZQWmVRdFV3bUZ4WlJmUlFoYXU4X0l4VWFlV3Rnekw2OEd3SUFfU3hZNC1RNkdn?oc=5",
+"d": 1797574661,
+"to": "Il governo israeliano ha approvato oltre 3mila nuove case nelle colonie in Cisgiordania",
+"so": "",
+"lang": "it",
+"seen": 1798045357
+},
 "1c9692f31592": {
 "id": "1c9692f31592",
 "s": "openai",
@@ -4317,6 +4327,22 @@
 "lang": "en",
 "seen": 1797935540,
 "ac": "societa"
+},
+"31beb717668d": {
+"id": "31beb717668d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdWxWRUY2UERyYW9Yc21HNzhDSEp6ZHlocG1JSHE5UGtJUVI1OWRhN3hFMU9fWTIxNEhhNHRiLUlzS0dYYkJZcVNydkQzWUhkdUN4aWNndGlBUWVrYlYzTjlFa2UxcXA1Q1ZjTGZOdXE0UWlJNEdqanJDakZXY2h4RG9pRWFtblVlMzRpSHd1Q2hRdUxCeGpjc1p5dDNwN1ExcGxRWUZSeGlFYkZTLVBmZDdLNXkzOV80d294cVJZN0tlS3k1akVHaWJiTk90bXhyTGRKSVU4UTM5MFg0Um5GZW5XOWZuUHYzeldGZFc0TDhRQURCbjFqNFAyQ2U0cmlyWFIzUQ?oc=5",
+"d": 1798044900,
+"to": "Abu Dhabi ospiterà la seconda Abu Dhabi Autonomous Week nel marzo 2027",
+"so": "",
+"lang": "it",
+"seen": 1798045357,
+"ac": "robotica",
+"ev": {
+"d": "2027-03",
+"t": "Abu Dhabi Autonomous Week",
+"k": "conferenza"
+}
 },
 "31dc277c9ace": {
 "id": "31dc277c9ace",
@@ -7513,6 +7539,16 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"57ba4130dcfc": {
+"id": "57ba4130dcfc",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNOERsVlNLb2gxZF9GMDY2cDZUTmt6WmZqMlJtTTZUY3I2ZjIxczdtZC1jWkQ3bFlDM2FYNWJhdWhnZHJlaURCaW14cmphUXBtZkdRbjNGNW5ZbUlfb3FRY2JQaEpsUkNNWGMydDVwQ0NnYi1wanlvVHI0eGJ6QklpMTNQZzV2WmxQTW8wNFdDM0Rxd1ozOGU5NkJIdk81VTk0eDZVSUhRNTJUMlF3ZkRrQzBlSVhUSF93ZllqM1hIVG1xdTBIaFhCRWE3NGZWUWI1Mk9oQnNITE45N0dtSnVCczF4X2hzb1JFNkRqaFhVMlVSQndoQlYzc1VGMVp5dmZlU0dYMjVhWlVHNUZsdGh2UkZKZUc?oc=5",
+"d": 1798034100,
+"to": "Venture Global e PTT annunciano un accordo ventennale di compravendita di GNL",
+"so": "",
+"lang": "it",
+"seen": 1798045357
+},
 "580a30acc89d": {
 "id": "580a30acc89d",
 "s": "pagellapolitica",
@@ -9097,6 +9133,16 @@
 "seen": 1797877939,
 "ac": "societa"
 },
+"6c43b95d9a89": {
+"id": "6c43b95d9a89",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYnFPaG9IZ1BsUzh0ZjJqcHlFVFVxUFpnWVgtQlAzb2IteVZaSDlfQVc1OW9LQnJEbldicTFUVUZqa1M0Vld5TFdoRjFpcjBva0RhbUZKUUVMMThmbm9sVUl3WktYMVUwMU5vVjVUejhYcmY4QmI5NUxETEdqWjRzVXZYWDVuZnB0dHBWWWJ6OTFNd0JPMGJCejhGdjlzdk5kYUZBdmlJSGN0cXF5a3pjaG9uYnZjUzdiUnRJSjNVaTBITTBaQWVrU1pRR3RTTkdkX01RQkh1MWlicTEzSkxWZ195d1ZLenhjdnUzTEZnVUlGUdIB9wFBVV95cUxOREljQ0Y3NC1SUVFfTGw4aTZETDJ2TFl6TkR0SzY1UkhiRGZBYlhVZk9rY0NKdnAwZl9iNnVYWG1HNjFYR0RadzBDM3plc254eEJ4ek5FMFFXRV9lZ3BrMHBZdmRDQTR2WkswSlc0UFhJRGhxbmpTaWZMVEgzUTI3WHN1ODFjREhyZXdiNXVCaVZRWXZ5a0drSVllNFFoZFBqQzRmWWlKOGR2SVpjYUtvMXpOaWFKaFBuZDZhLVZaMDdSOTFwaHJvTkdlNS1lc1hvdHVaOWxCR0J4M3RMY1VoNnJFNTNGRUpQaGxkWUljOHFlT3hIUERV?oc=5",
+"d": 1798043520,
+"to": "Borsa: Europa positiva nel finale insieme a Wall Street, Milano +1,15%",
+"so": "",
+"lang": "it",
+"seen": 1798045357
+},
 "6c68edb83f2a": {
 "id": "6c68edb83f2a",
 "s": "mitnews",
@@ -9653,6 +9699,16 @@
 "lang": "en",
 "seen": 1797874345,
 "ac": "business"
+},
+"7288e947f083": {
+"id": "7288e947f083",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVdUdrN1hSYWFoTTJ5bUZZb1V5ZVllbTk1MHc3RkVKWkJUbHZ0TmhCbXpua0VVUlhqMjVpa09aazFWYzdsQ28tTXFXUGg0WUx0UDBwU0dZX3VPRzl4bGtXaVl1aUNxd2tId3pEUTJ5R0gyeDVUTWFVc3NoMkE?oc=5",
+"d": 1798044883,
+"to": "Axios readers' 2027 economic forecasts for 2027 are surprisingly steady",
+"so": "",
+"lang": "en",
+"seen": 1798045357
 },
 "7317d0d4912e": {
 "id": "7317d0d4912e",
@@ -11982,6 +12038,16 @@
 "seen": 1797841939,
 "ac": "societa"
 },
+"901fad3663d0": {
+"id": "901fad3663d0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWEZfNXZIOE4wQTNCbkZfcERfSDV4TGhSai1yT3ZwOHlrQlVTTWxhWEx6dkIyUFg4WXNRb25kZWRYbGlOWjZMbC1sdXpGaS1ERFVqdGlmQ2ZWNjJKQXFCZEVSRlFsdFZxa3NDRUJXYXZBTmVLcjFLMjlWcjF3RmtjZnQ4V0hJNHJXMmt3X2x4elo2WWwwc0pSOEZBZnNXOG44R0pqSFoxN1NRN0NWM1p3OEJsTnVyUTR5c2ZBTmlLZnU5NFppbHhaclpXZ1l0dnpkNVJmQThGcnREeWxVR1RKdVlCR1EyZ0lueVZKdkw0NTJ4SFNWZ3VWTzJTZlhFa0lneTNIaDdfcTVYS3BBZ0dn?oc=5",
+"d": 1798028340,
+"to": "SoftwareOne e pubblica amministrazione, dal 'Cloud First' al 'Cloud to Value'",
+"so": "",
+"lang": "it",
+"seen": 1798045357
+},
 "903f6fba45c5": {
 "id": "903f6fba45c5",
 "s": "hfpapers",
@@ -12225,6 +12291,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "sicurezza"
+},
+"9354d37b3197": {
+"id": "9354d37b3197",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPREhZRUd2blg2VVhJbXM0dTA0ak1FR0pZVkgySXpkWkZWMU1mdkJJVnA1UWxlUUZJRDVzS0hoelZERzQ0SUpWRnN1OWg2QkxYcHNYUVRyZkhudU9CUXhCeDNPSHM3N1BmS0lvVXFpZWRkQVN2UnE0UnZIM2ljUURvTTUyU2Jxa1Y3RTlzLWZfbGlBUVU?oc=5",
+"d": 1797890433,
+"to": "Import and export your memory from Claude | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798045357
 },
 "93790201b59d": {
 "id": "93790201b59d",
@@ -12967,6 +13043,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"9cb8f6bb74b3": {
+"id": "9cb8f6bb74b3",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-03871-w",
+"d": 1797984000,
+"to": "AI can use smartwatch signals to detect high blood pressure",
+"so": "",
+"lang": "en",
+"seen": 1798045357,
+"ac": "bio"
+},
 "9cd1652f689f": {
 "id": "9cd1652f689f",
 "s": "hfpapers",
@@ -13114,17 +13201,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797676337
-},
-"9dddeb89e408": {
-"id": "9dddeb89e408",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-"d": 1795453180,
-"to": "Finding faster quantum algorithms with agents and formal verification",
-"so": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
 },
 "9e0dffc37eb8": {
 "id": "9e0dffc37eb8",
@@ -13347,6 +13423,16 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "sicurezza"
+},
+"a1a229d1a96d": {
+"id": "a1a229d1a96d",
+"s": "hackernews",
+"u": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+"d": 1797891096,
+"to": "New York governor vetoes threat to the open web",
+"so": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 478 Comments: 124",
+"lang": "en",
+"seen": 1798045357
 },
 "a1a890e0b687": {
 "id": "a1a890e0b687",
@@ -15106,6 +15192,16 @@
 "seen": 1797841939,
 "ac": "business"
 },
+"b6093df10724": {
+"id": "b6093df10724",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2hNaFJlTHkzNV9Qb3FlT1FsSkNHa2s5Rzd1Rkd5UGV6aW1SUGVTYTFVYkEwcXVKTUZpTFVlR3JjWXo5VWEwN1B1aFNYSHZkbVdkcjItN2JmZ3k1eHhkazhtWVA5aGZCUWhZdWcydFQ2VlU2ajdadzhRSWlpRmZZTm41eUpraUF1MXdKV19UUWFibHdxVTlYcVM0ekdkZngwSDNYNUpRYjdMX0FJVl9TaFFQc2xQYUZKRFFhdkI5TEZYbGpaTS10aDlyR1hUbWYydzg3Zm9UWU9OZkx4TXd3?oc=5",
+"d": 1798027980,
+"to": "Bistocchi: \"La nostra legge sul fine vita è equilibrata\"",
+"so": "",
+"lang": "it",
+"seen": 1798045357
+},
 "b69a3a9d6ad2": {
 "id": "b69a3a9d6ad2",
 "s": "simonw",
@@ -15418,6 +15514,16 @@
 "lang": "it",
 "seen": 1797843738,
 "ac": "sicurezza"
+},
+"b9d4576340a8": {
+"id": "b9d4576340a8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUlBSTFp3MGRoOFJZcVVhY0V3TTBBVnlGOTJ3LV9DSVJ2djFmRXFmUWFLUkx6cEFhdFZCWW0wZGhDbzdBazJkYWNlVFUyanVOZDZ6MXJINlZCam1Qc3FxMWhXMFhvMllPSWlyZGI0NS1GalRhOTlEX1lxeDUweHdCeDg0dXQ3Y2RBY1k5UGlSZXVBRE9KSUhJZGJ0OGxaNktEcm52M2FrN3lVLXkwOFM0QmRrN2Y2SkRONDJHd1pHZENJVzZkYTRhaUNKdk1TRWFRWXhBMGxYdlJ5dDg2d3Q5TUJFdjA1Qkdqay0xVlJXd0NwcG5LN3lmaDdLRlI0Wnl3?oc=5",
+"d": 1798038540,
+"to": "Femminicidio nel Pescarese, un testimone: \"Il padre venuto solo per colpirla\"",
+"so": "",
+"lang": "it",
+"seen": 1798045357
 },
 "b9e810194345": {
 "id": "b9e810194345",
@@ -16054,6 +16160,16 @@
 "seen": 1797967945,
 "ac": "sicurezza"
 },
+"c158f1b969bf": {
+"id": "c158f1b969bf",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tdGdQTHRPTzd5ZTZtVTRWRUwxSXgxd2tNYXcyaGFhRVcwMXlEcEdPS3JhY2x0Zm01T3A1RE1Oa1VhNzQ0SUtGODNtaUJVX1l2NHJQNXZXZ2VFRUkzVHdSeDZFckNSbUtKZE5HSzVpZURQdjZWNFJuUQ?oc=5",
+"d": 1798005667,
+"to": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+"so": "",
+"lang": "en",
+"seen": 1798045357
+},
 "c16b78106cce": {
 "id": "c16b78106cce",
 "s": "ansa_tech",
@@ -16402,6 +16518,17 @@
 "seen": 1797854540,
 "ac": "evaluation"
 },
+"c5dd11cfe308": {
+"id": "c5dd11cfe308",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+"d": 1798044209,
+"to": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+"so": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+"lang": "en",
+"seen": 1798045357,
+"ac": "sicurezza"
+},
 "c5e2a5808b2a": {
 "id": "c5e2a5808b2a",
 "s": "axios",
@@ -16537,6 +16664,26 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "strumenti"
+},
+"c79f5a9ffa29": {
+"id": "c79f5a9ffa29",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX0YxVlNXRGp1RUFXNDRydld4b0hyWWZ6MnBoV2lCcmNvQ1hXZjU0TDVOcjBiMVVxMXVCa2g4ZkJVRTliSzN2MVRPQ2xsanhGMU1ia3BGSndtX2F2bUp4VlBaS2tiekoyQVJPdHdYS01FZTJKUXZDSjR6YkhPSkhSdk1PZTJsRDBrbVQ0c1BCam5tZFNfa01rTkI5U01BVW1LX2tmRE9JRHp2a0NNVnhsRXlIUUdJaWVMc3d0NzZ1TUh1eVppZEQ2RkhtRER2MnpOWFFWN3NTdllKS1VkT2sxZHRQUDktM1NYZ2swcnpaNlB3TzJoNjBBaU9jcnhoY3ZJZkJmSA?oc=5",
+"d": 1798033140,
+"to": "\"L'azzurro è il regalo che ci unisce\", la Figc sceglie l’animazione per il Natale",
+"so": "",
+"lang": "it",
+"seen": 1798045357
+},
+"c7d1ec3b5602": {
+"id": "c7d1ec3b5602",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV0lkTUlJTE5aNVhUQVpSd1ZVeFZPRHVYOFNTbVE5Q3lmMXRyLS1tNkdGbnF0TEY4dXp4WkZkVi1sMnN5V1B0MGhMSXN5dmxNR2VSX3FiVC1ib3JBY3NDSFBHdUZXang5Nnd1dkZMN0ZVcWdWNUh6U0xHN2t5cG1WN0ltVXJBWkU2RGtnMGMwRzlhaHFnTnhzdG15NkpkRldDR1RtYm1DSllJQm1RYXE4R1k0NURUVjJZQnFIWXlRMVVPcXRDZGJ5LVk1ZkI2bVVTbmxJQy1iNzA5MWJyR09ReUs0M2lmOUh6YzQzOVliZUxxcXc?oc=5",
+"d": 1797946740,
+"to": "\"Nessuno può rubare la magia del Natale\", il Grinch nel mirino dei Carabinieri",
+"so": "",
+"lang": "it",
+"seen": 1798045357
 },
 "c7e74603792c": {
 "id": "c7e74603792c",
@@ -18328,6 +18475,17 @@
 "lang": "it",
 "seen": 1797953540
 },
+"de09486a6f89": {
+"id": "de09486a6f89",
+"s": "nature",
+"u": "https://www.nature.com/articles/d41586-026-03957-5",
+"d": 1797984000,
+"to": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+"so": "",
+"lang": "en",
+"seen": 1798045357,
+"ac": "ricerca"
+},
 "de6449b8e581": {
 "id": "de6449b8e581",
 "s": "hackernews",
@@ -18389,6 +18547,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797708744
+},
+"dfbd3266db10": {
+"id": "dfbd3266db10",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVC04bzhyWjliWTE4YlJhcFRJSVdjWktOcXlNZ3NYakRvM1FnVmdHd2xsVlFjcVhvZVBKb3EzU3VmZFVqRHJENEFfRzZhOE9aMjA0UE1jNGlmOHBkNGVPRVpKU08yWkFjYTRMdTczMi1DVzZSVFg3YUxJSm5YYmw5N3JQXzdvWk42RFUzMHU3aG42M21CcjlmUUtxNjZUcFNpVDE5WWlYRDZWOE85OF82Q3RyZUFrYUhJUzhtY2RmZ19NMjhJU2RnaVN1aHd2bWhCWXMteU9LdkRIalREZWZZ?oc=5",
+"d": 1797863640,
+"to": "Palermo, apre la prima McFit in via della Libertà",
+"so": "",
+"lang": "it",
+"seen": 1798045357
 },
 "e06b1fae95a5": {
 "id": "e06b1fae95a5",
