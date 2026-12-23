@@ -195,6 +195,17 @@
 "seen": 1797852742,
 "ac": "macro"
 },
+"04fabe5892ec": {
+"id": "04fabe5892ec",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/linflazione-usa-al-38-in-novembre-sopra-le-attese_5783acfb-7d37-4cf7-9fa4-4e0985f84cd8.html",
+"d": 1798033337,
+"to": "L'inflazione Usa al 3,8% in novembre, sopra le attese",
+"so": "Analisti stimavano un 3,7%. Su mese +0,1%",
+"lang": "it",
+"seen": 1798034544,
+"ac": "macro"
+},
 "0506bf26ca04": {
 "id": "0506bf26ca04",
 "s": "ansa_economia",
@@ -1983,6 +1994,22 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "banche"
+},
+"417f3197911d": {
+"id": "417f3197911d",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/ristrutturazione-casa-2027-bonus-come-risparmiare/1029206/",
+"d": 1798034159,
+"to": "Ristrutturazione casa 2027, i bonus per risparmiare sui lavori: detrazioni, pompe di calore e condono",
+"so": "Confermate detrazioni 50% sulla prima casa e 36% sugli altri immobili: cosa sapere su Ecobonus, pompe calore, bonus mobili e riapertura vecchie pratiche condono",
+"lang": "it",
+"seen": 1798034544,
+"ac": "casa",
+"ev": {
+"d": "2027-01",
+"t": "Ristrutturazione casa 2027: i bonus per risparmiare sui lavori",
+"k": "legge"
+}
 },
 "41ff993fc749": {
 "id": "41ff993fc749",
@@ -5024,6 +5051,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "macro"
+},
+"a87d522faf6e": {
+"id": "a87d522faf6e",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-gas-di-nuovo-sui-livelli-dello-scorso-mese-di-agosto-a-67-euro_208c1125-bb13-4af1-a506-b69fe3c38cd8.html",
+"d": 1798034020,
+"to": "Il gas di nuovo sui livelli dello scorso mese di agosto a 67 euro",
+"so": "I contratti future sul mese di gennaio cedono oltre il 4% al Ttf di Amsterdam",
+"lang": "it",
+"seen": 1798034544
 },
 "a884b8b0a8f9": {
 "id": "a884b8b0a8f9",
