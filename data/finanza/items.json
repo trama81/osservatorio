@@ -2318,6 +2318,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"537dbc9dc4d0": {
+"id": "537dbc9dc4d0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/prezzo-delloro-poco-mosso-spot-scambiato-a-3.595-dollari_d597de3f-2f75-403b-bfde-7dd24a55558c.html",
+"d": 1798009987,
+"to": "Prezzo dell'oro poco mosso, Spot scambiato a 3.595 dollari",
+"so": "Quotazione scende dello 0,12%",
+"lang": "it",
+"seen": 1798011140
+},
 "538cbc93fa02": {
 "id": "538cbc93fa02",
 "s": "ansa_economia",
@@ -3074,6 +3084,16 @@
 "so": "In autostrada benzina a 1,910 euro al litro e gasolio a 2,165 euro in modalità self",
 "lang": "it",
 "seen": 1797847342
+},
+"7243f2c828c3": {
+"id": "7243f2c828c3",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/prezzo-petrolio-in-ribasso-wti-scambiato-a-8355-dollari_aa7652ca-3fe1-4cba-9ade-1472bdd895d1.html",
+"d": 1798009772,
+"to": "Prezzo petrolio in ribasso, Wti scambiato a 83,55 dollari",
+"so": "Brent passa di mano a 92,69 dollari",
+"lang": "it",
+"seen": 1798011140
 },
 "725e3d8aa9ed": {
 "id": "725e3d8aa9ed",
@@ -6227,6 +6247,16 @@
 "lang": "it",
 "seen": 1797706945
 },
+"e32844635bb6": {
+"id": "e32844635bb6",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/de-nora-acquista-la-canadese-nesi-operazione-da-245-milioni_8caec8c4-0147-4291-bcbc-d59df0dbaf1e.html",
+"d": 1798010259,
+"to": "De Nora acquista la canadese Nesi, operazione da 24,5 milioni",
+"so": "Dellachà, 'cresciamo nella chimica circolare e acceleriamo sul riciclo del litio'",
+"lang": "it",
+"seen": 1798011140
+},
 "e4067e32fe57": {
 "id": "e4067e32fe57",
 "s": "ansa_economia",
@@ -6669,6 +6699,16 @@
 "lang": "it",
 "seen": 1797890539,
 "ac": "pensioni"
+},
+"f27b4dacfea8": {
+"id": "f27b4dacfea8",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/23/euro-in-lieve-calo-scambiato-a-10685-dollari_ea767a22-b6ce-4c81-a50d-5342b7e66e22.html",
+"d": 1798010198,
+"to": "Euro in lieve calo, scambiato a 1,0685 dollari",
+"so": "Moneta unica passa di mano a 172,7100 yen",
+"lang": "it",
+"seen": 1798011140
 },
 "f2884b571229": {
 "id": "f2884b571229",
