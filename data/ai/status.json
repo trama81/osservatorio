@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 71,
+  "n": 74,
   "ok": true
  },
  "darioamodei": {
@@ -192,10 +192,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1797998543,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
   "down": 1798000342,

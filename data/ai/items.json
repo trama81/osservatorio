@@ -3984,17 +3984,6 @@
 "seen": 1797598342,
 "ac": "business"
 },
-"315fb775dc30": {
-"id": "315fb775dc30",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-"d": 1795410000,
-"to": "AI-driven technique could help engineers design analog chips faster and with less expense",
-"so": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
-},
 "316352c103ef": {
 "id": "316352c103ef",
 "s": "anthropic",
@@ -7576,6 +7565,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797856360
+},
+"5d38481e8614": {
+"id": "5d38481e8614",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LaDA3Q3NlN1UxZWJGMEhYc084RVRFcGItZHhsMzdCZzlHVF9jRDNFNzdfUUZzMWlJbEVybVl0b0taTnpLX0VtMXlpUjFDVF9sNnNDenFnY3pkeVZSMkFDNXFfSzZLeHR1R0J5YTg1Tl9JVFU?oc=5",
+"d": 1797581644,
+"to": "La guerra in Iran ha rallentato l’abbandono del carbone",
+"so": "",
+"lang": "it",
+"seen": 1798002144
 },
 "5d4063a54447": {
 "id": "5d4063a54447",
@@ -13811,6 +13810,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b1345c5eb3c3": {
+"id": "b1345c5eb3c3",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DQkpEMnZleEJ4Zk1nZmRKc3ZERm1MWkJhZmdxQ3NXM3pTMXc0Z0xCS2ZxTS1iYWVhd0hXbXNPYzc1UVJtYVhEcXVrdEJiUUFoZ1k5RHlLX1FNSk40OUZJeVJndXhhcFdzbVByVlV1TjYzN1hmTkdZSHlR?oc=5",
+"d": 1797939265,
+"to": "December 2026 Alignment Risk Update",
+"so": "",
+"lang": "en",
+"seen": 1798002144,
+"ac": "sicurezza"
 },
 "b1353930971d": {
 "id": "b1353930971d",
