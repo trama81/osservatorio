@@ -1408,6 +1408,22 @@
 "seen": 1797856360,
 "ac": "societa"
 },
+"12fa84cadbd1": {
+"id": "12fa84cadbd1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE93aWdHcTBtX1prZy03WW9VY3ppaHcwMXlualpXNW5RZ2Y5WnFEa2pkT0FsUG1FaUpYalNuRmhmOHFNWFhEOW9NZ09UTzVTWFA4bl8teWs5U3ZlOGJ5YVc2WEFiNkYyNHdSQ2M3cmg4ZWY5QQ?oc=5",
+"d": 1797886187,
+"to": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1797993138,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12-21",
+"t": "Fine streaming thinking summaries su Claude Opus e Sonnet 5.6",
+"k": "aggiornamento"
+}
+},
 "13174d0e824e": {
 "id": "13174d0e824e",
 "s": "hfpapers",
@@ -16770,6 +16786,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d9564597a0cb": {
+"id": "d9564597a0cb",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+"d": 1797983907,
+"to": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+"so": "",
+"lang": "en",
+"seen": 1797993138
 },
 "d95ee9435b6e": {
 "id": "d95ee9435b6e",

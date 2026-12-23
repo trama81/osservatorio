@@ -171,6 +171,17 @@
 "seen": 1797628642,
 "ac": "mining"
 },
+"068403f70b60": {
+"id": "068403f70b60",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/what-does-an-ecc-break-involve-in-engineering-terms/3975",
+"d": 1797992434,
+"to": "What does an ECC break involve in engineering terms?",
+"so": "Generally I treat cryptography as “good enough” if it takes 2^{128} operations, and completely useless if it takes under say 2^{96.5} operations (the number of sha256d hashes bitcoin mainnet has done over time).",
+"lang": "en",
+"seen": 1797993138,
+"ac": "sicurezza"
+},
 "0717c9b2d2aa": {
 "id": "0717c9b2d2aa",
 "s": "bitcoindev",
@@ -5176,6 +5187,16 @@
 "k": "rilascio"
 }
 },
+"81f165f8b927": {
+"id": "81f165f8b927",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+"d": 1797993051,
+"to": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+"so": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1797993138
+},
 "81f5db7b3301": {
 "id": "81f5db7b3301",
 "s": "decrypt",
@@ -8175,6 +8196,17 @@
 "seen": 1797798739,
 "ac": "protocollo"
 },
+"c97efc48d509": {
+"id": "c97efc48d509",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/how-much-memory-should-bitcoin-validation-require/3974",
+"d": 1797991442,
+"to": "How much memory should Bitcoin validation require?",
+"so": "How much memory and computation should a Bitcoin script be able to require per input? How much should we allow across a block? I’ve been working with @Julian256 and others on compressing individual scripts to reduce the blockspace needed for things like verifying proofs on Bitcoin. [1] I’m mostly speaking for myself here.",
+"lang": "en",
+"seen": 1797993138,
+"ac": "protocollo"
+},
 "c988171c1dd3": {
 "id": "c988171c1dd3",
 "s": "cryptoslate",
@@ -9254,6 +9286,17 @@
 "so": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
 "lang": "en",
 "seen": 1797593707
+},
+"e28347cbe3f8": {
+"id": "e28347cbe3f8",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/aysYYsp8lbY3By9P@console/",
+"d": 1797986449,
+"to": "Hashstone - SHRINCS + P521 signatures in P2MR and P2TR",
+"so": "> * BIP360 - P2MR outputs mirroring existing BIP341 P2TR outputs and > including BIP342 tapscript 0xc2 without an exposed secp256k1 key and > its associated spending path. This should say \"tapscript 0xc0\" -- You received this message because you are subscribed to the Google Groups \"Bitcoin Development Mailing List\" group.",
+"lang": "en",
+"seen": 1797993138,
+"ac": "protocollo"
 },
 "e28c0645ad00": {
 "id": "e28c0645ad00",
