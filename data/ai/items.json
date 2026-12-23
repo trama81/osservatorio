@@ -1996,6 +1996,17 @@
 "lang": "en",
 "seen": 1797748345
 },
+"19b1e5e854b9": {
+"id": "19b1e5e854b9",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xNlVzSlRyMjdkN0Z5V3RXZnNNY1JkTGlLZ3h3UVF6SUhkc2J3a1Z2d3JuTVQ5M005Sk9Oekp0YTVoWWZsTmk0R0RWTmtqVHFSV3U0Ty1lS0Z4M191WmNFSWpDVDFuMm9LTDhrZ1lR?oc=5",
+"d": 1798021207,
+"to": "Scoop: New AI breakthroughs cut encryption's survival clock",
+"so": "",
+"lang": "en",
+"seen": 1798021967,
+"ac": "sicurezza"
+},
 "19cfa6fc8449": {
 "id": "19cfa6fc8449",
 "s": "hfpapers",
@@ -2524,6 +2535,17 @@
 "t": "Anteprima modello Thinking Machines",
 "k": "rilascio"
 }
+},
+"1fee6f221105": {
+"id": "1fee6f221105",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+"d": 1798021787,
+"to": "Quoting Boris Cherny",
+"so": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year.",
+"lang": "en",
+"seen": 1798021967,
+"ac": "strumenti"
 },
 "1ff7c23d2815": {
 "id": "1ff7c23d2815",
@@ -4038,6 +4060,17 @@
 "lang": "en",
 "seen": 1797935540,
 "ac": "societa"
+},
+"31dc277c9ace": {
+"id": "31dc277c9ace",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZXhLZE9YSGZubUxGWXgtOTdSakExb25XT0poVW5FMVdhUEJQZ2NQcE10OTk1S0dsMllLeHV6dklsOTNuU1dyT2lRcDlXbDVERkJJX21YR2VHLXQzSkZGOTh5dUl6bnJ3MThtOXc0RmJOZThfbEdZaTVRVzRwTHpQYmdjUkNyZFJrdlpQM3pTamtMUnUwamgySjhOcFlGWWdTaFhEUjVmaDQ3Y0NyTUoxWU5aVlBTN05aN2V3T2sxQm5YaEVnRVo2Yjc3NGYyajB6NWhhck90bV80QndnVlJLUjdLcUVHZGR5SURMZVJpeTk3S2lhSWt3WTk1clM1MVFxOG9DUmJTZmg0c0VFSElTdS1QSkU5NW1u0gGeAkFVX3lxTE0zZWkzUzhsM0NNWVdwOUtGa2hxSFZzb0ZienQ5MElfbDAxUkl5Q2NtdHNFM3JNUHJILTlhUF96clZ0Vm1nWEhTN2lEcVlmSjJxUkJSQmFxY1IxbFlCbkx5cjZMbTFQWll0SXh5Vlc3MGZ3OHBJWm03ZXdES0JxV2F3U2J0a1dZZXlyaUNFUkxxR1pUVFNsN0YtNFltVzhXMzREXzNhMzM0a2QycmdESGczLUJlb1lDOHhXRzlMLXNuZFI3YjMxZFJ5VWpjTU1Cc1c1bkxhME9MUk1ZVFA4Q2h1TFpLVVM2NkQ3dmYxcUVnMWtnUkJoMlE1MU40MXN6SG9JWGhjWmtQNHJlWmpPbFhoYkQtUEthQ2ljdlpkMFE?oc=5",
+"d": 1798021020,
+"to": "Google rimuove un post in cui ammetteva il calo di traffico ai siti web dovuto all'IA",
+"so": "",
+"lang": "it",
+"seen": 1798021967,
+"ac": "business"
 },
 "3234257a61f6": {
 "id": "3234257a61f6",
@@ -13763,6 +13796,17 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"afbe3cf73912": {
+"id": "afbe3cf73912",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3pXcUJtMEEzcUhEenlzUHRveHJ2Sk5VelRHOHUxM1RrZEtsUm9wT2RzTUx0ZXFKcjJBLW04djVPVjZjTmdfaFNRVTV1Q2lVWVQ5dkhNY0g0ZTViZUd3Y2ExMld4QTh5QnZtQWMzVFpWV2xBc3piNDVXSWYzUGRlWg?oc=5",
+"d": 1798020007,
+"to": "Why AI giants publicize their own nightmares",
+"so": "",
+"lang": "en",
+"seen": 1798021967,
+"ac": "sicurezza"
+},
 "afd572105817": {
 "id": "afd572105817",
 "s": "hackernews",
@@ -16021,6 +16065,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"cb4eff3957dd": {
+"id": "cb4eff3957dd",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDA0NTlITmhaaWdjN0libE9hMHhfQUJid2FLMFlLMG9NSVl0b2VFRTVaaVQtRXRjTW5JeVM2TWZheWFWUTZySW9qOUlmbnVFbHhwc0tUUmRmanRVV0JHT005TkZ1TEk1aU4zcWdRM3dHVWJzSmtJR1dXaVk4WUtqWENn?oc=5",
+"d": 1798020951,
+"to": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+"so": "",
+"lang": "en",
+"seen": 1798021967,
+"ac": "scienza"
+},
 "cb517d005a38": {
 "id": "cb517d005a38",
 "s": "openai",
@@ -16031,6 +16086,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"cb8529f90c9a": {
+"id": "cb8529f90c9a",
+"s": "guardian",
+"u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+"d": 1798021404,
+"to": "China reportedly considering rare earth export ban after US curbs on AI chips",
+"so": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. .",
+"lang": "en",
+"seen": 1798021967,
+"ac": "policy"
 },
 "cb93f71dd891": {
 "id": "cb93f71dd891",
