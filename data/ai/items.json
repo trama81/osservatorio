@@ -1015,6 +1015,16 @@
 "seen": 1797942744,
 "ac": "business"
 },
+"0cdbc1c9f627": {
+"id": "0cdbc1c9f627",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnAyTnhYdXlFbXQ2RVRWM1lPT3dDd1V0dGYya2FzRWo3UGF6VFF0cERTSDlxc0dLQm9sdXpTLXR5OGRfejBmTnhBVDh1S0t4QnBpMm1YSEtkZ2UxdmtuNHIxTmh4YVExeEZIWjgtU3dmWTlkZmR2MGozaFNOUWlnSjZhQ0pJZlFNMy1Vby0wOUotTkEtNnVXdkdfOHFVZzJNSXFkRDRR?oc=5",
+"d": 1797940320,
+"to": "Preventing the preventable: Tackling Catheter-Associated UTIs",
+"so": "",
+"lang": "en",
+"seen": 1798041740
+},
 "0ced7659afb6": {
 "id": "0ced7659afb6",
 "s": "nature",
@@ -5522,6 +5532,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797854540
+},
+"416219d46b47": {
+"id": "416219d46b47",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZUZJVTB0SFE4NjRDeHBaVkpXSFlrRS11dkswUXIzTWZiaF8xTHZaSEstaUxqcm9McXRxazBYQzlHQ2ZKblVZYVN3SU9jVGVUakdJY0JBNXo1WGFzMzFzV0VwQUYzaHN4aXZ2a3J4RjRrQQ?oc=5",
+"d": 1797962892,
+"to": "Resumable Messages",
+"so": "",
+"lang": "en",
+"seen": 1798041740,
+"ac": "strumenti"
 },
 "41846ecb19a2": {
 "id": "41846ecb19a2",
@@ -14070,6 +14091,22 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"aabd3ca27c36": {
+"id": "aabd3ca27c36",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOUzNfamw5TXRpQzJCcURST3NHWXFaZmtKWVlWVFJYVXo4RlVpMHBMckVlQXhNWEYtbDV4UW9HNXJYZmN2Qmkyajh4UlRIenpxbU5iRmpLdmFmbkpkaTR5a0pEdmg0bUtGZkh5bVNBTm0wRDFxYUdrTHVGXzlRT2hmMUVjeG0yRDFUWnh5ZG9iek1ESlVRNEYyTkNma09lX1dpU2kxWFdtSHRVTXlrbHdGMlZ2NjBCSXMyX2J1VnBsS0pxUXIzalpHU2ZHTzAzSi1aNzN1N2JyRmxQZm03cjNyYmMya0FzdVQ1dVlRaW9sNlZaMnpyaTJ5S3h1VG9LcGpzVWxwbk1FYjZmSGh3OEdlRGlVSzVvd3oxUTNnZmt1cTZYRllGUDF1X3VxOA?oc=5",
+"d": 1798040940,
+"to": "LTM lancia BlueVerse™ QuantumAssure™ per affrontare il rischio crittografico nell'era quantistica e dell'intelligenza artificiale",
+"so": "",
+"lang": "it",
+"seen": 1798041740,
+"ac": "sicurezza",
+"ev": {
+"d": "2026-12-23",
+"t": "Lancio BlueVerse QuantumAssure",
+"k": "lancio"
+}
+},
 "aac558a9bb14": {
 "id": "aac558a9bb14",
 "s": "anthropic",
@@ -20830,6 +20867,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "evaluation"
+},
+"fe6db2e42a21": {
+"id": "fe6db2e42a21",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiUzNOUFBlakJyT1R6eUc2ZEZrN1NRM0tVX1lmMEtvSkVVNzhZbm1IQlZGRXQ0M2pOazU3MG5SS0ZwaFVwTzctUTZlSzFhajI1MmxV?oc=5",
+"d": 1798034653,
+"to": "Claude Sonnet 5.6",
+"so": "",
+"lang": "en",
+"seen": 1798041740
 },
 "fe6e03c4f2b4": {
 "id": "fe6e03c4f2b4",

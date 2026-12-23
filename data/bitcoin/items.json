@@ -4684,6 +4684,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"6d9a0554e191": {
+"id": "6d9a0554e191",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHaTA1U1RNQkc3WEZUREZMczUtRGFFLTNnWDJ5UzV0MnBxYkozMW5QQ2Rod0FBamZ3dTJnR1EyQXN5am9ielpIS1RHUWRUMlNBeG9ySk9XNA?oc=5",
+"d": 1798034040,
+"to": "Latest itch.io news",
+"so": "",
+"lang": "en",
+"seen": 1798041740
+},
 "6db8d9a75ae3": {
 "id": "6db8d9a75ae3",
 "s": "cftc",
@@ -7510,6 +7520,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"b0e6958db9c5": {
+"id": "b0e6958db9c5",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+"d": 1798041025,
+"to": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
+"so": "Birdeye found that the ten largest wallets held 97.2% of the market on Dec. 22, while JPMorgan’s JLTXX gained share on Solana as its two-chain supply fell. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798041740
+},
 "b0ee361c8908": {
 "id": "b0ee361c8908",
 "s": "cryptoslate",
@@ -9139,6 +9159,22 @@
 "lang": "en",
 "seen": 1797595023
 },
+"d20416631c3e": {
+"id": "d20416631c3e",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50OFNaV0UxSlBYUE83ellTSzVKM2NHQUR0M0ZLYzh2OTVEWC0tYmVwOUtuR25mTlNZNXM5ck1xalNtME8zTTB5U0NxQXA3UDlURXFVUXNteFdJM0ZLT3FPU1VMcjUxNzU1YlJtVnl3RV9QdFB2VVJuWUdvMTU?oc=5",
+"d": 1798040336,
+"to": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
+"so": "",
+"lang": "en",
+"seen": 1798041740,
+"ac": "policy",
+"ev": {
+"d": "2027-03",
+"t": "Entrata in vigore modifiche legge crypto Ucraina",
+"k": "legge"
+}
+},
 "d2313824ebd3": {
 "id": "d2313824ebd3",
 "s": "esma",
@@ -9675,6 +9711,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798036345
+},
+"def381b68415": {
+"id": "def381b68415",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+"d": 1798040605,
+"to": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+"so": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.",
+"lang": "en",
+"seen": 1798041740
 },
 "df12d1a5e2cf": {
 "id": "df12d1a5e2cf",
@@ -10645,6 +10691,16 @@
 "t": "Scadenza opzioni Bitcoin da 9,5 miliardi",
 "k": "scadenza"
 }
+},
+"f53af1ab990d": {
+"id": "f53af1ab990d",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+"d": 1798039746,
+"to": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+"so": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.",
+"lang": "en",
+"seen": 1798041740
 },
 "f53d04eff9d3": {
 "id": "f53d04eff9d3",
