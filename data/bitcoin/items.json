@@ -2018,6 +2018,16 @@
 "lang": "en",
 "seen": 1797895940
 },
+"2b803352b133": {
+"id": "2b803352b133",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTh3dm83cTI0OU9UaUo0SW9tREhvVi0xSEpoVVEwUUlRQ1BVM091NlVyZFFER2E1MWpzcW1jWDdkeFRRdXFBZUxHaXhlUzRPNFpnVGQ4alQzaGsxS01ySGttZWJncDBrVWJPODdoeDNTcDVyZXBVX1lDbklLUWdRMkZfaXlHWDI0bmxQbFZrLVI4WHU1SW5odlk0YUxnYndpZmFfNzU3ZUNzODcy?oc=5",
+"d": 1798059389,
+"to": "Casio says Yotpo breach exposed 1.35 million customer records",
+"so": "",
+"lang": "en",
+"seen": 1798059739
+},
 "2baf7a3d7c80": {
 "id": "2baf7a3d7c80",
 "s": "coindesk",
@@ -4856,16 +4866,6 @@
 "lang": "en",
 "seen": 1798041740
 },
-"6db8d9a75ae3": {
-"id": "6db8d9a75ae3",
-"s": "cftc",
-"u": "https://www.cftc.gov/PressRoom/PressReleases/9330-26",
-"d": 1795467600,
-"to": "CFTC Publishes Final Rule Concerning Data Reporting Requirements for Certain Event Contracts",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "6dd862f6a2eb": {
 "id": "6dd862f6a2eb",
 "s": "bitcoindev",
@@ -5683,6 +5683,16 @@
 "so": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
 "lang": "en",
 "seen": 1797616942
+},
+"81ab2af2103d": {
+"id": "81ab2af2103d",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+"d": 1798054576,
+"to": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+"so": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026.",
+"lang": "en",
+"seen": 1798059739
 },
 "81b06376f747": {
 "id": "81b06376f747",
