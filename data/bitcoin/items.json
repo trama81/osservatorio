@@ -3123,6 +3123,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"4cecbf478055": {
+"id": "4cecbf478055",
+"s": "cftc",
+"u": "https://www.cftc.gov/PressRoom/PressReleases/9999-test",
+"d": 1797988034,
+"to": "Test please ignore",
+"so": "",
+"lang": "en",
+"seen": 1797989542
+},
 "4cf266a36a41": {
 "id": "4cf266a36a41",
 "s": "decrypt",
@@ -6788,6 +6798,17 @@
 "lang": "en",
 "seen": 1797881544,
 "ac": "protocollo"
+},
+"aa97a1c9dc8b": {
+"id": "aa97a1c9dc8b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+"d": 1797988205,
+"to": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+"so": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec.",
+"lang": "en",
+"seen": 1797989542,
+"ac": "etf"
 },
 "aaab1943d124": {
 "id": "aaab1943d124",
