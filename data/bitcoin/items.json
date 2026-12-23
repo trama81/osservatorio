@@ -6304,6 +6304,17 @@
 "lang": "en",
 "seen": 1797719537
 },
+"9ccaebf57b8d": {
+"id": "9ccaebf57b8d",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980",
+"d": 1798002645,
+"to": "Waystone in the Fog of War",
+"so": "I’m writing this post in an attempt to defuse some of the tensions surrounding Waystone. We’re in what I would call an information-asymmetric, cryptokinetic environment. That is, we’re seeing meaningful advances in cryptanalysis over a remarkably short time horizon.",
+"lang": "en",
+"seen": 1798003944,
+"ac": "protocollo"
+},
 "9cfe4d310efc": {
 "id": "9cfe4d310efc",
 "s": "decrypt",
@@ -10246,6 +10257,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "macro"
+},
+"fab4ec9e1760": {
+"id": "fab4ec9e1760",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
+"d": 1798003299,
+"to": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+"so": "",
+"lang": "en",
+"seen": 1798003944,
+"ac": "mercato"
 },
 "fae80d6339d6": {
 "id": "fae80d6339d6",
