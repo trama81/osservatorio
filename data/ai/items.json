@@ -3787,6 +3787,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"2eed8e71808d": {
+"id": "2eed8e71808d",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWNVYUtFWjhxMnM3dEo0Q3dlNWNieVlDa1dpTVVXM3gyU0tGRzdWM3pVWTltYUpuOU1QTDdDb0o5YUcxX0hJM2lYbWE5NEg3RkVTSnJub3g1WGdQanFwM3dEVjZjdlBOTDZmZ25XMUtQdXBDcENTdno5R1J4MHRXVld5QmxCdmlINS1kZw?oc=5",
+"d": 1797994800,
+"to": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
+"so": "",
+"lang": "en",
+"seen": 1797996798
+},
 "2eef5e54d0f9": {
 "id": "2eef5e54d0f9",
 "s": "techcrunch",
@@ -10817,6 +10827,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"8a768e66c076": {
+"id": "8a768e66c076",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVllyUE1kQ2J4Q052ZWVxRDhvZ1E4bXU5UHBmUFo5QnR6WGUzaWhvQTA5OUw2aFp3OEZNcHp5cTFWN0JaRmRKckJRQ3Z1ZmVrVzRHczUtLWtLaHplRVBSY0xMMlJVRkNneWl2SGRTMWoxcDRKQlF6OFdweDFMeFhyR1VOcDM4YXltQTdJSFUzWEFZV2szWkw3MDhYQU03dS1UdnJV?oc=5",
+"d": 1797963240,
+"to": "‘It’s a mess’: US ambassador slams Brussels Airport, new EU border checks",
+"so": "",
+"lang": "en",
+"seen": 1797996798
+},
 "8a7cb7eb660b": {
 "id": "8a7cb7eb660b",
 "s": "axios",
@@ -16315,6 +16335,22 @@
 "lang": "en",
 "seen": 1797854540
 },
+"d24f00151cda": {
+"id": "d24f00151cda",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CanFvWm9velJ6MW96S2lDOGZoRFgzWkl6NEI0Vm9ONFE5eFZ5eHVsVUFacm1fODI4Y1dRay00QmdiN25QakwwM1lJaGZwc1RsYmlyUWxKWHU5OUo0RzgxdWVJNTNiRDAzU3ZBVjlBQ19MdHdiRDFCVw?oc=5",
+"d": 1797840000,
+"to": "The experimental advisor in Claude Code turns off in January",
+"so": "",
+"lang": "en",
+"seen": 1797996798,
+"ac": "strumenti",
+"ev": {
+"d": "2027-01",
+"t": "Disattivazione del consulente sperimentale in Claude Code",
+"k": "scadenza"
+}
+},
 "d28a5b66f5ed": {
 "id": "d28a5b66f5ed",
 "s": "hackernews",
@@ -19469,6 +19505,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fcb40a4f8450": {
+"id": "fcb40a4f8450",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFR3cGVWVHRnQktaZzR3R0lRU3ZncE9qME9TNU5KeS13aHJwenRmckY4ZTN6WENMYmVNVU9ZQTJfRlJEUkJwNVJHeUh2OHNVbkk0S29VUWtGWEFPS2Q5NlA3cGtFVlpOY291UC1lSHJjR3ZpR2kyY2FWWTFvV0lYOXJHVTBWWmM1amhsLXJaUkRoMzREZTRLLUhkbHJ1d25W?oc=5",
+"d": 1797937200,
+"to": "‘Living Y2K every day’: World prepares for AI to unravel the internet",
+"so": "",
+"lang": "en",
+"seen": 1797996798,
+"ac": "sicurezza"
 },
 "fcb605a1fc55": {
 "id": "fcb605a1fc55",
