@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 75,
+  "n": 77,
   "ok": true
  },
  "darioamodei": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 6,
+  "n": 4,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 71,
+  "n": 72,
   "ok": true
  },
  "filippo": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 11,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 82,
+  "n": 81,
   "ok": true
  },
  "simonw": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

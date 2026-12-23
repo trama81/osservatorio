@@ -8693,6 +8693,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"c26a26d63421": {
+"id": "c26a26d63421",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/196949/bitcoin-euro-dollaro-tassi-bce/",
+"d": 1798054620,
+"to": "Bitcoin ed euro deboli sul dollaro dopo il rialzo dei tassi della BCE",
+"so": "Cresce la correlazione tra Bitcoin ed euro. La moneta unica cala da nove settimane e le proiezioni Fed indicano altri rialzi dei tassi. L'articolo Bitcoin ed euro deboli sul dollaro dopo il rialzo dei tassi della BCE proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798057943,
+"ac": "macro"
+},
 "c29123d43721": {
 "id": "c29123d43721",
 "s": "bitcoindev",
@@ -10794,6 +10805,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"f0e1866da24b": {
+"id": "f0e1866da24b",
+"s": "decrypt",
+"u": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+"d": 1798056062,
+"to": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+"so": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+"lang": "en",
+"seen": 1798057943,
+"ac": "mercato"
+},
 "f0f75bbbfbf3": {
 "id": "f0f75bbbfbf3",
 "s": "criptovaluta",
@@ -11389,6 +11411,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"fdd0998b9c3f": {
+"id": "fdd0998b9c3f",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995",
+"d": 1798057150,
+"to": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+"so": "Following the recent discussions around Tripwire (and its removal from Waystone ), there have been several ideas for making cryptographic “kill switches” opt-in—such as , where a spending path fails once a valid signature for a curve’s NUMS point (H) appears on-chain. For example, @ajtowns has proposed SCRAM .",
+"lang": "en",
+"seen": 1798057943,
+"ac": "protocollo"
 },
 "fe30ea835246": {
 "id": "fe30ea835246",
