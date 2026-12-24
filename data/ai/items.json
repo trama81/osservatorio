@@ -5786,6 +5786,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"423486596f48": {
+"id": "423486596f48",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTNUdHZtbjVhcGVtVmZtSEJFRHA0UXpYN2Y4VDRWVEx1TTlZRlZLRHFpZTZIcm5keWM3NUlkVzRoeGNIS0hhWEFoUENOeTdHOHBPRXhoRFU5RFJDcU5DdU5LRVhLVHZaemZScXlkTllSakw2SUg2dEF6LWJXTzZ6cVlMU2hCQmNsQnNjR2cwMmItLVZjMjlxeVZSYnd1Z1lWWjAydDloN0k0VWpndWxkOWxucmMzRFNNcHZRd2JlajhRVjZiVFJJdWt2aS1VQdIB0wFBVV95cUxNMDNyOEdkaXJlV01OY3A1T05KdlpUckUyYk81enoyVVdsQUFUTTJsRWxSY1Y3UGp6VGkzWmFMblc3QjBadWpLS2ZkMm1RLUlHbjR3NmZRNnZLUEEzTXJNSUp3dkRpR2dOM2xlWW9fbUVBM2phd1Fsd0VWTFFqR3JRdDVoUk5Ydlo5WHNtZzlnbnZKQVktX3pNTktZNWs5U1hTbXF4SWJ2QmZBblRiNGx5S3dfWVczYjNpUFVXcHhYWDNHT21yR3k5UTdKSHkwdlJYakhZ?oc=5",
+"d": 1798014360,
+"to": "Borsa: Europa in rialzo, Francoforte +0,87%",
+"so": "",
+"lang": "it",
+"seen": 1798074143
+},
 "425a15d98b34": {
 "id": "425a15d98b34",
 "s": "nature",
@@ -7339,6 +7349,16 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"530cd7a6adee": {
+"id": "530cd7a6adee",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRGpmUDZCejVHcE5uUUpmcGI3VUluN2lGcW1GUFo4cDMzN2JaWlMzRmVacEE0VFAtZ0tacW9pNUkwdnpaam1vN1FLVmN1elc3dG1RT2ZnY2liUTVLUkZPMmg4MWloX1dDYVhrLV9WODczNnUxeFRkb3picU1zMGFZNnNMLXg2MXRTWlBoNW5VM1R4SUlhVXlBWnB0WW0teTVUc1FRQ182WF9COG1pbDU1VHhZRFFrUzV1TGxRcXNxdEJLMjMxdjRFaVhPbWRaZGYxYm5aczU1bDBvUEFoZ3djTlNOdUtCT2tjTDZuZ2RFYWc2ZE9PUC1ESmFn?oc=5",
+"d": 1798019760,
+"to": "Cna Piemonte, 'su artigianato riforma storica attesa da oltre 40 anni'",
+"so": "",
+"lang": "it",
+"seen": 1798074143
+},
 "531db21f03b0": {
 "id": "531db21f03b0",
 "s": "epoch",
@@ -8584,6 +8604,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"61a9eafa0d27": {
+"id": "61a9eafa0d27",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+"d": 1798070115,
+"to": "Datasette Edit (Datasette Advent Day 23)",
+"so": "",
+"lang": "en",
+"seen": 1798074143
 },
 "61da5091a3f2": {
 "id": "61da5091a3f2",
@@ -14183,6 +14213,22 @@
 "lang": "it",
 "seen": 1797854540
 },
+"a6e8715b5822": {
+"id": "a6e8715b5822",
+"s": "hackernews",
+"u": "https://mistral.ai/pricing/",
+"d": 1797976953,
+"to": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+"so": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 399 Comments: 123",
+"lang": "en",
+"seen": 1798074143,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12-22",
+"t": "Lancio nuovo livello Max-Tier di Mistral",
+"k": "lancio"
+}
+},
 "a6f113b4767f": {
 "id": "a6f113b4767f",
 "s": "ansa_tech",
@@ -18091,6 +18137,16 @@
 "t": "Disattivazione del consulente sperimentale in Claude Code",
 "k": "scadenza"
 }
+},
+"d2600c5dfa98": {
+"id": "d2600c5dfa98",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51008021",
+"d": 1797953093,
+"to": "Ask HN: Best book you read in 2026?",
+"so": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 466 Comments: 654",
+"lang": "en",
+"seen": 1798074143
 },
 "d28a5b66f5ed": {
 "id": "d28a5b66f5ed",

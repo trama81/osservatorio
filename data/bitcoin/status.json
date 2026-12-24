@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 2,
   "ok": true
  },
  "bdk_rel": {
@@ -104,7 +104,7 @@
  "fidelity": {
   "down": null,
   "err": null,
-  "n": 5,
+  "n": 4,
   "ok": true
  },
  "galaxy": {
