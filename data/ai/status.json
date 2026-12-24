@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 3,
   "ok": true
  },
  "epoch": {
@@ -164,7 +164,7 @@
  "openai": {
   "down": null,
   "err": null,
-  "n": 1491,
+  "n": 1492,
   "ok": true
  },
  "pagellapolitica": {
@@ -192,10 +192,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798079542,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "yt_karpathy": {
   "down": null,

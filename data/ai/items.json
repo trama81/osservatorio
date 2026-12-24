@@ -1471,6 +1471,17 @@
 "lang": "it",
 "seen": 1798063343
 },
+"11af01232ac1": {
+"id": "11af01232ac1",
+"s": "openai",
+"u": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+"d": 1797984000,
+"to": "A Sonnet for Another Machine",
+"so": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+"lang": "en",
+"seen": 1798079542,
+"ac": "sicurezza"
+},
 "11af6faefa03": {
 "id": "11af6faefa03",
 "s": "ansa_tech",
