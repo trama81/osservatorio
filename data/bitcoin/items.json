@@ -127,6 +127,22 @@
 "seen": 1797719537,
 "ac": "mercato"
 },
+"0459cd8c0cd6": {
+"id": "0459cd8c0cd6",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+"d": 1798143602,
+"to": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
+"so": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798144342,
+"ac": "policy",
+"ev": {
+"d": "2026-12-31",
+"t": "Scadenza esenzione fiscale negli Stati Uniti",
+"k": "scadenza"
+}
+},
 "04658a2e621e": {
 "id": "04658a2e621e",
 "s": "cryptoslate",
@@ -10291,6 +10307,17 @@
 "so": "La scheda previsionale su Pepe analizza grafico monthly, indicatori, dati on-chain e scenari di prezzo per il 2027, il 2028 e il 2030. L'articolo Previsioni Pepe (PEPE): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797845561
+},
+"d91a96d9eb3a": {
+"id": "d91a96d9eb3a",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXJVU0ExMlZaYTNvaFo2TlhnZzBmTFd2LUZQQ2h2MkZCQUt1NDZRSjdXeVpJU0ktd1FxTVZPeTQ4Vm5vNGdkVXlWblBPcmZQX1NxWjlVVW5ZVG05U28yZ2JQNkctTjV0NEVOWjJWeHNzVGNfVWVsUDlDNnJIRFkzWnV1V2oxaDB6dm1yTmRxQ215dmh4?oc=5",
+"d": 1798140624,
+"to": "How To Talk Bitcoin To Your Relatives Over The Holidays",
+"so": "",
+"lang": "en",
+"seen": 1798144342,
+"ac": "adozione"
 },
 "d950124f2560": {
 "id": "d950124f2560",
