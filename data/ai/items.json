@@ -553,6 +553,16 @@
 "seen": 1798027342,
 "ac": "robotica"
 },
+"06ff275b5189": {
+"id": "06ff275b5189",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUDNfTWxlMzVvVElSTTZ6Nkw3TkRJNTRlWnhNWVpZSVBoUGJPSVRQaGdvcjdHM0x5N0RkTkFWZXJXaTlmNDN6ZkRGcFZXdUdxTFB4V1R4TVpZc2NGZ3QtYXhMUWFjdm5FMldyeE1xcHZKb0VILVVydER1TUdpdzBUb2JHT004ZG00eldZWnd6VmpoWEFDQ2ZlM2w3V3BKelNudnE4ZTVYRWwyb0ZjSmFLLWpGVG5hYVlRUDRlMElMSmoyN0sxLUowRWdTRHZJRXZINnhINEJBMGhuQ0hybi1faUVKekxBUUZNTS0yUWxuT2EzZw?oc=5",
+"d": 1797879420,
+"to": "Istat, in Molise percentuale dei nonni tra le più alte d'Italia",
+"so": "",
+"lang": "it",
+"seen": 1798077741
+},
 "0709c648c56e": {
 "id": "0709c648c56e",
 "s": "techcrunch",
@@ -13904,6 +13914,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797789741
+},
+"a2b4d40c2b16": {
+"id": "a2b4d40c2b16",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51027707",
+"d": 1798053981,
+"to": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+"so": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.",
+"lang": "en",
+"seen": 1798077741,
+"ac": "prodotti"
 },
 "a2b91963fed9": {
 "id": "a2b91963fed9",
