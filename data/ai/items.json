@@ -3227,6 +3227,17 @@
 "seen": 1797886943,
 "ac": "sicurezza"
 },
+"221d5fba85d4": {
+"id": "221d5fba85d4",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+"d": 1798128088,
+"to": "Why tech made us feel insane this year",
+"so": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+"lang": "en",
+"seen": 1798128139,
+"ac": "societa"
+},
 "223b1a977569": {
 "id": "223b1a977569",
 "s": "hfpapers",
@@ -10091,6 +10102,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"6dfabadb72e3": {
+"id": "6dfabadb72e3",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZWRXc19UOUxWUGFaMEFuY19hV080OE9GT3ZUTUw2eFNwWV9aWVF2SEhMZThZZEdMVWR3THUwbDEtT2tvNUxFZUQ2UzgtWEVTUWl3aE5OVUlIc1c5SlpkVHhiVkRhSTdLZVg2cklHOVRjZU5yOFZNeTkwX012R0o2T1J3?oc=5",
+"d": 1798126408,
+"to": "Gli Emirati Arabi Uniti si stanno distanziando dagli affari di Trump",
+"so": "",
+"lang": "it",
+"seen": 1798128139
+},
 "6e11a11b076f": {
 "id": "6e11a11b076f",
 "s": "anthropic",
@@ -13377,6 +13398,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797822139
+},
+"93b65f9427f6": {
+"id": "93b65f9427f6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOellJcEc4OXNwZy1vLXI5NHdpYmpaWk5rcU10cTJ2MjhZeERBVHN4dTQtT0pFbWkxdmxRNkZuUE5jd0ZyQ0Q1U3lNYjdTOFVaUzhYLV9ENFFKRFV5OXFGSlFFbzlKXzFzNGdrVmswYmJ1cHFTeVRYajNCZW5oUWxFMGJkWTVqRkpHZ0pjRTh1cVVHeE1ld1FGeTNsTGpRa2VVUjkwYnFfRWRQQ2hpMkZZcWRUc1lrZ2p3?oc=5",
+"d": 1798117461,
+"to": "BCE, Schnabel: “BCE rafforzata. IA e finanze pubbliche rischi per stabilità”",
+"so": "",
+"lang": "it",
+"seen": 1798128139,
+"ac": ""
 },
 "93b81fb35a5e": {
 "id": "93b81fb35a5e",

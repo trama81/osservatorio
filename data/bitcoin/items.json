@@ -9986,6 +9986,22 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"d6397c3f442f": {
+"id": "d6397c3f442f",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+"d": 1798128043,
+"to": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+"so": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798128139,
+"ac": "policy",
+"ev": {
+"d": "2026-12-31",
+"t": "Scadenza dichiarazione per holder UK",
+"k": "scadenza"
+}
+},
 "d684604c9c04": {
 "id": "d684604c9c04",
 "s": "delving",
