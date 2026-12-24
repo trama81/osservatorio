@@ -1726,6 +1726,17 @@
 "lang": "it",
 "seen": 1797960739
 },
+"142ae81a65ef": {
+"id": "142ae81a65ef",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51004152",
+"d": 1797932786,
+"to": "Astra refuses to write code",
+"so": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests.",
+"lang": "en",
+"seen": 1798084943,
+"ac": "matematica"
+},
 "14858272fb20": {
 "id": "14858272fb20",
 "s": "hfpapers",
@@ -4149,6 +4160,17 @@
 "so": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work.",
 "lang": "en",
 "seen": 1797598342
+},
+"2dddb68f8580": {
+"id": "2dddb68f8580",
+"s": "hackernews",
+"u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+"d": 1798048010,
+"to": "Show HN: Tracking HN sentiment on AI labs and their models",
+"so": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 369 Comments: 176",
+"lang": "en",
+"seen": 1798084943,
+"ac": "societa"
 },
 "2ddf4755a9c5": {
 "id": "2ddf4755a9c5",
@@ -19493,6 +19515,16 @@
 "seen": 1797870742,
 "ac": "modelli"
 },
+"e3459f7714b3": {
+"id": "e3459f7714b3",
+"s": "hackernews",
+"u": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+"d": 1798001061,
+"to": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+"so": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 352 Comments: 50",
+"lang": "en",
+"seen": 1798084943
+},
 "e34fb6cae332": {
 "id": "e34fb6cae332",
 "s": "hfpapers",
@@ -21165,6 +21197,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"f5c85fb931b0": {
+"id": "f5c85fb931b0",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+"d": 1798049530,
+"to": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+"so": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+"lang": "en",
+"seen": 1798084943,
+"ac": "business"
 },
 "f5ccce0914c0": {
 "id": "f5ccce0914c0",

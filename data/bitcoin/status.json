@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 1,
   "ok": true
  },
  "bdk_rel": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 79,
+  "n": 77,
   "ok": true
  },
  "cointelegraph": {
