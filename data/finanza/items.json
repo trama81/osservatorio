@@ -447,6 +447,17 @@
 "lang": "it",
 "seen": 1798020142
 },
+"0d6616ad056f": {
+"id": "0d6616ad056f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/mazzuca-confindustria-sui-risultati-della-zes-costruiamo-una-politica-industriale_0a5bacca-e394-4393-b4e8-2aa7f490f50c.html",
+"d": 1798107570,
+"to": "Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'",
+"so": "'Il credito d'imposta resti leva specifica per il Sud fino alla riduzione dei divari'",
+"lang": "it",
+"seen": 1798108356,
+"ac": "fisco"
+},
 "0d6ae731f330": {
 "id": "0d6ae731f330",
 "s": "ansa_economia",
@@ -3490,6 +3501,17 @@
 "lang": "it",
 "seen": 1797928358
 },
+"6dea544ab739": {
+"id": "6dea544ab739",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTVNcGljS1A5OXdIcWZ3UWM4QVBVSnAtZzBmaGtoU0pRc3M3WWxrMkROX1I0dWxMNm95TzVkZnRmN1pudl9fZVNpWk5ZcGdCcjk2ZWRiTUZBaTNDc04tU25FY1FpaU0xYTZVblRjNS1laGR1SkxsODQ2RU5OYUVaVVc2eVkxN0hXRGk5Q3MyWG1rRTdTZks0?oc=5",
+"d": 1798107122,
+"to": "Bonifico per spese Ecobonus, indicare la fattura non basta",
+"so": "",
+"lang": "it",
+"seen": 1798108356,
+"ac": "fisco"
+},
 "6e15e93e1a68": {
 "id": "6e15e93e1a68",
 "s": "inps",
@@ -5588,6 +5610,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"aaf10f5a05ed": {
+"id": "aaf10f5a05ed",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-resta-in-leggero-rialzo-stellantis-positiva-a-parigi_b237e94c-659c-408d-953c-247532250ec0.html",
+"d": 1798107587,
+"to": "Borsa: l'Europa resta in leggero rialzo, Stellantis positiva a Parigi",
+"so": "In tenuta EssilorLuxottica dopo l'acquisizione del canadese New Look Vision Group",
+"lang": "it",
+"seen": 1798108356
 },
 "aaf56a7cf6f9": {
 "id": "aaf56a7cf6f9",
@@ -7972,6 +8004,16 @@
 "lang": "it",
 "seen": 1797890539,
 "ac": "pensioni"
+},
+"f27af762025a": {
+"id": "f27af762025a",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/italiani-svizzera-piu-ricchi-2026/1029296/",
+"d": 1798108331,
+"to": "I 10 italiani più ricchi che vivono in Svizzera",
+"so": "La classifica Bilanz 2026 premia gli imprenditori italiani residenti in Svizzera: gli Aponte conquistano il primo posto, Andrea Pignataro è terzo",
+"lang": "it",
+"seen": 1798108356
 },
 "f27b4dacfea8": {
 "id": "f27b4dacfea8",
