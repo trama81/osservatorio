@@ -14988,6 +14988,17 @@
 "seen": 1798027342,
 "ac": "sicurezza"
 },
+"a5389621ee4d": {
+"id": "a5389621ee4d",
+"s": "guardian",
+"u": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+"d": 1798131628,
+"to": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+"so": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them.",
+"lang": "en",
+"seen": 1798131739,
+"ac": "societa"
+},
 "a56ac592974b": {
 "id": "a56ac592974b",
 "s": "deepmind",
@@ -17102,6 +17113,17 @@
 "lang": "en",
 "seen": 1798081354
 },
+"bb32aec20a7e": {
+"id": "bb32aec20a7e",
+"s": "mitnews",
+"u": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+"d": 1798130400,
+"to": "MIT at COP31: Progress beyond the negotiating table",
+"so": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+"lang": "en",
+"seen": 1798131739,
+"ac": "scienza"
+},
 "bb5b5535dff8": {
 "id": "bb5b5535dff8",
 "s": "techcrunch",
@@ -17895,6 +17917,16 @@
 "lang": "en",
 "seen": 1797922940,
 "ac": "sicurezza"
+},
+"c375366f67fb": {
+"id": "c375366f67fb",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0alZOSFlTU0dfODJYOTE3dGlDZmZva3N3MXNFQmtWMndLX3NKSncxSjFnbnJ5SExyQUVkVm1zWXhvUXZUZmV2SUZ2dzdqN1Y2dEpLNnBVWDhPTUFfYWxEdTFDX3BDXy1O?oc=5",
+"d": 1798130699,
+"to": "Buon Natale tuttinsieme",
+"so": "",
+"lang": "it",
+"seen": 1798131739
 },
 "c38f326ed670": {
 "id": "c38f326ed670",
