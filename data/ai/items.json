@@ -453,22 +453,6 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
-"054d200bc30c": {
-"id": "054d200bc30c",
-"s": "metr",
-"u": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
-"d": 1795507200,
-"to": "Interpreting a recent acceleration in pretraining loss",
-"so": "Update (December 4, 2026): Anthropic has since published its own pretraining loss over time , along with some information about its training compute. Its loss also seems to have been falling faster in 2026 than in previous years, but this is less pronounced than in OpenAI’s data.",
-"lang": "en",
-"seen": 1797605239,
-"ac": "ricerca",
-"ev": {
-"d": "2026-12-04",
-"t": "Pubblicazione dati Anthropic su perdita di preaddestramento",
-"k": "rilascio"
-}
-},
 "0579a732d0de": {
 "id": "0579a732d0de",
 "s": "zvi",
@@ -6995,17 +6979,6 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "ricerca"
-},
-"4e35103ceeb0": {
-"id": "4e35103ceeb0",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0t2NW5reWxTMXFiQVVyR3R6T3FlUktkSm1xN0pQbUtNTVNJemNEUDY1dEJaTGFfYllXdFpKb0dSOXJyOWVXYk13X3l0T2IzSVFTeEhuVDN4M3ZTX2xjcDhXVW1QTjV1UF9taUVRbGZtM0h2LURtVFViNFVWQzZaTzd5MXNRWmNPWUhqSUdKakRuMEplLWJqcnBodUg0SEI1NGhVQS00SWI2Zw?oc=5",
-"d": 1795507200,
-"to": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
 },
 "4e471b2a89e1": {
 "id": "4e471b2a89e1",

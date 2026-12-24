@@ -1751,6 +1751,22 @@
 "lang": "it",
 "seen": 1797681748
 },
+"38177a56ed08": {
+"id": "38177a56ed08",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/aumento-tobin-tax-manovra-2027/1029243/",
+"d": 1798099328,
+"to": "Tobin Tax, dal 1° gennaio raddoppia la tassa sulle transazioni finanziarie: cosa cambia",
+"so": "La Manovra 2027 raddoppia di nuovo la Tobin Tax su azioni, trasferimenti e operazioni ad alta frequenza a Piazza Affari. Ecco cosa cambia",
+"lang": "it",
+"seen": 1798099344,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Entrata in vigore della Tobin Tax raddoppiata",
+"k": "legge"
+}
+},
 "385cb5511be7": {
 "id": "385cb5511be7",
 "s": "mef",
@@ -3660,6 +3676,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"741e84d57064": {
+"id": "741e84d57064",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-parte-in-leggero-rialzo-03-a-667-euro-al-megawattora_1506327f-5ef3-45c0-9d78-e76f78fe348f.html",
+"d": 1798098242,
+"to": "Il gas parte in leggero rialzo (+0,3%) a 66,7 euro al Megawattora",
+"so": "Sul mercato di Amsterdam di riferimento per l'Europa",
+"lang": "it",
+"seen": 1798099344
 },
 "743771bc81d3": {
 "id": "743771bc81d3",
@@ -5705,6 +5731,16 @@
 "lang": "it",
 "seen": 1797922940
 },
+"b07602ac4f54": {
+"id": "b07602ac4f54",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/euro-poco-mosso-sul-dollaro-a-10688_9b6de269-af87-446b-a50e-70aab97406d7.html",
+"d": 1798098227,
+"to": "Euro poco mosso sul dollaro a 1,0688",
+"so": "Sullo yen stabile a 173,01",
+"lang": "it",
+"seen": 1798099344
+},
 "b07822f65a1e": {
 "id": "b07822f65a1e",
 "s": "quifinanza",
@@ -6422,6 +6458,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"c6aa3567e151": {
+"id": "c6aa3567e151",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/imperial-valuta-di-accettare-offerta-altria-e-japan-tobacco-da-30-miliardi_20359b4f-e87e-4eb2-bfb6-a0342ffcd8f5.html",
+"d": 1798099155,
+"to": "Imperial valuta di accettare offerta Altria e Japan Tobacco da 30 miliardi",
+"so": "Dopo nuova proposta migliorativa",
+"lang": "it",
+"seen": 1798099344
 },
 "c72e4584b278": {
 "id": "c72e4584b278",
@@ -7608,6 +7654,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"ebaaa94ae9f9": {
+"id": "ebaaa94ae9f9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-mercati-asiatici-in-lieve-crescita-tokyo-07_bfd544bf-7471-4bb8-8e34-6a5634d3dd56.html",
+"d": 1798097893,
+"to": "Borsa: mercati asiatici in lieve crescita, Tokyo +0,7%",
+"so": "In leggero rialzo i futures sui mercati europei che oggi apriranno",
+"lang": "it",
+"seen": 1798099344
 },
 "ec2cfd864281": {
 "id": "ec2cfd864281",
