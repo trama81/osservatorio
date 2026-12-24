@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 59,
+  "n": 58,
   "ok": true
  },
  "darioamodei": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 3,
+  "n": 100,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 69,
+  "n": 68,
   "ok": true
  },
  "filippo": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 71,
+  "n": 70,
   "ok": true
  },
  "simonw": {
