@@ -818,6 +818,16 @@
 "seen": 1797613342,
 "ac": "altro"
 },
+"1418c3fbc712": {
+"id": "1418c3fbc712",
+"s": "decrypt",
+"u": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+"d": 1798120863,
+"to": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+"so": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+"lang": "en",
+"seen": 1798120941
+},
 "14465fb702c6": {
 "id": "14465fb702c6",
 "s": "thn",
@@ -5423,6 +5433,16 @@
 "lang": "en",
 "seen": 1797951739
 },
+"77b8145c4fb1": {
+"id": "77b8145c4fb1",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+"d": 1798120862,
+"to": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+"so": "",
+"lang": "en",
+"seen": 1798120941
+},
 "77bf5850a0be": {
 "id": "77bf5850a0be",
 "s": "consob",
@@ -7136,6 +7156,16 @@
 "lang": "en",
 "seen": 1798003944,
 "ac": "protocollo"
+},
+"9cd02b940880": {
+"id": "9cd02b940880",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+"d": 1798119616,
+"to": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+"so": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798120941
 },
 "9cfe4d310efc": {
 "id": "9cfe4d310efc",
@@ -9231,17 +9261,6 @@
 "lang": "it",
 "seen": 1797777646,
 "ac": "etf"
-},
-"c957448a4fa8": {
-"id": "c957448a4fa8",
-"s": "btcmag",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HTlg3cWtTSFRHcjQ3TGYtTkpjVDdZdVk2WjZGVFFzcGFkWWQ3YkdBeWNiZFFwWEM5OEVFSGJTTjhxYk53ZHI1dDY1V2prMWNyZWJmLXRlYw?oc=5",
-"d": 1795528298,
-"to": "MARKETS",
-"so": "",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mercato"
 },
 "c95cbf15df9a": {
 "id": "c95cbf15df9a",
