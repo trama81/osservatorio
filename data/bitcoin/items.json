@@ -8422,16 +8422,6 @@
 "seen": 1797603434,
 "ac": "sicurezza"
 },
-"bb5c29bd5b11": {
-"id": "bb5c29bd5b11",
-"s": "optech",
-"u": "https://bitcoinops.org/en/podcast/2026/11/24/",
-"d": 1795478400,
-"to": "Bitcoin Optech Newsletter #432 Recap Podcast",
-"so": "Gustavo Flores Echaiz and Mike Schmidt are joined by jungly to discuss Newsletter 432 . The Bitcoin Optech Podcast and transcription content is licensed Creative Commons CC BY-SA 2.0 Download audio News ● Framework for decentralized mining pool payouts ( 1:04 1:04 ) ● Disclosure of a DoS vulnerability in Eclair ( 21:00 21:00 ) ●…",
-"lang": "en",
-"seen": 1797593707
-},
 "bb651a76b56c": {
 "id": "bb651a76b56c",
 "s": "coindesk",
@@ -9972,6 +9962,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797769943
+},
+"db3d1013309a": {
+"id": "db3d1013309a",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+"d": 1798069219,
+"to": "US sues California to keep Kalshi’s sports prediction markets open",
+"so": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798070537
 },
 "dc4eff85b5f4": {
 "id": "dc4eff85b5f4",

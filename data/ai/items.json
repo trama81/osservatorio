@@ -292,6 +292,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"036c07337082": {
+"id": "036c07337082",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+"d": 1798068845,
+"to": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+"so": "The Stepford wife deep within me, the one who controls sorrow by controlling everything, will be administered whatever she needs to sit down and exhale, and I am so looking forward to it My stepchildren call it the Christmas I turned into a Stepford wife.",
+"lang": "en",
+"seen": 1798070537,
+"ac": "societa"
+},
 "037e5013fbbb": {
 "id": "037e5013fbbb",
 "s": "axios",
@@ -1055,6 +1066,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
+"ac": "sicurezza"
+},
+"0cf794cba30e": {
+"id": "0cf794cba30e",
+"s": "guardian",
+"u": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+"d": 1798069259,
+"to": "What is Yotpo and what was accessed? - video",
+"so": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data.",
+"lang": "en",
+"seen": 1798070537,
 "ac": "sicurezza"
 },
 "0d088f846ad6": {
@@ -10581,17 +10603,6 @@
 "k": "udienza"
 }
 },
-"7a6462e387eb": {
-"id": "7a6462e387eb",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/ifood",
-"d": 1795478400,
-"to": "How iFood scales coding agents across 15,000 repositories",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
-},
 "7a6dd9daca33": {
 "id": "7a6dd9daca33",
 "s": "hfpapers",
@@ -13116,17 +13127,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797885148
-},
-"99b93f3e1098": {
-"id": "99b93f3e1098",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/clay-plugins-openai",
-"d": 1795478400,
-"to": "Clay helps sales teams win with Codex and ChatGPT",
-"so": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
 },
 "99fbb5d44fe4": {
 "id": "99fbb5d44fe4",
@@ -17890,6 +17890,16 @@
 "lang": "it",
 "seen": 1797883345
 },
+"d01d9d896079": {
+"id": "d01d9d896079",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdzMm4yTmVIUERtblN2SjdQZmliZk1rUm10a2NodG9ZdWJPMEJVNGpnWmxMY1pCal9ENVRPdHZERkhWN0UtV25WMUp0T2tIbnk4Y1Y0dVhwMVFxNW9nbmJueHpxenlvZUlFdnl1bXJrVjF2UDN4Sm1lZXhYRU1jTVQzWUIyQVo1cHpIXy1YRUVxUQ?oc=5",
+"d": 1797638198,
+"to": "Troubleshooting structured outputs",
+"so": "",
+"lang": "en",
+"seen": 1798070537
+},
 "d02118ce6060": {
 "id": "d02118ce6060",
 "s": "politico",
@@ -18205,6 +18215,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"d5945600c3e1": {
+"id": "d5945600c3e1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWlhrOUxhOU80c3hDajc5Y2lqX2xIcHZHWjVQMTZ3Y3ZweERrR25ad19FczMwdHUyYU9SWUxyZEJHRE5BTE9vcDFrRE9aV2VaSUUwUWgzeGhiOXNWbWhhR1VfeEQwOUNUNEZuRDh3TmdwbHhPbjhuWVVYNDJCcTg1YUZaS0dfUC0tN1RQTUZDZW5lM2JVV0NOR0x1dEkzVUxOR2NKb1d0Ti04QzNxd2dHNXFrSzVnU09kelE3WmJZTV9xZGlQZ0daUy16RUhFNXMxRGJWMzMzbXdtZGlsZXZpZGxIdlEyVFNvbUVPVzl6ckV0VVdxRXfSAfsBQVVfeXFMTmdIV2R6RmJwaG92NHhOY095MWxaUkc1YXA2NzVXeWwxazB2eXhBRW1SLU9nRTA0dzd5S2VuWl9EeElmalJHRDg1X1pfODl1R1h3VWUxTl9ldkRyTHhVSXJBcS16S2ROLW14eGgzVUR6NFVWdHMyWTJlWGlPMXpqaDdIWFUzbWd2bi1UUDMxano4bFZ3M3F2T0lEOXJ3VUVLVHRSNi1WZkZhOUFQU2l1MTZWVWxVQVVUVW1rSDQzWC1wbVFsbkdvVUNLQUFoNUxlZl9qM1FOWEhZeEYyaW9IbDBHZmZBTi1HenY1Q0ZSSm9od2RSNU1wbEQzM2s?oc=5",
+"d": 1798015560,
+"to": "Corte Conti, con spending review risparmi attesi 32 miliardi nel 2023-28",
+"so": "",
+"lang": "it",
+"seen": 1798070537
 },
 "d59985f190a7": {
 "id": "d59985f190a7",
@@ -19977,6 +19997,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"eb530f3e1b9b": {
+"id": "eb530f3e1b9b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ1hiVDF3SjRrNXRpcUZSRW5lbGFFbXN0RnpKSEZvblFJM1Z5QU9kbzBEQWtJTG1BbEljdG1adVJrSnhPUXJZdWdyOTFxQ0lnUkxWUUFRbF9iTjAxeDk1Z3Z6ZDRTYTBHTFlpbGVyYmUxM2JMaVpVOWxzZE91UGRhTFdncWhoRUF6bjFXNlVCN29IMVJIZWpqcE85MDVQUjVnbDF1MW9NaExzTF9hQTNmM0hDQmhQc1VZcG51MF91Q1VXaTY1cVhYWFNTOUtnTG41TGZnTjIzdlZrWTVRblk1c0RsenQ?oc=5",
+"d": 1798017240,
+"to": "++ Istat, a novembre export extra Ue +6,3% mese, +12,5% anno ++",
+"so": "",
+"lang": "it",
+"seen": 1798070537
+},
 "eb55b7b89497": {
 "id": "eb55b7b89497",
 "s": "metr",
@@ -20123,17 +20153,6 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "strumenti"
-},
-"ec442b764e04": {
-"id": "ec442b764e04",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/intentful-dots",
-"d": 1795478400,
-"to": "How Intentful uses dots to make more time for growth",
-"so": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
 },
 "ec58ed4a7e9c": {
 "id": "ec58ed4a7e9c",
