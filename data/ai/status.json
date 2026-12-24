@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 3,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 24,
+  "n": 23,
   "ok": true
  },
  "importai": {
@@ -192,10 +192,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798092141,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "yt_karpathy": {
   "down": null,

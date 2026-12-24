@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 1,
   "ok": true
  },
  "bdk_rel": {
@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 25,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 49,
+  "n": 48,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 78,
+  "n": 77,
   "ok": true
  },
  "cointelegraph": {
@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 8,
   "ok": true
  },
  "core_rel": {

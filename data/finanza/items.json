@@ -2898,6 +2898,22 @@
 "lang": "it",
 "seen": 1797681748
 },
+"58f276d2eb78": {
+"id": "58f276d2eb78",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/spid-poste-pagamento-2027-alternative-gratuite/1028992/",
+"d": 1798092027,
+"to": "Spid di Poste a pagamento da gennaio 2027: quanto costa e le alternative gratuite per accedere ai servizi PA",
+"so": "PosteID costa 6 euro all'anno dopo i primi 12 mesi gratis: il rinnovo dipende dalla data di attivazione. Le alternative gratuite per la PA",
+"lang": "it",
+"seen": 1798092141,
+"ac": "banche",
+"ev": {
+"d": "2027-01",
+"t": "Introduzione pagamento Spid PosteID",
+"k": "rilascio"
+}
+},
 "595c2b1ff59c": {
 "id": "595c2b1ff59c",
 "s": "inps",
