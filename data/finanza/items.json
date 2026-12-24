@@ -228,6 +228,16 @@
 "seen": 1797777646,
 "ac": "fisco"
 },
+"0525805f2914": {
+"id": "0525805f2914",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-inverte-la-rotta-e-scende-24-sotto-i-65-euro-al-megawattora_1d48136b-8548-45e6-b700-a1cd8ce3cb2b.html",
+"d": 1798106079,
+"to": "Il gas inverte la rotta e scende (-2,4%) sotto i 65 euro al Megawattora",
+"so": "Il metano ritocca i minimi da agosto",
+"lang": "it",
+"seen": 1798106541
+},
 "054d1d1310fa": {
 "id": "054d1d1310fa",
 "s": "mef",
@@ -2893,17 +2903,6 @@
 "so": "Valore complessivo della commessa compreso tra 15 e 20 milioni",
 "lang": "it",
 "seen": 1797951739
-},
-"58706c847597": {
-"id": "58706c847597",
-"s": "inps",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTRKNTdmOGUzOEI5dzVEaGZ5Y1dTc1FZX2QtSGFhc0xZUGJIdFdZUWZlQ2xyUTlybEhwenJ4cnNxN0JQdmJJMy1WbjJHRThIZnVJX2xIYndBMjdZUy1Tc1pTTWZpcDhfQWFDNV9EbXZNUlJtQThLMmpDR1FNbHZicGpRcw?oc=5",
-"d": 1795513975,
-"to": "Richiesta di pagamento rateale di somme indebitamente riscosse",
-"so": "",
-"lang": "it",
-"seen": 1797890539,
-"ac": "credito"
 },
 "5892037591b6": {
 "id": "5892037591b6",
@@ -7166,6 +7165,16 @@
 "so": "Secondo Ieefa nel 2027 la bolletta del gas potrebbe salire di 221 euro l'anno. Intanto, Arera prepara un taglio di 13 euro per i vulnerabili.",
 "lang": "it",
 "seen": 1797681748
+},
+"d7d6b9bc0ce9": {
+"id": "d7d6b9bc0ce9",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/zuccherificio-coprobi-pontelongo-rischio-chiusura/1029274/",
+"d": 1798105336,
+"to": "Zucchero italiano, a rischio chiusura uno degli ultimi stabilimenti. In bilico 200 posti di lavoro",
+"so": "La carenza di barbabietole e l'aumento dei costi di produzione minacciano lo zuccherificio di Pontelongo. Servono 5.000 ettari di coltivazioni per evitare la chiusura",
+"lang": "it",
+"seen": 1798106541
 },
 "d7d95fef88a0": {
 "id": "d7d95fef88a0",

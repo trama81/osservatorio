@@ -1955,6 +1955,16 @@
 "seen": 1797841939,
 "ac": "policy"
 },
+"168940453c77": {
+"id": "168940453c77",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OZld6TndhbWZZcE5FeGw5SG9KY3BSQVVMeTdqN3ptcUluY3R1ay1QZEtFbm5rOTZZUkpLV1Y5a0dpblpSNlROSHpuZXFobFJJZDN0SlFzNEJveVlMU0VXY0tUQVhENWpXY3Z5bU5nN0lTdkdjQV81eg?oc=5",
+"d": 1797976871,
+"to": "Upload files to Claude | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798106541
+},
 "16a126c61ac6": {
 "id": "16a126c61ac6",
 "s": "simonw",
@@ -5799,6 +5809,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"412335013632": {
+"id": "412335013632",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaXp0SHVkSHdPTkFkN3dTdVZPdHFSaU1CaktGLW8tWHFRN0VMdlBRZVVMVGNFRS1NR0tZYWtIZGRRU1NlYjhWOEE0NkJaTjB6TndOMnR6cERYZHljT1JNZ3ZNNnVTTkFueXo5UlZaSURxa2Y0OEZrc1UxLWRjdzJKR1N5M2Fma190SDJZa3VMeWJNLV9rVWFTVTFvNWFVdFBiS25kWVF3WUhyd1plQ0Z5VTFXQm5sTDFjbDNuZngxN3dKM29XMGVOMjdhS0NjNnRnS2ZaM2NEV000YmE4ZW5aMVNGdGFmSFJKZXFaVnVxZ2xNQ2lFVGNkZ1BKMjdJa1dZbGU5THhkOGszSFVpM3JvX2ZiMkpJT1h3Q08wUG4yRXQtcXhsYkE?oc=5",
+"d": 1798105200,
+"to": "Rynfobel® per infusione endovenosa da 1 g, il nuovo inibitore della β-lattamasi di Meiji Seika Pharma, riceve l'autorizzazione alla produzione e all'immissione in commercio in Giappone",
+"so": "",
+"lang": "it",
+"seen": 1798106541
+},
 "415468494b76": {
 "id": "415468494b76",
 "s": "ansa_tech",
@@ -6136,6 +6156,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"44c92d9f5702": {
+"id": "44c92d9f5702",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPalgyWWhhZXRFaDA2MWZoSGxLUFRfU0tJYkJMSTF3a2FEcGRsZGR5aDExbkdsam1FVmpMMjR3VW01SFNOUHF2X1RsdlFqQU44VGlNTzdsM0dMZ2dnT0c3ckRZU0U4WVk1bXJ0V21JWjUxQmJMbTJWbGFpZEd3Vmtid2dhbE0yaGtrY1BWR04xbkt3SGtHSHY0SzgxWGRGVXl5WUZEdTdERW1aemZsUVh0M0hTNGduX3E3dDlvRE1haUIxel96UlZXbTNGNjJSc25nT0phcTlvOEQxcXpWMklKRFduOXhhVzU1WnE5cm1OdGVzUHZFQ1ZYakRsV1RydUVfSjlaRlV5SE01S0dSWjhPeUU5c0hJYW_SAZwCQVVfeXFMTTByZVgzVE55aVlXRmFBd0t3bnFpNHoxZ0xra3otZW5SSERsQkl4UmJuY293T1dFNTJBMndGUzB2S21kTkJSaGw4bzdyeExLdnQ3WXZFUHRSVmQwTEN6YzJUOUhUcnRNUXlacnA0UjVOZUhlY1dYcXREZENGT2hQdkpPemJFd09WN0JWbURvS1pacHcwTGl1dkZmNFRoZ0NicHVJRjNYbUZ2T0NuTlY4Rm1jZ2dMMl9IQWEta2NpdU11cU9zSThKVi1oSktiT3FZdmYtOXg0ZzdMLXdzMnU3SXFIdWF6UndWRF80b0JZamlxaFgyeGpsSHhRNkVLdW1mMDlFM0ZHUzNIbmEzUmVaWE55VGlxdW9qOHVxUXM?oc=5",
+"d": 1798105140,
+"to": "Hyundai-Atlas incontra il robotaxi Motional, a Las Vegas il servizio senza conducente",
+"so": "",
+"lang": "it",
+"seen": 1798106541,
+"ac": "robotica"
 },
 "44f1be7fcc66": {
 "id": "44f1be7fcc66",
@@ -8938,6 +8969,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6453d9c84322": {
+"id": "6453d9c84322",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSU1DRW5hcEtBekJIdmpmMUZROXBlaEk4SlVzZ29kNUN3S3AzN2w5UUN1QzhTZVdOcjZ4SkN3S1lGc3drZG9seFA3VzVOVFI1aDhOelZGLTkyV2J6OHhyYllYTTFFODZwcHhaVVRKQ3BxNDRIVGlNaWFzME9aNVJXWXBCZ3gzcVJwUHc?oc=5",
+"d": 1797981350,
+"to": "How is my Team plan bill calculated? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798106541
+},
 "646aecf298c5": {
 "id": "646aecf298c5",
 "s": "latentspace",
@@ -9992,6 +10033,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "sicurezza"
+},
+"70d1383367c8": {
+"id": "70d1383367c8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWWpTZ3h4QUpiczZYS3V0aFdGYmRVZjk0Z0YySWxyVWtEZWlBcmZ0SEdxR00wUm1KWVBKOHVBU1k3SU5STmI5NHBhM0xqMVE1QWVKZE5zWE5TdXRXM0NMajVqUGdzNHJNdWNsRmFYVGlmeU1veEZyY1oxMUtqaTZfbjBfd1RTcWZpVk13cnJyaHU?oc=5",
+"d": 1797974319,
+"to": "Request a refund for a paid Claude plan | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798106541
 },
 "70e02b673f88": {
 "id": "70e02b673f88",

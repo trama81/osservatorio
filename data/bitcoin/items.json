@@ -4321,6 +4321,16 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"5d6d007f96a1": {
+"id": "5d6d007f96a1",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+"d": 1798104259,
+"to": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+"so": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
+"lang": "en",
+"seen": 1798106541
+},
 "5d8766c18419": {
 "id": "5d8766c18419",
 "s": "criptovaluta",
@@ -5539,6 +5549,16 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"7a180da6b597": {
+"id": "7a180da6b597",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+"d": 1798106458,
+"to": "Ripple brings forward XRP’s quantum security plans by a year",
+"so": "Ripple and the XRP Ledger Foundation target a 2027 transition, while Bitwise, Franklin and Grayscale all name Coinbase Custody in fund disclosures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798106541
+},
 "7a5d9def831f": {
 "id": "7a5d9def831f",
 "s": "btcmag",
@@ -5877,6 +5897,16 @@
 "so": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
 "lang": "en",
 "seen": 1798027342
+},
+"82ff7253847b": {
+"id": "82ff7253847b",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197288/solana-sol-strategies-vendite/",
+"d": 1798105020,
+"to": "Solana: Sol Strategies vende il 35% della tesoreria per pagare debiti e acquisizioni",
+"so": "Ceduti più di 162.000 SOL a dicembre per ridurre l'esposizione su Kamino e per pagare vecchi debiti. L'articolo Solana: Sol Strategies vende il 35% della tesoreria per pagare debiti e acquisizioni proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798106541
 },
 "8328f23fe262": {
 "id": "8328f23fe262",
@@ -9926,6 +9956,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "etf"
+},
+"d888781c5acc": {
+"id": "d888781c5acc",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+"d": 1798104256,
+"to": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+"so": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.",
+"lang": "en",
+"seen": 1798106541
 },
 "d8a20f331866": {
 "id": "d8a20f331866",
