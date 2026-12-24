@@ -1753,6 +1753,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"136f15c289a8": {
+"id": "136f15c289a8",
+"s": "hackernews",
+"u": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+"d": 1798116471,
+"to": "OpenAI has banned composing music in Codex",
+"so": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 336 Comments: 209",
+"lang": "en",
+"seen": 1798151544,
+"ac": "sicurezza"
+},
 "13790b45f902": {
 "id": "13790b45f902",
 "s": "hfpapers",
@@ -14212,6 +14223,17 @@
 "lang": "en",
 "seen": 1797885148
 },
+"997176653753": {
+"id": "997176653753",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQnMta1VoN2VwNUk2NS1oVmZOMkdKQTVZUG53clRhVWtmdEwzdHp0SzRMcmJzVjI5RkRxaDNSXzROUUVkdTh4X1ZMaVpYamhIcktXTFpNZFNGLThnaFI2YmFyTXEwbUV2NlJQZXRzVUVqejRSWXB6NFhNSnJxeUFDSzh6LTlWMm1wdFBocmN3?oc=5",
+"d": 1797638199,
+"to": "Structured outputs schema rules",
+"so": "",
+"lang": "en",
+"seen": 1798151544,
+"ac": "strumenti"
+},
 "99fbb5d44fe4": {
 "id": "99fbb5d44fe4",
 "s": "hfpapers",
@@ -18998,6 +19020,17 @@
 "seen": 1797841939,
 "ac": "societa"
 },
+"caf11fb46704": {
+"id": "caf11fb46704",
+"s": "hackernews",
+"u": "https://github.com/erfanzar/inferrex",
+"d": 1798033404,
+"to": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+"so": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 330 Comments: 106",
+"lang": "en",
+"seen": 1798151544,
+"ac": "strumenti"
+},
 "caf8cfc145ef": {
 "id": "caf8cfc145ef",
 "s": "anthropic",
@@ -20460,6 +20493,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"db32d31dc6f6": {
+"id": "db32d31dc6f6",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWmxaWkp6cjFvQks1WXAyaWFIX3F1Y0dIemptM0EyNE1WcDJzaGF1U05TUWtOeXdCTE5FUTg5Q19RWVlMODhsbU9uMDVQUGhDWG9fNGwyZ09WSmtLbFU0QVd4elBoTjl0VFhidTNVR0V5RG52STgzb3hR?oc=5",
+"d": 1797877900,
+"to": "Published December 2026 Authors Amanda Askell, Joe Carlsmith, Chris Olah, Harvey Lederman, Jared Kaplan, Holden Karnofsky, sever",
+"so": "",
+"lang": "en",
+"seen": 1798151544,
+"ac": "societa"
 },
 "db39a6cde641": {
 "id": "db39a6cde641",
