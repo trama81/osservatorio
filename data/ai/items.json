@@ -1354,6 +1354,16 @@
 "seen": 1798014739,
 "ac": "scienza"
 },
+"10421a879d6e": {
+"id": "10421a879d6e",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFAwaEJkc3pXZ0Q1YUJhb3BWQnhueG5aNkJCMjJNMUEtNTByVF9PcmluMlM4ODZmbVNGeGRncmI4WHItVy1XWVR5MVRJZUhYaG5fOF9ETDBrMGFYMGZXaXZiNFF1V2UzcVRJT0JCSm5XZzFQY09wdk5NeGdDN2h2dUh6N3U3UQ?oc=5",
+"d": 1798095600,
+"to": "Operation return Al’s medals",
+"so": "",
+"lang": "en",
+"seen": 1798095742
+},
 "1086ee7cb8f0": {
 "id": "1086ee7cb8f0",
 "s": "anthropic",
@@ -11465,6 +11475,16 @@
 "seen": 1797971543,
 "ac": "modelli"
 },
+"8190fc6149ec": {
+"id": "8190fc6149ec",
+"s": "hackernews",
+"u": "https://micjm.com/blog/opus-5.6-most-condescending/",
+"d": 1798070012,
+"to": "Opus 5.6 passes Opus 5.5 as most condescending model",
+"so": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 376 Comments: 202",
+"lang": "en",
+"seen": 1798095742
+},
 "81925b0db228": {
 "id": "81925b0db228",
 "s": "politico",
@@ -15892,6 +15912,16 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"b70e2285d593": {
+"id": "b70e2285d593",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTTlYNnVoMV9SYjZOVFJpUHlkcVhTeXZuU0pIc2psZkZaN1BRMmxTTDRUWHNBbVlaYXlUMlQzbkRhYUhWRUVaOGtBYVJkWVREaC1HMG9KdDlzMFYtVlRxVkh4UE42RmowOTRQNG5PTldBSy1JY3BVTTRBNTE0UFdlM2d1QjZtV255SzI1a01oTmJQOFhWckhHZU50OEZKdm9QVU9rWnBrV0RMRFowdUtNSDhScVRHWl9KYWVndHk1TUpKa05rZ2RqV2tFTl9xeERDOVRYZS1qTVZ3UGY0cHlJaTZmVWp4RHZCRmxFbF9tck05UdIB9wFBVV95cUxOZWdDWlpZMVk2Yko5NXdXRk9sOUQ4R090MHExRmw4WXpRR0NMME90Rkh1TVduai1IZnFCcnZ0cERNRzVZbUx0bkxiblI0N3VBMTN5UEhNM0tRZVgyZUh1ekpPNkkwc004UF9kcXc1ejRZbm14WENCeXh6b1lZdU5QUERnb0t2OUJxcmhRWDgwVzVPMnd6bEFzeUhnWnNVYXRYLTZqY2pGSk1QTVNEQTF0Ym1PNXlHekMtOFFKRk9JRGJRcWdXLVc4N3FxTTVpeTZiRlZTN3R4VHdvRS1XSk1yaTVTb215VTlmbV9wR3c2NUdWYkRrZGVN?oc=5",
+"d": 1797933300,
+"to": "Istat, fornitura energia e gas rincara ancora a novembre, +50,3% annuo",
+"so": "",
+"lang": "it",
+"seen": 1798095742
+},
 "b74fd8684137": {
 "id": "b74fd8684137",
 "s": "ansa_tech",
@@ -16166,6 +16196,17 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"b9f025166d5c": {
+"id": "b9f025166d5c",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+"d": 1798095654,
+"to": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+"so": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different.",
+"lang": "en",
+"seen": 1798095742,
+"ac": "societa"
 },
 "ba2aeecae33d": {
 "id": "ba2aeecae33d",
@@ -17663,6 +17704,16 @@
 "seen": 1797694351,
 "ac": "sicurezza"
 },
+"cabada432187": {
+"id": "cabada432187",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUZXX2RyaGVrdk5ua1pEN19TMjh0amQyOUJHNTlfNU5GODQzeHRBLTVCOTg1TldJN3ptWDVZM2EwaS1uQ0xySlkxdjE1bHpENF9mY0lZdE94bWJqV2lnWDZLSm16aUM2bTdWRDNmU2ZNTm05eTFLUWlCYTVKeFBnOUYxQkVpV2hSZjdIdUEwa2kteXNCOFBzMVNpYmVNelJNblczOWRnZkNjaTNzOTB5QS1zQVdiTzh6NnpuZmYwVTd6MU93QWNxY0FxWWFtWk5yWkg1a1RPNmVlcjduajJiTE40d2RTbFVRdFJscVc0TjNxSlBTRmhR0gH8AUFVX3lxTE1NWW1NdFptTlE3a2lleXQ2MzlGM3FuOWpmZG96UTN6WG8tOHJDMHRqc2VqQmdMQkMwRW1sRU5LT1M3MHlYZmRxYmxEQTZFRlAyVWtiZXlsMUdRQzY5M2lybWFaVE8tV2dSVlRjQUZnUmZlR1FRVEdIZ1pCZE1RSXg4c2trLWRobXphRnRSNzJtelB5NWg3b2Rodm5PNU1lNndoX2doMGExM3hlU2xtZGp0QURXaEZKaXZnVU5vejZwMVNDeDFjaEs2bXdISzZ6eklRNVdTd2VIVzRDYW1iNjRLc1hUalNIdnJHREMtNmhZb0ZnS19CeUE1UzlhZQ?oc=5",
+"d": 1798026120,
+"to": "Pichetto, decreto attuativo su nucleare trasmesso ieri a Palazzo Chigi",
+"so": "",
+"lang": "it",
+"seen": 1798095742
+},
 "cacbcdade3e5": {
 "id": "cacbcdade3e5",
 "s": "zvi",
@@ -18477,6 +18528,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"d4fbf0a740af": {
+"id": "d4fbf0a740af",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeE5oc2paOEdXM0s2eTM1TUZoY0ZKSW1KR3FhRXN1cVFZaWcyanNCVmFvVEg0OTVmTjk0NFp1RUF3RnNyc1dtekN5ZjVIV0NibTM3aDhJaTJWbllGdE5MTTlQOURqRW5idHhVNllNeXdmcG1nekx6OGtYaWRZRm5KWHY4Z1k0RXBqQjI4NE9hLWtDbGZYa3BQWGU5Q3B3d1J3T2dYM0pzeU5GNHdfVGtnWktxa2ZTZ0hIeE9pODNKSjhHTTJzLURtd3Yxb0JUdjZIUVJCWG1vSlRxWWlrTnZITlR4OGVRM3QxS3pOV3FMUDhGZmQxTXRGT0ROOUQyUFnSAYQCQVVfeXFMTXBBeGdrNFlpcFVxVzdUX2ZLdXpYMjNrMDRMZnlOUjRoWHBXTEg2TTZ6emZXTXFfZW1DaDhRZWNIa1JlNzF1dFVRMnlnTml0ei1oVldVNU9ZcFR4Y01hVzRrcGNDMWZ4eGR1aWhyUkotVERvdTRMenh3czUwa1drakVVQnJGOWRiVmdPYnFZTVdURlp2aWY1OGUtdlJEempodnpEQkVzckxsSi10QXVNNEwySG1pTjBOWkVPSGtGRFp6MUs0Q1lYeThHUXFnRHo0NFhRTFFUejlaZkY3aW1HWk1yakx4SzJ2RWg1S1lHZnFKM19sZ3ZDc3VGcUxMN3FLN1hSTGk?oc=5",
+"d": 1797941520,
+"to": "Mcc, Bdm Banca torna al mercato, chiuso percorso risanamento ex Popolare Bari",
+"so": "",
+"lang": "it",
+"seen": 1798095742
 },
 "d5945600c3e1": {
 "id": "d5945600c3e1",

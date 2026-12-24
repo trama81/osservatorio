@@ -2546,6 +2546,16 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"380b317eaf55": {
+"id": "380b317eaf55",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+"d": 1798093923,
+"to": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+"so": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.",
+"lang": "en",
+"seen": 1798095742
+},
 "38177c8333c6": {
 "id": "38177c8333c6",
 "s": "galaxy",
@@ -10025,6 +10035,22 @@
 "lang": "en",
 "seen": 1797606164,
 "ac": "mining"
+},
+"db0c80fca169": {
+"id": "db0c80fca169",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/china-wants-to-classify-repairing-and-storing-bitcoin-mining-rigs-as-mining-itself/",
+"d": 1798095015,
+"to": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
+"so": "The proposed definition also covers storage and modification, with public comments due January 21. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798095742,
+"ac": "mining",
+"ev": {
+"d": "2027-01-21",
+"t": "Scadenza commenti pubblici sulla definizione di mining in Cina",
+"k": "scadenza"
+}
 },
 "db16ce2f105b": {
 "id": "db16ce2f105b",

@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 8,
+  "n": 7,
   "ok": true
  },
  "core_rel": {
@@ -72,10 +72,10 @@
   "ok": true
  },
  "criptovaluta": {
-  "down": null,
-  "err": null,
-  "n": 40,
-  "ok": true
+  "down": 1798095742,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "cryptoslate": {
   "down": null,
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 49,
+  "n": 50,
   "ok": true
  },
  "fidelity": {
@@ -121,7 +121,7 @@
  },
  "hackernews": {
   "down": 1798093939,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "err": "TimeoutError: The read operation timed out",
   "n": 0,
   "ok": false
  },
@@ -180,9 +180,9 @@
   "ok": true
  },
  "unchained": {
-  "down": 1798093939,
-  "err": "feed vuoto",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 1,
+  "ok": true
  }
 }
