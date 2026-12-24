@@ -7765,6 +7765,16 @@
 "seen": 1797706945,
 "ac": "ricerca"
 },
+"56452d72f11b": {
+"id": "56452d72f11b",
+"s": "hackernews",
+"u": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+"d": 1798043360,
+"to": "Beating optimized CUDA with ordinary Rust",
+"so": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 360 Comments: 138",
+"lang": "en",
+"seen": 1798104744
+},
 "564dbf8d1189": {
 "id": "564dbf8d1189",
 "s": "axios",
@@ -10638,6 +10648,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"7857054aa29a": {
+"id": "7857054aa29a",
+"s": "hackernews",
+"u": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+"d": 1798078428,
+"to": "A sonnet for another machine",
+"so": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 366 Comments: 370",
+"lang": "en",
+"seen": 1798104744,
+"ac": "ricerca"
 },
 "787dad72b369": {
 "id": "787dad72b369",
@@ -15487,6 +15508,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"b1f4d5656068": {
+"id": "b1f4d5656068",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT3JYSDZBN2xSYVgyRDQySlRIUm9aR3Jwc29yQ1h0VGR2TUs1WjIyTnhDQW4tVlBDYjhCTUNGWFI5YUhIR0hqR0VndEhlZ2UzS2tzYnBSOUNMaHJxa21Ea3FzenU3VmRSVnRROVJiLXFsdllaamw5X2VuM1dMdkdvOTZOdWZZUkpxZUhwNHdWdW43RExYQU5FdXZ2TFIzZkZGTTVwaDh4WFZsaS15eHo3eVYzcUctN2JVU01BdXoxdG55SVZJMXZmNTRtWnJVb1lRaHhXZ3NTZlhwNkR0cE8xRjd0YW53d9IB6wFBVV95cUxPVmFFLWZNSGd6ZHB4Q3oyaEFfb1JfQTk4N3BBUFVBRUVPODVWQmwyOXo4cG9hQkh6UzM3RjhZdWZLdTNSaXpJSEhEVkh2cGJYbTc0YlZILWItOEFmQUhGZm5lWFpzRDFtaGp3T0pNQ0pRZzJrelVBTEdTbmROYS1fN3diaU1rN0NwTjh5dnhfalFXTjdyWmlKbVdqc3hLcG9NVUNBV1RrSDNSelVuT3hDdXFNMU5fSW1SYzlWTzdHbG9CN1hPTUpRRklHamQta0JYMzhXM01hUndXX21nTmlVR1lLOWNIMGhVZzJJ?oc=5",
+"d": 1798096620,
+"to": "Prezzo oro in calo, Spot scambiato a 3.654 dollari l'oncia",
+"so": "",
+"lang": "it",
+"seen": 1798104744
 },
 "b2038f33b676": {
 "id": "b2038f33b676",
@@ -21762,6 +21793,16 @@
 "lang": "it",
 "seen": 1797951739,
 "ac": "business"
+},
+"fa6d0926acac": {
+"id": "fa6d0926acac",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMDN0QmtEODhEZ19xYURzUUhwUlFsZUpXRmlxdlN4Z3NKMV9FRTVfWGlYZV9RczJtalhhWkRMRmJpWHBnY3VrMXZPNjNsb2daQVhiak8yYjlwbHM3ZkhFeDBxZ0tNNzFkU2tSaXJELVdOTjNuQ3NR?oc=5",
+"d": 1797981190,
+"to": "What is the Team plan? | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798104744
 },
 "faabf5bf22a2": {
 "id": "faabf5bf22a2",
