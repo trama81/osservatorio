@@ -2861,17 +2861,6 @@
 "seen": 1797593707,
 "ac": "macro"
 },
-"3e9dcee5227a": {
-"id": "3e9dcee5227a",
-"s": "glassnode",
-"u": "https://research.glassnode.com/the-week-onchain-week-47-2026/",
-"d": 1795537666,
-"to": "The Canary in the Coal Mine",
-"so": "Bitcoin gave back the NVIDIA rally within hours, and stocks are starting to follow. Price is back at the summer lows. Leverage is mostly cleared and losses are the heaviest since FTX, but US buyers are missing. Every past bear market went below the Realized Price, now at $53.2K.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "macro"
-},
 "3eb60bbfaec1": {
 "id": "3eb60bbfaec1",
 "s": "theblock",
@@ -5484,16 +5473,6 @@
 "seen": 1797780746,
 "ac": "adozione"
 },
-"781ce9e05573": {
-"id": "781ce9e05573",
-"s": "fidelity",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeVN0UEJ4V2k2R001WmRhUWpia2oxbTJLWjJnX3VtMGZ3STlqaVN4WmsxUTJGUnJVUFJmdWlzTW4tOWpqWFFrWVV1clRGY19TSDZWUjZ5dGxzZUxFQkQ0TGIwQnNVMkJSeENfX2R1aTJtS2xCcy1PWDR5VXAzYnV3V2ozTHFtcXRnUElF?oc=5",
-"d": 1795536752,
-"to": "Coin Report: Uniswap (UNI)",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "7829509fb294": {
 "id": "7829509fb294",
 "s": "thn",
@@ -5918,6 +5897,16 @@
 "t": "Rilascio LND kvdb v1.7.1",
 "k": "rilascio"
 }
+},
+"81c3651b0fc6": {
+"id": "81c3651b0fc6",
+"s": "decrypt",
+"u": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+"d": 1798128062,
+"to": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+"so": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+"lang": "en",
+"seen": 1798129938
 },
 "81f165f8b927": {
 "id": "81f165f8b927",
@@ -8273,6 +8262,17 @@
 "lang": "en",
 "seen": 1797885148
 },
+"b2ee14a9570a": {
+"id": "b2ee14a9570a",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197313/balena-vende-bitcoin-acquista-ethereum-200-milioni/",
+"d": 1798129020,
+"to": "Una balena misteriosa vende Bitcoin e acquista Ethereum | scambi per oltre 200 milioni di dollari",
+"so": "Nell'ultimo mese una balena ha convertito grandi quantità di Bitcoin in Ethereum, cogliendo una fase positiva per la seconda criptovaluta. L'articolo Una balena misteriosa vende Bitcoin e acquista Ethereum | scambi per oltre 200 milioni di dollari proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798129938,
+"ac": "mercato"
+},
 "b3010038e9e5": {
 "id": "b3010038e9e5",
 "s": "decrypt",
@@ -9121,6 +9121,16 @@
 "so": "Due to the rapid improvement in LLM-based bug finding, the 0.3 release features a large number of bug fixes ranging from minor to nontrivial. Also thanks to the rapid improvement in LLM-based development tools, we expect LDK users to have an easier time adapting to API changes and upgrade more painlessly to new major versions.",
 "lang": "en",
 "seen": 1797593707
+},
+"c56c5ab286a0": {
+"id": "c56c5ab286a0",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+"d": 1798128150,
+"to": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+"so": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.",
+"lang": "en",
+"seen": 1798129938
 },
 "c59d3438612b": {
 "id": "c59d3438612b",
@@ -11925,6 +11935,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798021967
+},
+"fed4e7cd3b40": {
+"id": "fed4e7cd3b40",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798129560,
+"to": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+"so": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+"lang": "en",
+"seen": 1798129938,
+"ac": "mercato"
 },
 "ff2bc2040374": {
 "id": "ff2bc2040374",
