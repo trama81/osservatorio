@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 3,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 73,
+  "n": 71,
   "ok": true
  },
  "filippo": {
@@ -170,7 +170,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 8,
   "ok": true
  },
  "politico": {
@@ -198,10 +198,10 @@
   "ok": true
  },
  "yt_karpathy": {
-  "down": 1798081354,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
