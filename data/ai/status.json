@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 81,
+  "n": 82,
   "ok": true
  },
  "darioamodei": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798110148,
+  "err": "URLError: <urlopen error timed out>",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }

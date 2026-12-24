@@ -2168,6 +2168,17 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"18386538e752": {
+"id": "18386538e752",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mWWJIZjctUng2OC0xYXlwWEJPU0djNXVkVF9qNGw4UDJHWWpkOVdYdWFjRjluTHAxX3RzOHZpb2l3T3RFeGhEOHJMUFN0Nm9YOFlGRTFSOW9pWWdMMVRmc0RKUWN0d0twTWFkVVF5cEFfR0U?oc=5",
+"d": 1798108235,
+"to": "Superintelligence is here, and we're not ready",
+"so": "",
+"lang": "en",
+"seen": 1798110148,
+"ac": "societa"
+},
 "185f41ea3699": {
 "id": "185f41ea3699",
 "s": "hfpapers",
@@ -13289,6 +13300,17 @@
 "lang": "it",
 "seen": 1797958950
 },
+"975cda726981": {
+"id": "975cda726981",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzRVpxQkszeEh0Y3l1Q0Z0TW1Iei1ia05OVHE4ejZKTkJ2ZTh4WDBjNGhPQlhJZHpZQVNHSm1UQnlWTTI2SEZoQkZqcktRNEhvVEJlclpSSXhYUU9GZWxSMk5zNjRxQlpSR3FuWFhR?oc=5",
+"d": 1798108836,
+"to": "How to break the AI hiring \"doom loop\"",
+"so": "",
+"lang": "en",
+"seen": 1798110148,
+"ac": "societa"
+},
 "975dd90705bc": {
 "id": "975dd90705bc",
 "s": "ansa_tech",
@@ -21314,17 +21336,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
-},
-"f3aa9260f109": {
-"id": "f3aa9260f109",
-"s": "openai",
-"u": "https://openai.com/index/searching-for-distant-planets-with-astra",
-"d": 1795518000,
-"to": "Searching for distant planets with Astra",
-"so": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
 },
 "f3c823453d69": {
 "id": "f3c823453d69",
