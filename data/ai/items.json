@@ -5473,6 +5473,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3d18ecb4e81b": {
+"id": "3d18ecb4e81b",
+"s": "guardian",
+"u": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+"d": 1798113622,
+"to": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+"so": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.",
+"lang": "en",
+"seen": 1798113738,
+"ac": "societa"
+},
 "3d3b9e37a809": {
 "id": "3d3b9e37a809",
 "s": "hfpapers",
