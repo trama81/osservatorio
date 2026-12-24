@@ -2512,6 +2512,16 @@
 "seen": 1797868944,
 "ac": "etf"
 },
+"36b882b9de62": {
+"id": "36b882b9de62",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+"d": 1798121377,
+"to": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+"so": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.",
+"lang": "en",
+"seen": 1798122741
+},
 "3723009f50ce": {
 "id": "3723009f50ce",
 "s": "esma",
@@ -5970,6 +5980,17 @@
 "lang": "it",
 "seen": 1797672751
 },
+"834afa3e9eee": {
+"id": "834afa3e9eee",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197362/buongiorno-borse-24-dicembre-2026/",
+"d": 1798120965,
+"to": "Buongiorno Borse USA, 24 dicembre: Bitcoin, crypto e tech alla prova del rally di Babbo Natale",
+"so": "Gli asset digitali aprono la strada anche ai rialzi del Nasdaq, in una giornata che si concluderà prima del solito L'articolo Buongiorno Borse USA, 24 dicembre: Bitcoin, crypto e tech alla prova del rally di Babbo Natale proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798122741,
+"ac": "mercato"
+},
 "834d0b33be31": {
 "id": "834d0b33be31",
 "s": "btcmag",
@@ -6053,6 +6074,16 @@
 "lang": "en",
 "seen": 1797975146,
 "ac": "mercato"
+},
+"85146fb91c01": {
+"id": "85146fb91c01",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+"d": 1798121180,
+"to": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+"so": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
+"lang": "en",
+"seen": 1798122741
 },
 "853589a563b4": {
 "id": "853589a563b4",
