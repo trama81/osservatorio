@@ -4936,6 +4936,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"6d66111cded8": {
+"id": "6d66111cded8",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197340/yannis-stournaras-bce-tassi-bitcoin/",
+"d": 1798114020,
+"to": "BCE verso una pausa sui rialzi dei tassi: buone notizie anche per Bitcoin",
+"so": "Stournaras parla con toni moderati nonostante le previsioni sull'inflazione in peggioramento. L'articolo BCE verso una pausa sui rialzi dei tassi: buone notizie anche per Bitcoin proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798115543,
+"ac": "macro"
+},
 "6d7963106459": {
 "id": "6d7963106459",
 "s": "coindesk",
@@ -6400,6 +6411,22 @@
 "d": "2027-01-07",
 "t": "Scadenza prelievi KuCoin",
 "k": "scadenza"
+}
+},
+"8d200f41f72f": {
+"id": "8d200f41f72f",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798115056,
+"to": "Russia’s largest bank Sberbank rolls out crypto trading",
+"so": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+"lang": "en",
+"seen": 1798115543,
+"ac": "adozione",
+"ev": {
+"d": "2026-12-24",
+"t": "Sberbank lancia il trading di criptovalute",
+"k": "lancio"
 }
 },
 "8db9fcf32252": {

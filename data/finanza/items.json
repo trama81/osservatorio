@@ -2112,6 +2112,17 @@
 "k": "scadenza"
 }
 },
+"40aaf2956c27": {
+"id": "40aaf2956c27",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXR1XzFIWHZmUC1DSk5oTk9Fd0xaaHYyQ3BuWnQyWDRhckYzZFd6MjdkbUxKbnhrdmdab0RjXzRRaW1oNlhIaGR0eW10Ui1mTjVNSjAxRThISl92Z2dWSDdYRGRzZmtMMERCa1ZwRkFiTE1Kd0d0Z2kxNHVlR21aY0tUYzBqU2tXUXBlbWUwYUpqR3BRZ0dv?oc=5",
+"d": 1798115212,
+"to": "Diritti doganali, nuove regole per i pagamenti in contanti",
+"so": "",
+"lang": "it",
+"seen": 1798115543,
+"ac": "fisco"
+},
 "40c87012092a": {
 "id": "40c87012092a",
 "s": "quifinanza",
@@ -7458,6 +7469,22 @@
 "lang": "it",
 "seen": 1797928358,
 "ac": "pensioni"
+},
+"e1cd2bf574fb": {
+"id": "e1cd2bf574fb",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWZpTlZTUTIwT2xHNWdFN2lwS0pZZmcxSm1HYTRhMWdSMzEtWGVYaGtvUEQzMU9zcXRld3lPUXZuLVdobklsNzEteHdiUEVwdkZ5QkozR2FJdmVfR2lQWXNTajhXV0o4akFKSmd3c09ZcTRHeVZ1T3pnUmRPVzNuMy1vNEJHMzRrSjFCYzhzMjZ3ZHMzXzlSOU9jSnFRbHpWekdRZTY3cWtNbnM?oc=5",
+"d": 1798110846,
+"to": "tre nuovi concorsi per l'assunzione di 40 unità di personale",
+"so": "",
+"lang": "it",
+"seen": 1798115543,
+"ac": "altro",
+"ev": {
+"d": "2027-01",
+"t": "Nuovi concorsi CONSOB per 40 unità",
+"k": "scadenza"
+}
 },
 "e1ce93e86043": {
 "id": "e1ce93e86043",
