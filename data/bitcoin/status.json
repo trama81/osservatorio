@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 2,
   "ok": true
  },
  "bdk_rel": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 81,
+  "n": 79,
   "ok": true
  },
  "cointelegraph": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798070537,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,
@@ -180,9 +180,9 @@
   "ok": true
  },
  "unchained": {
-  "down": null,
-  "err": null,
-  "n": 1,
-  "ok": true
+  "down": 1798081354,
+  "err": "feed vuoto",
+  "n": 0,
+  "ok": false
  }
 }
