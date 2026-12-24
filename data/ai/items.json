@@ -1414,6 +1414,17 @@
 "lang": "en",
 "seen": 1798095742
 },
+"106630a16299": {
+"id": "106630a16299",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjJtTGJ0VDdoVEp1VWxpMTdFbzZ5T2UzM2dwN2ZERUp2Z0dfTHlmcHZMLWxYNnp5em9MaDMxR0ZHSGdsbGVvWUEyRUpkUHl5dHZ0Y0lhbW16MWpXZWllTlM4cURBczdZMjF2NUY5bTNRQ2xXb0hEZWJObjB4bkhFaFRoZURJZHpzYnc?oc=5",
+"d": 1797881472,
+"to": "Claude Sonnet 5.6 system prompts",
+"so": "",
+"lang": "en",
+"seen": 1798149745,
+"ac": "modelli"
+},
 "1086ee7cb8f0": {
 "id": "1086ee7cb8f0",
 "s": "anthropic",
@@ -6521,6 +6532,16 @@
 "seen": 1797769943,
 "ac": "ricerca"
 },
+"45cb1b9c97b0": {
+"id": "45cb1b9c97b0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQR3dRMlRjb2NwdjFNVW9KZkw2TjBnMXAtZFFDbVBMRDlBRzRnQWZiWEppOVFTQmVOLXJDM3BMTnJlSE5XOVJzcERQOEdvck5HYndRa2l1WFNTMDN0TzFPN2tva1B4RjVSWjhxNDFCaUthVDUwY1JMR1RmNjhEMkpwMWZWNmNkUWtGd3BCb2ZMbmN2bV9Vc3oxYWZSd0tESE00MHkxdHI4ZzU0M2dkUXF0dWQzUjFCWWhzYVg2dm5jTlBKVFhlQUljX0dNcXlfdk9rUUdSd3h5NE9LQm5HMVpUZHA4UFBqQkYwd0l5dDctMlM?oc=5",
+"d": 1798115160,
+"to": "La superluna fredda di Natale illumina i cieli nel mondo",
+"so": "",
+"lang": "it",
+"seen": 1798149745
+},
 "45ef4010cf5e": {
 "id": "45ef4010cf5e",
 "s": "axios",
@@ -8954,6 +8975,17 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "business"
+},
+"5fb6fa2e8129": {
+"id": "5fb6fa2e8129",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuWkxPSHlOZmtnUGFWVFVMY3pDb2VFRGNYdG5KTC1QQXNRc1ZOcEtra2JXZHdHSTY4UE43VE9GLVoxZDJIbW9CZUw1NlB0ZUNMSGt0V2N1aXdYUy1iNFM3azZsbk9sb0xy?oc=5",
+"d": 1797966016,
+"to": "Orientation",
+"so": "",
+"lang": "en",
+"seen": 1798149745,
+"ac": "societa"
 },
 "602f2a66bd06": {
 "id": "602f2a66bd06",
@@ -15287,6 +15319,22 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"a6231a97974c": {
+"id": "a6231a97974c",
+"s": "guardian",
+"u": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+"d": 1798148494,
+"to": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+"so": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.",
+"lang": "en",
+"seen": 1798149745,
+"ac": "policy",
+"ev": {
+"d": "2027-01",
+"t": "Decisione su azione militare a Cuba",
+"k": "voto"
+}
 },
 "a63784c59860": {
 "id": "a63784c59860",
