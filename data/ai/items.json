@@ -4879,6 +4879,16 @@
 "seen": 1798117341,
 "ac": "robotica"
 },
+"33833809f417": {
+"id": "33833809f417",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQenFTMGgyNVF1Ty10SXpJUWtHU0lPUTVsUjFuNlhzdkNxdVJ6VFJhQmtuT0ZWZk5UNmxVQkhEM2RiSHdrSUp5aEdJZnhuYkhkY192ckJHcFZmY2x1THU4cWRncmFLX3lOYzRobzZIOXF3SHBYN1ZVd2FaZktBYXhua2M5cWF4NGpsbDZjVVg2ZlN6Q1lXMTdrem9EejNKTmRjTlk0bXNuN2tLY0xCLWR0cGhOMkRxMl82VmI1WEJWYUx6cXBXX1dyanhKODZLb0ZYTUVZdDJvdF9rLU44X2JRXzdhbjUxVEdvWFlTalQ3ZWRRdzhQZXZN0gH8AUFVX3lxTFB0RVl4RmVJekltZzhiMjVPMF9sSjNXSWNudUJwcXFhM01QRWV0UEJIWFVGTDh4Q18teEVIVTBkWDNGc0xRRVJJbWV4aWNCc3dTQ1JnUjkxNTlSVkFfN3lYUkd0WjBucG1oZTFpd1hDYnZ6d3dJYUFKMlRiZkRrSnVWUklfY0d4RXU1bVgyZWNfVTJ2c2NTcm1YMG1GVVBnVzNXQkxWNkN5djYwLXNRZlJnenNZSkJld3ZXTHR3NmJUQmVwZ214ZjNPR1NVZGkwS3U2dF9yMHhYd1R0SlE4ay1xS0NPdE9MTVR6dzhmRmJfMjBONWdLeWQ4MzZyRg?oc=5",
+"d": 1797961680,
+"to": "Pericolo valanghe, mercoledì il piano di distacco artificiale in Val Ferret",
+"so": "",
+"lang": "it",
+"seen": 1798155144
+},
 "3390ad6b8297": {
 "id": "3390ad6b8297",
 "s": "latentspace",
@@ -16697,6 +16707,17 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"b37816112f40": {
+"id": "b37816112f40",
+"s": "hackernews",
+"u": "https://github.com/openai/codex/issues/70477",
+"d": 1798142533,
+"to": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+"so": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 413 Comments: 175",
+"lang": "en",
+"seen": 1798155144,
+"ac": "prodotti"
+},
 "b37ea192acab": {
 "id": "b37ea192acab",
 "s": "epoch",
@@ -22861,6 +22882,16 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"f546b6fe9a3c": {
+"id": "f546b6fe9a3c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnA2cUZvUHNRSDJ6WXRwLU5XV2FkSXdzbkREQ1RheTRKSFdTSnNYUU9Ybm9HOEtNZGtuWmFuY0xDRjFrNmYwUFpmQVRkMlUtSzBtY1pwaW1oV1h4MF9xYjM3amdSZ0tNRkt3MFRwUWRpQUZvU3VPd29nQVl0MjdOc1BkUWhwcmdEOUtvbVA3WDdHZUhnUVVFS1JPczAtWGJNdjd0bFBhX2F2TWRUUGJaOHJ2NWVFMnpEamVDWVFfY25DN3U4LWNHNE530gHPAUFVX3lxTE1VMEdJeVFfd3VOejlnREFIdmNKZnNYRlpEN3B6Q2ZudFA5VVJlcXZzY19tTjRXaGdZcUs5UEdVcVplVWJhTTNWM0NDSzNJYVhXWmtZclA0U1Q0OGY3bUJqTWJsWXpNSzVpVkU2WVRQOVpmWVBkMWhVUi10SWRxVzZYU043OFJpc1RKMXNVUmtNNnR0eEc0a2ktbWdrWUdCa2wwYUxhSDRsV3FZci1DajNWT1p1M0sxU2Z6S2ZFekM5VGRaMUJ2RWhJUl8wNnAyOA?oc=5",
+"d": 1798098120,
+"to": "Euro poco mosso sul dollaro a 1,0688",
+"so": "",
+"lang": "it",
+"seen": 1798155144
+},
 "f57f31f9fe20": {
 "id": "f57f31f9fe20",
 "s": "nature",
@@ -23763,6 +23794,16 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "societa"
+},
+"ff44130db50c": {
+"id": "ff44130db50c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDBZNHU5V19XMFhrVDdnREhTUkhQV0ozSTRIT0ljLTVLYjUzZDBRSmZlZmtlRkxCaWhWeUpldkFxNnBLSUVNaWNPN1E1WlVGaWZnbjAzZDRvbmk0eTVSUkRsVHFCbnBsbUlMS29fZW8wdmxzcTZ3QXBLQmpKX2o4N3N0UFhjZUFDZWstbkRWTUdiUFgtT3BrbFNlWEVLREhiWkV0NGl5NjJiaWdwSTZRQUEzbWUxT252NVJjbXBLbU5uZmVSTDBXbWI4OTRhcHBaSnIzdjM1UWlGZ3gtdFNyZlZmVzRmQlYy0gHuAUFVX3lxTFB0czY0WWI0aTNjME9PYzFERHlhS3dPU0JCWEp0Zmh2d09oX2JyOVdoWllIanJDUlhnYzhORUVqdmMybjFBSFlJcW1tMkk0bGdfenJHbFRndktjczFpVFROOE5yYmVSYVJVUXhkTDdxczNCSEk4WE5La3ZTNmRSTVlldF9XMG5fSmMwYkxWRVItMnl4X19EMHVWZUpaSjRPSWZjRTRBWlBJLWNEZDdXZUNzaEdyb1BDMDc3enQ5WTNfb0R2NTF5RENYUDNfblMyeUhHM1htNlNraVkxNHdSRlZYMzJEZExuMFJINmVqZGc?oc=5",
+"d": 1798038060,
+"to": "Anas, nuove barriere centrali sulla statale 195 a quattro corsie",
+"so": "",
+"lang": "it",
+"seen": 1798155144
 },
 "ff4ad88e2ab1": {
 "id": "ff4ad88e2ab1",
