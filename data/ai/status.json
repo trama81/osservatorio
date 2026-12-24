@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 99,
+  "n": 98,
   "ok": true
  },
  "arstechnica": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 3,
   "ok": true
  },
  "epoch": {
