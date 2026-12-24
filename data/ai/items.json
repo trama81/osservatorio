@@ -9749,6 +9749,16 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"6b254b74d437": {
+"id": "6b254b74d437",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmxFNGh1LWZGSkFMeV9aNmYwUElfdEx2ejV3cFVjMTZCQjNDc3RHTkJFb0FzYWR3b3EzV0pNVjFLN25Uc2ltTmdFSE9Pb0IyY1czTFV4ekhkMWd2VVNydV82Y2U2b0FIRGIzQVpzMkhtXzRqSWU1aVJDQ0NJdlE0RDI5dWxQZXZKRW1iYk5fUEp0em5OSHB0bTlBVVVwWklCV0ZZ?oc=5",
+"d": 1798118460,
+"to": "European leaders call for full Ukraine ceasefire over holiday period",
+"so": "",
+"lang": "en",
+"seen": 1798119139
+},
 "6b262093565e": {
 "id": "6b262093565e",
 "s": "guardian",
@@ -20053,17 +20063,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"dd94f7af62fb": {
-"id": "dd94f7af62fb",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-"d": 1795525673,
-"to": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-"so": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "bio"
-},
 "dda117d95367": {
 "id": "dda117d95367",
 "s": "hfpapers",
@@ -20168,6 +20167,16 @@
 "so": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: Tags: datasette , uv",
 "lang": "en",
 "seen": 1797636740
+},
+"df56c01399f5": {
+"id": "df56c01399f5",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcERMVGU2aWlqV1BTMWZ1QXVYcDkxRkZreldJOHQ5REN1WWQ5OFZUR3lmaFk1LWJOYkVvYkRUSUlkQVlnUjNRT3NqSWdnUkdNcHBHTVV3eThrMXdRTGVrVHdPM0dKV2hqRzdyUUl2QXdwSlpjQnRWeFVuVURVOTVEMUplaGNvYVI5VmZlVWRPZVpVaGtKUlVCV09VWXhGbVlQLTJuaUpSNmhKZ3A2MW9GR1hHT0dDQTM1R19qaFZMbTdJRzgyM1VqaDMtSnZjbDR3eXM2aTRPOU9iaXPSAeABQVVfeXFMTjhxdkpNdDltSjRRMTJhV0E4czEwRFpjNkt1dV94blNlbXhnbGducXlLNWFtdngyc3pQcmVoaUNiaEhGTmliSFhOYnM0TnRZOFJJZ2tDcWdTbUd4Ymd0clFqaFJIcDFwMkxRLVdPUTE3VGphd203M0tOcVdiRi0xTUtlT096UU1VQk95ZFVsb0cyM3U3UEFtRWo1djFGQXhTQnpsT2NRQzJZYl9MbFk1dDl5ZzhKQkUtYmMxZkZRUXFfdE5YdkRCa3JVWmpUenpmZWlWZ0JRSVVsd2E3SG91MTQ?oc=5",
+"d": 1798011660,
+"to": "Borsa: Asia in calo, teme restrizioni Usa sui chip",
+"so": "",
+"lang": "it",
+"seen": 1798119139
 },
 "dfa0c51f79ed": {
 "id": "dfa0c51f79ed",

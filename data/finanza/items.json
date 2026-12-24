@@ -1337,6 +1337,17 @@
 "lang": "it",
 "seen": 1797755543
 },
+"28974005780b": {
+"id": "28974005780b",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUTh2eXd1LW5qYkpxSzluMktfOFhkUThINFVGZGFxNTZRRTRJTXNZM3FFbHB0ZDJnS0JmSE5SREtIT0JNZktrWVRtcTBTYXF0b0V2THZ4QWtnamVhTHlfakxXaE5sbUZUcVhpNkVSUW9PTFgxUERsRGdLa3FxVkJTMWhhYw?oc=5",
+"d": 1798114066,
+"to": "Nessuna novità fiscale dalla Gazzetta",
+"so": "",
+"lang": "it",
+"seen": 1798119139,
+"ac": "fisco"
+},
 "290eff6518de": {
 "id": "290eff6518de",
 "s": "inps",
@@ -2501,6 +2512,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798065173
+},
+"4bb7ebfa04b4": {
+"id": "4bb7ebfa04b4",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTNiSkIwU2FwcFJkRmVoeWxGVElPcVNJbFBOOUZmZW1jd2FMOWZBTzhUYkFKUHRTbUdLeTJMenJMTW45aktaWFdDSDBLd0ZJX2ZMQ1Y0dmhSSldma090OUprSlhmWGhvbExnUXZERnlndUY0Mk42V0lZRVQ3dDBDSHJTYWJLa1lM?oc=5",
+"d": 1798090711,
+"to": "ITWAY SPA Capitale Sociale",
+"so": "",
+"lang": "it",
+"seen": 1798119139,
+"ac": "investimenti"
 },
 "4bc4f8bce9a1": {
 "id": "4bc4f8bce9a1",
@@ -4539,6 +4561,16 @@
 "lang": "it",
 "seen": 1798018344,
 "ac": "tutela"
+},
+"8a336c9d094f": {
+"id": "8a336c9d094f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
+"d": 1798119031,
+"to": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
+"so": "Solide anche Madrid e Parigi, ferme le contrattazioni sui titoli di Stato",
+"lang": "it",
+"seen": 1798119139
 },
 "8a6e73a16407": {
 "id": "8a6e73a16407",
