@@ -5760,6 +5760,17 @@
 "lang": "en",
 "seen": 1797616942
 },
+"81a58dc6e7a3": {
+"id": "81a58dc6e7a3",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQmpVdFVodWpNeXUxa1lHeFpURktBLVpoV1djMEFadXo4QWtUT3o3Z2VWMUc4UFdTRExkOFd1UGVrRU1NblRsbVppTFNGdEduMXdaMEFJSzc1S1ZWaTJpc0pxajNoZkx6UmVLOFpPS2Y1M2tpaVVHWmVzRW5DVFM3YXhqVmxKVHRMV2RjZjRaMGRoMndmZ0duTTdDczJkci0xUU5ha3BfQTFlTE5ZNHppa2NaeTdiNU1LdGZIMw?oc=5",
+"d": 1798092212,
+"to": "BTC news: Bitcoin’s quantum security plans face a $1 fee for small balances",
+"so": "",
+"lang": "en",
+"seen": 1798093939,
+"ac": "sicurezza"
+},
 "81ab2af2103d": {
 "id": "81ab2af2103d",
 "s": "thn",
@@ -8888,6 +8899,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"c3b19866b4e3": {
+"id": "c3b19866b4e3",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+"d": 1798091308,
+"to": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+"so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+"lang": "en",
+"seen": 1798093939
+},
 "c3e0dfbe613e": {
 "id": "c3e0dfbe613e",
 "s": "btcmag",
@@ -11118,6 +11139,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"f416b6220dda": {
+"id": "f416b6220dda",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEk2ak52OXp4U1prYXNjeTM2UnVJcUY4TUVMeDdRZWJIc1NZbHdqdmhmeGFhVkRGS2hHNjJaeWpzWE16dWhwVjJIMm1DUU1WVm92Y2Y4SWNheGhzeldNMy1qemltTXc5YUJDMEZIcFJQemRjS3JQUThZZHZJNlVWNF9uWDlCR251SFFSekwyRllSM2x6ODJKY3h1ZC15VDExOFU4eVlnb21FUC03REZyeGl0WDU0Nm5H?oc=5",
+"d": 1798092738,
+"to": "Experimental crypto projects are ditching decimals to let miners train AI",
+"so": "",
+"lang": "en",
+"seen": 1798093939,
+"ac": "mining"
 },
 "f447a71664f1": {
 "id": "f447a71664f1",
