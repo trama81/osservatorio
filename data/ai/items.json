@@ -16372,6 +16372,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"b43c6a389120": {
+"id": "b43c6a389120",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3AxNnVHNGpmbHRsa1dVUjBUckdEbExBQ1NsTkkwRUM4emJFN0czMjJ5ZVBxLXVzQWxBclRkWHcwN0FRQlducEtLZ0FCRnFzS2dEOE1iMHVtckVIMHdzc09taTVGNGVRSE1yWjdlb1NPTXBOSjMxUVhtQ09WR3E5dG0xRjhndHRWNjZySk5QbExxVWpnOW0zWEprUU44T0w2ZjhNSmxnZEVjTE9PSDJZTEUzNWdTcWthY21mZ1RvVVlCUE9hNDhra2VNT1dlcUZEcGY5YUVKc2RpVFoz0gHiAUFVX3lxTFAxTElaUEtPQXh4NEhIWS1MZFhJbU94dmNnMVB1OVRJWlhhZGRQZzZacG9kTU1QalNScEFwUTFjYnhtWmtVWGRUNFM0WXNiQ1V1REs3dHNmbXlLSXBvMTVLT3p2dzU1Xy1iRzJJaW9nVVdmV0VQNzVxbVc5aDRrUWR5YVZ2NTRjODQ0MjRMdmw1dWJIc2xoRk51TTc0bVVZV3RuZ1Bwb1paT005VU1iOWJWLXBSUDhlRURab21oWGdzNHFxV3lmNFZMZW9xRVM5QnFPdkVxbVJ5Q2RER0pLOEY4SHc?oc=5",
+"d": 1798033260,
+"to": "L'inflazione Usa al 3,8% in novembre, sopra le attese",
+"so": "",
+"lang": "it",
+"seen": 1798124561
+},
 "b441cd3bb972": {
 "id": "b441cd3bb972",
 "s": "hackernews",
@@ -16455,6 +16465,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "ricerca"
+},
+"b5648863c5c6": {
+"id": "b5648863c5c6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbXNoaVdITmF4b2ZXMHdaeE1ZUVAtTzdhMXlfbnp0NDNNRkFOZVYzeWl4cW5FMWJfcDgzdHRsOGJCeUU0WG9XM2k5STczWndnMHVhc3JldG92S0tPbGZFN29VU1VlYkJnWS1paHd0WUZzWkJ0ZmtPWjlqSlBCN3pxNkYyYkZfTm1fcHhBQkJLcnkzWk56NzlVYUtyQ3ZvbkNRVmxuYUt4QW96Ty1uOVFoS2xCQUplQ1c2S3BobGNQR1N5LVBsUDBGbGRSOVh0bjVTcHlXeEFlRk1SdjF4V3o3WHU3d2xWMTM2YklkRl9jNXRlOW9PalNBXzd4WlNac21iaU5ldUNDYzdBVERjWmtoeENfajJVWW1jV3U4QkJQUjJhTGs?oc=5",
+"d": 1798123680,
+"to": "Incyte Japan annuncia l'approvazione di Niktimvo® (axatilimab) per il trattamento della GvHD (malattia del trapianto contro l’ospite) cronica",
+"so": "",
+"lang": "it",
+"seen": 1798124561
 },
 "b5718616ff1f": {
 "id": "b5718616ff1f",
@@ -17569,6 +17589,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"c0a3720a89ed": {
+"id": "c0a3720a89ed",
+"s": "hackernews",
+"u": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+"d": 1798112746,
+"to": "Meta Glasses Banned in the Netherlands",
+"so": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 400 Comments: 60",
+"lang": "en",
+"seen": 1798124561
 },
 "c0c3e021a2fd": {
 "id": "c0c3e021a2fd",
@@ -19126,6 +19156,17 @@
 "t": "Disattivazione del consulente sperimentale in Claude Code",
 "k": "scadenza"
 }
+},
+"d259095bd86a": {
+"id": "d259095bd86a",
+"s": "hackernews",
+"u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+"d": 1798111989,
+"to": "Jensen Huang says Nvidia will now be a frontier AI model company",
+"so": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 454 Comments: 275",
+"lang": "en",
+"seen": 1798124561,
+"ac": "business"
 },
 "d2600c5dfa98": {
 "id": "d2600c5dfa98",
@@ -21310,6 +21351,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"eb70b588f76e": {
+"id": "eb70b588f76e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMUJjZWZ5a1A5OE5tUjh5WkRKUVZOYW9kSDlKbk9GMTUwRGJVRDRQVUVsR0R2OC1wWnNTSElDcnU1b1pkZnAxS0hYTHM1WEtHbFA3N2tjMXc2SFNxcDVOelVUN3Zxb3M2dDQxa3pLWnp1U180d3JVUl9Hdy1OZVhfaWR4Zy1SQjdWLU45RGZtNGpzSVA4TjJ0TjRseURuT1VZY0xyckZuWFRQaW5KLTdaT29heVZlU2ZDcnJzTXpuMnA5THJnOGxhRzJNb2haWG51czRTc2FuM2gwQ0IyYUFyWUJpNjkycnIzVDhiRWpBeGJER0VHWHh6b1VYNTgwb2dLVldYQlJwcDFmSGR2ZnV2M2ZwSDg2Y0tMMDdV?oc=5",
+"d": 1798122540,
+"to": "Venture Global e Marubeni annunciano un accordo ventennale di compravendita di GNL",
+"so": "",
+"lang": "it",
+"seen": 1798124561
+},
 "eb83b323d191": {
 "id": "eb83b323d191",
 "s": "hfpapers",
@@ -21467,6 +21518,16 @@
 "lang": "en",
 "seen": 1797937338,
 "ac": "business"
+},
+"ed255af1bfcc": {
+"id": "ed255af1bfcc",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNEJXWnF6cVFiM0JfbTF2ZEFzTjBKaHY3RVloY212S0dNaE5yalFtLUhlTzhLSnZELVFBSjNEWHlWVFlRWUJrcTJYX1JnZzhnYndfNndDY18tRWlMRWpZb2w3cUFhNXU3NDRGLWlRNmZuUWtTYTAwenF6UGxVMjBXSy05c0VWMjR4YmJrc0VJd3htWW55WUVqMk1GUUx1N0FucGZDMW14Q1l5U0JGeVRPY1FfRXdaNFloZkxjeDBQelNwMEFtU3pOY2lyci1yczI2WHhFQ0VxaTdPVWgwZ21oSGdweTZsMmstODRfcVFKeWdIS1hfY3o5WjIydjdLRzVvQ1EyN1VhdTZHX1VGX2huc3NOUngwWUE5ZG5oeFVR?oc=5",
+"d": 1798124340,
+"to": "L'International Defence Conference 2027 riunirà i leader mondiali della difesa ad Abu Dhabi",
+"so": "",
+"lang": "it",
+"seen": 1798124561
 },
 "ed3731de3a09": {
 "id": "ed3731de3a09",
