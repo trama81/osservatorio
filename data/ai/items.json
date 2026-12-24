@@ -12972,6 +12972,22 @@
 "lang": "en",
 "seen": 1797823952
 },
+"8d83c6f157ba": {
+"id": "8d83c6f157ba",
+"s": "hackernews",
+"u": "https://huggingface.co/zai-org/GLM-5.4",
+"d": 1798036921,
+"to": "GLM-5.4 Weights Released",
+"so": "Article URL: https://huggingface.co/zai-org/GLM-5.4 Comments URL: https://news.ycombinator.com/item?id=51023701 Points: 344 Comments: 69",
+"lang": "en",
+"seen": 1798147939,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-23",
+"t": "Rilascio dei pesi del modello GLM-5.4",
+"k": "rilascio"
+}
+},
 "8dbddbec8e9f": {
 "id": "8dbddbec8e9f",
 "s": "axios",
@@ -18603,6 +18619,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797940961
+},
+"c820671ce05e": {
+"id": "c820671ce05e",
+"s": "hackernews",
+"u": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+"d": 1798126971,
+"to": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+"so": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 338 Comments: 153",
+"lang": "en",
+"seen": 1798147939,
+"ac": "strumenti"
 },
 "c82a402fb41d": {
 "id": "c82a402fb41d",
