@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 80,
+  "n": 78,
   "ok": true
  },
  "cointelegraph": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 45,
   "ok": true
  },
  "fidelity": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798101141,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,
@@ -180,9 +180,9 @@
   "ok": true
  },
  "unchained": {
-  "down": null,
-  "err": null,
-  "n": 1,
-  "ok": true
+  "down": 1798102941,
+  "err": "feed vuoto",
+  "n": 0,
+  "ok": false
  }
 }
