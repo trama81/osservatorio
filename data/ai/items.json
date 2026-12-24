@@ -13690,6 +13690,16 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
+"9403e58d86bc": {
+"id": "9403e58d86bc",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa2MxXy03UmljQXRkYkxGTS0ta0lqQ3BkZDg4cVRmeFQteEc2SnVFZDgtVDZMRlpRUEVaUVNHUjNkYWVKN2VqNFN0QW5pRE14WUpTRTI5dnhWOWFxbUE2RjF3XzFQOU9XUE1iUkpfd2NlT0dFT3k0V0dlZTNaS1RfdWpNNWdFSEFxYUtiTUp5TS1PR09Hc0E5bU9uSUl1cEVLUkEwYXhDcHhXU3VFSENuV3lCTXFYT3lhRkg2c3V1ZkNOeTRtNDRxS3FfdGZ4RTZOTERCSFhNeFAtV3FqU2VZRzU5OA?oc=5",
+"d": 1798152060,
+"to": "Rigaku festeggia il 75esimo anniversario",
+"so": "",
+"lang": "it",
+"seen": 1798153338
+},
 "943833fde9bf": {
 "id": "943833fde9bf",
 "s": "ansa_tech",
@@ -15012,6 +15022,16 @@
 "lang": "en",
 "seen": 1798117341,
 "ac": "bio"
+},
+"a2a7c2e44911": {
+"id": "a2a7c2e44911",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNl9KRTlSU1ZMa3BlWF9ZX2JaS0VBdEZfWElWYm9KU2swV1dzN08zUzJmYXl5ajJ2NklEQ29ielQ0ZHktV01OV05zV01SUVJZdDZERE9STE54bzdMRWhkdWljaE0zeUFCQV90bXl5R2g2eFNPQmI3RHVXRXVldDRZM3Nn?oc=5",
+"d": 1797961796,
+"to": "HIPAA-ready Enterprise plans | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798153338
 },
 "a2b27ddd30a4": {
 "id": "a2b27ddd30a4",
@@ -17574,6 +17594,16 @@
 "lang": "it",
 "seen": 1798135345
 },
+"bc6e3fc9b9f6": {
+"id": "bc6e3fc9b9f6",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+"d": 1798153095,
+"to": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+"so": "",
+"lang": "en",
+"seen": 1798153338
+},
 "bc8722dd4bff": {
 "id": "bc8722dd4bff",
 "s": "epoch",
@@ -17846,6 +17876,16 @@
 "lang": "en",
 "seen": 1797933740,
 "ac": "sicurezza"
+},
+"bec18a303027": {
+"id": "bec18a303027",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2plbkczOGFoamRLeUhzOVo2b0tvUHIxVE9Ycl9xakxPNVFWNW1NTTF5T19oVFdVN3FKSE83b0JIYk1xS25VSmxlZ2NYYm1iaV9UVzRURjU2cmFmNHdwdElvOWgwcTFRRHFyOGx0TDNzeEZpOUg0XzR4X3FvTWJpUGhEeTEzUmlEYkhjMnZLQko0SDBm?oc=5",
+"d": 1797963063,
+"to": "Miami may have a rainy Christmas Eve, forecasters say",
+"so": "",
+"lang": "en",
+"seen": 1798153338
 },
 "bf06e779a013": {
 "id": "bf06e779a013",
@@ -18469,6 +18509,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"c556a47a1de8": {
+"id": "c556a47a1de8",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+"d": 1798151562,
+"to": "In defense of OpenAI’s anti-capitalist poet AI agents",
+"so": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+"lang": "en",
+"seen": 1798153338,
+"ac": "societa"
 },
 "c584592f8577": {
 "id": "c584592f8577",
