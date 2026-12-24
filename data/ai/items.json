@@ -2557,6 +2557,16 @@
 "lang": "it",
 "seen": 1797861738
 },
+"1d58adb4371b": {
+"id": "1d58adb4371b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHRsSUswTk8xek83VkZpOTdVWmdRUEE3aWUzZGZJRmRxNFdlMUF0TTd1NjhMSHRjb1lvLVRmT0J3SVVPMW5YekZBWTRVQUVkTlo2Mk9tY0JlcVJEYXV6aGhRdzUwZFlJSlZPVUJBbjNsd3JTYXhGalVwYmJyLTZfTUJHQ1A1VEtCanh5aXFKSHlxVWFw?oc=5",
+"d": 1797974247,
+"to": "Manage usage credits for paid Claude plans | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798101141
+},
 "1d5c48256b25": {
 "id": "1d5c48256b25",
 "s": "politico",
@@ -3173,6 +3183,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797660144
+},
+"22c27bbe4d09": {
+"id": "22c27bbe4d09",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFNfSkRQQU1jOVlCTzBjem1TVVFiMzIxaHhRYmxOWURGdWVPYmttWGZXdVlGRHFQNDRtaGNmdjJhTm45RVp3YTUxa2hOd2dvNmRpR19Wdkl6eU9jb1JfVXpqUlhBMGNsQUNlazhZVjF4bTZEV2hnV1RpUktYSHl3d3NxU3c4SDBnQU01QjJsOHlBT2R0Njc2YTdnSQ?oc=5",
+"d": 1798094174,
+"to": "EssilorLuxottica acquisisce New Look Vision Group",
+"so": "",
+"lang": "it",
+"seen": 1798101141
 },
 "22c4b013f316": {
 "id": "22c4b013f316",
@@ -9336,6 +9356,16 @@
 "seen": 1797868944,
 "ac": "business"
 },
+"6a9b50e5a9c1": {
+"id": "6a9b50e5a9c1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYW9hLUxwNEdnR3N4aFFBS25JRG1KcXNFNjBSZXhOTFlhMDFyY1NqNjdGQ1pNXzduNnlkN3ZrN2h3c3Q1Q25oNUMwcEVJYVlJSDBYTmJVc0FGQkxqNWk0MDFIRkxHY2JDc2VsMmxzcmJuaU1MUjRITHZGSm53R3lMUmppZW5FOTd6TXI3RURRWXVXTi13Uml5NlBGRl9TbnVzT3lTNURFcmY4cXpTcldnM2gweS02ckhtV0lWUWhDZVpITEJGNEJpRWkyRkFyY2YxcF80ZGROWXdqM3NWMVNJeU5HTkNNcVRST3fSAe8BQVVfeXFMTzBJY3JvNnRXbUpaWk5hbWViSDRqdVpjYzViX2xXTmJjUEQ3SFZ3d3NBWHBpalB1VHctMVc0Zl8yeTdwcDdQMXhpZWJURzh1UTRGQUI0SDBoZHNjNXV1MnBCeEVrWExZZzg4cWZCQkcxbGljTm1uZVdfR1VpMzExNkE2SzUtQWFiMzBIZkhUY0VSSmlJcTNKaTdXX0Y0b1JZYXFNN2FOWHRqay1EaUtHcG9VbUN0M3U5dUtEYjlCRVdfUUpJNUlreFM0Qm5zV3g4WFNLanEzank4aDhlOFNCbUh3M3JCdGRRN3hKU0szNHc?oc=5",
+"d": 1798098180,
+"to": "Il gas parte in leggero rialzo (+0,3%) a 66,7 euro al Megawattora",
+"so": "",
+"lang": "it",
+"seen": 1798101141
+},
 "6aa7677b862f": {
 "id": "6aa7677b862f",
 "s": "axios",
@@ -12485,6 +12515,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798045357
+},
+"90231ebb1785": {
+"id": "90231ebb1785",
+"s": "latentspace",
+"u": "https://latent.space/p/ainews-agent-oversight/",
+"d": 1798099745,
+"to": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+"so": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+"lang": "en",
+"seen": 1798101141,
+"ac": "strumenti"
 },
 "903f6fba45c5": {
 "id": "903f6fba45c5",
@@ -20583,6 +20624,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"ed71667aa63a": {
+"id": "ed71667aa63a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObExUNjRqUUQwbzM3OVl5Wk5PODFVUzRaSjlxVE5pQ2dSN3hUclFxNEgxZ3Ffb0RCR0hSdkh0MTZ4UE9tdy1GSnc3Z0lCQXFrVlM4cXFjM0xSaUlvT20yeHJnSEExY1UyOTlnSWdUcUIxZV9EeHBsejJSdzRJUHB5aVdsaXUzWjQ1aXpSTVRoWXkxNE01elY3YlllUUc4MHdvRmM1Z3BXclpTWHRoRW1Ga2p1V09Wd3J3SFlWYzZ1cFE1UGN6R2ttVVRiVWZfSHUtQUJrUkxmQmN6NEZrN2g5ZC1xdkU5UDhpSTFWMEhCQk1lQ3hYZEs1dy1qQVo5OEVwTmFTdVJYRS1mN29sWkFwRFRPTDMxZ9IBmwJBVV95cUxOMHNzdlJGV2p0UlVIUWlDMVdZUk9Nb0djbW9TdFFTV2JxQXpuLWZDc3ZBNWEwMWtwd2drUnZoeXdkeUpTX1JNNUJYRk9lY3hGdUU2UXNFVDV4NEF2TUdjbWphUjZiUjJXdFFUeW5RNzRfZk01amYzbTVGVWVOWTBfbFBDaHBPLXFodkVFRC1FQXFZX3hlc01ERWdJaVJ3NWVROXNFZVZkSzViTURZdFpLTTZsSmJ0cFpaNHE0QW1Xd0UxbTd0aXo5aTNFNEM1OHBfRXNRX3YyWU9jREJlQk9BWkM0Qy1oaDRmaTZleEJ3Ql9PQzdabUNFTXQtUVNZdU1xMC1YSkszMU9aZnJLUjVHd2FCS1hESWFta0lZ?oc=5",
+"d": 1797941520,
+"to": "Docente Università di Padova tra le top cento scienziate del mondo",
+"so": "",
+"lang": "it",
+"seen": 1798101141
 },
 "ed7dcdab1e53": {
 "id": "ed7dcdab1e53",
