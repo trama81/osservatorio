@@ -935,6 +935,17 @@
 "lang": "en",
 "seen": 1797605239
 },
+"0ba152fc7ee6": {
+"id": "0ba152fc7ee6",
+"s": "guardian",
+"u": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+"d": 1798138831,
+"to": "Fear among doctors after AI found to abandon medical advice as patients push back",
+"so": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the…",
+"lang": "en",
+"seen": 1798138941,
+"ac": "bio"
+},
 "0bc8029e349e": {
 "id": "0bc8029e349e",
 "s": "hfpapers",
@@ -13459,6 +13470,16 @@
 "seen": 1797890539,
 "ac": "strumenti"
 },
+"9385db998b2e": {
+"id": "9385db998b2e",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51039205",
+"d": 1798127906,
+"to": "Tell HN: Merry Christmas",
+"so": "Comments URL: https://news.ycombinator.com/item?id=51039205 Points: 397 Comments: 117",
+"lang": "en",
+"seen": 1798138941
+},
 "939bbc4d90d8": {
 "id": "939bbc4d90d8",
 "s": "nature",
@@ -13706,6 +13727,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"95ade2a4eb9c": {
+"id": "95ade2a4eb9c",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
+"d": 1798137063,
+"to": "Trump says he will sign bill cracking down on chip exports",
+"so": "",
+"lang": "en",
+"seen": 1798138941
 },
 "95cddb909450": {
 "id": "95cddb909450",
@@ -17162,6 +17193,16 @@
 "lang": "it",
 "seen": 1798056161
 },
+"ba8fd74d4c41": {
+"id": "ba8fd74d4c41",
+"s": "hackernews",
+"u": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+"d": 1798111402,
+"to": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+"so": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 390 Comments: 859",
+"lang": "en",
+"seen": 1798138941
+},
 "ba98ee16e3ab": {
 "id": "ba98ee16e3ab",
 "s": "anthropic",
@@ -18299,6 +18340,17 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "societa"
+},
+"c60e22c320a4": {
+"id": "c60e22c320a4",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+"d": 1798138521,
+"to": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+"so": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas.",
+"lang": "en",
+"seen": 1798138941,
+"ac": "policy"
 },
 "c61504eb0ffe": {
 "id": "c61504eb0ffe",
