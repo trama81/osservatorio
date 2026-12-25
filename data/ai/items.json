@@ -486,6 +486,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"052871fcf081": {
+"id": "052871fcf081",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDBZOTUtbllRODBaT29xa3A1X0l5b05lYUZDNW5URU1Ya3RsMDI5TlE1czJac3pOY3ZrSGRDVzFqeXVVZDc3am0zdTlUeEtoRUlSZ3VEemFFSTdhbWMtVHUtNmViSmFmN2x5QzRDb2Z0aURfN3FqS3hqVjY5Vjl5c0hfQmFicXAxNUNzT0h5TEpONktiYkpIYk04R1dxdng3d0F1WHlvemw?oc=5",
+"d": 1797901454,
+"to": "Business Associate Agreements (BAA) for Commercial Customers | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798158746
+},
 "0528a4108aad": {
 "id": "0528a4108aad",
 "s": "hfpapers",
@@ -23847,6 +23857,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"ffd7f431e6f6": {
+"id": "ffd7f431e6f6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVFlKT2JMY01OalpTekc3Um9wVmxhUXM4LWJUanRaRDlsdWo5RUhNTTJndG8wa0JwdmVNWHU5WElqekU2TTk3RFl2Nk5RUDZ1aTB2TlAxblI1YVpHM3FIcE8yUm1fVFFVaDdnYVNNLVprTEp2bkpJWkc5bEk4Q0s0aGREZDVXa2xuTTlEOHVMNVZndnhrczAwSURIMWdBR0dQTFQ5MmZRbU4wX3lKSXdVWW9uMV92MkRDVWU3eDFJRHNoZzNKN1VXM0EzTXEwY09yZ2ctSHdMNTBTaEtjQmV1aUVpS19TRXF2QTFRdVVUT3DSAfYBQVVfeXFMTzJKaUxHeUZjcHdUSWRrTzBpWVU0d1ZCWEgtR0VXeXZSVWxlOGl5NkpubEhzRUg2R0J2OFh6NEdLYVFybU13c1FPcEtTaVJYWTBzU21TUUVRMDVrb2lrTURXMXlTWkptQU9HTDJ4Z1RYal9yTjZsRHNUSWRORWNIaXlGZnV3enNRaGJFVmU3ODBmS1FMeXN6T1l5UmtTbElFOUxfYVhWcnJnVnJhanZZak9kVTUwd1ZUUk10NHljOXhVbl8yc3Y0cWF5b1N0SGZFQW1zN19vU1NaRWVla0IzTzJ4b20tNzFuTVlhMnlGMU1yMmVDaVh3?oc=5",
+"d": 1797969660,
+"to": "La Camera approva la manovra con 210 sì, il testo passa al Senato",
+"so": "",
+"lang": "it",
+"seen": 1798158746
 },
 "fff04eca4766": {
 "id": "fff04eca4766",

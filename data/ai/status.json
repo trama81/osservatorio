@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 52,
+  "n": 51,
   "ok": true
  },
  "darioamodei": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798158746,
+  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
+  "n": 0,
+  "ok": false
  },
  "ncsc": {
   "down": null,
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }
