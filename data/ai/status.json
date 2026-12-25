@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 51,
+  "n": 52,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 2,
   "ok": true
  },
  "epoch": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798176742,
+  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
+  "n": 0,
+  "ok": false
  },
  "ncsc": {
   "down": null,
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 66,
+  "n": 65,
   "ok": true
  },
  "simonw": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }
