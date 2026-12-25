@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 36,
+  "n": 35,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 1,
   "ok": true
  },
  "epoch": {
@@ -146,7 +146,7 @@
  "ncsc": {
   "down": null,
   "err": null,
-  "n": 5,
+  "n": 4,
   "ok": true
  },
  "netflix": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 58,
+  "n": 59,
   "ok": true
  },
  "simonw": {

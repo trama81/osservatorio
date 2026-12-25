@@ -1157,6 +1157,17 @@
 "lang": "en",
 "seen": 1798032738
 },
+"1aa8d68287c5": {
+"id": "1aa8d68287c5",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798221600,
+"to": "Bitcoin went mainstream, but can it stay revolutionary?",
+"so": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+"lang": "en",
+"seen": 1798223544,
+"ac": "adozione"
+},
 "1aab87282378": {
 "id": "1aab87282378",
 "s": "coindesk",
@@ -5821,6 +5832,16 @@
 "lang": "en",
 "seen": 1797625938,
 "ac": "protocollo"
+},
+"79cfbace0a8a": {
+"id": "79cfbace0a8a",
+"s": "decrypt",
+"u": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+"d": 1798221662,
+"to": "The 10 Most-Hyped Crypto Projects of 2026",
+"so": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+"lang": "en",
+"seen": 1798223544
 },
 "79e9c1ea1b09": {
 "id": "79e9c1ea1b09",
