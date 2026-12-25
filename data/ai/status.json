@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 46,
+  "n": 45,
   "ok": true
  },
  "darioamodei": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 2,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 66,
   "ok": true
  },
  "filippo": {
@@ -146,7 +146,7 @@
  "ncsc": {
   "down": null,
   "err": null,
-  "n": 4,
+  "n": 5,
   "ok": true
  },
  "netflix": {

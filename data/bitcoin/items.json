@@ -7190,6 +7190,16 @@
 "seen": 1797976941,
 "ac": "mercato"
 },
+"97f72a19083b": {
+"id": "97f72a19083b",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+"d": 1798190138,
+"to": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+"so": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
+"lang": "en",
+"seen": 1798196544
+},
 "98457e2ee1d7": {
 "id": "98457e2ee1d7",
 "s": "esma",
@@ -8257,6 +8267,16 @@
 "so": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
 "lang": "en",
 "seen": 1798137139
+},
+"ae09608f5ff7": {
+"id": "ae09608f5ff7",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+"d": 1798192861,
+"to": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+"so": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.",
+"lang": "en",
+"seen": 1798196544
 },
 "aefd1fcf4ffe": {
 "id": "aefd1fcf4ffe",
