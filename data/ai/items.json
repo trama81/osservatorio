@@ -52,6 +52,17 @@
 "lang": "en",
 "seen": 1797643948
 },
+"007cde7aa3f2": {
+"id": "007cde7aa3f2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40226",
+"d": 1798081582,
+"to": "Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction",
+"so": "Temporal link predictors are trained against sampled negatives and evaluated on sampled candidate lists, and both samplers shape what a ranker learns. In this paper, we study both on the Temporal Graph Benchmark (TGB), whose lists draw up to half of their negatives from the past destinations of the source.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "007fcacd3f09": {
 "id": "007fcacd3f09",
 "s": "politico",
@@ -763,6 +774,17 @@
 "lang": "it",
 "seen": 1797858146
 },
+"08516a44d00b": {
+"id": "08516a44d00b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40980",
+"d": 1798119631,
+"to": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+"so": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "modelli"
+},
 "085a5b8ce516": {
 "id": "085a5b8ce516",
 "s": "axios",
@@ -1165,6 +1187,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797843738
+},
+"0c98cbf818c8": {
+"id": "0c98cbf818c8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40575",
+"d": 1798101165,
+"to": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+"so": "When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, making their choices sensitive to textual edits. Existing attacks either apply fixed editing rules that ignore the target model or run iterative selection trials for every tool description.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "sicurezza"
 },
 "0c9d9d2aa4c8": {
 "id": "0c9d9d2aa4c8",
@@ -3840,6 +3873,28 @@
 "seen": 1797843738,
 "ac": "prodotti"
 },
+"263b6aff3d55": {
+"id": "263b6aff3d55",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41014",
+"d": 1798121179,
+"to": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+"so": "A watermark is a signal embedded in a record to help verify its origin or integrity. A file read inserted to mark a coding agent's log also changes what the agent sees. Which successful repairs would have failed after the read?",
+"lang": "en",
+"seen": 1798201939,
+"ac": "sicurezza"
+},
+"264a48abcb62": {
+"id": "264a48abcb62",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41372",
+"d": 1798136615,
+"to": "Disease Foundation",
+"so": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "bio"
+},
 "265a605c6901": {
 "id": "265a605c6901",
 "s": "filippo",
@@ -3976,6 +4031,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797897740
+},
+"27c4f0e1016d": {
+"id": "27c4f0e1016d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40671",
+"d": 1798105061,
+"to": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+"so": "As large language model (LLM) agents increasingly undertake long-horizon tasks, their ability to accumulate and reuse executable experience across sessions becomes crucial for sustained task performance.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
 },
 "27cc86e273ba": {
 "id": "27cc86e273ba",
@@ -4230,6 +4296,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "sicurezza"
+},
+"2a55ce63017a": {
+"id": "2a55ce63017a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40978",
+"d": 1798119549,
+"to": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
+"so": "Selecting a program from language-model samples can require thousands of program-test executions after generation has finished. We introduce Certified Partial Execution (CPE), a partition-based evaluator that can determine the same candidate and complete test record as exhaustive evaluation before all execution outcomes are known.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
 },
 "2a8905520cab": {
 "id": "2a8905520cab",
@@ -4644,6 +4721,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"2ee710a67b46": {
+"id": "2ee710a67b46",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWVBNcDNBWnpYNkdqNV9ZTUVxM2VpVUd3dUxuci0xd3plNGk1cW1UMGtYZm1lSTlBbm5YMnoyeFFaTDM5VmtOd2Nub1E0RVZrYTVBU016bFgwLXVaeXE1S2E1RlV0UE0yTHJnTllGc0pBek5KYWVEbDNnY0V1VVNRRWowWDNMS3Q2d3NEdXc0dVpqMkdCU1NBa09Bck9LR2JsN2lFdko1X3FEaTZNZF9UbHo2c1VNTm5HeG5Lbkg1NExBZUJVWmZRNkw0TVNHaGtwUFE1ZGhIeEJfSFdoVVVTeC130gHnAUFVX3lxTE9GYklaN1BTVG1ta21TcElaLVllMV91WjFWM25NcHBCdnVxX3ZsUzN3WWJlbm1WaDI2cTdZYXBxdFZMTGxUUmV6Y1Q3THE5aFYyNDdXMVZfLXZldlNzcTB4Y1FFamlRTDdBSjJPVHJMb0ZEVjlqUzVvSmZ3aDRWTEllcTMzUmlHS2pLVDcwOEN0VlhRYlRadjRrY3BobEotTGhiTGVfTXA2MWp4dmtoTmh1U3ZpZ3VtdzAtbW9JSF9ZUWRTWkVfYUdndGNHNTh4bV8yOFF0VnJzTzBBY3lNWkwxRjBaSjhpMA?oc=5",
+"d": 1798198819,
+"to": "Il Papa a sorpresa in piazza con la Papamobile",
+"so": "",
+"lang": "it",
+"seen": 1798201939
+},
 "2eed8e71808d": {
 "id": "2eed8e71808d",
 "s": "politico",
@@ -4722,6 +4809,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "ricerca"
+},
+"2fa254d84a45": {
+"id": "2fa254d84a45",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40356",
+"d": 1798090179,
+"to": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+"so": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
 },
 "2faeb4738eb4": {
 "id": "2faeb4738eb4",
@@ -4880,6 +4978,17 @@
 "so": "Organizations often must stock a new product before observing its demand. We study how product metadata and histories of other products can support this initial order.",
 "lang": "en",
 "seen": 1797854540,
+"ac": "ricerca"
+},
+"31120a56e1cb": {
+"id": "31120a56e1cb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41191",
+"d": 1798128483,
+"to": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+"so": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline.",
+"lang": "en",
+"seen": 1798201939,
 "ac": "ricerca"
 },
 "313abc6b9995": {
@@ -6192,6 +6301,17 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"3f9d64685543": {
+"id": "3f9d64685543",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40610",
+"d": 1798102388,
+"to": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+"so": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "3f9e069239a7": {
 "id": "3f9e069239a7",
 "s": "hfpapers",
@@ -6706,6 +6826,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"447d8d3aa60d": {
+"id": "447d8d3aa60d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41449",
+"d": 1798138774,
+"to": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+"so": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "4481a17d8c8c": {
 "id": "4481a17d8c8c",
 "s": "axios",
@@ -6843,6 +6974,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"45bd8f9d25be": {
+"id": "45bd8f9d25be",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40183",
+"d": 1798078591,
+"to": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+"so": "Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
 },
 "45cb1b9c97b0": {
 "id": "45cb1b9c97b0",
@@ -7493,6 +7635,17 @@
 "seen": 1797942744,
 "ac": "evaluation"
 },
+"4ba4341f94e6": {
+"id": "4ba4341f94e6",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41416",
+"d": 1798138209,
+"to": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+"so": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "evaluation"
+},
 "4bd8488fdcda": {
 "id": "4bd8488fdcda",
 "s": "hfpapers",
@@ -7575,6 +7728,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797892342
+},
+"4d0fbdcdae40": {
+"id": "4d0fbdcdae40",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40588",
+"d": 1798101761,
+"to": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+"so": "World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "modelli"
 },
 "4d6f9b82de8f": {
 "id": "4d6f9b82de8f",
@@ -8221,6 +8385,17 @@
 "lang": "it",
 "seen": 1798135345
 },
+"53ae425d9d73": {
+"id": "53ae425d9d73",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40574",
+"d": 1798101161,
+"to": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+"so": "Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval. Such a summary can pass on only what it keeps, yet current benchmarks do not show what a summary leaves out.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "evaluation"
+},
 "53b2031ed341": {
 "id": "53b2031ed341",
 "s": "hackernews",
@@ -8445,6 +8620,17 @@
 "seen": 1798027342,
 "ac": "sicurezza"
 },
+"55f436eaeb4c": {
+"id": "55f436eaeb4c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40200",
+"d": 1798079606,
+"to": "Enhancing LLM Factuality for Structured Data",
+"so": "Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to specialized/proprietary domains, structured data is a key method to inject knowledge into LLMs.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "560831b9404a": {
 "id": "560831b9404a",
 "s": "techcrunch",
@@ -8517,6 +8703,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797890539
+},
+"565b8b29b5d8": {
+"id": "565b8b29b5d8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40754",
+"d": 1798109678,
+"to": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+"so": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
 },
 "565e10c5cd71": {
 "id": "565e10c5cd71",
@@ -8997,6 +9194,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "ricerca"
+},
+"5b3d6dd30eaa": {
+"id": "5b3d6dd30eaa",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOGpiY3RzX1l0NFNCU182NXIxeUwxb3N5WjV3TG9NMlo5R2dtVGJ4Skw1X1o2aXpYVXhtb1ZCZWVlSEZENGhaS2Fsd1ZpSngyV3dLam5HNXJkS24wVmpENEs5VkpGS3BKdUV4cU9zOVM2cW9XT240cHRpZ1RCblNWaDBTdDVBZ09uX1p2U3F6TGJWbGlFNnlPVGppUFlYR3lacGI0VHhaa2pYZF9hYWR5dU9GREpGNEgtb3JLOWdQc0FqaWVrWU1FNk8wZ3o2SUt3MFg3Z19tdEQteldSd240bkRKbGQzSTlTNjRTUVBnbjVtd9IB9wFBVV95cUxNS1ZwcHV1RGZXaThkTUdjanRLSzNpRjJqem12eVU3dGVsZFZNRTNPYjNrZmdnNUFKenFhU09hVmdRYnBWUEpJb2FFVW1JWWExWEY2WjR6TUxZOEhOMHh2WHRzUUo5OHljMDlxaXh2cmhlSXI4empUOVJHak53aDBpMXZ1bThMajZuRnhzYkVGTXduMTBtS1RCb2FBSExJc2hTWjB2eWJVenpoY3R2X1l5YzQ0UmlMV0ZyblFvRFU5dVZiNF9QaHY4NFBNYUVyVTBRSVFkYnBEYnRZSkpEMm1PMzBhcFVnR0dSY2JMZVMyUjZOQUJnLUlv?oc=5",
+"d": 1798200780,
+"to": "Messa di Natale celebrata dall'arcivescovo Delpini a Milano",
+"so": "",
+"lang": "it",
+"seen": 1798201939
 },
 "5b5327d2d163": {
 "id": "5b5327d2d163",
@@ -10379,6 +10586,17 @@
 "lang": "en",
 "seen": 1797928358
 },
+"6bb918d6a035": {
+"id": "6bb918d6a035",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40239",
+"d": 1798082870,
+"to": "ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation",
+"so": "Public benchmarks for spacecraft pose estimation remain predominantly monocular or purely synthetic, leaving a shortage of open-source resources with calibrated real stereo imagery of physical non-cooperative targets.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "6bc4b238dcda": {
 "id": "6bc4b238dcda",
 "s": "arstechnica",
@@ -10815,6 +11033,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"6f3a4cc3a621": {
+"id": "6f3a4cc3a621",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40860",
+"d": 1798113766,
+"to": "Variable Bregman proximal gradient algorithms and applications",
+"so": "We consider problems whose smooth part contains squared bilinear couplings $\\langle r,b\\rangle^2$, where $r$ and $b$ depend linearly on two different blocks of variables.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "matematica"
 },
 "6f406bc06406": {
 "id": "6f406bc06406",
@@ -11515,6 +11744,17 @@
 "lang": "it",
 "seen": 1797874345
 },
+"76f984c40de2": {
+"id": "76f984c40de2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41252",
+"d": 1798131280,
+"to": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+"so": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "scienza"
+},
 "7709711f9abb": {
 "id": "7709711f9abb",
 "s": "epoch",
@@ -11608,6 +11848,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"77fc278c2e4b": {
+"id": "77fc278c2e4b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41104",
+"d": 1798125286,
+"to": "Cohomology-Aware Randomized Trial Spaces for Structure-Preserving PDE Approximation",
+"so": "A trial space can satisfy a differential constraint and the prescribed boundary conditions exactly and still fail to approximate some admissible fields. Consider nested finite-dimensional admissible spaces $u_L+L_N$ with a common lift. Suppose the relative exact range $B$ is closed and the harmonic space $H$ is finite-dimensional.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "matematica"
 },
 "781492a97c67": {
 "id": "781492a97c67",
@@ -12360,6 +12611,17 @@
 "lang": "en",
 "seen": 1797877939
 },
+"7f02d97d9156": {
+"id": "7f02d97d9156",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41090",
+"d": 1798124612,
+"to": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+"so": "Artificial Intelligence (AI) systems increasingly support cognitive tasks, raising the challenge of designing systems that augment rather than replace human reasoning.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "societa"
+},
 "7f236d16536b": {
 "id": "7f236d16536b",
 "s": "anthropic",
@@ -12800,6 +13062,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"83279ad8d53a": {
+"id": "83279ad8d53a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41293",
+"d": 1798133287,
+"to": "WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity",
+"so": "Executable 3D worlds provide a controllable interface for video synthesis, with scene programs specifying geometry, motion, and camera trajectories. Translating these specifications into realistic videos requires preserving fine input structures and maintaining previously generated appearance across scene revisits.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "media"
+},
 "832e443a4b7f": {
 "id": "832e443a4b7f",
 "s": "hfpapers",
@@ -12864,6 +13137,16 @@
 "lang": "it",
 "seen": 1798039943
 },
+"8404ad19c595": {
+"id": "8404ad19c595",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcjREU3VZZ0VNb1NvUXJwTnU4MXdpdW5pN19Ra2NKZzN5b0tOQlRFLUloaVFHWDhZNFIwQkhNZnJSOG1SVkVqRFpJRmgzS042X3NUSG55Q1VoQlFIeHZULTdlR19OdFRJdkNmQnpUNHJYcjRYRG5fdUJkYzdyalBTbTJ3UkRQc0JiZExxR0ZvZjRrMGk4ZTFEM29NakZRb3B3cEw4Q3d4Wjhad1VKblMyUW9qaDd1TXRLdm5qZGhjRjBCTmE5dm5xVV9UQTNpV1FiaFNDX3J0dU4zZG4xUzliNjR0RnRDb2p3RUJUYXFxLUnSAfYBQVVfeXFMT3ZoZVVCQkw4bXdFN3ZqTUlDZmRhSEtWdFg2VWFhSkxSXzBoYU0xcE14YVFPQzRNeTBGNzRyeDR6Zm51blYwUjFZUnVmaUJZZ2dRSVA1Q2lyX0ZCc2RXNHRzeFNlSk4zeS1RSFlWaG5uWmdVanJuWWl0NkM5MTZucDgzTFRLWXoybzlfTGhUVmdNLTRyOTc1eW9VelRmRmZ3aklyUU5MSVFOWXo2Z0V0cmhkZUZVT3ZuTmFzdmt1OVJWb05Lb0lRVlRSOFFTWnk5aXFsQ18ybkVHbHJzRzdWSDF0LWFLVWZGNTdGRHZCRkc2NVdpSmFR?oc=5",
+"d": 1798185480,
+"to": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
+"so": "",
+"lang": "it",
+"seen": 1798201939
+},
 "840b3bf8950b": {
 "id": "840b3bf8950b",
 "s": "hfpapers",
@@ -12925,6 +13208,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"85185fbbab58": {
+"id": "85185fbbab58",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40565",
+"d": 1798100529,
+"to": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+"so": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "robotica"
 },
 "8521c152e2b7": {
 "id": "8521c152e2b7",
@@ -13143,6 +13437,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"88a4981e6a34": {
+"id": "88a4981e6a34",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40465",
+"d": 1798096604,
+"to": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+"so": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "sicurezza"
+},
 "88c93012ca90": {
 "id": "88c93012ca90",
 "s": "hfpapers",
@@ -13216,6 +13521,17 @@
 "so": "Modelling individual choice behaviour is fundamental in human-machine interaction, as effective collaboration relies on understanding how individuals evaluate and select among a finite set of alternatives.",
 "lang": "en",
 "seen": 1797769943,
+"ac": "ricerca"
+},
+"899e2215ee92": {
+"id": "899e2215ee92",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40182",
+"d": 1798078527,
+"to": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+"so": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops.",
+"lang": "en",
+"seen": 1798201939,
 "ac": "ricerca"
 },
 "89b84e528391": {
@@ -14298,6 +14614,17 @@
 "seen": 1797843738,
 "ac": "media"
 },
+"95222d5f508e": {
+"id": "95222d5f508e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40579",
+"d": 1798101293,
+"to": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",
+"so": "Ranking responses to a single medical image does not directly teach a model how the likelihood of a finding should change across examinations. We propose MMedVLM-GR, which uses group relative policy optimization to train separate models for medical visual question answering and radiology report generation.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "bio"
+},
 "952bc51ddad6": {
 "id": "952bc51ddad6",
 "s": "mitnews",
@@ -14819,6 +15146,17 @@
 "lang": "it",
 "seen": 1798126344
 },
+"9b0fdda00bea": {
+"id": "9b0fdda00bea",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40677",
+"d": 1798105279,
+"to": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+"so": "Speculative decoding is a standard technique for accelerating inference of frontier large language models. Popular draft training algorithms, such as EAGLE-3 and DFlash, require target hidden states for every token and therefore a forward pass through a model with billions to trillions of parameters.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
+},
 "9b36c446e927": {
 "id": "9b36c446e927",
 "s": "ansa_tech",
@@ -15257,6 +15595,17 @@
 "lang": "en",
 "seen": 1797940961
 },
+"9f4ed69d4f9c": {
+"id": "9f4ed69d4f9c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40637",
+"d": 1798103478,
+"to": "Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging",
+"so": "Applications such as 4D reconstruction and robotics require temporally consistent depth, especially on moving objects. Learning such depth, however, demands real-world 4D ground truth, which is hard to collect.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "robotica"
+},
 "9f83bf810a66": {
 "id": "9f83bf810a66",
 "s": "epoch",
@@ -15287,6 +15636,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"a01680e448aa": {
+"id": "a01680e448aa",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40097",
+"d": 1798070885,
+"to": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+"so": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
 },
 "a05c497badab": {
 "id": "a05c497badab",
@@ -15423,6 +15783,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "sicurezza"
+},
+"a13e464b7130": {
+"id": "a13e464b7130",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40948",
+"d": 1798117586,
+"to": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+"so": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "robotica"
 },
 "a1a229d1a96d": {
 "id": "a1a229d1a96d",
@@ -16036,6 +16407,17 @@
 "seen": 1797841939,
 "ac": "media"
 },
+"a784d2763598": {
+"id": "a784d2763598",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40611",
+"d": 1798102399,
+"to": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+"so": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "bio"
+},
 "a785e7b8d249": {
 "id": "a785e7b8d249",
 "s": "axios",
@@ -16088,6 +16470,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"a7cdc52a0a5a": {
+"id": "a7cdc52a0a5a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40600",
+"d": 1798102151,
+"to": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
+"so": "In human trajectory prediction, multiple candidate trajectories are generated to represent multimodal futures, and each candidate is assigned a score.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "a7d010a9fd1a": {
 "id": "a7d010a9fd1a",
 "s": "ansa_tech",
@@ -16135,6 +16528,16 @@
 "lang": "en",
 "seen": 1797676337,
 "ac": "ricerca"
+},
+"a81270e26bac": {
+"id": "a81270e26bac",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPS1NyWm1ETkpjb2w3SnNuOGVXV3dHTWdyN2xpaUYweXBJTmFlTU9WVnNoNkdoNlNOdDVyYVhrOF83S3NCNVBEZ1FVSkJpVU55c3R2cGhCSlZrVV9sTTl1b2VmS2l2b2R3TDVGTktWVzNLcFpIWkNWR1RqVy1zNGRoUVRTcXpMbENlZEN4TnFyWjlrcS13T3d4cVptZ0k2ZkVCcnh3MHBFSC1RTmZxbWYyclZramVDdWw1OU02REFrRy1sOS0yeUZROXVob0JpVDJjOGhCNDhZQ1oxRlNNSXVDd1U2TEh1NmlabnJMbUpHZVgzb1UzNU0xamZacndlQmo0My1aX1VNOF95ZnJE0gGSAkFVX3lxTE83aDY4UVlCUmZ3NXBIMzV4QnFLd0o1S1MwS3dtYjJpWjEtSXBhZ3RUdWJpQTB0UnBvbHdONWFzcmdsT1dmWkwxZXhqSDhibUtfMHNGMnYxWWtFaEl1UXk4WldENnA2QkNNYjJYYkc5a3ZYUFdLSDd1MkQyRXVFWHBKTlhuQjUxOGJKU0VISWNVa0EySGpLTVRaWnBoRjJvV3RSd1V6dVdLdXBQZHB3QmFpMkZNcUVKbHkxWEpBTFBLS1dJMml0eEY4Wk1NeENlZVptZkkzc2xPSDBIemt0V1pzNTdSNEF6azY2VjJfamZQb29wVmhoMnV5b3NUSTJWWmZFcXpZb2Jpa1VrcVdyMWg4Snc?oc=5",
+"d": 1798199340,
+"to": "Londra: costume da bagno e cappello natalizio per il tradizionale tuffo nel lago",
+"so": "",
+"lang": "it",
+"seen": 1798201939
 },
 "a81f60136005": {
 "id": "a81f60136005",
@@ -16242,6 +16645,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "media"
+},
+"a91c62bb1b75": {
+"id": "a91c62bb1b75",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40863",
+"d": 1798113925,
+"to": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+"so": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous…",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
 },
 "a92578fde2d4": {
 "id": "a92578fde2d4",
@@ -16813,6 +17227,17 @@
 "lang": "it",
 "seen": 1798185748
 },
+"af1144de8d53": {
+"id": "af1144de8d53",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41391",
+"d": 1798137188,
+"to": "CoreCalc: A Core Sequent Calculus Tool",
+"so": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
+},
 "af21c81d7098": {
 "id": "af21c81d7098",
 "s": "hfpapers",
@@ -17281,6 +17706,17 @@
 "lang": "en",
 "seen": 1797605239
 },
+"b3c9dabebee4": {
+"id": "b3c9dabebee4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41138",
+"d": 1798126700,
+"to": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+"so": "Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over directly compressing large sets of unordered Gaussian primitives by coding multi-view intermediate features.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "b3cf6d3a3f55": {
 "id": "b3cf6d3a3f55",
 "s": "anthropic",
@@ -17540,6 +17976,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "business"
+},
+"b5e5f500f94d": {
+"id": "b5e5f500f94d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41124",
+"d": 1798126088,
+"to": "Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration",
+"so": "Adapting a large RGB-to-infrared generator to multiple domains can duplicate model weights, while differences in image brightness can obscure errors in scene structure. We introduce PGC-IR, a physics-guided controller for infrared translation.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
 },
 "b6093df10724": {
 "id": "b6093df10724",
@@ -19293,6 +19740,17 @@
 "lang": "en",
 "seen": 1797687139
 },
+"c73350159ccb": {
+"id": "c73350159ccb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40230",
+"d": 1798081906,
+"to": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+"so": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "c7389e783de2": {
 "id": "c7389e783de2",
 "s": "ansa_tech",
@@ -19324,6 +19782,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798045357
+},
+"c7c6102a6e84": {
+"id": "c7c6102a6e84",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41174",
+"d": 1798127937,
+"to": "Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography",
+"so": "Many clinical questions in 3D computed tomography (CT) concern focal findings in a single organ, so the token representations of an encoder matter as much as scan-level summaries. Standard self-supervised CT encoder objectives focus on training token-level representations by predicting masked content from surrounding context.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "bio"
 },
 "c7d1ec3b5602": {
 "id": "c7d1ec3b5602",
@@ -20338,6 +20807,17 @@
 "lang": "en",
 "seen": 1797854540
 },
+"d24972392779": {
+"id": "d24972392779",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40938",
+"d": 1798117187,
+"to": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+"so": "DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "d24f00151cda": {
 "id": "d24f00151cda",
 "s": "anthropic",
@@ -20643,6 +21123,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d6043c67d719": {
+"id": "d6043c67d719",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40569",
+"d": 1798100813,
+"to": "Evidence-Driven AI Decision-Making Under Uncertainty",
+"so": "AI systems that act on delayed, incomplete observations must trade timely decisions against the cost of unsupported actions.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "d608a5b0482f": {
 "id": "d608a5b0482f",
 "s": "hackernews",
@@ -20864,6 +21355,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"d7cfcf504f2e": {
+"id": "d7cfcf504f2e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40858",
+"d": 1798113699,
+"to": "Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems",
+"so": "Large Vision-Language Models (LVLMs) and Segment Anything Models (SAMs) show promise in medical AI, yet suffer from modality bias with clinical risks: LVLMs frequently generate fluent but visually ungrounded responses, while SAMs struggle to interact with free-form textual instructions.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "bio"
+},
 "d7e1ba763c15": {
 "id": "d7e1ba763c15",
 "s": "openai",
@@ -20988,6 +21490,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"d91580e78075": {
+"id": "d91580e78075",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40377",
+"d": 1798091612,
+"to": "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models",
+"so": "Large Vision-Language Models (LVLMs) combine visual understanding with language generation, yet hallucinated responses continue to limit their reliability. Recent studies show that these errors persist even when attention concentrates on relevant visual regions.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
 },
 "d9169331a124": {
 "id": "d9169331a124",
@@ -21422,6 +21935,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"dd6bb5c4efd1": {
+"id": "dd6bb5c4efd1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41358",
+"d": 1798135888,
+"to": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+"so": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "dd9570f25bbc": {
 "id": "dd9570f25bbc",
 "s": "ansa_tech",
@@ -21651,6 +22175,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "scienza"
+},
+"e0eb56437b7d": {
+"id": "e0eb56437b7d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41455",
+"d": 1798138794,
+"to": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+"so": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "modelli"
 },
 "e119398f04fa": {
 "id": "e119398f04fa",
@@ -22906,6 +23441,17 @@
 "seen": 1797937338,
 "ac": "business"
 },
+"ecf7e71349d1": {
+"id": "ecf7e71349d1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41075",
+"d": 1798123672,
+"to": "Decomposing the Residue of Deletion Requests in Agent Memory",
+"so": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "strumenti"
+},
 "ed255af1bfcc": {
 "id": "ed255af1bfcc",
 "s": "ansa_tech",
@@ -24032,6 +24578,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"f865d2c44076": {
+"id": "f865d2c44076",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40927",
+"d": 1798116563,
+"to": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
+"so": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities. Since LLM outputs are stochastic, standard errors across repeated runs of the full benchmark are often reported to quantify this variation, but they are costly and their coverage error is not quantified.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "evaluation"
+},
 "f8702c8c18ab": {
 "id": "f8702c8c18ab",
 "s": "anthropic",
@@ -24083,6 +24640,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"f8f88656c707": {
+"id": "f8f88656c707",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40296",
+"d": 1798086845,
+"to": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models",
+"so": "Medical vision-language models have shown substantial promise across various medical tasks. However, the large number of visual tokens generated from medical images introduces significant computational and inference overhead.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "bio"
 },
 "f91c89c864a4": {
 "id": "f91c89c864a4",
@@ -24415,6 +24983,17 @@
 "lang": "it",
 "seen": 1798194744
 },
+"fcd8e3947b22": {
+"id": "fcd8e3947b22",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.41284",
+"d": 1798132617,
+"to": "AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion",
+"so": "Sparse attention reduces diffusion latency in long-sequence generation, but existing methods often cannot achieve very high sparsity at practical video sequence lengths, while their computational cost still scales quadratically.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "ricerca"
+},
 "fcde8066dcc8": {
 "id": "fcde8066dcc8",
 "s": "politico",
@@ -24509,6 +25088,17 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "robotica"
+},
+"fdf13250a012": {
+"id": "fdf13250a012",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.40426",
+"d": 1798094649,
+"to": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition",
+"so": "Speech Emotion Recognition (SER) enables empathetic and context-aware human-computer interaction, yet accurate recognition remains difficult because emotional expression is subtle and varies across speakers and recording conditions.",
+"lang": "en",
+"seen": 1798201939,
+"ac": "media"
 },
 "fe633c5f5c20": {
 "id": "fe633c5f5c20",

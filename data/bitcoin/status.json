@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 16,
+  "n": 15,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 44,
+  "n": 43,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 76,
+  "n": 68,
   "ok": true
  },
  "cointelegraph": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 49,
+  "n": 51,
   "ok": true
  },
  "fidelity": {
@@ -180,9 +180,9 @@
   "ok": true
  },
  "unchained": {
-  "down": null,
-  "err": null,
-  "n": 1,
-  "ok": true
+  "down": 1798201939,
+  "err": "feed vuoto",
+  "n": 0,
+  "ok": false
  }
 }
