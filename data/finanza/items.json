@@ -1733,6 +1733,22 @@
 "lang": "it",
 "seen": 1797949942
 },
+"36db2d2d0765": {
+"id": "36db2d2d0765",
+"s": "quifinanza",
+"u": "https://quifinanza.it/pensioni/pensioni-2027-quota-64-rivalutazione-requisiti-novita/1029292/",
+"d": 1798188419,
+"to": "Pensioni 2027, tutte le novità: Quota 64, rivalutazione degli assegni e requisiti in aumento",
+"so": "La Legge di Bilancio 2027 cambia le regole per andare in pensione: arriva Quota 64, aumentano i requisiti anagrafici e tornano i tagli alla rivalutazione. Novità anche per Bonus Maroni e TFS.",
+"lang": "it",
+"seen": 1798189364,
+"ac": "pensioni",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore della Legge di Bilancio 2027 e nuove pensioni",
+"k": "legge"
+}
+},
 "36dbb34a3690": {
 "id": "36dbb34a3690",
 "s": "fiscooggi",
@@ -2841,6 +2857,16 @@
 "lang": "it",
 "seen": 1797949942
 },
+"54227a497f04": {
+"id": "54227a497f04",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/food-economy/scorte-olio-italia-dicembre-2026/1029003/",
+"d": 1798188185,
+"to": "234mila tonnellate d’olio prodotto in Italia, ma solo l’11,2% è Dop e Igp: le regioni con più scorte",
+"so": "Il report Frantoio Italia fotografa l'andamento delle scorte di olio in Italia: crescono le giacenze, ma la quota Dop e Igp resta minoritaria.",
+"lang": "it",
+"seen": 1798189364
+},
 "544e4a3f729c": {
 "id": "544e4a3f729c",
 "s": "quifinanza",
@@ -3501,6 +3527,16 @@
 "seen": 1797681748,
 "ac": "assicurazioni"
 },
+"68eb18a3695b": {
+"id": "68eb18a3695b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/bandi-e-concorsi/concorso-600-infermieri-tempo-indeterminato-liguria/1029070/",
+"d": 1798189224,
+"to": "Sanità in Liguria, maxi-concorso per 600 infermieri a tempo indeterminato",
+"so": "Concorso pubblico unificato ATS Liguria per 600 infermieri a tempo indeterminato tra San Martino, Galliera e Gaslini: requisiti e scadenze.",
+"lang": "it",
+"seen": 1798189364
+},
 "6923df28d95e": {
 "id": "6923df28d95e",
 "s": "ansa_economia",
@@ -3666,6 +3702,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "macro"
+},
+"6f12e200cb23": {
+"id": "6f12e200cb23",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWNGd3VUWV9DSXdGWURGQWoxeUNtX3R6djRFVUc3WjNPS0duSEZlUUZzZTVlckVJWFNFSWRmNEJ4eXg4S2R0VGpBMmhXTGd5NkNrMTlQX3hibldrWTNyYjZ3X0RmWFhNTjhtbHRueVNwRzg4NEJDUHlDR0lHYVE5Q2VJT1NzRDhnTkpmUzgxVVp5Sm5wbUE?oc=5",
+"d": 1797859618,
+"to": "Modello 120 (TR-1) per la notifica delle partecipazioni rilevanti e per la dichiarazione delle intenzioni",
+"so": "",
+"lang": "it",
+"seen": 1798189364,
+"ac": "investimenti"
 },
 "6f187d82b765": {
 "id": "6f187d82b765",
@@ -4771,6 +4818,17 @@
 "lang": "it",
 "seen": 1798097547
 },
+"8d69fcf4ab32": {
+"id": "8d69fcf4ab32",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/trova-lavoro/eurospin-assume-anche-senza-esperienza/1028571/",
+"d": 1798188549,
+"to": "Eurospin assume anche senza esperienza per nuove aperture: dove sono e come candidarsi",
+"so": "Eurospin assume per 10 nuovi punti vendita in sei regioni italiane: figure ricercate, stipendi fino a 28.500 euro lordi e come candidarsi.",
+"lang": "it",
+"seen": 1798189364,
+"ac": "reddito"
+},
 "8dc2b7c447b0": {
 "id": "8dc2b7c447b0",
 "s": "inps",
@@ -5541,6 +5599,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"a430f4c3ac97": {
+"id": "a430f4c3ac97",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/tabelle-aci-2027-fringe-benefit-auto-aziendali/1029283/",
+"d": 1798187786,
+"to": "Tabelle ACI 2027, come cambia il fringe benefit delle auto aziendali per i dipendenti",
+"so": "Pubblicate le tabelle ACI 2027 per calcolare il fringe benefit delle auto aziendali in uso promiscuo. Ecco le nuove percentuali, le maggiorazioni e le regole per i veicoli già assegnati.",
+"lang": "it",
+"seen": 1798189364
 },
 "a446f3a585c4": {
 "id": "a446f3a585c4",
@@ -6803,6 +6871,16 @@
 "so": "Tra Samsung e Biogen, e Genentech e Novartis, finalizzata alla ripartizione dei mercati",
 "lang": "it",
 "seen": 1798018344
+},
+"c95dd37be69e": {
+"id": "c95dd37be69e",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/rinnovi-contrattuali-2027-tassazione-privato/1029269/",
+"d": 1798178455,
+"to": "Rinnovi contrattuali 2027, confermata la tassa al 5% sugli aumenti nel settore privato",
+"so": "Come funziona la tassa al 5% sui rinnovi contrattuali 2027 nel privato: chi ha diritto agli aumenti detassati, voci incluse, esempi di calcolo e arretrati.",
+"lang": "it",
+"seen": 1798189364
 },
 "c95e5ddfa624": {
 "id": "c95e5ddfa624",
@@ -8120,6 +8198,16 @@
 "seen": 1797926570,
 "ac": "fisco"
 },
+"ee8e73b0b7a1": {
+"id": "ee8e73b0b7a1",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/travel-economy/migliore-destinazione-mare-al-mondo/1029226/",
+"d": 1798189138,
+"to": "Premiata la migliore destinazione di mare al mondo, è a poche ore dall’Italia",
+"so": "Per il terzo anno consecutivo i World Travel Awards premiano una regione europea affacciata sull'Atlantico per spiagge, scogliere e natura.",
+"lang": "it",
+"seen": 1798189364
+},
 "ef0d9bb00f82": {
 "id": "ef0d9bb00f82",
 "s": "ansa_economia",
@@ -8445,6 +8533,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"f82b03337d46": {
+"id": "f82b03337d46",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/travel-economy/world-travel-awards-2026-migliori-hotel-italiani-lusso/1028473/",
+"d": 1798188682,
+"to": "World Travel Awards 2026, l’Italia trionfa: premiati migliori hotel e resort italiani al mondo",
+"so": "L'ospitalità italiana brilla ai World Travel Awards 2026 con 22 riconoscimenti in diverse categorie: la classifica e come funzionano i voti.",
+"lang": "it",
+"seen": 1798189364
 },
 "f874eccc1878": {
 "id": "f874eccc1878",

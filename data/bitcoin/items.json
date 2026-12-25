@@ -6485,6 +6485,17 @@
 "seen": 1797593707,
 "ac": "altro"
 },
+"8937e05012bc": {
+"id": "8937e05012bc",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798188247,
+"to": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+"so": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+"lang": "en",
+"seen": 1798189364,
+"ac": "etf"
+},
 "8952831a2600": {
 "id": "8952831a2600",
 "s": "hackernews",
