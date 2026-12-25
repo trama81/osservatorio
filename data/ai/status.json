@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": 1798171345,
-  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "ncsc": {
   "down": null,
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 67,
+  "n": 68,
   "ok": true
  },
  "simonw": {
