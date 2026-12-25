@@ -9468,6 +9468,16 @@
 "seen": 1797800540,
 "ac": "protocollo"
 },
+"c4623458923d": {
+"id": "c4623458923d",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
+"d": 1798208670,
+"to": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange",
+"so": "",
+"lang": "en",
+"seen": 1798209145
+},
 "c495e9f0f3a5": {
 "id": "c495e9f0f3a5",
 "s": "btcmag",
@@ -10094,6 +10104,16 @@
 "lang": "en",
 "seen": 1798117341
 },
+"d0580c09bed8": {
+"id": "d0580c09bed8",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197425/auguri-direttore-criptovaluta-it-2026/",
+"d": 1798208220,
+"to": "Un anno in rosso, un giornale nuovo: il mio grazie e i miei auguri ai lettori di Criptovaluta.it",
+"so": "Il 2026 visto da dentro la redazione, dal sito rifatto da capo all'apertura del forum. E un grazie, da direttore e da proprietario, a chi ci legge ogni giorno. L'articolo Un anno in rosso, un giornale nuovo: il mio grazie e i miei auguri ai lettori di Criptovaluta.it proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798209145
+},
 "d0b6930b6246": {
 "id": "d0b6930b6246",
 "s": "thn",
@@ -10488,22 +10508,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797621439
-},
-"d7ab0029cc21": {
-"id": "d7ab0029cc21",
-"s": "sec",
-"u": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-"d": 1795615824,
-"to": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-"so": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
-"lang": "en",
-"seen": 1797593707,
-"ac": "policy",
-"ev": {
-"d": "2026-12-03",
-"t": "Riunione virtuale del SEC Investor Advisory Committee",
-"k": "conferenza"
-}
 },
 "d7bfd713aa4f": {
 "id": "d7bfd713aa4f",
@@ -11991,6 +11995,16 @@
 "lang": "it",
 "seen": 1797593707
 },
+"f6d267c7dd09": {
+"id": "f6d267c7dd09",
+"s": "decrypt",
+"u": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+"d": 1798207263,
+"to": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+"so": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+"lang": "en",
+"seen": 1798209145
+},
 "f6d348bde0e4": {
 "id": "f6d348bde0e4",
 "s": "decrypt",
@@ -12128,6 +12142,17 @@
 "so": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.",
 "lang": "en",
 "seen": 1798030941
+},
+"f86ae3236a7c": {
+"id": "f86ae3236a7c",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V3RRUGZsUVhvR0dUMFlURE9zX3VHdHdFNmNPY0pDSnR5bnhWcV9rZno0dkxZUFdqWjNMeldpWk5uRnd5bDg5M0lJOXpIdWVaS2VYRFA2VHA1R2ZGdjZDMC12ODZsbnJpNjZ0Sk4tU21weVcw?oc=5",
+"d": 1798207205,
+"to": "Bitcoin: The Fed Stole Christmas",
+"so": "",
+"lang": "en",
+"seen": 1798209145,
+"ac": "macro"
 },
 "f874eccc1878": {
 "id": "f874eccc1878",
