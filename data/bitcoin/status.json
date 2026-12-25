@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 72,
+  "n": 71,
   "ok": true
  },
  "cointelegraph": {
@@ -104,7 +104,7 @@
  "fidelity": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 3,
   "ok": true
  },
  "galaxy": {
