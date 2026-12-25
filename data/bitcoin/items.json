@@ -2546,6 +2546,16 @@
 "lang": "en",
 "seen": 1798061551
 },
+"352d4106f9cb": {
+"id": "352d4106f9cb",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+"d": 1798178978,
+"to": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+"so": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key,…",
+"lang": "en",
+"seen": 1798180342
+},
 "3558eb8f2181": {
 "id": "3558eb8f2181",
 "s": "bleeping",
@@ -4824,6 +4834,17 @@
 "so": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
 "lang": "en",
 "seen": 1797593707
+},
+"64b598702c61": {
+"id": "64b598702c61",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
+"d": 1798179141,
+"to": "BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+"so": "",
+"lang": "en",
+"seen": 1798180342,
+"ac": "macro"
 },
 "64ba91a12d0e": {
 "id": "64ba91a12d0e",
@@ -11420,6 +11441,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"ed64ef5091a0": {
+"id": "ed64ef5091a0",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"d": 1798177588,
+"to": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+"so": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.",
+"lang": "en",
+"seen": 1798180342
+},
 "edaf0763cebe": {
 "id": "edaf0763cebe",
 "s": "criptovaluta",
@@ -12255,6 +12286,16 @@
 "lang": "en",
 "seen": 1798129938,
 "ac": "mercato"
+},
+"ff24fa20594f": {
+"id": "ff24fa20594f",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmRDQ21lbGZudV9Vck1SNTJnSkZUU3FmNENmb0o1VFIyUVcxVXVpSnJ1anQ3QndKY1RGOWY3RExrWjNKTXVnVjY0N2cwVFhwYjVkQVMwTnVnOU1sUE9DN0lvSXRjaWhmX1RpVmNzQndOcXFvdlJSbDR0YzZhd1l0emJ1d29JQlM4S3BqUXNNdGVicUxrT05ZcHN2TGZGTTNlRXAyNVR4d0RYYU5qNFE?oc=5",
+"d": 1796889600,
+"to": "Occhio alle truffe! Abusivismo finanziario: Consob oscura 8 siti internet",
+"so": "",
+"lang": "it",
+"seen": 1798180342
 },
 "ff2bc2040374": {
 "id": "ff2bc2040374",
