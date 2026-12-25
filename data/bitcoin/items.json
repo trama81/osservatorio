@@ -6637,6 +6637,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"89c144aa7398": {
+"id": "89c144aa7398",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+"d": 1798219161,
+"to": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+"so": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.",
+"lang": "en",
+"seen": 1798221744
+},
 "8a086d7abc34": {
 "id": "8a086d7abc34",
 "s": "thn",

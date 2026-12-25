@@ -19921,6 +19921,16 @@
 "seen": 1798138941,
 "ac": "policy"
 },
+"c61199643eed": {
+"id": "c61199643eed",
+"s": "hackernews",
+"u": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+"d": 1798210750,
+"to": "Found a backdoor on my NixOS laptop",
+"so": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 304 Comments: 175",
+"lang": "en",
+"seen": 1798221744
+},
 "c61504eb0ffe": {
 "id": "c61504eb0ffe",
 "s": "politico",
@@ -22365,6 +22375,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798200139
+},
+"deff0242aa45": {
+"id": "deff0242aa45",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOS0tuUjlTM1RLRnFzVFdWcWJHQWlOY3h2ZllLOWg2dWRHNWhYOHd2RHdrYnU1b0g1VmVZVHhqQW9HSmRWTWs1eFkzLVhENkFFN1lpOFVqWUZxS2FRcDJjQW1zOVFVS3VsckNBYlh4Z3owMUNYSUFGdlZIclZvY2hqaXdhWXZwbUI5amtBbFZPcVQ4SllGU2VXWndoeUM1azEwRGZvdFZlR3RGSEdadExfYjF4WFNxWWR3NjVwSS1Dd3RmVjRKMUFZWE80c3o0ZzdHek1ZX25CMEJueVpPNUwtNFNWQUlyUHFfODNHU2p0MkI5RUFlWU0yS2ltX2RhQzQ1S0NiMTA3ONIBjAJBVV95cUxOeXE3dUFrTTNpNWtjNFlZenVBMlkxbDh0QnEzTC0yLVg3QTlGM2NvTnJuYlF3OXZEZlpmY0ltWEFYTUtua0NqZU5DOWFNNW5CUDJwdExvTmtuQk9vSHhpMW1oeDRieHFoVWJVTUNVUVF3YkFmSGZqOVplYkV5QkZraFVSNDRPdjVBN0lhaVFOV0IwOTJTb0hZczlVSERNSjBFclVEQXNsUFBMeTNoczdiMTBibkR1cXdBWGlzUjNsNnFQQkhHTkdPOTBHS1djUE5SM1V0ZE15T010WVhqdG1LeU1xQUlCZDFJVnN1TVBrVFRQRzU0eVhPeTdMSDNVM2R3SHNVZEcyOTVXWTY3?oc=5",
+"d": 1798107480,
+"to": "Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'",
+"so": "",
+"lang": "it",
+"seen": 1798221744
 },
 "df185622f887": {
 "id": "df185622f887",

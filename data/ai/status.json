@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798219942,
-  "err": "URLError: <urlopen error timed out>",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "down": null,
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 8,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 60,
+  "n": 58,
   "ok": true
  },
  "simonw": {
