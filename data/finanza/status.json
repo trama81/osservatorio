@@ -12,16 +12,16 @@
   "ok": true
  },
  "consob": {
-  "down": 1798230742,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 32,
+  "ok": true
  },
  "covip": {
-  "down": 1798230742,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 1,
+  "ok": true
  },
  "ecb": {
   "down": null,
@@ -30,16 +30,16 @@
   "ok": true
  },
  "economiapertutti": {
-  "down": 1798230742,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 22,
+  "ok": true
  },
  "fiscooggi": {
-  "down": 1798230742,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 46,
+  "ok": true
  },
  "ilpost_economia": {
   "down": null,
@@ -56,7 +56,7 @@
  "ivass": {
   "down": null,
   "err": null,
-  "n": 15,
+  "n": 14,
   "ok": true
  },
  "mef": {

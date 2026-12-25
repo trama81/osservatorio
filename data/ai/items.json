@@ -18166,6 +18166,17 @@
 "seen": 1797681748,
 "ac": "media"
 },
+"b5349ac3e58f": {
+"id": "b5349ac3e58f",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1Z3MW9yZXRZMmhlaGt5cEdtaXA0azMxVnNCUE9qN3lGVmVIaDdyWWtRcUNVVGlEZDhQTmxmczhaMkhDYVFrazFkeHVTbVB2MHMyb2xOZGRsWVZCbnZOTERnTUdab3hhR2g5eHJtQm1rSWtKWGExOTJRdmpfNFVSMU9IRzVOSTdHZ2JveC1rM1Q?oc=5",
+"d": 1797998078,
+"to": "Structured outputs on Claude 5.5 and earlier",
+"so": "",
+"lang": "en",
+"seen": 1798232558,
+"ac": "strumenti"
+},
 "b544b267c582": {
 "id": "b544b267c582",
 "s": "hfpapers",
@@ -22709,6 +22720,16 @@
 "seen": 1797769943,
 "ac": "ricerca"
 },
+"e2cc6e7a66fb": {
+"id": "e2cc6e7a66fb",
+"s": "hackernews",
+"u": "https://nithinbekal.com/posts/ruby-4-1/",
+"d": 1798167534,
+"to": "What's New in Ruby 4.1",
+"so": "https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 263 Comments: 137",
+"lang": "en",
+"seen": 1798232558
+},
 "e2eafe43b7ad": {
 "id": "e2eafe43b7ad",
 "s": "nature",
@@ -23556,6 +23577,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"eb119aff021b": {
+"id": "eb119aff021b",
+"s": "hackernews",
+"u": "https://freenet.org/about/news/freenet-1-0/",
+"d": 1798221716,
+"to": "Freenet 1.0",
+"so": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 271 Comments: 84",
+"lang": "en",
+"seen": 1798232558
 },
 "eb3b966c9421": {
 "id": "eb3b966c9421",
