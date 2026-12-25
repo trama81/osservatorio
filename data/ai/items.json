@@ -7680,6 +7680,16 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
+"4a1f19c02b49": {
+"id": "4a1f19c02b49",
+"s": "hackernews",
+"u": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+"d": 1798208683,
+"to": "Coinbase Hack – $80M+ Stolen",
+"so": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 263 Comments: 80",
+"lang": "en",
+"seen": 1798239744
+},
 "4a1f3fd94253": {
 "id": "4a1f3fd94253",
 "s": "anthropic",
@@ -12935,6 +12945,16 @@
 "lang": "en",
 "seen": 1797721339,
 "ac": "sicurezza"
+},
+"7f692f8f6128": {
+"id": "7f692f8f6128",
+"s": "hackernews",
+"u": "https://lithowar.com/stand-with-asml/",
+"d": 1798067410,
+"to": "I Stand with ASML",
+"so": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 257 Comments: 264",
+"lang": "en",
+"seen": 1798239744
 },
 "7f6c50ddae63": {
 "id": "7f6c50ddae63",
@@ -22455,6 +22475,16 @@
 "so": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 376 Comments: 213",
 "lang": "en",
 "seen": 1797885148
+},
+"de6aba71d115": {
+"id": "de6aba71d115",
+"s": "hackernews",
+"u": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+"d": 1798167917,
+"to": "Anacron was backdoored, what now",
+"so": "Previous thread: Backdoor in upstream anacron since Dec 2025 - https://news.ycombinator.com/item?id=51041924 (272 comments) Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 247 Comments: 159",
+"lang": "en",
+"seen": 1798239744
 },
 "debbf6f5de4c": {
 "id": "debbf6f5de4c",
