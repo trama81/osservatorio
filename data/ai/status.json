@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 45,
+  "n": 43,
   "ok": true
  },
  "darioamodei": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798194744,
-  "err": "feed vuoto",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "down": null,
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 21,
   "ok": true
  },
  "importai": {
@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798198343,
+  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
+  "n": 0,
+  "ok": false
  },
  "ncsc": {
   "down": null,
