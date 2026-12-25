@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 67,
+  "n": 66,
   "ok": true
  },
  "filippo": {
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 9,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 64,
   "ok": true
  },
  "simonw": {
@@ -192,16 +192,16 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1798171345,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
-  "down": 1798171345,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
