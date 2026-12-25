@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 51,
+  "n": 49,
   "ok": true
  },
  "darioamodei": {
@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798185748,
+  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
+  "n": 0,
+  "ok": false
  },
  "ncsc": {
   "down": null,
@@ -192,16 +192,16 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1798183938,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
-  "down": 1798183938,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
