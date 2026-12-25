@@ -6077,6 +6077,16 @@
 "lang": "en",
 "seen": 1797605239
 },
+"40449e30a4d7": {
+"id": "40449e30a4d7",
+"s": "hackernews",
+"u": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+"d": 1798099945,
+"to": "Samsung moves SmartThings API access behind paywall",
+"so": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 276 Comments: 100",
+"lang": "en",
+"seen": 1798178567
+},
 "404685c881ac": {
 "id": "404685c881ac",
 "s": "ansa_tech",
@@ -22878,6 +22888,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"f3f703be8340": {
+"id": "f3f703be8340",
+"s": "guardian",
+"u": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+"d": 1798178445,
+"to": "Most Britons uncomfortable over use of smart glasses, poll finds",
+"so": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.",
+"lang": "en",
+"seen": 1798178567,
+"ac": "societa"
 },
 "f4110be563fa": {
 "id": "f4110be563fa",

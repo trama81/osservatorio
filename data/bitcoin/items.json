@@ -5266,6 +5266,17 @@
 "lang": "en",
 "seen": 1797865347
 },
+"70903435edf6": {
+"id": "70903435edf6",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/UoA3w9MO4dZP2Yr2ZhLJDD597ABKNmYj6NwhF01VtQCUSev8iAEUmGTPEKF_YrZej5UQ6Q_Ttw7Lk862GF1yGq8Dn_mf922dMy6hJnyt3EQ=@proton.me/",
+"d": 1798156981,
+"to": "Proving all post-quantum signatures in a block with one proof",
+"so": "Hi all in the post-quantum output type discussion (BIP-360) one open problem is size.. an input carrying both an ML-DSA-87 and an SLH-DSA-SHA2-256s signature with keys is about 37 KB..",
+"lang": "en",
+"seen": 1798178567,
+"ac": "protocollo"
+},
 "70a2b735fb42": {
 "id": "70a2b735fb42",
 "s": "decrypt",
