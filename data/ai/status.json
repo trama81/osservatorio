@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 98,
+  "n": 99,
   "ok": true
  },
  "arstechnica": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 3,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798167740,
-  "err": "URLError: <urlopen error timed out>",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "down": null,
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 65,
+  "n": 67,
   "ok": true
  },
  "simonw": {
@@ -192,21 +192,21 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1798167740,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
-  "down": 1798167740,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
