@@ -2924,17 +2924,6 @@
 "lang": "en",
 "seen": 1797870742
 },
-"3d9469740dd4": {
-"id": "3d9469740dd4",
-"s": "glassnode",
-"u": "https://research.glassnode.com/strategy-watch-10-2026/",
-"d": 1795624293,
-"to": "Strategy Watch #10",
-"so": "Our monthly analysis of strategy performance and capital flows in digital assets. We examine fund returns, structured product trends, and allocator shifts to reveal how institutional demand and exposure are evolving across crypto markets.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "etf"
-},
 "3da5a2017817": {
 "id": "3da5a2017817",
 "s": "theblock",
@@ -6527,6 +6516,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"88156349021b": {
+"id": "88156349021b",
+"s": "decrypt",
+"u": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+"d": 1798214464,
+"to": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+"so": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+"lang": "en",
+"seen": 1798216365
+},
 "8823f98bd34d": {
 "id": "8823f98bd34d",
 "s": "thn",
@@ -6547,6 +6546,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"88ccb33ac1ec": {
+"id": "88ccb33ac1ec",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+"d": 1798216237,
+"to": "Crypto won the White House but its biggest political battle is moving to Congress",
+"so": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans.",
+"lang": "en",
+"seen": 1798216365
 },
 "88e65913b323": {
 "id": "88e65913b323",

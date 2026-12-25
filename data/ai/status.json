@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 8,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 62,
+  "n": 61,
   "ok": true
  },
  "simonw": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
