@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798167740,
+  "err": "URLError: <urlopen error timed out>",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": 1798165943,
-  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "ncsc": {
   "down": null,
@@ -170,13 +170,13 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 10,
   "ok": true
  },
  "politico": {
   "down": null,
   "err": null,
-  "n": 68,
+  "n": 65,
   "ok": true
  },
  "simonw": {
@@ -192,16 +192,16 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798167740,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798167740,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,
