@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 65,
   "ok": true
  },
  "filippo": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798203764,
+  "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -146,7 +146,7 @@
  "ncsc": {
   "down": null,
   "err": null,
-  "n": 4,
+  "n": 5,
   "ok": true
  },
  "netflix": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }

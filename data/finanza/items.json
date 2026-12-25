@@ -5726,6 +5726,17 @@
 "lang": "it",
 "seen": 1797681748
 },
+"a819dcd76169": {
+"id": "a819dcd76169",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html",
+"d": 1798202849,
+"to": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+"so": "'Sottrazione di alcuni dati relativi a transazioni di pagamento'",
+"lang": "it",
+"seen": 1798203764,
+"ac": "banche"
+},
 "a8225d3e193b": {
 "id": "a8225d3e193b",
 "s": "quifinanza",

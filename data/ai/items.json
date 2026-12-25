@@ -3750,6 +3750,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"24e4764046ea": {
+"id": "24e4764046ea",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VXzMxODEyNjAzN2owcDdiYzU2OHpkVmk1ckhJTzQ5NlNTNURJTVlaeElPbVphMGwweGZRV19QaDVlNkxWMTNOV2dvemQ1aUl2enJLXw?oc=5",
+"d": 1797235200,
+"to": "Emilia Álvarez",
+"so": "",
+"lang": "en",
+"seen": 1798203764
+},
 "24f7cebdd11c": {
 "id": "24f7cebdd11c",
 "s": "techcrunch",
@@ -3787,6 +3797,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"25243775edc9": {
+"id": "25243775edc9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRDhZaVFWZkdlREU1Z1V0SGxjS25tZjhVYThmWWYtdDFpYk1tQXRqSXNKb0RaQkl1WHZpSHZpYnpJS0VmMXl0NXE2MzlKZXNmd3dWbWwzcXAtbml6WkFDMmhtdHR4S2QwNHpWdnRjSTRHZ0lNSVJ1REE5MWlYM2xfY2RvQ0NESWo4T1FEcXhxdnBNY2hnekhIcjBCalM0aEkxS0NZUDkzeUdkc1VFM3ZqbTNWM2hZREpDZjdXOVFGTnlsVHdFTkw3ZW15aVB1bldYRXFGZGVHd3JFR2dDakk4MzUwZzfSAeoBQVVfeXFMT3JBZkQ0NC1uVndESTV2N2RZemxCQnYtSnVqdl9nU3Ezcy1uTGl0UGNnZWk4cVRrYnNtOWJQaWVza21icDkwSTZPTkVyaW1xRTVhZ2Y3MFV2ZG9IMzRTc2p6dlNtWTMwTHp0SmlqWmpZak9kaGltMTFKTlc5dE1ndDU5aEc0V1lMbVcwTzNDNWxFSTRjY0VNR1UyMkpGLWRyYTlQSURIaWZpeGUtdEFENm14M2FMSUV1MWphM3NuR1AtMkxfS2VBdW9ITFltS09XaGxyX0hxaVdaeDJEcGdlNWdMVVVuUmlLVExR?oc=5",
+"d": 1798009680,
+"to": "Prezzo petrolio in ribasso, Wti scambiato a 83,55 dollari",
+"so": "",
+"lang": "it",
+"seen": 1798203764
 },
 "2539737451c2": {
 "id": "2539737451c2",
@@ -3969,6 +3989,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"27065e6f15e2": {
+"id": "27065e6f15e2",
+"s": "zvi",
+"u": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+"d": 1798203426,
+"to": "METR at Anthropic: The Control Report",
+"so": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
+"lang": "en",
+"seen": 1798203764,
+"ac": "sicurezza"
 },
 "272a03920b3f": {
 "id": "272a03920b3f",
@@ -4574,6 +4605,16 @@
 "so": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 326 Comments: 200",
 "lang": "en",
 "seen": 1797667361
+},
+"2d3a20cb9a16": {
+"id": "2d3a20cb9a16",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWjVKamliVFlscGlKMnpOZ0R1MmF6UWxjQ3I3UlVNdWdWZzV1cUhWYnFxaEp5VjFLZU5QZ2pNYjZwOGIyc0RCcU5DNHFFMTN2STJ5emc5a0hla2JyX2FWMjEtZDNSdXhYeHljMjNDODhJN3ZULU9oc0dCdDFXSnBKN1RCNWJzMTNfQk9IcmRRNHZRM3ZPbnhaaFVlSG1FbnUybnRnbHBXbWNfVWNwanE3QlFfWFZ4aV9LdjVEUS03MWZsLWEtdlgtM1c4R1JZSDlKWldTcG5hS2Y0NXgyOUstczMwQXZNM0stVnpHMDFyMnNRWDBzMS1TY2tYbzJmUlc30gGGAkFVX3lxTE5PQ0VZSkxqRFdOOGEzcTY3TjVZRjNlc1BiYmhNZ3lPblBlN252UEptU1IwaVNaUGJJMWliTGVQdUpxRi1PRTdEUk9mbzFOVlgycmdvMk1ydlFCUTlueS1fdnE3TWdGYmdia0NHb2ZhRllxdDJEd0owaW9fTEM3UWpvRURWZnA2emZxVzY1NGdXV014QXAxYW9vN253R0U5R194bkhDc2duZGNmWGlDVVBYU2ExV3IzT0I1bG5ZYnNJaVZrWTRObUhOVXdhZlFCcEJ2R3BWaGtBQjk3Y3cyMnBrM2w1ZVdyM0JRN3ZUVy1ic1NYSW5PWjQyOGNBZWMwZXFJV0I0UWc?oc=5",
+"d": 1798040340,
+"to": "Contratti a termine fino a 24 mesi con causale individuale, arriva la proroga",
+"so": "",
+"lang": "it",
+"seen": 1798203764
 },
 "2d7f8b4f8454": {
 "id": "2d7f8b4f8454",
@@ -8113,6 +8154,16 @@
 "lang": "it",
 "seen": 1798191147
 },
+"50ecfc3882e8": {
+"id": "50ecfc3882e8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLXBKaWNyam1YQzBQeU5oRGYwbTNTM2Mwb21aNzA2UlphQlRHUEk4ZnVQZ1V0SVBTUWVJWDBqZjV2SGo0cFRQN2ZZcEFTdmVVa2RKSVNCRW5hd0dQMkVqbWFPNWpmR1dDSGFoT19WMGMzaDNVcTFTMW9QNHlmMjVwT1dVWk9aWVAzMkVieTBiWUFrRVdMNmVaNEtFb2pCVlRWcmJDYkxuNi1hR1R1VXJBdzNUSzRtQ2xBT0VidGJKc28xeUx3bDhaaVAzNGRJdTJHZVFINlUzTlZXb1QtRGpaSmQtRjZMb1XSAewBQVVfeXFMTW1RMXEtMmtVVzExdGd3YW9TcV9qa0dGWkVkX2tTT3B1akdMYi00LWZDMGQ5UE5JWGh3M2p2V1ozUXVkb1paSlBvNGRWNzJnUG14UHRIQURtZGJqR3B4V2Q4QjRuTUtsNFEydUIwOUlYclV3SUZBNXk3djFJcENjRVFDaTdqQ3NGRk9LS0xKN01qenFDZERhMHhHaUdkQWhOQmlzRkNXLVItXzBFNkl5aGx2TGZoUjA2V2pET00zWERBcER2WEpmcnRtc1RaNzhwYTN0cUZqbjE5ckdtc2Yxb1RFTTNaSi0zek1ad3k?oc=5",
+"d": 1798201409,
+"to": "Da Londra a Berlino, fino a Sydney, il bagno a Natale",
+"so": "",
+"lang": "it",
+"seen": 1798203764
+},
 "50fd8c3f1e62": {
 "id": "50fd8c3f1e62",
 "s": "ansa_tech",
@@ -9544,6 +9595,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "business"
+},
+"5f995d956e41": {
+"id": "5f995d956e41",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaVpWaElQQVlZemM4R3lMbXEtUzhyRjJUMUZMaTExSjFDMm5fTVVuZ3VKLTFackcwTkdScndoUlNlYXk1a2hVSkhTQ3pYS1lfWXlzeEJnODY3STVEcHdDZ00wOS1zRGFDSGJEZmRNVHoxVk44XzJISHo5akdDcGJqWFI4QkVrYUx6TFBpZWxOMUhoNm02THM3VUtxcXJGTFEyUHJmM3pjbTJ3dHhWZEp1Tm94ZGJSa0JzNFR6VldfTks2QnZ60gHKAUFVX3lxTFByUXdOMDFvb0RrZmdtUnFfRjF1SkN2eURNekpRaVpSRlRKNmFYNWVIeGQ2dUt0U0puZ2xDMVJNckdZVDdtWHpBS0xiZGRKV3NIaUgtZ2N0OGxKUUtUY3NaenZqWGQ3N0hfM2ppLXI5cUJ5YnZUeE9BWDduVkJoRTJwT0M0RHE1bVU4Yk43bGt6R0FNN2x2UUUzRVdWdl9vUkFhS1E1Ty1jSV9ZMjZGMTcydVN3WnhKNnpkNm11c3cyMk9HRUE1SERXOVE?oc=5",
+"d": 1798014540,
+"to": "Lo spread Btp-Bund a 104,7 punti",
+"so": "",
+"lang": "it",
+"seen": 1798203764
 },
 "5fb6fa2e8129": {
 "id": "5fb6fa2e8129",
