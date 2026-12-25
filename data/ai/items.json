@@ -473,6 +473,16 @@
 "seen": 1797937338,
 "ac": "prodotti"
 },
+"0412a1533ed2": {
+"id": "0412a1533ed2",
+"s": "hackernews",
+"u": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+"d": 1798069816,
+"to": "The hard problem of consciousness doesn't correlate with anything",
+"so": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 288 Comments: 497",
+"lang": "en",
+"seen": 1798205566
+},
 "04823947f48a": {
 "id": "04823947f48a",
 "s": "epoch",
@@ -6395,6 +6405,16 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "strumenti"
+},
+"3fbb6f63462e": {
+"id": "3fbb6f63462e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNFFQVjQySTJ1eTNCMWxtN2NULVRmZ2pjRkVNdXp0UDQwQTdodng4TFhBYlhjNE1GUEtKZ254TWRNT2JkYmZsVjNoekhtVFBQbE93VWlNUENJQlpNOUZua3JtOW16QUFCNE9sTk1ub0s3YlNjNGVwX2VxMEFDNkViZkhnblhSckxMY0ZiREZNUTVxR1FPa3l4VkRCNm4tSUFhaGhYcTZBMTRNVlpha0ZqczdJenNvWEZnQml5R0xRYVp4b1pqLXBFUGNIOVJKcmxiWERla3F0Uno4S0x3N3JncnpQSjZXOU1pclp4MEZ2TnNWd9IB9wFBVV95cUxOS2RHeDVKcU83NjZ5Zm1BdElZeS1waWxoNFMzWjNFa3YwTzR6c1JKa3JyaWFJX3U2TGxqUzR6ckhfckNvNHR2WFhzRE1KeUlsVEU2VjBVQnF5Yi1NcktMQ2kwb292TzdxVW80Wlp0UlpxekswX0gzM05URTNmZzNUdDhaRjcxbE9vTU9YUy0wWnNEWm5SdlpRYlFnakJQMy13SzllU3h1T0pGSS1VNUxDMTRZTGdSaDBZZ2NvMEhqWjR6ZUxXT1BzUURtdTZBZklFVHpET3RLYjhkR1hXdXdsX29PelVCR04xSWlhaHVLSVRMR1ZYbnBF?oc=5",
+"d": 1798202760,
+"to": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+"so": "",
+"lang": "it",
+"seen": 1798205566
 },
 "4004579a9262": {
 "id": "4004579a9262",
@@ -13081,6 +13101,16 @@
 "seen": 1797841939,
 "ac": "societa"
 },
+"82ba8e028e06": {
+"id": "82ba8e028e06",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMHctdjhzUzNrdFE2ME9WZVdCZmhnS0hsOGF6SmUxWnMxWlkyd2c0NzBVZUgxcDhSY3JSazA3T1BYR2puTUFlV0hWWXdyamVZM1djOVBCWVpsbmJBZlRNLUw2d041RU5iM0kzRUZIWmh2aHJHc0NaUHNuVGV5SjJCTmV6bk9lMEJmeTAtdlJGWTF4NDczUnhmb0lmZE1obV9XODVDeXFWczM3OGlObk90TUlVZTA2NS0zUlVFdF8za1R3Q1NMOXloWVdvMlNwT281TURZYVA2WkJxRFpxWkM0bjVSOFpsOGd5VUhub2wtSTQ4U05zRk5CY0VtbHhTRDV1SkJDdFdB?oc=5",
+"d": 1798203900,
+"to": "Gli auguri di Natale di Zuppi alla polizia: \"Grazie per il vostro servizio\"",
+"so": "",
+"lang": "it",
+"seen": 1798205566
+},
 "82bfc8aaeac2": {
 "id": "82bfc8aaeac2",
 "s": "politico",
@@ -13751,6 +13781,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "societa"
+},
+"8b65b37f941e": {
+"id": "8b65b37f941e",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwMk4zYm9YRUw2MTNHekZDamV5NldNTTFHREV3X1c4aF9sU2xZRnZ0QnQtRFNJWDhGeWN1dl9ORUFwQWF1elE?oc=5",
+"d": 1798012800,
+"to": "Data on AI models",
+"so": "",
+"lang": "en",
+"seen": 1798205566,
+"ac": "ricerca"
 },
 "8bc6c311dea4": {
 "id": "8bc6c311dea4",
@@ -24795,6 +24836,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798104744
+},
+"fa8806fc2d2e": {
+"id": "fa8806fc2d2e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2x6WllPTkxOVlI4U3o5YVBCRGpOVEwzVnBVdzBydm5OUHFlaGtHZDBlWWFEY2djMW9TVktMVkFWQ1lxcTIwTTI1d3g5VVpfS2oySGNXOWh4ZlQ5MGtnZVJzYW9FWUJkaFk0WDVMeWxRckJIVHFlODJkTWJaZHc1MXZHbmo4Ym5ucXNaUTZ3RnN4YmFOcXFiSFh4VWhpTjJOaktKMWM1M2lLNXp3ZUNGNTl2ZElTTnpIdmRjTUoyenRqY19tMU80YlRuRDdpaC1qbmRSVGh5b0hZLTVITjQzbWxPaw?oc=5",
+"d": 1798129200,
+"to": "Cosa propone il Manifesto di Magdeburgo di Afd",
+"so": "",
+"lang": "it",
+"seen": 1798205566
 },
 "faabf5bf22a2": {
 "id": "faabf5bf22a2",
