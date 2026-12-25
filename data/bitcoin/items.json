@@ -11039,6 +11039,16 @@
 "seen": 1797595112,
 "ac": "protocollo"
 },
+"e0673355fb32": {
+"id": "e0673355fb32",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+"d": 1798214027,
+"to": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+"so": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code.",
+"lang": "en",
+"seen": 1798218163
+},
 "e06897bf06e7": {
 "id": "e06897bf06e7",
 "s": "criptovaluta",
