@@ -2827,6 +2827,16 @@
 "lang": "it",
 "seen": 1798045357
 },
+"1c5a4a096516": {
+"id": "1c5a4a096516",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVEloX1FSNklmb1p5UXRhVjBPdkhNX3FscHJ3R090SnpzMlZvUWktRUE4THBma0dmN1VDYndjNzdoT3VmX19DWkI3bGlkRWJCdEQ5VzU0dHNvNXh3TWRkUHB5ZHVXOURSdVFYb1JySHJuNS1VQ0RrSW5NUENxUHpldzlOb29RTzVNeWZ3cGwwaUcyOXBQd0g5ZW9CRTlnRDgyWjE3ckVGa1VNWjBJcmx2ek1xdm1kdDR2OWVqenZLUFhCMDJIN0c1dGpOalJrT292UHRrXzRkcWFlZ0owZ0xQbHZuWTNNZnp3RGxGVWE1Y2haLVBkY1p5RnRn0gH_AUFVX3lxTFByT19ZTzdPZXczUUNvcVlvaGdhdldYUmllWGh1eG1RTlpGV0EyOHEyS3AtYnFmQV9PNGNEbkxhTW5uQ3RHaHNlNW10REhaMVpzQlA1eURNMDdXSlZFaGVXZ1AyRzEyVlN5UjU0RmZTd3JUbWo4SWhBNjA0TjdfdjQ2dGhOYzFBeEFNSHNUb2tpNWt5aXNtQU5PbGNoLUNBcG4zTFNweHFDMFZac0wzN19nTzBfVDdOeWZIaDMzMmw2TG5VWnNlR194SXpkTkZubGxnMjFmZm5DNXdwUlRLemo2cnFhX1NhaDJGZ3hnUXNGY1NwLVNGVlVnSnlvamxyRQ?oc=5",
+"d": 1798012440,
+"to": "Intermarine e Leonardo vendono il sesto 'cacciamine' alla Marina Militare",
+"so": "",
+"lang": "it",
+"seen": 1798219942
+},
 "1c9692f31592": {
 "id": "1c9692f31592",
 "s": "openai",
@@ -11333,6 +11343,16 @@
 "seen": 1797769943,
 "ac": "sicurezza"
 },
+"70cd79a77096": {
+"id": "70cd79a77096",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWE5hZDhPOXFHMmJPNk8yZDAydnd6aVhSRE5IQWdIakRBankwTW1FM3JGQUxFeGItM3Y3ZnFYUlExZFptRU5TRU90WGlfanh3QXI4SG5FVG0xMEhjc0h1TG5LWkJaY3lvVVdGZzY2bmxrNFlUZVRmb2toNWEtdUxDYVkyeWxwS2x6T1R2TG5TY25ud2hmVFlGTmpYeFp5Q1BkZGVlNDJIYjBCYlIzVWkyZy1udmxmOVdsSjlpNTdoeVpETzZ5ZGVRRFRWRlJFdERjYzU1MXdZOGxJNFhDYVNqMUFsN1ZWNW53RndVeXBlZC0tVExzMTdQbkVwZXZ1cnPSAYQCQVVfeXFMTWpKU0daR0hHTEZ2N1Vkb01XeFNWOFpBb21KWDY1dGJrMTIycVJCaTA0MDBKYjk1M2wybGdUeDlHS1lNWGFJWVo4UUF5bjdvR3pWVEJSamZWQmdBcFNvc2NVTUxKYlE4Tk5kdXAtZUw1NjN4WHlqMWYxaGlnSWlDYURtWWEtZ2V6clk5R2RIbmZBM1pycHBRZVE5NUxSNWstazF0dzFmcFZ6bjZOLUtySmNxWTBWSEZDbjRkd3daVnlqOWVlZ2RGQUhHcFM2ZVhFRFp6c2dqZGxXZUNwX0xyZGc4S0V5R2s2NjliN3JxVEhzd3lTOWpJN0NMSDhOS1IzU2l6WUU?oc=5",
+"d": 1798048500,
+"to": "Nell'ultima seduta prenatalizia Piazza Affari porta a +14% i guadagni del 2026",
+"so": "",
+"lang": "it",
+"seen": 1798219942
+},
 "70d1383367c8": {
 "id": "70d1383367c8",
 "s": "anthropic",
@@ -12949,6 +12969,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"80d19c6baf50": {
+"id": "80d19c6baf50",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+"d": 1798219560,
+"to": "OpenAI’s rogue model must do better, just like me | Brief letters",
+"so": "Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinism I was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” ( OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and…",
+"lang": "en",
+"seen": 1798219942,
+"ac": "modelli"
+},
 "80e380af5d21": {
 "id": "80e380af5d21",
 "s": "ansa_tech",
@@ -14539,6 +14570,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"928704e82a21": {
+"id": "928704e82a21",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+"d": 1798219801,
+"to": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+"so": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the…",
+"lang": "en",
+"seen": 1798219942,
+"ac": "societa"
 },
 "928a31c6dadf": {
 "id": "928a31c6dadf",
@@ -20372,6 +20414,17 @@
 "lang": "en",
 "seen": 1797694351,
 "ac": "sicurezza"
+},
+"caab2514d718": {
+"id": "caab2514d718",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtWDZQSTNpckwyTVNfM3ZyWVhEQjBVRUZUblE1ci1xY2Zuc095SEhxLUhIYnNJVzVzOWZ4TVBhX1dhM1I4bGlPUDZRVWR6cUZkZV9CcnVWMzlBaXM?oc=5",
+"d": 1798012800,
+"to": "Polling on AI and the midterm elections (November 2026)",
+"so": "",
+"lang": "en",
+"seen": 1798219942,
+"ac": "societa"
 },
 "cabada432187": {
 "id": "cabada432187",
