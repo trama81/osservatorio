@@ -5875,6 +5875,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"7c882282404a": {
+"id": "7c882282404a",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"d": 1798181614,
+"to": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"so": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1.",
+"lang": "en",
+"seen": 1798183938
+},
 "7d2459a09dd9": {
 "id": "7d2459a09dd9",
 "s": "coindesk",
