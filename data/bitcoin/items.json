@@ -2320,6 +2320,17 @@
 "seen": 1797975146,
 "ac": "sicurezza"
 },
+"2ee3530b4aac": {
+"id": "2ee3530b4aac",
+"s": "theblock",
+"u": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+"d": 1798225262,
+"to": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+"so": "",
+"lang": "en",
+"seen": 1798225345,
+"ac": "altro"
+},
 "2ee988970e18": {
 "id": "2ee988970e18",
 "s": "coindesk",
@@ -11166,6 +11177,16 @@
 "seen": 1797609745,
 "ac": "policy"
 },
+"e19d2906d7ca": {
+"id": "e19d2906d7ca",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+"d": 1798225216,
+"to": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+"so": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798225345
+},
 "e1d8ee8439b6": {
 "id": "e1d8ee8439b6",
 "s": "hackernews",
@@ -11196,6 +11217,16 @@
 "so": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.",
 "lang": "en",
 "seen": 1797595023
+},
+"e24ba72ff7ed": {
+"id": "e24ba72ff7ed",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+"d": 1798223332,
+"to": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+"so": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
+"lang": "en",
+"seen": 1798225345
 },
 "e270fea7b61d": {
 "id": "e270fea7b61d",
