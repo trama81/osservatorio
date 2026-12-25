@@ -20326,17 +20326,6 @@
 "lang": "it",
 "seen": 1797777646
 },
-"d8d6777ecf09": {
-"id": "d8d6777ecf09",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-"d": 1795564800,
-"to": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
-},
 "d910e8e3dce6": {
 "id": "d910e8e3dce6",
 "s": "ansa_tech",
