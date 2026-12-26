@@ -2600,6 +2600,16 @@
 "seen": 1797640343,
 "ac": "societa"
 },
+"191199f498b4": {
+"id": "191199f498b4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTRfbGEwSmh4aWhXd2lvdTVRNGEteGZOX3pYQU9yaURsVG5OZ2stTXEyQkdqYmdjZWMyME1CMGVPRWhIVzZiSExDcFQ4MHhjUTdhdHRnenRPcm10TVBUZUh2MzRIM1pBZUp3aWMzWldCMlRvOUZzbnEzMEo0QzJFenM2emt2S3VkbEtvLWR1aEgzU09IZW9QUVl3RHB1UXQ1Y3hXZjlyaU5meTI5Sk52R1g3TlBEOHRhVFNTdUh4YTE3WjY2YjladEdaRjRjZ2hqek9NQ0dNMW4tWXAxbmYySnR6Y3RxVk5FVUHSAe8BQVVfeXFMT3djLXEyck1FaWd0M2xFVjhLMU9lUjlRVmJ5aTU1SWh2alNXdk14SXJ3QjIyQnNqSGs2b3lLMU1jaDIzN2ZEeUE3Tkh6aGQwV2YzaW41eVA1YmlPQW9pUFR5UDVaUFpvdTExcG8wQ2VqUl9KNXJJZWRFNHBnVDlpM1Z3Q0d3MXdaQTRDTDR2bzBuWmZ3bjI2dDhnaGdBSEVCZ1VYanJnMlpQcEV3aEtIN0o1R045RXZydU1DVnhSUUNvbk90cUJSWkM4eWhRclgtY0szMmlIUVdJT054MldKVnJDMkc0ZWdPV0h4OWIzTzA?oc=5",
+"d": 1798114980,
+"to": "Incidente a Treia, un uomo trasferito in ospedale con l'eliambulanza",
+"so": "",
+"lang": "it",
+"seen": 1798291936
+},
 "191279130a30": {
 "id": "191279130a30",
 "s": "politico",
@@ -4261,6 +4271,16 @@
 "lang": "en",
 "seen": 1797897740,
 "ac": "societa"
+},
+"2768a50b01aa": {
+"id": "2768a50b01aa",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbGFoOXk3NGlTam5TU2VNaHROR1REV1BtN2RxdzJmUGh4cFhZRXpLcWNQY3YtWE1nbGpZX2ZhSGdCdlJNbTA4aTkwQmRpNFJ1QXhKZzdKeGUzQTN0ZkR4V05YNWY4cUx6Xzlta0FhNFVSYmNBYjJTemZyLURtcnZiZ2c0MHRmeXh3TU02d0tTMnZ2NExWN3hzWEp0YkxLdE5wcVgwSlotU1lXaG5vZ1poYVJhWURIVHZjYmpRSmtVRnpmcnNjaWs1d1lUMmJNYlRSMDdKdnl5WkptRlNuMUEwMTN1UmxfUzcwcVVIa3JnajVlLURFZkZuTUR30gH_AUFVX3lxTFBtYzVfcVVMQ2k2QlR4eDQ1eEV2YWgtbVlBejR1VENLejh1STRzbWNLOEVoUDlYdXJSTFRXV2lnNm9qOUtFMnVjVWJpYnNqeVFiY1lnYTNVM29vaGhzV2Q3Nk9LVUF5NHhKTmNpZVpLU0cyV0h6Wk1MMkxzSDBiMkhZUzRObVhETW1ITlhzdFM1THh6Tm4wUFR1NFNZeElMODlRTzg4R0U0WkU2Q2h3M0htTkRvQl9QVTdDLXo4Y0wtejhZenplNVVPM05Ocm8yS2lRbU1NWm1SbTU5bUlnanVBU0swZEJEUURaNjczQjdVbmlkTTljM2FNYjhsdE5QUQ?oc=5",
+"d": 1798120860,
+"to": "Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori",
+"so": "",
+"lang": "it",
+"seen": 1798291936
 },
 "278882d176a5": {
 "id": "278882d176a5",
@@ -8988,6 +9008,16 @@
 "seen": 1797841939,
 "ac": "societa"
 },
+"53c54162f591": {
+"id": "53c54162f591",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+"d": 1798189047,
+"to": "datasette-sparklines 0.1",
+"so": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+"lang": "en",
+"seen": 1798291936
+},
 "53dfe9db2734": {
 "id": "53dfe9db2734",
 "s": "axios",
@@ -10473,6 +10503,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "robotica"
+},
+"62eea42033cc": {
+"id": "62eea42033cc",
+"s": "hackernews",
+"u": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+"d": 1798207526,
+"to": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+"so": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 197 Comments: 65",
+"lang": "en",
+"seen": 1798291936
 },
 "630d96b5a359": {
 "id": "630d96b5a359",
@@ -12028,6 +12068,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798029139
+},
+"721430180ee1": {
+"id": "721430180ee1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZFRZVkFpTDBhcTRWeXA2aUxFNldJTmxUbWlXQ3k1WFlJSXBJNDJFa0xyY19yLWZSdHhnRGVRSC00bGZ2MTdPN2c5TjU1VFNSVS1JRndkbnMycUxISTlTcEZxRFI0SF9MUW1lbGhFM0Z0Q1pDZ2dsWlJQUWcxUGhrelpvSXRoZWM2dDJWcGhWczRNa0JoQ0V2RWstTzlJb1VYVWYwa1RpMS1fOTVpRHRXdF9Uc2U1Zm5YSlNuWEE3eGJ1T3JVd1hvdlRKODJQaUXSAdQBQVVfeXFMUFF4WEVZM1NxSVQ4VFN6R2V4U0hwZXhlUnFqYXBpTXZLQW9nNG9fV3VyUnUyM1d2NmplUWljNGw3SlhMNFVPcnJmRzlnc2t3OWR4NVhNZktZX1hkRVFSSDR3Y21iV0VEOGxnQmdJbzdoMUkyWU1iY3hOUTdsanRrdzNkaXpwSU1lODV6YUQ2QVJDaldMZER6emRqVG5ES2gwT01GcTAtS1hDd21ZYVBJU3V5YWd1Sll2STVjSjYtSTRMYUdWRkFHTTd6OF9pVllmS085QTg?oc=5",
+"d": 1798230360,
+"to": "Incidente in moto, 67enne muore a San Casciano",
+"so": "",
+"lang": "it",
+"seen": 1798291936
 },
 "721b371fe84c": {
 "id": "721b371fe84c",
@@ -23639,6 +23689,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"e06f5204c3ed": {
+"id": "e06f5204c3ed",
+"s": "hackernews",
+"u": "https://github.com/daedlock/hyperbox",
+"d": 1798230419,
+"to": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+"so": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 201 Comments: 128",
+"lang": "en",
+"seen": 1798291936
 },
 "e07e6364180a": {
 "id": "e07e6364180a",
