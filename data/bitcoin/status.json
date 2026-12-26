@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 75,
+  "n": 74,
   "ok": true
  },
  "cointelegraph": {
@@ -90,10 +90,10 @@
   "ok": true
  },
  "delving": {
-  "down": 1798273943,
-  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "esma": {
   "down": null,
