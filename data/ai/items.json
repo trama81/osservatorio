@@ -1230,6 +1230,17 @@
 "seen": 1797706945,
 "ac": "evaluation"
 },
+"0c64aee9e765": {
+"id": "0c64aee9e765",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNm1qVGNod0NJQVZDVmZfbjFvZU0xU2hyUzZjTnFzanhac3hUZldFRllsLVZHcjJMRE1ZckJUV0phVzJFT1M3Si0xcHdtazBsRHkxMU5OclgyYVZwdlZMb3lVNnhtZXdBd3EyZEJ1TUZRck1WTktyWVV4a1BOd3lnbEkzbw?oc=5",
+"d": 1798046892,
+"to": "Instagram Reels Skills - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798322540,
+"ac": "strumenti"
+},
 "0c87a819f543": {
 "id": "0c87a819f543",
 "s": "nvidia",
@@ -6360,6 +6371,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"3b758437e174": {
+"id": "3b758437e174",
+"s": "hackernews",
+"u": "https://github.com/MaxGramser/homeassistant_espscreen",
+"d": 1798280778,
+"to": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+"so": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 212 Comments: 62",
+"lang": "en",
+"seen": 1798322540
+},
 "3bb4c9fc4d48": {
 "id": "3bb4c9fc4d48",
 "s": "politico",
@@ -7354,6 +7375,16 @@
 "t": "Rilascio plugin datasette-secrets 0.3a1",
 "k": "rilascio"
 }
+},
+"43956d7f4dad": {
+"id": "43956d7f4dad",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZWJPdm5SbVNOXzM3dUtBVlhPX0xSczA3bVE2SURsSERQRzg5OE1hTHN6VHdoSVZVZUg4QWtDQmo5eUI0T3IxR2Vwb3NNbGlOaFE0Mm1SdDVhVVR3TDM0VFdldXZVYnNqZmZoamtEaUxIWGEySVV4eU9YT3d1alhfNlpHYlh0d3VJRWppOFY4R1VxOFNXV2c3WE5VNUI1N1l6RUFLUmNlN0lrZnFFY1ZFWDI5anAzOHh6WGtFWms2VkE4MmgyTmVSSGxBZW9iNFk3RVVWYWxiT2ExQdIB3wFBVV95cUxOMXVacUw0TzhFa2hMeHdKUXFLYnRjdnJrNzlZcEI3T1B3NWdQR1RNaXFUNnVPM0dLVGlObExlNF9JQVl6MGQwbEtlUEhjTUI4M3pKRlJyTXo4UWR4c1JyMDF5aDBkUk1VZjd3b1NkZTMwakxZSWlyVnBFSkREanNVc1lPSTBUX0lRSW02N0t4b3dGeC1XcV9CTmNTZE1WVW1XYW9ieTdwbU5mRjkzSFdQeHZkZ1NIRVNNQndvSnNweFhuRDZ0eHZLT3NBTjQxTG5iQ29TNEcxM0M2MmZZRU1v?oc=5",
+"d": 1798193280,
+"to": "Autista aggredito a Taranto a bordo di un bus di linea",
+"so": "",
+"lang": "it",
+"seen": 1798322540
 },
 "43a4d5b34903": {
 "id": "43a4d5b34903",
@@ -15394,6 +15425,17 @@
 "seen": 1798117341,
 "ac": "ricerca"
 },
+"8fa88aba7f82": {
+"id": "8fa88aba7f82",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51063238",
+"d": 1798303337,
+"to": "Ask HN: What is with the whole stop reading code posts?",
+"so": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches.",
+"lang": "en",
+"seen": 1798322540,
+"ac": "societa"
+},
 "8fbde560494d": {
 "id": "8fbde560494d",
 "s": "ansa_tech",
@@ -16964,6 +17006,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797676337
+},
+"9dd210b74c7c": {
+"id": "9dd210b74c7c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUU5SQVBwYnYzQUZuOUQ4ZGNYZUJxdzdDY3k0LWZuNDRLZW9hdGxZUEJnRk12VTIwX3h6b1FULVBSRUtxUUk0SjdTbnRldHdwQ2plUnc3SWxwTmRCbktnM0xSSGlTQ1hGYi11b3k5eHhvNjkyTEV1SU5wcGhzdkU5UTR3NkpNZnE3cjhNSXBOcUhma2NXdHluSU1tMjZJclAxS2ZOS3Z2azZYTFZWejh2OXJDb1FISWdwWWkwMkdmZm9nVVNLS2Q1c1NKWkdfWWFjNWI2QXE0bFBuNDZlZlFXYlBtenAycHlOcGNPYV9TU1dRVl9lWEhn0gH8AUFVX3lxTE55eWhVajBnUTIzV1pGZGlwbmtvRW9jSEtCS25BZzRDWmJyMGJ3QjNJbzQ3S21sRnd0VlpnbFJvVThMT3U1MTJtX0ZCbEdfRlg2MFZieHRxclRYVm1Ja2d2OVRJZDVhMmxpSkF5dkJ0a0tURWwwc3JLbDZFS1ZRX0JPRGNONUdmcGZsYUtveEltOGdRZXdNRkR0djRIMWFZazR2SEhoSF9ySWxVOW9EejJpV2tIcUJlMXlUSTZjYkdFUUhtaVFXX2hYZ3poUklCZWxNMlpFaVZ5SzMxOXFkRDk1VVFYTGVCa3FfMXdCd3VUS3ZVQzFVeExkcWs3bg?oc=5",
+"d": 1798217220,
+"to": "Il vescovo di Padova Cipolla celebra la messa di Natale per i detenuti",
+"so": "",
+"lang": "it",
+"seen": 1798322540
 },
 "9de9515c4f97": {
 "id": "9de9515c4f97",
