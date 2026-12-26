@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 68,
+  "n": 69,
   "ok": true
  },
  "filippo": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -170,7 +170,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 8,
+  "n": 7,
   "ok": true
  },
  "politico": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
