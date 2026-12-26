@@ -3885,6 +3885,16 @@
 "lang": "it",
 "seen": 1798072340
 },
+"23f0006b2474": {
+"id": "23f0006b2474",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbkd0V2RRcTVxLUkyNWdSS2hOajNoMHNwc3pxa1YyQ2FuOW9KX3M5YzlSWVlKcmxyZ2JYUDZpMjl1aTY0UkxkTFN0OG1SZENfUnIyNndoV25lU0dKWkZvRGtKUF9tUXJlQkNjWWJUelNUbXRwcWlkTE5OQUlsOHhNWWhhTHlCMF9wT3AzUk1kU2J0WFR1dHJBN09KQzYybDNZSTZVdjd3N2M5bGdLY0tIY2RtUjNJVDBtV3p0UnItOEVmLWVzVFUtaWpjVkxXZEhJTVF2b3hNRU8yNkdJSDktMk96SnJVRWNlUjN0T1B6NjHSAfYBQVVfeXFMTnM0MXd2aHFxZTl6OE9OZGo0WWNXQ3pOalJ2b2FTS3hObExoNVc1WXFIWUY5MVphSGIwQnpZYzNuaVZjcDFDRXJzdTFSQTFRVzZBSFFoYkRFazRTQWl5eDVWbmNQRlA2NFdnOWdjVmN0d0R5RUJpTjVCZ09ydHVRWEpmYS1tU0pZYzZHcFRuNGU1bURRSkJVOVJ3eW9TUWxUZlp1eE5GYzhWblRHNmNEcmxMZmlXSWtYSzEtUW1mcExuZUtGZHh6Zm5vZ190NmU4cXZHbW1rVVF6ZnR2RHhjT09CMVljSmRQS0lpVVZYTUVPSE5HdlNB?oc=5",
+"d": 1798048680,
+"to": "Kiev, 'raid russo contro sede del Comitato internazionale della Croce Rossa a Kiev'",
+"so": "",
+"lang": "it",
+"seen": 1798306337
+},
 "240976457237": {
 "id": "240976457237",
 "s": "hfpapers",
@@ -11150,6 +11160,16 @@
 "lang": "en",
 "seen": 1798115543
 },
+"68d55217b285": {
+"id": "68d55217b285",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYUd6bl9JRk5PTXJBQzJYU1lJRmktTWtpemx5RnNsWjlRTTl3aWRHWWVwREQ1RkJOZTN5ak12dEtpVkxqdHVvRkNscU9EWGQyWTl1bU14bEl3dVpSWVprSktpZDFLNU1mMEN3WUJsM2xEbEM5eUFFWVdXMEFveFFqc0gyWGRReUtOWlRuclZEdUh3d29aMG5EN3F4Uk9TaXgyR0Jfb0lnTnJzaTFQb0V5YkI3cGJiaVFOdkhYbVRGR3ZJYjJCSFVkeVJWTFc2QVNSMVRKcWxxRVM5aXFlYWJDdmlDWEJLY2Vza09BRF92MmbSAfYBQVVfeXFMTU9GMWE1aDloX1Nha0kyMlBHQVhmUHlhVEdpNGhtd2lTQ0ExNnhFR1RySGRhakJfVEhkQzMxLXpQMDFWSWJsSnZiTjFhdHlLMXJLN0pfTUs5TjJCdnJFd0U3RG9ISVpsTmhvVC1weldseU4xcUFsS2dUczFkWUtva1JlYWlVbmhheFFpZklYcmd1bFN0bUJVZ21OcUVibks1cjg5T0NzeHV2WFp3bG9rUGFOMER6cEdZQVZ1MmhrbHZJREJuV3VRUDJyNHFKcGUzRml6RjE3a1FtZ3RCanB3VHpCdkdaMDVPYnVFM1BYS0p3Z18xRWxR?oc=5",
+"d": 1798304246,
+"to": "Cybersicurezza: 'Nel 2027 inizieremo a perdere fiducia nel digitale'",
+"so": "",
+"lang": "it",
+"seen": 1798306337
+},
 "68e8add436a6": {
 "id": "68e8add436a6",
 "s": "ansa_tech",
@@ -12707,6 +12727,16 @@
 "lang": "en",
 "seen": 1797621439,
 "ac": "bio"
+},
+"76ae0a6247fe": {
+"id": "76ae0a6247fe",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51061881",
+"d": 1798297846,
+"to": "Everyone is building something and no one is using anything",
+"so": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.",
+"lang": "en",
+"seen": 1798306337
 },
 "76c0668f7fa6": {
 "id": "76c0668f7fa6",
@@ -15453,6 +15483,16 @@
 "seen": 1798090343,
 "ac": "bio"
 },
+"91a9d3acbc95": {
+"id": "91a9d3acbc95",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ3dIMmlPd1FLYjhKRF9ZN0x3aXpuWXo1NURWUWlzeVptQWZwZEVDUjRRdlZvXzNfLVB4Q1FMVDVZc3EyMFJ2QmFEd1pvRFZFMjk4dk1FYjFpbmgtVjQtTWFveHVtWFdlUGNXZjRlY2pya3Y2Q1g0SWFpSzY2R0sxbG9RdU14clY3d0xobDdOelJIdlJyTF9NQ1RCQXFpQ19OaExZLUlzYnM0a0JIb1VTVElFZ3R4azItXzhCVEZRUGJqeEFxbXlENWNPS2hrUTkwdFRUQXBvYk9uLU9IMlVQV1NxQ1Y1aEVub2dvU3JjVdIB9AFBVV95cUxQN1NENHd2eUNIcVZsR0pmOF9wcHRobVgtLXgwaFdXVDdaWkVxTUszRGdZTkxTdThPT1UyaXFqc0FrMDhKOUVQOEN4OTlvWU5xQ0ptQTdBbkZkQmNNbS04QkV5VGVvUjYxTHNVXzlQbTRmT2RLLURwN1RMWDhZZHNYTWg0d3lXVGNxYXRWdFY5SThwMlUwZVF3NW9wUmV0OUhRc3ZiYzJUM2JsQXlXNTVReUtfVTBCWDRLWENVOV9hSVpZTWdrb0tIRkJnZVFQYS1sMmN0UFowUmg0d3RrTGU0UzJJb3FQTG1pb29Ycm8zcW1ScDRY?oc=5",
+"d": 1798211640,
+"to": "Allerta gialla in Puglia, da stasera vento forte e burrasca sulle coste",
+"so": "",
+"lang": "it",
+"seen": 1798306337
+},
 "91b4273618f4": {
 "id": "91b4273618f4",
 "s": "hfpapers",
@@ -16294,6 +16334,16 @@
 "lang": "en",
 "seen": 1798243344,
 "ac": "strumenti"
+},
+"991865ead22f": {
+"id": "991865ead22f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ2tVWGlDLWYxWGtkb2VRaTgteEtzZjZpM25xNlhUZk9RV1BHbHd4RTdqOEZubmxNT3pIUlRFYmhrcEo3cHRQVklxRmQzMzA4YW0xLU1sNHZfTElYeGFNeWpTUVQwYWtERGZsSVdscmxWZ2xpaGQ4ZTJvM0wxdGM1YU9TUWNKZ3R0c0NOYVNlNDktTFZSTGxCWXRkbHQta1BMOXh5cDdQYm9NLWNpcGwySW4wZEIxMnFfOWppZndLWGlGV1MzMFFUNlBlTGk3ZE4tRGEtd3RmT1RnNXA0cmlDR0gtTndsaW5SaTJsdG82UnJyNXYx0gH6AUFVX3lxTE1ocEE1Wk9fdzB0Q2g5eWZGeHhaYTFsSkJMQU9EcTc4Rm5lN05McXdmdmgyY0k4SUdJZjBPQUV5UTJkU3ljT21iT1NKVGJyYXVDLUtIUkpXMEJsS3VDUGNWRTNuVkJFSS03M29wRm91UEZPYVI1bEo2WFB4NmtIdWNlbXUxM1FPVGQtZ3BXM0s2SEY3NWJDQl9IR0E1Y3d1QVhyLVRKRE9WNnI3R1FhMEY1TEZaLWd1aHZMQ1dMZmN2TWpuS3RfM2hZa0VZTFNkaW5FSnN4SEl4UmZaR2FZWEd2WjFKSzA0YjgtbDVEeHlPZWZhWTRpbk9xNmc?oc=5",
+"d": 1798101060,
+"to": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'",
+"so": "",
+"lang": "it",
+"seen": 1798306337
 },
 "996a2b0ffaad": {
 "id": "996a2b0ffaad",
