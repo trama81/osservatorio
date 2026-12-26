@@ -90,15 +90,15 @@
   "ok": true
  },
  "delving": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798273943,
+  "err": "URLError: <urlopen error [Errno 111] Connection refused>",
+  "n": 0,
+  "ok": false
  },
  "esma": {
   "down": null,
   "err": null,
-  "n": 44,
+  "n": 43,
   "ok": true
  },
  "fidelity": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 21,
   "ok": true
  },
  "glassnode": {

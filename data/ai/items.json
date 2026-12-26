@@ -2205,6 +2205,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"159aa0f5e121": {
+"id": "159aa0f5e121",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWExjZ2RxLXdOd2dDM1RoUFNrZ2dac1d3OExaNmpXUGtsZ21aYkNyUG5CRkRZQ0lyNjVwY2VqZWtpQWhKY3B2V3h6a1NJdUt2SVRVZnFKQ2pUTEZ0MGcwQU1GWmo4cDBMUzRPbjBiQjF3WDdnOGRIN0tJVVV4RUZXb3Jxd3VFM0pR?oc=5",
+"d": 1797814219,
+"to": "Extended thinking reference",
+"so": "",
+"lang": "en",
+"seen": 1798273943,
+"ac": "strumenti"
+},
 "15ba2df7c22e": {
 "id": "15ba2df7c22e",
 "s": "axios",
@@ -10484,6 +10495,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798083138
+},
+"6795f32abb82": {
+"id": "6795f32abb82",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+"d": 1798272491,
+"to": "Western public opinion towards AI defined by distrust, survey finds",
+"so": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international…",
+"lang": "en",
+"seen": 1798273943,
+"ac": "societa"
 },
 "67b5f9bd254a": {
 "id": "67b5f9bd254a",
