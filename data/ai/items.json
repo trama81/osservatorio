@@ -1885,6 +1885,17 @@
 "seen": 1798029139,
 "ac": "societa"
 },
+"12f54352f771": {
+"id": "12f54352f771",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+"d": 1798261847,
+"to": "Quoting Sholto Douglas, Anthropic",
+"so": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet.",
+"lang": "en",
+"seen": 1798263145,
+"ac": "modelli"
+},
 "12fa84cadbd1": {
 "id": "12fa84cadbd1",
 "s": "anthropic",
@@ -10575,6 +10586,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798115543
+},
+"68e8add436a6": {
+"id": "68e8add436a6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbnEzWmVwRndXZEU1VDlYRUNORTlLdXhlRmRYZ2JDdi1wZkk4bk9hUTlwZ0J2Q1BiMnBnX2tIWmFwMlNhY0oxdW90OXBfMzd2U0o4eTFGVEpDM29LTXpQcGhoaXNXSy1kQmgtUlBobldKdzlnN1lvTXFyTERPODhqaDBsSWlXT0cwcXBfUzQ1NGQ3VTVaQ3NiRzZLR3hhTXRVcDQ1Yk5hRVpueVdFa2pMTzRLMS1ESG9GOUl0NmlmTG1FRUJCQWUxVkhPby1vTWh2R1VJ0gHYAUFVX3lxTFB2M2lZQWgzd3NreVY0Z2VUbUFkUlV4RkRRcFJ5WTJQU2ROSm1fZmFLcG5ieDl3TW9wRExzNkpJUGo3ODd4OUZHNGFuMGJPaEZYOWg5VTVzR1JmRmlYQ25XM05IbkFuenlXelU4cXFkdGxKNXUtbm1DNzdVSW53Ylc5QV9RbXBMODdLSU1aM2t0akJEbTV6aXBnTEpCWTRWaC1rVGU4NUEzU2FYTDF1QzZzYkZiVFkxd2V3V1BpVjg2VnVHLWNZQnJ0VDl4Vk1ZQnpja1l2XzluMA?oc=5",
+"d": 1798012680,
+"to": "I futures su gas a 70 euro, seduta volatile",
+"so": "",
+"lang": "it",
+"seen": 1798263145
 },
 "6919ea77eee4": {
 "id": "6919ea77eee4",
