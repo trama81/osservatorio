@@ -2778,6 +2778,22 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"3876c30f6b1b": {
+"id": "3876c30f6b1b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+"d": 1798294011,
+"to": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
+"so": "The Dec. 31 cutoff leaves firms on the hook for Thursday’s margin without the collateral they transfer for the weekend. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798295556,
+"ac": "mercato",
+"ev": {
+"d": "2026-12-31",
+"t": "Scadenza margini futures CME Bitcoin",
+"k": "scadenza"
+}
+},
 "392393d348f4": {
 "id": "392393d348f4",
 "s": "coindesk",
