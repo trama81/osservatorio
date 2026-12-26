@@ -1053,6 +1053,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"1fe734df0459": {
+"id": "1fe734df0459",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html",
+"d": 1798279108,
+"to": "Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte",
+"so": "E per agricoltori di arance e clementine quotazioni in calo",
+"lang": "it",
+"seen": 1798279338
+},
 "1ff7fbef6bd6": {
 "id": "1ff7fbef6bd6",
 "s": "mef",
@@ -3932,6 +3942,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798065173
+},
+"7284b0340621": {
+"id": "7284b0340621",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/26/a-s.-stefano-domina-il-risparmio-8-su-10-riciclano-gli-avanzi_bdaac3b7-bf01-491c-a14a-b1cb7923106f.html",
+"d": 1798278813,
+"to": "A S. Stefano domina il risparmio, 8 su 10 riciclano gli avanzi",
+"so": "Indagine, cibo e pietanze non consumati per mezzo miliardo di euro",
+"lang": "it",
+"seen": 1798279338,
+"ac": "risparmio"
 },
 "72dfc3cc6212": {
 "id": "72dfc3cc6212",
@@ -8231,6 +8252,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"eb3645113be0": {
+"id": "eb3645113be0",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/sondaggi-politici-26-dicembre-2026/1029340/",
+"d": 1798278278,
+"to": "Sondaggi politici, centrosinistra avanti di 3,9 punti su Meloni: sgambetto di Conte a Schlein",
+"so": "Ultimi sondaggi, centrosinistra al 44,8% e centrodestra al 40,9%. FdI e PD perdono terreno mentre il M5S vola",
+"lang": "it",
+"seen": 1798279338
 },
 "eb662675bc8a": {
 "id": "eb662675bc8a",
