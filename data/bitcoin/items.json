@@ -385,6 +385,16 @@
 "seen": 1797593707,
 "ac": "etf"
 },
+"096b7d2b2021": {
+"id": "096b7d2b2021",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197533/binance-anticipo-prelievo-asset/",
+"d": 1798310820,
+"to": "Binance, nuova scadenza per i clienti italiani: prelievi entro le 00:59 del 29 dicembre",
+"so": "Binance anticipa la scadenza per i prelievi dei clienti italiani. Mancano ancora informazioni sugli asset dopo la chiusura. L'articolo Binance, nuova scadenza per i clienti italiani: prelievi entro le 00:59 del 29 dicembre proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798311743
+},
 "09a92b02333a": {
 "id": "09a92b02333a",
 "s": "galaxy",
@@ -1045,6 +1055,17 @@
 "so": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that…",
 "lang": "en",
 "seen": 1797595023
+},
+"16dbcd94551a": {
+"id": "16dbcd94551a",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/1798198576480648488.1798198576@bqp.network/",
+"d": 1798307847,
+"to": "Paper: a dormant second-key rule for coins unmoved at a quantum break (BQP)",
+"so": "Hi all, I'd like review of a paper on one narrow case: Bitcoin's signatures are shown to be broken before the network's own post-quantum upgrade is finished. It doesn't replace BIP-360, BIP-361 or Waystone. It only covers coins that haven't moved when a break arrives.",
+"lang": "en",
+"seen": 1798311743,
+"ac": "sicurezza"
 },
 "170308986f5e": {
 "id": "170308986f5e",
@@ -2289,6 +2310,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"2c82ee09dd2e": {
+"id": "2c82ee09dd2e",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdUt4eWdxMzNzVHNWOERGRXAyaVRPNWQ3NE9kaGw5c0RUR2ZzOC1kazIwSmhsZDhJV1FUZWdDbFFoM1pJNE9iOUVCU19BTlV0VDBuWl9KYVJzLURqQ0trZUdB?oc=5",
+"d": 1798303740,
+"to": "Latest Orlando Health news",
+"so": "",
+"lang": "en",
+"seen": 1798311743
 },
 "2d2a14fdf71b": {
 "id": "2d2a14fdf71b",
@@ -12081,6 +12112,17 @@
 "so": "Con un voto 5 a 4, a Londra decidono di rimanere fermi, mentre la BCE procede per la sua strada. L'articolo La BCE aumenta i tassi, la Bank of England no: giornata di mezze sorprese per le banche centrali proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"edc505e617a2": {
+"id": "edc505e617a2",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/fc2ca9f5-d28e-4ab2-b446-96e1428ba21fn@googlegroups.com/",
+"d": 1798306332,
+"to": "PSBT fields for signing without sharing public keys",
+"so": "Hi all, P2PKH, P2WPKH and P2SH-P2WPKH outputs only commit to a hash of the public key, so the key can stay private until the output is spent. That is a useful hedge against a future break of secp256k1.",
+"lang": "en",
+"seen": 1798311743,
+"ac": "protocollo"
 },
 "edea4cb4cfbb": {
 "id": "edea4cb4cfbb",
