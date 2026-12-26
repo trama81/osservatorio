@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 48,
+  "n": 49,
   "ok": true
  },
  "fidelity": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1798243344,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,

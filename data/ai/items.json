@@ -15406,6 +15406,17 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"98f2e879a114": {
+"id": "98f2e879a114",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHN1U2R5eTVFd3pCN2lSSjAxVGRmdmdoSEpJbkpKblZkSlROejdGeTN5ci00b0pIMDZDOTQ0NU5KMDN4Tzh5aDBNRGVhX085b2lSWnRUcGRVa25PcElmT1I3OTU4dmYwTzNub1h3VUhLc0QyYnhCbWFWU0tLNWQtazRaelhqWF95YS1pY0JIRV9wVloySjNqZUwtODY?oc=5",
+"d": 1797814218,
+"to": "Server-side fallback",
+"so": "",
+"lang": "en",
+"seen": 1798243344,
+"ac": "strumenti"
+},
 "996a2b0ffaad": {
 "id": "996a2b0ffaad",
 "s": "openai",
@@ -18452,6 +18463,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"b6e88a239882": {
+"id": "b6e88a239882",
+"s": "hackernews",
+"u": "https://docs.inference.coop/",
+"d": 1798213794,
+"to": "Inference Cooperative",
+"so": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 260 Comments: 95",
+"lang": "en",
+"seen": 1798243344,
+"ac": "strumenti"
+},
 "b6ef178dc8c4": {
 "id": "b6ef178dc8c4",
 "s": "hfpapers",
@@ -19409,17 +19431,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
-},
-"c01600d41603": {
-"id": "c01600d41603",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/training-swarms",
-"d": 1795651200,
-"to": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
 },
 "c01999363ed8": {
 "id": "c01999363ed8",
@@ -22619,6 +22630,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798045357
+},
+"dfc26657ee86": {
+"id": "dfc26657ee86",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wVnpCV2NnUUxUUGQxYVhTNEdWS2lOOEFNTFVjaUM3R3dZYnMxRW9LcjBqTV82UU9fR1I2ZkR5N1Q2d3pQVWh4WXlUUHY4a2ZzZlUxaW9DTzdEVGtpRWpkc3ROVGg?oc=5",
+"d": 1797876963,
+"to": "Build an MCP server",
+"so": "",
+"lang": "en",
+"seen": 1798243344,
+"ac": "strumenti"
 },
 "e06b1fae95a5": {
 "id": "e06b1fae95a5",
