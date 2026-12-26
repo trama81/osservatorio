@@ -2684,6 +2684,16 @@
 "lang": "en",
 "seen": 1797616942
 },
+"19eef0bd75c2": {
+"id": "19eef0bd75c2",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQejFfVnYyaHVfdnRKWXgtZGpGWXJzME1BUWtkelVWeWs3d3Rzd00zckgwX1g1amkzOE1tNldoMXB4Sm5JeHdSOTJWOXVIS1JXVHh5YzhMbkpqdjdNa3VjS2wxQl9PSy1iYkp4NnZfN0lSeWhwTEc4eUppZ1oyWEh5Zzk2N2NRT3VDbW9aZmdDeVhRcTVXQ2NJTEJ6RWdocThTNVhGY0FaZ2JOYzRLYlFWWHExRDBwdXk4dTZndDNfWUFiR2FDNHlOQWFYV2U1ODNWZ29lVU9ocXhtX0VIX2tYT0hTY3pfc1VyYkZrNUVNSS0wLXdiLVFiaU5leWFtN1A50gGGAkFVX3lxTFBQVy1UeEhYcE94eHdUZXhscWhtbmo5d3NMM0ROZlpCTmZSYnA4WnNKUWplZ1lneUxwWkNnV3lfUkRvTEtxeHd6OXE2ZEVBbzhnRENNVFhXQ2ZNSjJvNlFsbFh6RG0zZVJiUXNHVUVyN0lzMWZNUWpzTkg3QTJSZlhIbkJJWm1xTTBxbWozSE42VHkzZExtaUpPdFV2d29GTXBZNDJzSDNFaUgxZ3Zmb3dRZ2trWWV0M0VRbE5XTkIzcmVNeEFlWjA2UlRkbGVJT0lkYWRJYWZkMl9IYXBmb3lfbklyOTZDOWlBTi1TUU1wM2RCcExyMzMyUTRGNWxGa0tPbzdRT2c?oc=5",
+"d": 1798105380,
+"to": "Adusbef: 'Su cenone Vigilia e pranzo di Natale stangata da 100 milioni di euro'",
+"so": "",
+"lang": "it",
+"seen": 1798290138
+},
 "1a3baed36e9f": {
 "id": "1a3baed36e9f",
 "s": "nature",
@@ -7173,6 +7183,17 @@
 "lang": "it",
 "seen": 1797831139
 },
+"43bbe3d2f124": {
+"id": "43bbe3d2f124",
+"s": "hackernews",
+"u": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+"d": 1798240627,
+"to": "Evil Attractor States in LLMs",
+"so": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 221 Comments: 138",
+"lang": "en",
+"seen": 1798290138,
+"ac": "sicurezza"
+},
 "43d7fbc3858b": {
 "id": "43d7fbc3858b",
 "s": "ansa_tech",
@@ -7272,6 +7293,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798047143
+},
+"44ab773b7a44": {
+"id": "44ab773b7a44",
+"s": "hackernews",
+"u": "https://status.zerotier.com/posts/details/PEAUZTB",
+"d": 1798166967,
+"to": "Zerotier Data Security Incident",
+"so": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 199 Comments: 80",
+"lang": "en",
+"seen": 1798290138
 },
 "44c207096b14": {
 "id": "44c207096b14",
@@ -7856,6 +7887,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"496dd7e42247": {
+"id": "496dd7e42247",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+"d": 1798290023,
+"to": "If AI is so good, why is no one using it? | Eduardo Porter",
+"so": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed.",
+"lang": "en",
+"seen": 1798290138,
+"ac": "societa"
 },
 "4980d15ecb35": {
 "id": "4980d15ecb35",
@@ -16362,6 +16404,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"9d43953e1118": {
+"id": "9d43953e1118",
+"s": "hackernews",
+"u": "https://austinhenley.com/blog/challengingprojects.html",
+"d": 1798223187,
+"to": "Challenging projects every programmer should try (2019)",
+"so": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 214 Comments: 99",
+"lang": "en",
+"seen": 1798290138
 },
 "9d4497b24d3e": {
 "id": "9d4497b24d3e",
