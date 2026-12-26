@@ -8750,6 +8750,22 @@
 "lang": "it",
 "seen": 1797777646
 },
+"f812f5315399": {
+"id": "f812f5315399",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html",
+"d": 1798279591,
+"to": "Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale",
+"so": "Effetto regole europee e disposizioni Bankitalia, stretta su liquidità",
+"lang": "it",
+"seen": 1798281143,
+"ac": "banche",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore delle nuove norme per banche extra Ue in Italia",
+"k": "legge"
+}
+},
 "f82b03337d46": {
 "id": "f82b03337d46",
 "s": "quifinanza",
