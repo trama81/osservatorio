@@ -4139,6 +4139,22 @@
 "seen": 1797841939,
 "ac": "altro"
 },
+"77f0c5b3a905": {
+"id": "77f0c5b3a905",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html",
+"d": 1798283394,
+"to": "Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini",
+"so": "Norma punta a maggiore trasparenza e risparmi, previste eccezioni",
+"lang": "it",
+"seen": 1798284740,
+"ac": "casa",
+"ev": {
+"d": "2027-01-01",
+"t": "Obbligo telelettura riscaldamento centralizzato condomini",
+"k": "legge"
+}
+},
 "7808e081fbcb": {
 "id": "7808e081fbcb",
 "s": "bancaditalia",
@@ -7148,6 +7164,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"cc33d381a4ca": {
+"id": "cc33d381a4ca",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
+"d": 1798283394,
+"to": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
+"so": "Eurostat, Italia unico paese nel quale i prezzi delle case sono diminuiti dal 2010",
+"lang": "it",
+"seen": 1798284740
 },
 "cc3671060143": {
 "id": "cc3671060143",
