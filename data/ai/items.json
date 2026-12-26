@@ -1452,6 +1452,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"0e5fb84ff8cf": {
+"id": "0e5fb84ff8cf",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51031812",
+"d": 1798076308,
+"to": "Warn HN: Vultr server down for 3 days, support unreachable",
+"so": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything.",
+"lang": "en",
+"seen": 1798248745
+},
 "0e69df5497b1": {
 "id": "0e69df5497b1",
 "s": "anthropic",
@@ -2705,6 +2715,16 @@
 "lang": "en",
 "seen": 1797669143,
 "ac": "strumenti"
+},
+"1b489e07c50c": {
+"id": "1b489e07c50c",
+"s": "hackernews",
+"u": "https://japan.kfc.co.jp/news_release/8208",
+"d": 1798197132,
+"to": "KFC Japan breach exposes up to 17.45M app accounts",
+"so": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 236 Comments: 158",
+"lang": "en",
+"seen": 1798248745
 },
 "1b647c9b5158": {
 "id": "1b647c9b5158",
@@ -8123,6 +8143,17 @@
 "lang": "en",
 "seen": 1797643948,
 "ac": "modelli"
+},
+"4f2ac1f04158": {
+"id": "4f2ac1f04158",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51050528",
+"d": 1798212861,
+"to": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+"so": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.",
+"lang": "en",
+"seen": 1798248745,
+"ac": "sicurezza"
 },
 "4f334eb85d3d": {
 "id": "4f334eb85d3d",
@@ -22156,6 +22187,16 @@
 "lang": "en",
 "seen": 1798117341,
 "ac": "business"
+},
+"d9ff5e48c2a9": {
+"id": "d9ff5e48c2a9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYzdGZkU3LUkwemZaNC0yUWV6Y0ZoVzk2Z3lHN3NTd1hjcm9YQkFGV0RaZWR5M0RBUDFTblN3M2JoaDRpZUVLUmZrQXBTREZiQmJvNmNaRndUSTRrdmhHNXY0Tm5YX3hpbUFxLTBGeUdpZVNDRkFrSDFPV1dLU0NNVlAwR1RsQXZ3bnd4U1k2VTJ1N3JzcHhVOGE3c3hfd1YzX1dNaWk0YXk5RTFaMTMzV3VFei1RWlR6M3ZKSjYyVkdaV3U4WmxRbWxYdVBhLWpETlp6WVdDUWVxSGpRaDJfTUFn0gHnAUFVX3lxTFBTdW5wb3NJb0Yxb3l4VDcyR1BCT3l0eG1hd0pYcmdxQ3BqclFvSXQ4aE83V1dvd1BLdDk4ajhlbFpqWjhFYWYyelozdnFpbHg5TkhoZ0FTR0k0aTVwc0FNRFNGWWhIOGl6Q2o4TkliZ0xSOXRSRGhSSVVKR1VGSjhHZG4zazlhWXNGczc1OWRTSWVrY1gyWW1fRDlucTdVa0Zacm1xTDZaTUFfcXlZZHo3UEQtZ0dLaXQ3dVd6TExRZWJ1VkdWNDhMcTVlb0pFcmlfZ0dZbldvWnJDNjV5dHhzZVhyVzR5dw?oc=5",
+"d": 1798024200,
+"to": "Borsa: Europa in rialzo, Milano accelera +1,13% con banche",
+"so": "",
+"lang": "it",
+"seen": 1798248745
 },
 "da650760d3ba": {
 "id": "da650760d3ba",
