@@ -558,6 +558,17 @@
 "seen": 1797854540,
 "ac": "ricerca"
 },
+"052a2f33638f": {
+"id": "052a2f33638f",
+"s": "guardian",
+"u": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+"d": 1798272016,
+"to": "From AI crash to El Niño: five threats to the global economy in 2027",
+"so": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year.",
+"lang": "en",
+"seen": 1798272143,
+"ac": "societa"
+},
 "054c10a33803": {
 "id": "054c10a33803",
 "s": "hfpapers",
@@ -3184,16 +3195,6 @@
 "so": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances.",
 "lang": "en",
 "seen": 1797879739
-},
-"1f11d6ddf36f": {
-"id": "1f11d6ddf36f",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVJtVVo1dkZuRk1BVGR6UXlaZkdOWjRTWHdEQS1BQURxcVFjblR1RUd3Q0pFOC1POW1WanpMd29sZG1yS1c2OWdlT0RHclNlbkhhMHNBSUV6NXR5U0hiMzlKWlFUa2xBYS1lQjdtMjJGeEN4eWxrRGgzQWVGdm5jU3hOSFE2QjYydWd5NFZ2WC1XdG92VEFka3l3?oc=5",
-"d": 1795680000,
-"to": "L’Italia fa fatica ad attirare immigrati qualificati",
-"so": "",
-"lang": "it",
-"seen": 1797598342
 },
 "1f2a872a86ba": {
 "id": "1f2a872a86ba",
@@ -14117,6 +14118,16 @@
 "lang": "en",
 "seen": 1798205566,
 "ac": "ricerca"
+},
+"8b840902034e": {
+"id": "8b840902034e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3pnbDVjMmxtWEszczBpay0tODNKSTNwbnVuc0d6eW15clY2dFhVMjlMVi1FaThiZ193OFVXYjAtVTNrVTh5LVpybWRpekdLU053QzBuZzFnUGhpVmFKUzBPYXNjbkFGSjZldFBoX2k3WUdIcERfVFFWazAxWnpVRndQcDFEcFBsSmFLOWZfc0tBRWlFY0xLTlAzTk9GUnkxakNqR2JmRzgwdi1ZRW8wSWh2djZkVU1BcVVXXzhiQmxncm5HcTc1eUFpUVpkNVpKemJWWVlHUXZSaGw5T1VKRUpOUE10ZjJnUWRmRzBvY0F1ZWM?oc=5",
+"d": 1798021800,
+"to": "Arsenale nascosto sull'Aspromonte, sequestrate anche bombe a mano",
+"so": "",
+"lang": "it",
+"seen": 1798272143
 },
 "8bc6c311dea4": {
 "id": "8bc6c311dea4",
