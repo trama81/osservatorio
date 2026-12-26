@@ -833,6 +833,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"118bf9fb6ea9": {
+"id": "118bf9fb6ea9",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040",
+"d": 1798320637,
+"to": "Qsecp512k1: A 512-bit alternative to P-521 for Bitcoin",
+"so": "Hello Bitcoin community, MORFMOD has officially released qsecp512k1, Schnorr512, SHA-512 integration and libqsecp512k1 under the MIT license, including mathematical certificates, formal Lean 4 proofs, benchmarking tools and verification tests.",
+"lang": "en",
+"seen": 1798320744,
+"ac": "protocollo"
+},
 "119908adec74": {
 "id": "119908adec74",
 "s": "coindesk",
@@ -4549,6 +4560,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"58b0bc072e70": {
+"id": "58b0bc072e70",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+"d": 1798320188,
+"to": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+"so": "",
+"lang": "en",
+"seen": 1798320744
 },
 "58b89f72e3cf": {
 "id": "58b89f72e3cf",
@@ -10306,6 +10327,16 @@
 "so": "Guida ed approfondimento sul mondo del Metaverse. Scopriamo insieme quali sono le migliori crypto metaverso per il 2027 per Market Cap. L'articolo Le 10 Migliori Crypto Metaverso 2027 per Capitalizzazione proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"cafa247cd909": {
+"id": "cafa247cd909",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPalVra3Y2TV9wWTFPWkVqX2tOMUxrWlFFM1NMaExJQjNiNG8xWURldFZFbEJGTVBUMXRfUmtYck95cDVhQWRjMmp4Zm11MkdUaG11SWJuc0JTZF9IdGxkWFFKQnhuOGpaRS1qalVUOVZSSl9UZmU3ZnZLX3pVZF8zUW5uZTlGSVpJWV9LZGxjWXM0aVdXMEFWeE9pWmswRGpsQmk5UE00QUJRZWdLV08zNkxVbw?oc=5",
+"d": 1798047649,
+"to": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+"so": "",
+"lang": "en",
+"seen": 1798320744
 },
 "cb3e55ec50ae": {
 "id": "cb3e55ec50ae",
