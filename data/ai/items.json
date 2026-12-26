@@ -17325,6 +17325,16 @@
 "seen": 1798117341,
 "ac": "bio"
 },
+"a2a02404e5a3": {
+"id": "a2a02404e5a3",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX01rZUZFNjBKaGppdTJrS1dNT1QzSVpRMUNYVENvU2luS3FwbDNyYl9uWmRCR2poNHRCcXpxNzhLM1EyeDRmMFYwVXVNUmlVRzVTMzZyNUpPcmhETnRaYkZqdG5Kb0poSHU2eDMxNmdGSVlWbklnNjBkV0lDem5SQ3I0b3BYaG1Kd2ZScWx3TjQ1UmJsdDBMV29MVzNGSGtqdnJINm9fTTdBZkNERW13UUozdUdYdHdBemQzY2JJRUI5UEphU0xtNHMyaHZLbldEeThCRUNaenQwd2_SAeABQVVfeXFMUGd1ZXBjbG1BOGEzNWJwUnJCVEpPekNrbGZVTHRsV1RYRlZpR2taV2s0bnhZbTNaRFJweHdxZ3BVSVZBaEVHc1Nub3o1WnU1aDl1aWQ4VGdFVFNsOVlKaGJRRWk0WFRFVHZXZDNKVkxoajJaWGxPU1c5NXNWcHhLLUdmM2FGUDd5b1owRHRONTBncE5icDFxY2wzR0lmX1VSTnZ1ckw4WTJGcV9FZkF5RElpdU05aFp5ZFA0RWNBVUJWb1NYRXhnal9xcHUtMnFBeWQtRy1RdkJjNjJMYU9mb3o?oc=5",
+"d": 1798100520,
+"to": "Natale, Don Lauro: 'Ognuno di noi è incanto e meraviglia'",
+"so": "",
+"lang": "it",
+"seen": 1798309942
+},
 "a2a7c2e44911": {
 "id": "a2a7c2e44911",
 "s": "anthropic",
@@ -17386,6 +17396,17 @@
 "so": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 280 Comments: 78",
 "lang": "en",
 "seen": 1798189364
+},
+"a2c63a5590a1": {
+"id": "a2c63a5590a1",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+"d": 1798309512,
+"to": "Study finds AI chatbots abandon safe medical advice when users push back",
+"so": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+"lang": "en",
+"seen": 1798309942,
+"ac": "bio"
 },
 "a2fc921d6399": {
 "id": "a2fc921d6399",
@@ -18150,6 +18171,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "modelli"
+},
+"a9af9ae6594c": {
+"id": "a9af9ae6594c",
+"s": "hackernews",
+"u": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+"d": 1798301959,
+"to": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+"so": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 221 Comments: 91",
+"lang": "en",
+"seen": 1798309942,
+"ac": "ricerca"
 },
 "a9c824a74899": {
 "id": "a9c824a74899",
@@ -19058,6 +19090,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "altro"
+},
+"b26dd95c8a71": {
+"id": "b26dd95c8a71",
+"s": "hackernews",
+"u": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+"d": 1798299182,
+"to": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+"so": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 272 Comments: 96",
+"lang": "en",
+"seen": 1798309942,
+"ac": "strumenti"
 },
 "b28878f79ac9": {
 "id": "b28878f79ac9",
@@ -24032,6 +24075,16 @@
 "seen": 1798288338,
 "ac": "scienza"
 },
+"e0032f201d91": {
+"id": "e0032f201d91",
+"s": "hackernews",
+"u": "https://namios.dev/#",
+"d": 1798290490,
+"to": "Simpler, Faster, Alternative to Nix",
+"so": "Article URL: https://namios.dev/Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 214 Comments: 109",
+"lang": "en",
+"seen": 1798309942
+},
 "e06b1fae95a5": {
 "id": "e06b1fae95a5",
 "s": "anthropic",
@@ -27246,6 +27299,16 @@
 "lang": "en",
 "seen": 1798201939,
 "ac": "media"
+},
+"fdfc0ef7f3f4": {
+"id": "fdfc0ef7f3f4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGFSR01zVHJkN3lWQmFjTGQ1QkRUNlZOaVBPODUwcWJWTHZybG9YVDFta3R6c3ZLdG0wWGhab1NqOGFNU2w3Rm9qdlBpd2UybExhQ3AwZkQ1RWZ5N1k0NE5CS0FobWFIWGZ6UWRRd2FtZVU0M215NzdMbVVOM0xzRTZtYndPVkpEUUx1Z3dSRUNFdWJtTjZPdVJCbVF6UjRvQ1VJbGFoaUlkV0xGTDlCcDFFS0hGZjJ4YThhS1RpSncyV0hyQ1dPcWViZzBoSFR4NzlIaHExYkNpOTd6eXhZc1RJYW5SWXR0MUZjYnBn0gHzAUFVX3lxTE5RUVFPUFM2VkV0WHhteVFyd0wwS3dRMl9sUFpQZjNJTHNUYmFZZEhYcU9ZQnhmeENuZWJ4VU9RdUQxU0pfSnJLRlJkMnpCZXpnc29ORENEQXdYRnVuQU5TekcwZjJucldGTVIxSHUtb1RGNUNBTDBDMEhIVS1RTHdnVzBmRjRGNnZVeHhEand1NmZUbzN1U3FBX29DR19wakg4aVVfMHdkcXdsMmhOQkI4MUViQ2JTaWh2cnhnZ0h2SjgzaS1PS1BxaHg0al9lZl9FaFBSbHRBdkFSX2h1QWYzbVYwTEt2ekdPUWJNM1JvaVZ1WQ?oc=5",
+"d": 1798190520,
+"to": "Deve scontare due anni di carcere, uomo senza fissa dimora arrestato a Torino",
+"so": "",
+"lang": "it",
+"seen": 1798309942
 },
 "fe22329a900c": {
 "id": "fe22329a900c",
