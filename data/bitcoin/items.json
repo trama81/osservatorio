@@ -3982,6 +3982,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"506c7df327dd": {
+"id": "506c7df327dd",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+"d": 1798281938,
+"to": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+"so": "Although Bitcoin trades 24 hours a day on crypto exchanges, US stock-market funds that hold Bitcoin used to close at the end of the day. Spot Bitcoin exchange-traded funds, or ETFs, hold actual Bitcoin in custody so investors can buy and sell price exposure through ordinary stock accounts.",
+"lang": "en",
+"seen": 1798282940,
+"ac": "etf"
+},
 "50ee3bd300cf": {
 "id": "50ee3bd300cf",
 "s": "cointelegraph",
@@ -11785,6 +11796,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"ec8a78e9f9c7": {
+"id": "ec8a78e9f9c7",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197339/bitcoin-svelate-le-origini-della-balena-che-ha-venduto-80-000-btc-ai-massimi-storici/",
+"d": 1798281420,
+"to": "Bitcoin: svelate le origini della balena che ha venduto 80.000 BTC ai massimi storici",
+"so": "Dietro la fortuna della balena di Bitcoin che aveva spostato migliaia di coin a luglio dello scorso anno potrebbe esserci un miner della prima ora. L'articolo Bitcoin: svelate le origini della balena che ha venduto 80.000 BTC ai massimi storici proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798282940,
+"ac": "mining"
 },
 "ecb86eb37ee6": {
 "id": "ecb86eb37ee6",
