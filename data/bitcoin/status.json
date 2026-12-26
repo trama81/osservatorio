@@ -1,9 +1,9 @@
 {
  "bancaditalia": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 1,
+  "ok": true
  },
  "bdk_rel": {
   "down": null,
@@ -18,16 +18,16 @@
   "ok": true
  },
  "bleeping": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 12,
+  "ok": true
  },
  "btcmag": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 36,
+  "ok": true
  },
  "cftc": {
   "down": null,
@@ -42,10 +42,10 @@
   "ok": true
  },
  "coindesk": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests; HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 73,
+  "ok": true
  },
  "cointelegraph": {
   "down": null,
@@ -54,10 +54,10 @@
   "ok": true
  },
  "consob": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 8,
+  "ok": true
  },
  "core_rel": {
   "down": null,
@@ -96,22 +96,22 @@
   "ok": true
  },
  "esma": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 44,
+  "ok": true
  },
  "fidelity": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 2,
+  "ok": true
  },
  "galaxy": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 21,
+  "ok": true
  },
  "glassnode": {
   "down": null,
@@ -144,10 +144,10 @@
   "ok": true
  },
  "lynalden": {
-  "down": 1798295556,
-  "err": "ParseError: not well-formed (invalid token): line 1, column 119; HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 2,
+  "ok": true
  },
  "optech": {
   "down": null,
@@ -180,9 +180,9 @@
   "ok": true
  },
  "unchained": {
-  "down": 1798295556,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 1,
+  "ok": true
  }
 }
