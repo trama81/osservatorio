@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 12,
+  "n": 11,
   "ok": true
  },
  "btcmag": {
@@ -104,7 +104,7 @@
  "fidelity": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 3,
   "ok": true
  },
  "galaxy": {

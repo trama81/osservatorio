@@ -138,6 +138,17 @@
 "seen": 1797719537,
 "ac": "mercato"
 },
+"04032d5e57ef": {
+"id": "04032d5e57ef",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197509/miner-difficolta-scende-ancora-bitcoin/",
+"d": 1798298220,
+"to": "Bitcoin: tra poco arriva il calo della difficoltà del mining, ma il comparto resiste",
+"so": "Bitcoin ha perso il 45% da inizio anno, mentre la difficulty si appresta a registrare un calo complessivo inferiore intorno 15%. L'articolo Bitcoin: tra poco arriva il calo della difficoltà del mining, ma il comparto resiste proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798299142,
+"ac": "mining"
+},
 "0459cd8c0cd6": {
 "id": "0459cd8c0cd6",
 "s": "cryptoslate",
@@ -487,6 +498,16 @@
 "lang": "en",
 "seen": 1797872540,
 "ac": "altro"
+},
+"0bca2d5df23a": {
+"id": "0bca2d5df23a",
+"s": "decrypt",
+"u": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+"d": 1798297263,
+"to": "Every AI Tool You Need in 2027",
+"so": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+"lang": "en",
+"seen": 1798299142
 },
 "0c4016648d80": {
 "id": "0c4016648d80",
@@ -2516,6 +2537,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797917542,
+"ac": "mercato"
+},
+"33632ef467ac": {
+"id": "33632ef467ac",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+"d": 1798297604,
+"to": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
+"so": "Crypto's ten biggest token-buyback programs spent $1.17 billion in 2026, yet six of their tokens declined in value. Hyperliquid led with $643 million in repurchases, followed by memecoin launchpad Pump.fun with $296 million, according to Blockworks data covering Jan. 1 through Dec. 21.",
+"lang": "en",
+"seen": 1798299142,
 "ac": "mercato"
 },
 "3372c026ba94": {
@@ -5186,17 +5218,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797619671
-},
-"6956d1f016d6": {
-"id": "6956d1f016d6",
-"s": "hashrateindex",
-"u": "https://hashrateindex.com/blog/the-intelligent-miner-volume-ii/",
-"d": 1795706172,
-"to": "The Intelligent Miner, Volume II: From the Machine to the Megawatt",
-"so": "A new edition of our guide to intelligent mining: the S21 Pro’s gearbox, the grid’s four layers of value, and the stack that executes them.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mining"
 },
 "69e8dc48cb3a": {
 "id": "69e8dc48cb3a",
