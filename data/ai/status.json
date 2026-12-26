@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798302743,
-  "err": "URLError: <urlopen error timed out>",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "down": null,
