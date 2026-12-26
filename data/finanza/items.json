@@ -1560,6 +1560,16 @@
 "lang": "it",
 "seen": 1797957142
 },
+"2f070d206bee": {
+"id": "2f070d206bee",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/travel-economy/migliore-destinazione-matrimoni-2026/1028991/",
+"d": 1798261215,
+"to": "Turismo di lusso, premiata la migliore destinazione per i matrimoni (ha superato i Caraibi)",
+"so": "La classifica 2026 dei World Travel Awards ridisegna la mappa dei matrimoni di lusso: superati i Caraibi, trionfa una meta in forte crescita.",
+"lang": "it",
+"seen": 1798261344
+},
 "2f19f6ff13c0": {
 "id": "2f19f6ff13c0",
 "s": "ansa_economia",
@@ -2303,6 +2313,16 @@
 "lang": "it",
 "seen": 1798126344
 },
+"42ee74a29040": {
+"id": "42ee74a29040",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/food-economy/enogastronomia-regioni-italiane-gusto-premiate/1028517/",
+"d": 1798261258,
+"to": "Enogastronomia, quali sono le regioni italiane premiate a pieni voti: la top 5 del gusto",
+"so": "Turismo enogastronomico in Italia: nuove classifiche regionali, spesa dei viaggiatori e tendenze di un settore che vale miliardi.",
+"lang": "it",
+"seen": 1798261344
+},
 "43a98943e1ad": {
 "id": "43a98943e1ad",
 "s": "ilpost_economia",
@@ -2365,6 +2385,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"4550e6161ffe": {
+"id": "4550e6161ffe",
+"s": "quifinanza",
+"u": "https://quifinanza.it/green/economia-circolare-italia-buone-pratiche-ue-2030/1029277/",
+"d": 1798261236,
+"to": "Circular Economy Act, perché l’Italia è modello Ue e cosa serve per raddoppiare il riciclo",
+"so": "In vista del Circular Economy Act, il think tank ECCO chiede criteri obbligatori negli appalti pubblici e regole comuni per le materie prime.",
+"lang": "it",
+"seen": 1798261344,
+"ac": "macro"
 },
 "45bfda401806": {
 "id": "45bfda401806",
@@ -4217,6 +4248,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"7ce441085f0a": {
+"id": "7ce441085f0a",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/regime-forfettario-2027-soglia-100000-iva/1029279/",
+"d": 1798261251,
+"to": "Regime forfettario 2027, la soglia sale a 100.000 euro ma resta il nodo IVA a 85.000 euro",
+"so": "Legge di Bilancio 2027: il regime forfettario alza il tetto a 100.000 euro con IVA a 85.000. Uscita immediata a 115.000 euro e proroga a 35.000 per i dipendenti.",
+"lang": "it",
+"seen": 1798261344
+},
 "7d36fdebddb9": {
 "id": "7d36fdebddb9",
 "s": "bancaditalia",
@@ -4320,6 +4361,22 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"8130d9d1a1f2": {
+"id": "8130d9d1a1f2",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/trova-lavoro/lidl-assume-diplomati-logistica-recruiting-day/1029084/",
+"d": 1798261258,
+"to": "Lidl assume diplomati nel comparto logistica: come partecipare al Recruiting Day dell’11 gennaio",
+"so": "Lidl assume diplomati nel centro logistico di Arcole (Verona). Recruiting Day l'11 gennaio 2027 per addetti merce: stipendi e candidatura.",
+"lang": "it",
+"seen": 1798261344,
+"ac": "reddito",
+"ev": {
+"d": "2027-01-11",
+"t": "Recruiting Day Lidl ad Arcole",
+"k": "conferenza"
+}
 },
 "8151fb467896": {
 "id": "8151fb467896",
@@ -6627,6 +6684,16 @@
 "seen": 1797874345,
 "ac": "fisco"
 },
+"bf4ecb2ed3a5": {
+"id": "bf4ecb2ed3a5",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/food-economy/migliori-vini-rossi-sotto-30-euro/1028494/",
+"d": 1798261256,
+"to": "I 10 migliori vini rossi sotto i 30 euro secondo Gambero Rosso",
+"so": "La guida di Gambero Rosso segnala 10 vini rossi italiani dal prezzo competitivo, tutti sotto i 30 euro: la lista completa e come abbinarli.",
+"lang": "it",
+"seen": 1798261344
+},
 "bf5eb8de444a": {
 "id": "bf5eb8de444a",
 "s": "bancaditalia",
@@ -6667,6 +6734,17 @@
 "so": "Trainano gli ibridi: previsto il record di 5,3 milioni di unità",
 "lang": "it",
 "seen": 1798038143
+},
+"c0bc2dcb09db": {
+"id": "c0bc2dcb09db",
+"s": "quifinanza",
+"u": "https://quifinanza.it/guide/pensioni-e-previdenza/pensioni-2027-calendario-inps-date-pagamenti/1029021/",
+"d": 1798261255,
+"to": "Pensioni 2027, calendario INPS dei pagamenti: tutte le date degli accrediti mensili",
+"so": "Nel 2027 le pensioni saranno accreditate il primo giorno bancabile del mese, con alcune eccezioni: scopri tutte le date.",
+"lang": "it",
+"seen": 1798261344,
+"ac": "pensioni"
 },
 "c0c78fcb8a11": {
 "id": "c0c78fcb8a11",
@@ -7278,6 +7356,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798025548
+},
+"d218feca83db": {
+"id": "d218feca83db",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/trova-lavoro/unes-assume-personale-come-candidarsi/1029094/",
+"d": 1798261236,
+"to": "Unes assume personale tra supermercati, logistica e sede: come candidarsi",
+"so": "Unes assume oltre 80 persone tra supermercati in Lombardia e Piemonte, depositi logistici e sede di Vimodrone: ruoli, stipendi e candidatura.",
+"lang": "it",
+"seen": 1798261344,
+"ac": "reddito"
 },
 "d2226321db89": {
 "id": "d2226321db89",
@@ -8850,6 +8939,17 @@
 "lang": "it",
 "seen": 1798029139,
 "ac": "reddito"
+},
+"fe1b65972eb2": {
+"id": "fe1b65972eb2",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/food-economy/migliori-compagnie-aeree-mondo-classifica-2026/1029222/",
+"d": 1798261225,
+"to": "Quali sono le migliori compagnie aeree al mondo, la classifica World Travel Awards",
+"so": "I World Travel Awards 2026 premiano l'eccellenza del trasporto aereo: dall'Economy alla Prima Classe, tutti i vincitori delle categorie.",
+"lang": "it",
+"seen": 1798261344,
+"ac": "altro"
 },
 "fe32ab347101": {
 "id": "fe32ab347101",
