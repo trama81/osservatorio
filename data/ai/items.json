@@ -314,17 +314,6 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
-"02a088434703": {
-"id": "02a088434703",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-"d": 1795693037,
-"to": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
-},
 "02af5ac66c68": {
 "id": "02af5ac66c68",
 "s": "hfpapers",
@@ -514,6 +503,16 @@
 "lang": "en",
 "seen": 1797679939,
 "ac": "prodotti"
+},
+"04d226202063": {
+"id": "04d226202063",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdUJhX0cxcERnR2VuQkxmUm1DMEx2UGNENmZjRkp3eWhFc3ZZUndqQTFSLUVzZ21kQlFuWUkyckFMRE1EMUVwTjdBOUVtWDhXRWtlODdjdnlQbWlnY25fRXhJMWc3bFJodUl1NlRVSjhWSW9WRjRfcnVBN2R3enU4LXBSV0dWeHF2ZElJMUdJbHlXc2I0dXM1WllqQjN1TW8tZ3BKZ3N3MlRpOUl5T2RtTDNoRXRFdUNPeXkyRFVteEsyczVGV3l6eVB4bi1RamNwREMxbXd6bzZETjRiQ1FpV044aGZ0R1dnVFE0NmJfUFE2LWJqYWRPR1dsa1JHS2Vsb3FZc9IBigJBVV95cUxNbXZJeFZSYnJlMDJ0N2xOLWJPd1cyc0ZoekVrMVNtVHE2YmJ6ODJmLThkb0N4bVJ3YkVBbEhqVmFaaGdXOU11cG1JOUVSdWZwUEhKTlBPdTZrX0xHNENrN0FGVUNKeHRVVjdEM0hSaGw5S3YyNmo3aXh6ek5OZjFWd2lxWVp6eHRuNHF1YzR0NU5hWWtOc3BHZE5kZWtlQWJLb3RBZUZfdUw5cnFzTGtSaG5lTWlOQloyOE43dThYakowcUNIRzF0QzJ3cjFjNzdfaEYyX2daa0YtZWZoNkNRQzJscVZIQmR1cFRmMjM4ZW5wNFg5SWZtYk5rRlpCSnVsdXVDQUhIUi1TUQ?oc=5",
+"d": 1798191000,
+"to": "Patriarca Venezia, 'il presepe guarisce dalla tentazione di essere al posto di Dio'",
+"so": "",
+"lang": "it",
+"seen": 1798286540
 },
 "051588218738": {
 "id": "051588218738",
@@ -4916,6 +4915,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"2e999f73886f": {
+"id": "2e999f73886f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPenlCa2tuWEVEd3RHRW4tU1hKeWwxVEF3YlEtaG5TeXI5SDVkeVM1LUQ0NDBpVFNHVjl4NUxwNTVRQV9iNnFXMXRpaENyQzMxV0xWamZiQUpSNkZ2eC1jZ0s1cDZHQnRoU1NWM256TDlkTTluazQ5UUI1YjVhZ3h3QmFrMWZiX2g0MXhtTFRfWkJhSHZRbW5rTmRtZHRvdUlBaTN1empVTl9KbjVjX2Q2c01sRjZkUDd0UnBtVUNOQUw4RzMtWnUxcFBjZWlQcG53YzBoMC1wc2hnclpIM1RUM0FXU1g4c2xnQks1cWVzNC15S0J0WXZWZnlsa2xKd1EtU0HSAYcCQVVfeXFMTVlrekRVUV9tbGdlamtHdnJUZzh6QjlreUxxNHdXMXhIbjZCT1Y5dlc5a1huMkJqRGg2dm1vRXJEUDZWLVlkeF9iNlZpYU00VDlVTFI4SFdTQnk0eTBhUkpIOEJkamVfTE1mUFp2R2U4ZEZSOWw5RmtIZ2hsNHdHQXRuRVJSN21aZmJOeUdCbXNDSkhlT2VNSVVfTEVnWEFVNGExc2NqbEZSR195YXJ3X196MXRvdnNoQWQtX3M0OWNJZThvenprVk0xaEdyNnh0M1hHOWFKWk0zY0JXbUQ5bjdvLThwWXFuOHNEQmd4ZUJRYXlPSVp1NG11VFdVdVlVQVB2OVU3OU0?oc=5",
+"d": 1798204560,
+"to": "Costa e von der Leyen, 'solidarietà a Helsinki, proteggeremo ogni angolo dell'Unione'",
+"so": "",
+"lang": "it",
+"seen": 1798286540
+},
 "2ee710a67b46": {
 "id": "2ee710a67b46",
 "s": "ansa_tech",
@@ -7610,6 +7619,16 @@
 "lang": "it",
 "seen": 1797849144
 },
+"485dbb11e4b2": {
+"id": "485dbb11e4b2",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55WlJyNk03cC1SLWNtZGc0X2czVUt3LTZKNFUyeGJweUFZTVM5M2VWMzBnMEY1Z2dlZUVYcEFXMGplYlBCOWc3dHo1a0JpS3diOHZ0eEVURldFclJvUnBvWG4teWRobXJwZEtB?oc=5",
+"d": 1798285793,
+"to": "Americans are arming up for an uncertain 2027",
+"so": "",
+"lang": "en",
+"seen": 1798286540
+},
 "486cd75f8f63": {
 "id": "486cd75f8f63",
 "s": "deepmind",
@@ -9674,6 +9693,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"5c1d7c760769": {
+"id": "5c1d7c760769",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaWlxRzE4cWQ2M21oaXdVNENNaXJ1V0UwVTlJRDBvLWdud1lPMXdWY19ZbGlQeXoxYWVMZVlta2NlaFgwRE5YbmpTd1pDQXpJWFZKcUJHZ1pGUGc4T0d2TVVPMFgxMnZrOE5CTndoUlNmTUxtN0tXbWVvbm5YTlFobU4yb0lfTnhYN2w4cEFmTDF4N05qVkhmOWZhalI3R2ZaMVA4SEJrVl9hQmFCeVgwQ0FqN0JOZVZQaGdHbnZtY0dQd2V1NlN5TW1RMGp3bmhsZlJpSVBhQlNxY1hBWUJVUUF0Sml1czktN1l0UEo3V0E2TllVRk01VDZ6WkxjSTQ?oc=5",
+"d": 1798037400,
+"to": "Zaia: “Il bilancio di fine anno è positivo, noi di arretrati non ne abbiamo”",
+"so": "",
+"lang": "it",
+"seen": 1798286540
 },
 "5c2e8942121c": {
 "id": "5c2e8942121c",
@@ -18898,6 +18927,17 @@
 "seen": 1797964344,
 "ac": "societa"
 },
+"b80c82bc7d07": {
+"id": "b80c82bc7d07",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbTFmdGFHSkhueFBTZFVXTmRoMFpmRkZFRkZhNFFPQVlkckFEWTF0NjU5NUNpRko3MjlwUlRLU1YwTWZMa2hIa2JYNUlWR0VMYXRsZ19xbm4wMEM0WnRtdXctMlBaTjVWU1VMNUVRM3NiQXVjVlRMOUo5WXhxQVVHU2ZHQjZnUlBrTTQ1bDJJM1BmeHpkeUswUXVGV2ZKcjlza2xlTGxVcVU4Vy1uNGJB?oc=5",
+"d": 1797982998,
+"to": "Visibility: what you can measure",
+"so": "",
+"lang": "en",
+"seen": 1798286540,
+"ac": "ricerca"
+},
 "b82d69e304e0": {
 "id": "b82d69e304e0",
 "s": "axios",
@@ -19920,6 +19960,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798185748
+},
+"c102502dc3d6": {
+"id": "c102502dc3d6",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5",
+"d": 1798284605,
+"to": "Workers don't want to be AI's fall guy",
+"so": "",
+"lang": "en",
+"seen": 1798286540,
+"ac": "business"
 },
 "c11cf3d64172": {
 "id": "c11cf3d64172",
@@ -21258,6 +21309,16 @@
 "so": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 338 Comments: 106",
 "lang": "en",
 "seen": 1797804146
+},
+"cdae5f3da266": {
+"id": "cdae5f3da266",
+"s": "hackernews",
+"u": "https://github.com/1c3d1v3r/C-Portify",
+"d": 1798189955,
+"to": "C-Portify: USB-B to USB-C conversion kit",
+"so": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 225 Comments: 69",
+"lang": "en",
+"seen": 1798286540
 },
 "cdb6f5676bf4": {
 "id": "cdb6f5676bf4",
@@ -26153,6 +26214,17 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "robotica"
+},
+"fde185d16fa3": {
+"id": "fde185d16fa3",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0NQYjV3ZHZfWHFUd1cxYjRkS1YwQ09LbWtqUzh6VFBqR3VWamo5aVNER0FZeFdwSExhejNMWGdzc19YSGRabWlZYlBiSjFIcnlheEtMalhnTVh1WmNhNV9SWW9JTmdQLU9SYUd6OHhtS1JJR1FEc08yNzBkV0tkZVd1bw?oc=5",
+"d": 1798286435,
+"to": "How AI is \"dramatically\" redefining the way Congress does its work",
+"so": "",
+"lang": "en",
+"seen": 1798286540,
+"ac": "societa"
 },
 "fdf13250a012": {
 "id": "fdf13250a012",
