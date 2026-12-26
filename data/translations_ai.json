@@ -680,6 +680,7 @@
 "6edaf6b7c4782c73": "\"Se sostituisce la creatività umana, allora c'è un problema.\"",
 "6eec14812cfd007b": "Bitcoin (BTC) fatica di nuovo a unirsi alla ripresa di Wall Street. Ecco perché",
 "6f372264c7d38046": "Disponibile la release candidate di Bitcoin Core 31.4rc1",
+"6f59626e46ed9db2": "Plugin per Google Sheets",
 "6f82b182586cd1bc": "Strategy acquista 1.500 BTC, portando le riserve in bitcoin a 855.000 mentre Strive ne aggiunge altri 40",
 "6f9a1c0320e352e8": "Le 12 notizie più importanti delle crypto nel 2026: dal mercato orso di Bitcoin alla vendita di BTC di Strategy, i titoli tokenizzati e l'hack da 6,3 miliardi di dollari di Binance",
 "6fb3822b62d0e194": "Mentre lavoriamo su nuove firme e tipi di chiavi per Bitcoin, vorrei valutare se possiamo aggiungere un campo sighash per le commissioni e SIGHASH_NOFEE per ripristinare il comportamento legacy. SIGHASH_NOFEE è molto semplice: tutto ciò che fa è non includere nel sighash l'importo esatto delle commissioni nella transazione. Rende più sicure le applicazioni anyonecanpay!",
