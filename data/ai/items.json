@@ -21338,6 +21338,16 @@
 "seen": 1797942744,
 "ac": "bio"
 },
+"d169be521bf2": {
+"id": "d169be521bf2",
+"s": "hackernews",
+"u": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+"d": 1798084691,
+"to": "The IBM mainframe: How it runs and why it survives (2023)",
+"so": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 231 Comments: 110",
+"lang": "en",
+"seen": 1798255939
+},
 "d1e12c53564d": {
 "id": "d1e12c53564d",
 "s": "anthropic",
@@ -24156,6 +24166,17 @@
 "so": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 358 Comments: 88",
 "lang": "en",
 "seen": 1798169560
+},
+"ed76c0b96ecd": {
+"id": "ed76c0b96ecd",
+"s": "hackernews",
+"u": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+"d": 1798228711,
+"to": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+"so": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 243 Comments: 137",
+"lang": "en",
+"seen": 1798255939,
+"ac": "sicurezza"
 },
 "ed7dcdab1e53": {
 "id": "ed7dcdab1e53",
