@@ -2445,6 +2445,16 @@
 "seen": 1798225345,
 "ac": "altro"
 },
+"2ee6a86b153b": {
+"id": "2ee6a86b153b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+"d": 1798326008,
+"to": "American workers are producing more wealth while their pay buys less",
+"so": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing considerably more goods and services per hour of work.",
+"lang": "en",
+"seen": 1798326146
+},
 "2ee988970e18": {
 "id": "2ee988970e18",
 "s": "coindesk",
@@ -11993,6 +12003,17 @@
 "so": "Disclosure first: we drafted this with Claude’s help, the model that wrote the note, so weigh the summary accordingly. The measurements below are ours and the scripts are public. On December 22 Anthropic published a set of cryptography notes. Note 11 is a 17-chapter review of the December 7 design .",
 "lang": "en",
 "seen": 1797984145,
+"ac": "protocollo"
+},
+"ead6a6478a7c": {
+"id": "ead6a6478a7c",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041",
+"d": 1798325756,
+"to": "Case for VAULT in the Post-Quantum migration era",
+"so": "Some of the contention against BIP-345 was along the line “Okay, you recovered your funds into an other wallet, but your security hinges on keeping the keys for that a secret, just like the first one!” In light of recent developments, I would like people to reconsider that!",
+"lang": "en",
+"seen": 1798326146,
 "ac": "protocollo"
 },
 "eaf38ad04b22": {
