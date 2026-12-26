@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798266736,
-  "err": "feed vuoto",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "down": null,

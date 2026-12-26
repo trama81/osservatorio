@@ -22685,6 +22685,16 @@
 "seen": 1798117341,
 "ac": "ricerca"
 },
+"dee40b7f206d": {
+"id": "dee40b7f206d",
+"s": "hackernews",
+"u": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+"d": 1798234197,
+"to": "End of an Era",
+"so": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 252 Comments: 220",
+"lang": "en",
+"seen": 1798268538
+},
 "dee85004bd7f": {
 "id": "dee85004bd7f",
 "s": "guardian",
@@ -23242,6 +23252,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"e4c9f7f6540c": {
+"id": "e4c9f7f6540c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kWm9OTUFQZ2tPWlNRRjE4Q2RhQmtnc1k2QzgxM2JTTHF5R1RST2M4VlZNdEY4YWxfNzdLVnhVSGp4T0hhVzZpWHA1Q0RiRTJFZ2c2MFZwSmM0TjkxYVFkQkdZWnFhNnM3?oc=5",
+"d": 1797960373,
+"to": "Claude Code, Level 2: From One Change to Whole Projects",
+"so": "",
+"lang": "en",
+"seen": 1798268538,
+"ac": "strumenti"
 },
 "e503fa77f7d2": {
 "id": "e503fa77f7d2",
