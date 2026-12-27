@@ -3345,6 +3345,17 @@
 "seen": 1797598538,
 "ac": "robotica"
 },
+"1cf9a29d93ae": {
+"id": "1cf9a29d93ae",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+"d": 1798387321,
+"to": "AI-generated words and images require human oversight | Letters",
+"so": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise a parallel between AI-generated takeaway posters ( Signs of the times: how AI tools are taking takeaway posters into the uncanny valley, 17 December ) and what is happening to written language.",
+"lang": "en",
+"seen": 1798389145,
+"ac": "societa"
+},
 "1d26fffb6817": {
 "id": "1d26fffb6817",
 "s": "ansa_tech",
@@ -6060,6 +6071,16 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"337405504a8d": {
+"id": "337405504a8d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1g1WDJmYTU1amlRNDRfOEg4dFhXTmNmVkFsdXJldVhaRFNVaDVuM2NJUkhveGlkaWZTMEtDS3pvYTRGd0hRQ3dTTGtTMFhOQUx5RTJ4cWtFQUl5WjZ2VkFsYkF5OEdiV2hYX3ZJMEhPOEthemVaSGdmbjBiaEY3QXVwZGZFOUxLdUotbk1EbEthRGVSemtVSUZhU2V2VFdXSWptSDdEUmdJSklmeHhOa3BmcUJDZTFqQjFiTkdibkEwQmhxczlfUlFkSllUd9IB0wFBVV95cUxPZFBBZVJEbGhuRVdCcDNjT1ZjLVlubFQ1SmxYVFIwWWNETjlRT3hxZWQ0Q0E1bEx1YTJOQ25jRE5saUg5a3hZMWY1Rjkydms4VDRhbU0yWmJyajk0YlFlejBWazUwTUxKSGQwc0xWbUlDSmRBeXg3dThRUDVjQmsxRjVhZm1NQ3ZHd2VmTmhOYVBDekR4UzFWeTNSYXhobXdSajNPTzE0Uk4xbDAyTTVVZC1DdE0zOF9mejJxMzJDZ3VxMS1yTU5INFZ0UEpxOEZDWHhB?oc=5",
+"d": 1798387440,
+"to": "Un rivenditore di legna a Quetta",
+"so": "",
+"lang": "it",
+"seen": 1798389145
+},
 "337b7d5435c3": {
 "id": "337b7d5435c3",
 "s": "hfpapers",
@@ -7115,6 +7136,16 @@
 "lang": "en",
 "seen": 1798113738,
 "ac": "societa"
+},
+"3d36d8977074": {
+"id": "3d36d8977074",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQW1kTWt1YUlKY0tQWnpLdUN2WlZGQ3JzeFJ0SkhZYkkwMkxfTmVkZXZJdlpCcFpjT25OdnkwbmJrekF4ZEZwWV9wUTNJMVFhYzJpS2ZMeURpU252eGxNTC1TMXpvcDJsdjdCeHIwbFZrR2dXQkVrbnZoUHRfMkdaVGNsQVhvM1ptWnk0Zjl3U3I1b3c0LUFHTHdlSG4yUkJqRHRpaThPZENUOEtmLUNCVmsxdE8ybkdZSHZURFRldEpYRVdtU3dGdEVKRnA2XzNUYnBVNUlNS09IVFlPSnQzTlcwYy11LVlvVVpjWGRDSHVoZkdnV29kV3ZIOGNtSVY2cG80X0Vn0gGLAkFVX3lxTE5OcW8yNE96UndOQUFjSWhzWWtRdGtYdm8wVWp2dmJzcFBsUG1KNXZ0X016aUxTLU4wd05BRFRvTjEtaVBBcFp0NHVLTW1qRG1iVHppRWk3ZVZ0V05tRXQ4SDgwajJGb2UtZzc4cVlTX2VvZ1FweWRJZzJkSjJ1U1ZXN2RraVM4V0tQZVpXYnFmcURFZURkZFlkX1phdFc1c2p6NmItM2VRV0ZRdHlLRWFCRTRCTWptWm8xMFRXR1ZMcVZWNjN2Qi1Hc1ljd1NqVHFjbklZLWRJZDFqSlBRX3BpMDNKQ216Mk0wUU8yU2JCT24xd29hZHhBVm1CVGJjNTU1TFFfTnIxd19WUQ?oc=5",
+"d": 1798385640,
+"to": "Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica",
+"so": "",
+"lang": "it",
+"seen": 1798389145
 },
 "3d3b9e37a809": {
 "id": "3d3b9e37a809",
@@ -11356,6 +11387,16 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"60c25ed879a4": {
+"id": "60c25ed879a4",
+"s": "hackernews",
+"u": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+"d": 1798354128,
+"to": "Dav1d 1.6.0 Concorde",
+"so": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 213 Comments: 42",
+"lang": "en",
+"seen": 1798389145
+},
 "60c4563550a7": {
 "id": "60c4563550a7",
 "s": "ansa_tech",
@@ -14060,6 +14101,17 @@
 "lang": "en",
 "seen": 1798201939,
 "ac": "matematica"
+},
+"780f65a01f51": {
+"id": "780f65a01f51",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+"d": 1798387390,
+"to": "Britain’s safeguards against AI attacks are too weak | Letters",
+"so": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI laboratories.",
+"lang": "en",
+"seen": 1798389145,
+"ac": "sicurezza"
 },
 "781492a97c67": {
 "id": "781492a97c67",
@@ -25851,6 +25903,16 @@
 "lang": "en",
 "seen": 1797643948,
 "ac": "strumenti"
+},
+"dce70eec8a1d": {
+"id": "dce70eec8a1d",
+"s": "hackernews",
+"u": "https://asahilinux.org/2026/12/progress-report-7-4/",
+"d": 1798366434,
+"to": "Asahi Linux Progress Linux 7.4",
+"so": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 252 Comments: 111",
+"lang": "en",
+"seen": 1798389145
 },
 "dd092341dc91": {
 "id": "dd092341dc91",
