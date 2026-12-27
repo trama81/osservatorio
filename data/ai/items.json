@@ -14295,6 +14295,17 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"7ae5d5093d75": {
+"id": "7ae5d5093d75",
+"s": "deepmind",
+"u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+"d": 1798383031,
+"to": "Dedicated cryptanalysis safeguards for Gemini",
+"so": "",
+"lang": "en",
+"seen": 1798383739,
+"ac": "sicurezza"
+},
 "7aff06b53a61": {
 "id": "7aff06b53a61",
 "s": "hfpapers",
@@ -24132,6 +24143,16 @@
 "lang": "en",
 "seen": 1797978740
 },
+"cf12cda1055b": {
+"id": "cf12cda1055b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxObE1FTWpHb2pSWDMwUzVVTFZyV3pSWTZxNFN2NTJIUHNKTzdFVV9zUE9hU3pLbWJ6ZEJsNC1OZ0JzSUFlSDZDcUhmX2FpUkthX0FPMWhoRlFzZm52SGxMYnFuLUloUXRCNExCaG5GdVByQXhQeU13ZG9UazZnazY4cGpMazg2NldFeTVKcDFFRXNyRXllN0JhWldmR09xZlMyd2JuZ2k4S2tWeXY5cmIzb04yaXlOR3R3OFU2SEJHSUV3emZzNVpFSFpQT2tvZ294UHA4OG5aUDhJX0lUY0R2ZDJQVXlZcUd6WHBGbUpKdWZGeGcxQ0pYNXhtUGQ2MUMwNV9tVk1tZzFwQnVWbVHSAZMCQVVfeXFMTV9kbTUzMVZtalRrWC1NM3pPdUx6QzNOelJqVGtuT3ZlRFZhN1pYXzJDYlJCYmhhQjdWUU1rWkdLVTBiNy11eEVMTWRjTHBVQ3hxOC1SZzRubHZGbkZfQ2xpa2FxeHkwTzBjcjd1bi03TjJmSzU0OWRObWNrcEJVR2xZbFRlVXk2VFZOdmhOdjlmb20tWEJFQzA4QnFvdGV5TGJwWXpBdm9JbWVIeEdMSGhWbWVVc0Vzck5ldHMxZE00RUdZZ2k4MWl1T2RrX0wxN1V5TW05M3I2Rk00UUREeDZDUXNVQ2xRbS1lZnlWLV9CM3k1dlljTUFOaDU1VjcyUHRnRzROaDdXczQ0d2YwVnJrMVE?oc=5",
+"d": 1798381620,
+"to": "Amg Energia, individuata ed eliminata fuga di gas in via Nino Martoglio a palermo",
+"so": "",
+"lang": "it",
+"seen": 1798383739
+},
 "cf4c73d79350": {
 "id": "cf4c73d79350",
 "s": "openai",
@@ -28447,6 +28468,16 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"f5004684ce16": {
+"id": "f5004684ce16",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbDNsdVZieW55eFBpaWJYbTNGMFgycEVmUmozWjh6czBQbXJUYVBzc0JWMGZSZ2hEekt0Y2lyZzVBMVh6WGMzQWdNQlhNcmROb2hLaGZ3Vjl0akxGTlN3TW5qdnRkaHE3aUhfelc4aGp4dndFTHloRUhiZ1dmbDNtR2M2T3RsSUoyLXpDMmxJRWdUZjFmX1R4UWJwZ0tOQXlqdTQzb3p6dVQ1enZUdVJIQzFjancxVWRud3lQUnBxSDV4LTgwLWgxS19xd0ZMbEY1aGJ5Mm1kdVR6TWFwZGs3TGlKM25aekpSZkNRR0lXc3J5TzQ0TmNDaVJ6dnF1UQ?oc=5",
+"d": 1798301760,
+"to": "Zelensky, 'Mosca sta preparando un nuovo massiccio attacco contro l'Ucraina'",
+"so": "",
+"lang": "it",
+"seen": 1798383739
+},
 "f50721835489": {
 "id": "f50721835489",
 "s": "guardian",
@@ -29571,6 +29602,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"fe6e13a06378": {
+"id": "fe6e13a06378",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSEtXa1BSSGRXWW03RmVGZjlGaGRQUTZKMEV4QlgtTHB5T3l4bzcza3Z1bVNreUhUSFJKTzBoQld2RkpmR1RnUEZlMkc2enB6ZHFBbzd6VTFfaDllWUVrTGpKdEF2d21CTFJiUWlmMFEtOFV3OHdYVUFheVd2Q3F6THE1SUdBSkMwUmVndWZteDJsTVJkT0lJNGFuYWl5T0RQRGNFb0dKSXpXNjAxTWJBdmxVOEJDTXVXaE1HaWt2SEdPU21jZU5BR2lwUVh3YkluTnVzUGdLaS1qX19Nb014ell5YWJ2SUtvQm00LXpWLUJZWmtp0gH6AUFVX3lxTFBWY0UxZFc1Vkd1LWwtSlF2OWgzd2tLcWx2SC1VVGdBaGpXSURLTVhOOWRnVWxxLThDb1hFS3VJd3EzeUZwVU5jY1hvZzBaS1laVGNKM25Fd1RDaWVxT3VpbmJDM3lZX1QxU1VVUGxVSTZnbUNHdmstNnNrRExOLVQ4cUZuNlJWaGh1RkRpVFdsMXIyZUMwbWRIeElZSl9WQ0tnQ3g1V0V5b21ySVdIazN4OENwcHYxZmR3NmxXTGVyMFRZWXJORTFoZkFob25YcEo4VDAxdWxucDFJeDNXYVVaT3YxODhhY21TNVpwTEFVYUFuUGwzME9taUE?oc=5",
+"d": 1798383240,
+"to": "A L'Aia iniziano i lavori per i tradizionali falò di Capodanno",
+"so": "",
+"lang": "it",
+"seen": 1798383739
 },
 "fe7fa0f0ba5e": {
 "id": "fe7fa0f0ba5e",
