@@ -7072,6 +7072,16 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
+"3c93c85dd4f9": {
+"id": "3c93c85dd4f9",
+"s": "hackernews",
+"u": "https://tinyapps.org/",
+"d": 1798379112,
+"to": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+"so": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 230 Comments: 35",
+"lang": "en",
+"seen": 1798401741
+},
 "3cb04e4ab6ff": {
 "id": "3cb04e4ab6ff",
 "s": "hfpapers",
@@ -27553,6 +27563,16 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"eb0e15b1f066": {
+"id": "eb0e15b1f066",
+"s": "hackernews",
+"u": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+"d": 1798368526,
+"to": "He was one of the world’s most wanted men, so he bought a west African country",
+"so": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 221 Comments: 102",
+"lang": "en",
+"seen": 1798401741
+},
 "eb119aff021b": {
 "id": "eb119aff021b",
 "s": "hackernews",
@@ -29878,6 +29898,17 @@
 "lang": "en",
 "seen": 1798212744,
 "ac": "societa"
+},
+"fe36ca785f5b": {
+"id": "fe36ca785f5b",
+"s": "hackernews",
+"u": "http://chunkofcoal.com/posts/gpu-json/",
+"d": 1798390260,
+"to": "JSON Huang: an algorithm for parsing JSON on GPUs",
+"so": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 240 Comments: 51",
+"lang": "en",
+"seen": 1798401741,
+"ac": "strumenti"
 },
 "fe633c5f5c20": {
 "id": "fe633c5f5c20",
