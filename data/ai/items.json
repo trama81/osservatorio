@@ -13166,6 +13166,16 @@
 "seen": 1798288338,
 "ac": "scienza"
 },
+"707265e7cd69": {
+"id": "707265e7cd69",
+"s": "hackernews",
+"u": "https://obsidian.md/2026/",
+"d": 1798322094,
+"to": "State of Obsidian 2026",
+"so": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 212 Comments: 131",
+"lang": "en",
+"seen": 1798385542
+},
 "708038dce8bc": {
 "id": "708038dce8bc",
 "s": "ansa_tech",
@@ -13935,6 +13945,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
+},
+"77117035e183": {
+"id": "77117035e183",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWlkxcHRocDMtTTZzNkdWVFpONENGSDhXMWNHd0NrbzRpVktxU1JjU1hELVU4SDlKS1MyTS1UYkZ3blBFREpWVV94N3J6cnhEQ3pMcUthR1BkWFhlSTdKN1dOOU9seVd0QTlISE1NZjFPcDlnVzdON29JWXBab3dvZW1SazE2R2ZHZG94al9BRGF6ZEJ6T2FNMjRQU0hTdFBFVXM3RGduMm5LQVBWdW1ab0hCWG1NNWlGQ2R3VVRmOGdud0tWMGdwN0lVT0pzOXM4R1hPeXV0LTFVT1pybURSTWJlTmZYZWJFRUgxQ3lsbmR0VXRtMlJ1VWJBTlBCQQ?oc=5",
+"d": 1798294200,
+"to": "La folle fuga ad alta velocità sul tir rubato, scene da GTA6 in Tennessee",
+"so": "",
+"lang": "it",
+"seen": 1798385542
 },
 "773bfe3304b7": {
 "id": "773bfe3304b7",
@@ -17288,6 +17308,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"9544241178be": {
+"id": "9544241178be",
+"s": "hackernews",
+"u": "https://eprint.iacr.org/2026/3595",
+"d": 1798369856,
+"to": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+"so": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 252 Comments: 78",
+"lang": "en",
+"seen": 1798385542
+},
 "95510504a15d": {
 "id": "95510504a15d",
 "s": "nature",
@@ -17734,6 +17764,16 @@
 "lang": "en",
 "seen": 1798243344,
 "ac": "strumenti"
+},
+"98fd1abfc9d3": {
+"id": "98fd1abfc9d3",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVhBWFM1dUh6OW5MemZSUFZROEd3RlJXUFIxZHY2UHRtNmx3bUJDS0x4SjFSVnRURnJvYk50emxKbDZ4WFp1ZlZmLXBtMUFVRkpuZXdtS2JWcXZpV2k5b1QzbWdHbjNYenY4R1h3M21OTklrOEZnVTdiZ1N0M1M0NHBYbmhEY0l6SnFkTXRxN0NGSWdDRTR2aENlaWZZRjhGSnlhdUpJXzlqUXRNVkdJWDZveHcxQXVYN2tVSnFhSThsNW9lUEw5bFRJbzFMd9IB0wFBVV95cUxQU01fUmJBbzVWdEVZWWVVVUxDUTEybkZONVI5VlYwUC1mcXgzQVZENEZ1Q3lSNS1vRFNkZ3NUcE0xa091ZzVZeE5ENkVzLTN3Y0tJOFpkaXBWNzRuTDZ0VjU2QmROOGo3RjNSOWdPeFp1NjdfTnVhSHEyUEdPQThuSlgwemE2Mnp1RURwTGlHZUFOQnFqVng2ZXFBTFhZaDRZX3ZLWFZlaFdzUDRkT0RYdndVU0xkaW9KQVpFRExpdVFEZkVfek8zOHhsNDI4dmo5aS1R?oc=5",
+"d": 1798383240,
+"to": "Giornata di sole a Fuerteventura",
+"so": "",
+"lang": "it",
+"seen": 1798385542
 },
 "991865ead22f": {
 "id": "991865ead22f",
@@ -24082,6 +24122,16 @@
 "lang": "it",
 "seen": 1797854540
 },
+"ce8d5ab72627": {
+"id": "ce8d5ab72627",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2Zka1Jta3liZnJyZzZHMlpWRU5TQzMwd1dmSFVEeU9pbGFBYndfRmhJTHdMLUJCTGtNZTlhOTFNWkpWN0ZXV1BjaHVtY3RHdEJjTEwwUjN0X01oMnB5TnNySlBObWpBS3J1Y1YzOHk3ZmVCcHdLYjRpQWJWbzFsZ0wzN3M0a294b21FdmNaT1djWTFCb213eUlEdlZUeVVtbVk5MHdoVklCQ2huTnRkRUNKZlVHOV9LSHhKU3h3LTJPZkFFM3NhcmhjcWVvdld4ZkhLbnhmbXdZQ2ZzTEFQWlRJajFVbDdEQW5CczVBa1FUNTc2ZldWYmc1Z0ZzcW8zNkliZ0kwZzc?oc=5",
+"d": 1798383960,
+"to": "Seconda passeggiata spaziale per gli astronauti della Nasa a bordo dell’ISS",
+"so": "",
+"lang": "it",
+"seen": 1798385542
+},
 "ce9b5e84a510": {
 "id": "ce9b5e84a510",
 "s": "hfpapers",
@@ -27554,6 +27604,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"ec73b2495509": {
+"id": "ec73b2495509",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmJ6MWQta0xyeXdCVm5nS21FNmQ0N3ppa0lNeVRtdzhsclY5VzRDTXlMaThZM0pzMFVZVEVRWjVYNlpjbXdtakhkOFlPSVYxUmZHNlVsa01zT0otZFFjS3ZhTVdCMU1xYWVGeW5oUzVkSmRsQlp1d3NyNy0tRzZvb1BTbk5feUMyTWFFZEdQZzV0NW1xN3dkRm1VVjBaSEdmM0VwVGJ2c1ZlQ280dW9EQTNTekV1cDJSUnNTdTVxaFRxWFRDU3ZWT3FiWUhOdDBiMXhSd3ZYNXJUaUhSTzdNetIB5gFBVV95cUxPZmdyajF3NjRFN1dHd3hxdFFDUmZyYnZ4VDFvWjRiRFVTYXpQNFRVS1p0bDhtaU96Q2E3TzBQc3V0aWJ4Z05iRDV0ZTFaMTFydGFCRXNQRjQ1bDE4RnczRUJNdGhQSlpDelViQ0cwaU5LQ3czVTR5ZndWVWxVbWo1V1hzR216SzNCX2tqWFFXUnlyWFUtMEdZOUxoYktweFVzWTVtZGYyM2tQWHhYYXFtYkNWSEdOeEFQQ0RZeDY3ZmZRMzk1a2QzVUo4V0hhTDVKRlIxMWtsbDZ5WmdoZEI4YUNyeHlQQQ?oc=5",
+"d": 1798384920,
+"to": "Incidente mortale in laguna Venezia, barca sequestrata",
+"so": "",
+"lang": "it",
+"seen": 1798385542
 },
 "eca306d25fee": {
 "id": "eca306d25fee",
