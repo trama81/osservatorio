@@ -1043,6 +1043,16 @@
 "seen": 1797755543,
 "ac": "fisco"
 },
+"1e675bce6469": {
+"id": "1e675bce6469",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjNac0hqN293ZkNzYlp5ME93REFxQ09rSGNYb28tVWZ0THBiU2g5YlJHUXkwWnNaQVBjbFlfY1VnUTFxUjE4bk5DT0x4LWFBa2dnaTBHZURyTEpsMksyektGU3NxVEVVa0VhN3RMU0oxSzdieWVtcHlObmUzS1dUNkxUb3VIdWY4bGkzYWtMZVlBTm1qTDROaHQza01aYWwtSGRqb2w3eS1PYzItUkZuaUEzRXpSUQ?oc=5",
+"d": 1798012800,
+"to": "MINISTERO DELL’ECONOMIA E DELLE FINANZE",
+"so": "",
+"lang": "it",
+"seen": 1798378361
+},
 "1e866e0242ef": {
 "id": "1e866e0242ef",
 "s": "ansa_economia",
@@ -1430,6 +1440,22 @@
 "so": "Nell'ultima settimana intera dell'anno ci saranno soltanto tre scioperi, tutti a carattere locale, ma che non riguarderanno singole aziende",
 "lang": "it",
 "seen": 1797755543
+},
+"287543cfc7be": {
+"id": "287543cfc7be",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XTzEtLXJUbTVELUtmV19Ec0o5b0hOOFdxZC16RDhldVl0MmNuZXpnLU9NRjNhRHB1bTdkR3lObzJaMjdXSjlUMnB4YnEwYTBQTnAtdGdBOXotUl91VnRsMFdRSGNGVHRlMWc?oc=5",
+"d": 1798123255,
+"to": "Usura: determinati i tassi “soglia” per il trimestre gennaio – marzo 2027",
+"so": "",
+"lang": "it",
+"seen": 1798378361,
+"ac": "credito",
+"ev": {
+"d": "2027-01",
+"t": "Nuovi tassi soglia usura gennaio-marzo 2027",
+"k": "lancio"
+}
 },
 "28974005780b": {
 "id": "28974005780b",
@@ -2246,6 +2272,16 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "altro"
+},
+"40739868d189": {
+"id": "40739868d189",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXBCTnd0ODZEeUpVYXNiNmJvZGFLNUtvZDZlRGM5UjA0Q3FhWmQ5OWN2TEt0S3F2VEhxQ2k3Nm1YSTRoanBFZXI0N2FZUHhZQzhLcUVIWU45dHhCYmIwenlDd3BxWUd2MVNtTHVFOGpPY1JlRVV4d0t5ZkhaUUxicDBrWGVLWXVKRGxPRDBYR1J6RDB1V2xtamxn?oc=5",
+"d": 1798142614,
+"to": "Circolare del 24 dicembre 2026, n. 17",
+"so": "",
+"lang": "it",
+"seen": 1798378361
 },
 "409ffc791ac5": {
 "id": "409ffc791ac5",
@@ -3318,6 +3354,16 @@
 "so": "Pichetto, 'vogliamo favorre la realizzazione degli impianti'",
 "lang": "it",
 "seen": 1798110148
+},
+"5c3f36e179d7": {
+"id": "5c3f36e179d7",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0LVFUeVlUX0pRbXktQWNvdFZxaE5GYzRDRGJ6b0ZWdmZsUWFIUG1hYU5KVk5zbXQxMnJZNlZHUGxybk51dXZqRlZjWFVtWUExNWU0N0M5WUNiR19JVEFVX3BtWFJhZ2FUa1NyRFZxNll6S3RvbFBSWmxadlNVdw?oc=5",
+"d": 1798122881,
+"to": "Circolare del 24 dicembre 2026, n. 18",
+"so": "",
+"lang": "it",
+"seen": 1798378361
 },
 "5c8c2ce67e69": {
 "id": "5c8c2ce67e69",
@@ -5373,6 +5419,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"94d5c9f5cd14": {
+"id": "94d5c9f5cd14",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEpXZUxCcWV4MFVSS2JMcmZWUnRXUXpWU0hNeVpqdXVSTmN4TjNTcmJtWWw1N2tYclR3MjlxTnF4aE04aFc5SGFqaVpDMXh6Yk93QXVhY0NWczNCS19HRXdQRTJKcV9uRUJmVk14RzRNQ3hPUnBlQmI4ZWdlMGJudU54VHBYckNTLVR6SFRoeWl3N2NmY3B5MXd2RXVQNlpOMDA1UjQtZS1ZVkl0dUtyaldVRC1OelVvRGszR09Id1gxMWNzQU9oNkt5WGVJUQ?oc=5",
+"d": 1798122788,
+"to": "NOTA TECNICA",
+"so": "",
+"lang": "it",
+"seen": 1798378361
+},
 "94e24f7e1c4f": {
 "id": "94e24f7e1c4f",
 "s": "quifinanza",
@@ -5896,6 +5952,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"a383b041a2c2": {
+"id": "a383b041a2c2",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmtjN1R4ZWtmT1F2bWl5TmlNbVQzVFplTmNaUlYtTDNlVE51c1lpdXpfTTN6YVVvZkI1UnhSNVd4ampZMFN3RWFKUTVPekZ2b1FRZWJqNFVDR3dlU0VOSnA4RzRDTTRtSmEwRWtxV2gwMjBrcXBOcW92NnJPQ0tWLTEwb2xDQXREUW91cngwdWV5RzFXc09YYnhqTHlHSXdBM3NUN2Z1QW9EQQ?oc=5",
+"d": 1798138217,
+"to": "In relazione all’esigenza di illustrare analiticamente gli adempimenti connessi alle operazioni di chiusura delle scritture re",
+"so": "",
+"lang": "it",
+"seen": 1798378361
+},
 "a3ebbd7960f3": {
 "id": "a3ebbd7960f3",
 "s": "consob",
@@ -6083,6 +6149,16 @@
 "so": "Enel Energia, indagine Antitrust: nel mirino le clausole che permetterebbero di staccare utenze diverse da quelle con bollette non pagate",
 "lang": "it",
 "seen": 1797681748
+},
+"a90b8f01e2af": {
+"id": "a90b8f01e2af",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRGVyZW02a1JPbHdBMG95QVRmVjdkeE9jZTZYQ1RIeGZVVUVtMnZudGRDRjZKM19rYktBeU5mc0ZHS3piY1Z5enpMczJMVWpOcTI4NDROY01ib3ZkcVVUbWQzX3dEMlJIU2RBalVHamFfOWtLdUhWeERjSkowVDBfWHUxVTFEaXlQdktwQkJ1eFRxR1ZuX2FnVjV4Ym1lNy1KSm5XVEEtUlhLRFpJNTJGWFM5TDNWLVJPZmJMYXZlaUhjVGE3b0V0RGpWakM4d0dBekx6N3FydTlHUkpfbWZ5ODF1ekZNWlhsVHpQSnNFSTdscUFHTTJtS21SYTFWUUpKZDVQZw?oc=5",
+"d": 1797840000,
+"to": "DIPARTIMENTO DELLA RAGIONERIA GENERALE DELLO STATO",
+"so": "",
+"lang": "it",
+"seen": 1798378361
 },
 "a911266c2d04": {
 "id": "a911266c2d04",
@@ -7923,6 +7999,16 @@
 "lang": "it",
 "seen": 1797890539
 },
+"d8d89788f8e6": {
+"id": "d8d89788f8e6",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSG1jZExNYXpHYnEtZlp6bkIzZzREMHJKVUI4ZUNKYUNQOEt4SGw5b0ZoM0tyU0s3QVZPOHRpRl9NMElGNUpnV3paVFZZdlZPU2QwZU5DQ20tcjdoY2JLNU1YR29XRU5IUlFmMWZUaUxGQVI1M3A0VnJpRW0wMjc1cDEyRzdxa1V5blM1MXFRdDd3U3FWQXBN?oc=5",
+"d": 1798142614,
+"to": "Pareggio di Bilancio",
+"so": "",
+"lang": "it",
+"seen": 1798378361
+},
 "d8e31fdb3140": {
 "id": "d8e31fdb3140",
 "s": "fiscooggi",
@@ -8426,6 +8512,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "reddito"
+},
+"ea938ae107c7": {
+"id": "ea938ae107c7",
+"s": "mef",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUdzVVcwNjViS1ZIQXlDcnMycDc4dWJkU1FLWS1BOGE2a1BKMEhicTdPSjR5NFRzbHotb181dHRsdVA5bXBOaUd2eXVLN3NTZTNzU0dfZEhrOEtqYzd6bVhvRzVMbzlkMDYzdVFsR3VUS01fLWN5Y0I2Ml9DV1RDdndBUFFMRTgwQ1B3aW10WmdpWXNWVWxBVHlzWks0TzF4VXRqdy16UFIydw?oc=5",
+"d": 1798138217,
+"to": "ID: 92548",
+"so": "",
+"lang": "it",
+"seen": 1798378361
 },
 "eac805481f70": {
 "id": "eac805481f70",
