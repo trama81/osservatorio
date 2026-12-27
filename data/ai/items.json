@@ -10335,6 +10335,16 @@
 "lang": "it",
 "seen": 1798142541
 },
+"5c3a074d4e2c": {
+"id": "5c3a074d4e2c",
+"s": "hackernews",
+"u": "https://roughlyhere.com/",
+"d": 1798232143,
+"to": "Roughly Here: Finds where you are from network delay alone",
+"so": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 228 Comments: 99",
+"lang": "en",
+"seen": 1798338744
+},
 "5c70d284ece9": {
 "id": "5c70d284ece9",
 "s": "ansa_tech",
@@ -13942,6 +13952,16 @@
 "seen": 1797854540,
 "ac": "scienza"
 },
+"7e3f5d0df2c3": {
+"id": "7e3f5d0df2c3",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUDlFcWZVSHJkeFpfSEE0eUFCVEFiNUJYSjd6YldPdzFyeUQwcVl2WGNJV2JkeXJLeXNSMnBIZkVrNDI0cjVZQzVVZjQ2SjA0eC1UN0hqc3diemd4bFhmX0VmdjJOT05FLTBPSTQ2d3RhSDloU2piSEhoUzNUbVhIeEJJdFl3a2ZIQ1JaTXdWc1N2d210NElDbDNWRGsyeUpkalVfM05zX1lqVWkyZTdlUVpVNEFIWndrbjd4SGhsYVlqZU02UEw4UV9hTGZRZTF0eGhDUzBxSUNhWkZTUXpRbXV4d2tsd2EyQlZhdlRZSQ?oc=5",
+"d": 1798110240,
+"to": "Sinner: \"Buon Natale a tutti, ci vediamo in campo nel 2027\"",
+"so": "",
+"lang": "it",
+"seen": 1798338744
+},
 "7e46c4a6a8ed": {
 "id": "7e46c4a6a8ed",
 "s": "epoch",
@@ -16718,6 +16738,17 @@
 "so": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 469 Comments: 245",
 "lang": "en",
 "seen": 1797991346
+},
+"98786356e577": {
+"id": "98786356e577",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92MDhoM1NhcVJ6ZEt4Z25sb2V4ZEpocWhZd194WlRzc1lvNENweVdjdG85LUtDaUFrTHV6bXo3blpJbkhyeFp6NmtvQklxWGhOR0VMd0dWbnF4cmNWMmpoRzlWOHQzUlY2M0NzaTNFVDVybTNGQXJtN1BoTFE?oc=5",
+"d": 1797962892,
+"to": "Resumable Messages pricing",
+"so": "",
+"lang": "en",
+"seen": 1798338744,
+"ac": "strumenti"
 },
 "98a186685887": {
 "id": "98a186685887",
