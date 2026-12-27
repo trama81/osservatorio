@@ -2473,6 +2473,16 @@
 "seen": 1797841939,
 "ac": ""
 },
+"1581d491a581": {
+"id": "1581d491a581",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeFlZOHlTaUY0UGptdXlkMl9FSHZCNVc2MVhxSDRKeU9tWTVuTXVFOEFwbXVLQl9jeUtlVDdhYlZLUEhtSml5WjA4WmEzRmxCN0tQVnlEUzdfRV9JelJhenVxbUxjMUNBdWc5R2xDenJhclFaMWNFMXdRcEtOdEw0X19RYUFkZ01SWVJ6ay16dFdaekZ6U2Vsd25iRUh4VGhORkVFWG8tQkppdWw4UUF0a2t6UnJyN1pKSlRkVFRKRGNYaF9NcDBrdmJCQ0JCbEZQcTgxUl9yTkExZzZrUEIzSXdiNGdqSV9OOFZhcURwbjQ2QdIB9wFBVV95cUxNVzFoQTd5RDdYNkt6RWpyZlFuQS13LUVoVjczVUl3RV83QW9ZZ2tRWVBfbDAwYWtzUEZqZ1JGMkM4WUZDS0IwSkRQZTlWRnl1NERPWFVTM3ZBa000LTZSeU5wTW1tWl9yRU8wUW1sb25YV0tveElRUUQ1THRSUHNseVNldGg3Y2xvaFRwS2hSQ3dkY2Z5NVBuNHRKRVdmS1NLbFF1VWstWi1udkVnZFNtdVh5MTVTOF9yakJsVjljNTBkS3FoODJVMlF6RHBBMTRodVJLR251NXpLRi1tZzFuT0VxeDcwUXk2UWVTSG40dTFsTUxIdTBZ?oc=5",
+"d": 1798408560,
+"to": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+"so": "",
+"lang": "it",
+"seen": 1798410741
+},
 "158b46398fcf": {
 "id": "158b46398fcf",
 "s": "anthropic",
@@ -18359,6 +18369,17 @@
 "lang": "en",
 "seen": 1797598538
 },
+"9c96e181c491": {
+"id": "9c96e181c491",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+"d": 1798409700,
+"to": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+"so": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+"lang": "en",
+"seen": 1798410741,
+"ac": "policy"
+},
 "9ca8b522ff15": {
 "id": "9ca8b522ff15",
 "s": "github",
@@ -20164,6 +20185,16 @@
 "so": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.",
 "lang": "en",
 "seen": 1797598342
+},
+"ab24e09e6303": {
+"id": "ab24e09e6303",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYW0xTnFzQmQ4cGFrX1dYdFIwRGdhSXlBU1h3X0VjWmxsd3Jyby1mTVNYTm0yMzBMcmxrVi0xMUduZkZGaXJCVzBhMlU4cEllMWVvaHVxam5NM0VjU2NteTZBYkR6MHdULW42amYwdVZiWWNfMTNzVGRGLTJJQUxrSHcxS0s2cTVFbFFmV0hRX0VDQnh5VzBrbkthc2IzWlI1YnEwV3k5Y0Jnc3hsVXFkRjlvbTdwVnBhN2xMYkJZYlNYdjBBc1kweXVraU5fZ1JYdHYtYUZkOGNxRDZ0OVRFZDlZbkNqOE1GRHh5dEJSM0w4bWNFLUdIeNIB_gFBVV95cUxNSkRQbHNWNmh3TUJCUzdsY3RZYTl1S01kSW5LRUFTX0tzc0Fva2RhZFpCYW45aHNNN3VBeG9YMy1iY0UySjBNd1cyLUFrdk9YWWZoemlGVEpHYW1LUWVHZW90OVlmN2Vud1NaMlRHb2JSMXI2MVQwTFRicW10alN2Vkc5c3hWQ0tFWmxPTHRTaGlhMXpWRWZ0MFRpTTRnckdTbUttUDNrR0p6VEtsdkt0WDRIdUZPN09hMWg1RGF6NjRYUzhXOUk2R3kxRDdiZ3NYanExcWFobjVxNHQ2NXJZUlN2c1dDbC1DWmVkdF9TVS02UjludFI3SXFLekRfQQ?oc=5",
+"d": 1798404279,
+"to": "Donna trovata morta in casa a Torino, indagine per sospetto femminicidio",
+"so": "",
+"lang": "it",
+"seen": 1798410741
 },
 "ab5f8bd393c2": {
 "id": "ab5f8bd393c2",
@@ -27148,6 +27179,16 @@
 "lang": "en",
 "seen": 1798376544,
 "ac": "scienza"
+},
+"e6a7a6cda53a": {
+"id": "e6a7a6cda53a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT1I1OFRUa0pGWksxVGZ0emxDQTRiMkF3NWxVN3FJSXppeExrYXpqOGdIYUJtS0hXUjhtdmU1STRlNEVlZUNHa3FKY3M0ZFhhNDdya0pIdWlVOU5ycGtSRWFDelNYMjE3WEVPVGk3bnpuQkx6djFjZHh5Uk5GREJUcG5XbkhrOWY5Q1FKcnBCSHJ4VURjdFVibkNJVVFCaXExb0ZsNjU5bjVQQnlxaTZVSlZ1SXFBekRqUmRUbEdOekVoVlBEQmx2Yl80a090cFFEa3ZGT19RWUJ3X252S012R3p2U3BtOHla?oc=5",
+"d": 1798404600,
+"to": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+"so": "",
+"lang": "it",
+"seen": 1798410741
 },
 "e6ad9baa59b0": {
 "id": "e6ad9baa59b0",
