@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798362143,
+  "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 57,
+  "n": 56,
   "ok": true
  },
  "simonw": {
