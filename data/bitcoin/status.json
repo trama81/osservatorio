@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 39,
+  "n": 41,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 79,
+  "n": 78,
   "ok": true
  },
  "cointelegraph": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 45,
+  "n": 44,
   "ok": true
  },
  "fidelity": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 21,
   "ok": true
  },
  "glassnode": {
