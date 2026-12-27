@@ -2629,6 +2629,16 @@
 "seen": 1798110148,
 "ac": "societa"
 },
+"183e55d3f8a5": {
+"id": "183e55d3f8a5",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMWY3STczTVNnclNLT3NLZlNHSkFYUlhuOE5COVJWaV9pNnROVVFjVEpzaTRXVjV3dmppWWU3b2FOQ00tTlhoMnBEeUxGelVkaHNRVmtoUkRabnR5LVdRaUQzLXN6SUJuMTV5OFRVLWQ4dVV1N0MyUWlSVHNDbVRsbVQ4OUpsSXJzQ0M2WFRDX01ZUVA2bHk0RFZIX1hvUDcwWE1YOExjS3h2aVVPZWxMU3dnZkpZN1JYMi0xWmpWNVJQbDJHU0QweGFlang4RTJYcXVGNWdpSFBrNnUtSnNoRVdLdGhxQ19UYXZ6S3V0X0ZZX2PSAfgBQVVfeXFMTmw3Ui1mc1hPMU14Y1Fha0c1blhqa0lCa2x6emQxbk1WR1VCb2dFSDNlSUkzNk41V2VBUkJXUTBUMHNhQklUSTVESTdkZzZwdjFqeXQtalhNRVFIUEZCVmE5Q2lnNjFwYk9TU0w4TVhKa3RsQ0tFMkVkWFRVWkRMT2F3UkRaRHBnVXJzcFdJRkt4ZFY3dU1XQ0E0Si1INkd5dk1LcDBHZU5WOGd3ZVBxX3p4NWhFejFPa000N1FpN1Q1c1BmNEZzMjJ2RHV5WEtGMU5kT2ltWEJhT19vNi1Pd1lnYksyTVFHbHZJcFdfNmg1dTFrcmJyWnM?oc=5",
+"d": 1798121820,
+"to": "Oltre mille persone in una discoteca che può contenerne 245, licenza sospesa",
+"so": "",
+"lang": "it",
+"seen": 1798329742
+},
 "185f41ea3699": {
 "id": "185f41ea3699",
 "s": "hfpapers",
@@ -2661,6 +2671,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "evaluation"
+},
+"189e3baa7483": {
+"id": "189e3baa7483",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDBrXzZwSG8ySjdRc1JQb2FSQVNNR0xrMGk1cTlYbzNRTFdra01PdS1tTW9sZWZRZXZMdjlzV0FOZF9EdWNjOXNUZWVjcmtCRzgyT2NZRnpyc0lJRmluRVhRVC1JME5CZlF0NWxlaG04VTRpMTNrSEpJMTlobmM1VEp0ZDFvazFXVnB3N2FSd29ZeHFsYzlHOEVLSl9YUEdNVWpmcWJLcTBXdGFwMG1SRV9ZeHYyMUZ3X2xIWVBJcWxidEh1M2JEanljUDlrdS11RXVaNlc3QjQzVm5QT2xV0gHkAUFVX3lxTE5UcGxtTTNlZlhvVWFjTVVqd2FKRnpGLXJVYV9lTl9Ca3hWSVJmaDNONkVHd0lBd25vLW50eGZWUlZiSl94OUduOG50N3BZMVhkVHotNG4yS29SU3Y5SXMyUDlKcGJkbC1wOVh6eXhsRmRBVXNSZ2pFOXB1dEt0VWt1NWRLZmQyYm5vMnRsS2NFWUxCS2YtNUpGZkdBUjNGcW9kektmeUhQeEU3dkhCdGJ1R2RMSVpGRHdIRThyZzYzNEwzeHVkY3pWYVlUd0cyWHBaWmRQRGN5NVNTMERja09OSnU1bg?oc=5",
+"d": 1798115340,
+"to": "Nuovo ospedale Teramo, ok all'unanimità del Niv al progetto",
+"so": "",
+"lang": "it",
+"seen": 1798329742
 },
 "189e4ee404da": {
 "id": "189e4ee404da",
@@ -4997,17 +5017,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798203764
-},
-"2d7f8b4f8454": {
-"id": "2d7f8b4f8454",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/video-trainium3",
-"d": 1795737600,
-"to": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "media"
 },
 "2d9ae436e2ed": {
 "id": "2d9ae436e2ed",
@@ -21071,6 +21080,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"c0e7367c6d10": {
+"id": "c0e7367c6d10",
+"s": "hackernews",
+"u": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+"d": 1798296699,
+"to": "The bitter lesson of biology: Compute doesn’t always win",
+"so": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 230 Comments: 262",
+"lang": "en",
+"seen": 1798329742
+},
 "c0efd3bb69fc": {
 "id": "c0efd3bb69fc",
 "s": "openai",
@@ -24410,6 +24429,17 @@
 "lang": "en",
 "seen": 1797708744
 },
+"dface7d065af": {
+"id": "dface7d065af",
+"s": "latentspace",
+"u": "https://latent.space/p/goodfire-2/",
+"d": 1798328660,
+"to": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+"so": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+"lang": "en",
+"seen": 1798329742,
+"ac": "sicurezza"
+},
 "dfbd3266db10": {
 "id": "dfbd3266db10",
 "s": "ansa_tech",
@@ -27663,6 +27693,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"fdd0c2b65654": {
+"id": "fdd0c2b65654",
+"s": "hackernews",
+"u": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+"d": 1798245097,
+"to": "Pill designed to remove radioactive metals well tolerated in first human trial",
+"so": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 226 Comments: 52",
+"lang": "en",
+"seen": 1798329742
 },
 "fddf4668cf4e": {
 "id": "fddf4668cf4e",

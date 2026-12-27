@@ -10533,17 +10533,6 @@
 "lang": "it",
 "seen": 1797593707
 },
-"cd7ff1a92398": {
-"id": "cd7ff1a92398",
-"s": "optech",
-"u": "https://bitcoinops.org/en/newsletters/2026/11/27/",
-"d": 1795737600,
-"to": "Bitcoin Optech Newsletter #433",
-"so": "This week’s newsletter describes a vulnerability affecting older versions of Bitcoin Core, summarizes the disclosure of a denial-of-service vulnerability in Core Lightning, and relays discussion about refreshing the BIP editor team.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "sicurezza"
-},
 "cd8f1bc29ab5": {
 "id": "cd8f1bc29ab5",
 "s": "coindesk",
