@@ -839,6 +839,16 @@
 "lang": "it",
 "seen": 1798029139
 },
+"175758834b07": {
+"id": "175758834b07",
+"s": "quifinanza",
+"u": "https://quifinanza.it/mercato-immobiliare/dove-cercano-casa-italiani-2026/1029055/",
+"d": 1798351226,
+"to": "Dove hanno cercato casa gli italiani nel 2026: le zone più richieste per acquisto e affitto",
+"so": "San Giovanni a Roma guida le ricerche immobiliari per acquisto e affitto. Per le seconde case cresce l’interesse verso il Lago di Garda, mentre appartamenti e terrazzi restano tra le soluzioni più ricercate.",
+"lang": "it",
+"seen": 1798351340
+},
 "17db026a0636": {
 "id": "17db026a0636",
 "s": "ansa_economia",
@@ -2790,6 +2800,16 @@
 "seen": 1797683539,
 "ac": "pensioni"
 },
+"4f9a8af72eb3": {
+"id": "4f9a8af72eb3",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bollo-auto-2027-esenzione-80-kw/1029301/",
+"d": 1798351253,
+"to": "Bollo auto e moto, esenzione strutturale fino a 80 kW e superbollo solo oltre i 200 kW",
+"so": "La legge di bilancio 2027 cancella il bollo auto per i veicoli fino a 80 kW, comprese le ibride. Ecco requisiti, regole per moto e novità sul superbollo.",
+"lang": "it",
+"seen": 1798351340
+},
 "4fa209dfd8b9": {
 "id": "4fa209dfd8b9",
 "s": "fiscooggi",
@@ -3590,6 +3610,22 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"6690b44002e1": {
+"id": "6690b44002e1",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/scadenze-fiscali-28-dicembre-31-dicembre-2026/1028974/",
+"d": 1798351205,
+"to": "Scadenze fiscali dal 28 dicembre al 31 dicembre 2026, tutti i pagamenti e le date",
+"so": "Dal 28 dicembre 2026 al 31 dicembre 2026, il calendario delle scadenze fiscali: tutte le date da segnarsi e i contribuenti coinvolti.",
+"lang": "it",
+"seen": 1798351340,
+"ac": "fisco",
+"ev": {
+"d": "2026-12-28",
+"t": "Scadenze fiscali dal 28 al 31 dicembre 2026",
+"k": "scadenza"
+}
 },
 "670f12dcc938": {
 "id": "670f12dcc938",
@@ -5163,6 +5199,16 @@
 "t": "Pagamento pensione di gennaio 2027",
 "k": "rilascio"
 }
+},
+"91f5096daf56": {
+"id": "91f5096daf56",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/part-time-nullita-tempo-pieno-stipendio-corte-appello-sentenza/1028995/",
+"d": 1798351200,
+"to": "Part-time senza contratto scritto, quando scatta il tempo pieno",
+"so": "Part-time senza prova scritta: la Corte d'appello riconosce il tempo pieno a due dipendenti e condanna l'azienda a pagare oltre 53.000 euro",
+"lang": "it",
+"seen": 1798351340
 },
 "92108571dfba": {
 "id": "92108571dfba",
