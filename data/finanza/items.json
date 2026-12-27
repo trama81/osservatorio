@@ -2273,6 +2273,16 @@
 "seen": 1797841939,
 "ac": "altro"
 },
+"4065b9dcb8ec": {
+"id": "4065b9dcb8ec",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fondazione-fincantieri-pubblica-secondo-volume-della-storia-della-navalmeccanica_f06ec93f-ede4-42b8-830a-0edf7a4c3416.html",
+"d": 1798385752,
+"to": "Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica",
+"so": "Dal primo conflitto mondiale alla crisi del '29 (1914-1932), edito da Laterza",
+"lang": "it",
+"seen": 1798387351
+},
 "40739868d189": {
 "id": "40739868d189",
 "s": "mef",
@@ -4312,6 +4322,22 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "altro"
+},
+"77390e240de1": {
+"id": "77390e240de1",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+"d": 1798386114,
+"to": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+"so": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer",
+"lang": "it",
+"seen": 1798387351,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore della manovra di bilancio",
+"k": "legge"
+}
 },
 "77f0c5b3a905": {
 "id": "77f0c5b3a905",
@@ -8235,6 +8261,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"e21b8d4fc5c3": {
+"id": "e21b8d4fc5c3",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+"d": 1798386191,
+"to": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
+"so": "Alle 17 il termine per la presentazione degli emendamenti",
+"lang": "it",
+"seen": 1798387351
 },
 "e22aad4366a4": {
 "id": "e22aad4366a4",

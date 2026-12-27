@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 46,
+  "n": 48,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 31,
+  "n": 32,
   "ok": true
  },
  "cftc": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 48,
+  "n": 47,
   "ok": true
  },
  "fidelity": {
