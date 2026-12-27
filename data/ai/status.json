@@ -198,10 +198,10 @@
   "ok": false
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798344143,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,
