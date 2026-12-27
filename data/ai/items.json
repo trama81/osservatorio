@@ -4325,6 +4325,17 @@
 "lang": "en",
 "seen": 1797638541
 },
+"2439b5d51133": {
+"id": "2439b5d51133",
+"s": "hackernews",
+"u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+"d": 1798378164,
+"to": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+"so": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 231 Comments: 157",
+"lang": "en",
+"seen": 1798399950,
+"ac": "business"
+},
 "2443fe47d4ad": {
 "id": "2443fe47d4ad",
 "s": "mitnews",
@@ -12827,6 +12838,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"6cf9c8f8296d": {
+"id": "6cf9c8f8296d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNDU5MVJIejBLQ1NBbHV4Z3Fsb3plQ2pmN2IxTUFEVEtSVF9FclBnSFlrc184ZG82a0dJOXFoYVczb3NiUEl5SW9UWTBRWUhPbG1NTG12SkNlckhPZEd3aVNmQmdZVHpnejhIbWwxcGZBellBZ0prbFVwalNHSTY0czVOOVRKX0VQVmFGY3dOX3FacHE4NFdqYWhYdHhhQ2lTeWRuUGUxNUtyRW1weFJMdDR5WW5CVlBjendYRERPbjdTZG1pUTRKOHB2RG4zeFFZTE42V3NJQWRvbFpFVUs4Mkk0Nmh6TTdtNnJhc0xUQmFnWE5QY3p6OWlFdG_SAYICQVVfeXFMT19ydFFQQnVWdFNGbFZpU0tqOWFyaUUtc2VZMmI0VmNTM0xkamNndXR6bTJpNmNHdnJmdndPbFVRUUo4dVlnNzBFaGFEUG9KNDVBVkFFYlU3MTNYOXFNVVNGZ0JpaW5VUjRJTzE5aXpBRlNlQXJ0Rm1Pd19rcktlTVc2aG9KdUYydmZWS0dMeFY1WVpZMU8yVF9MYkcwRlJXWFg1WGpZOXlXNDluOURLbl8tdi1QUzdYaVVUb3kzZFNpcmFRU1R5WGVlMDhiVU0zaVoxOVlBRDB1YjhnaXgwRnhjazZGUl9rcDdQNV96ZmhiMWFBa2JRRl9WODEyeEtrOE13?oc=5",
+"d": 1798397220,
+"to": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
+"so": "",
+"lang": "it",
+"seen": 1798399950
+},
 "6d20bda6020e": {
 "id": "6d20bda6020e",
 "s": "ansa_tech",
@@ -16518,6 +16539,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"8e170930ce66": {
+"id": "8e170930ce66",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+"d": 1798399942,
+"to": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+"so": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+"lang": "en",
+"seen": 1798399950,
+"ac": "sicurezza"
+},
 "8e17a09486b3": {
 "id": "8e17a09486b3",
 "s": "hfpapers",
@@ -18279,6 +18311,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798367543
+},
+"9d0eca2e244b": {
+"id": "9d0eca2e244b",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51073273",
+"d": 1798375719,
+"to": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+"so": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting.",
+"lang": "en",
+"seen": 1798399950
 },
 "9d2088865661": {
 "id": "9d2088865661",
@@ -26233,6 +26275,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798119139
+},
+"df8609354b33": {
+"id": "df8609354b33",
+"s": "hackernews",
+"u": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+"d": 1798383758,
+"to": "Pulling Up the Ladder, Locking Down the Future",
+"so": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 257 Comments: 112",
+"lang": "en",
+"seen": 1798399950
 },
 "dfa0c51f79ed": {
 "id": "dfa0c51f79ed",
