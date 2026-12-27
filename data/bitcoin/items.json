@@ -1591,6 +1591,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"1fe7f8635781": {
+"id": "1fe7f8635781",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1JJLXVkbFk2V0luUTMwTTRSRnJiVnpLVjhia0tvZm42cjRGNER4bGtiUWkyWFhWV2F1Y2Mxb0JTajJQSFh6b2RSRVo2UGozdG5VbVBpSnpjdUR0N3BxQ3FCZVNMZGNMOEdrT1VuV08wdXY5WDJybTd0T0E1U1ppQVlONWdfSGlXOTF1WkxKaXRTZHoyb080RHZZRUppUkt0eGxDLUVlQkFRN0Ri?oc=5",
+"d": 1797894016,
+"to": "Yazio data breach exposes personal data of 26.5 million users",
+"so": "",
+"lang": "en",
+"seen": 1798374746
+},
 "204799bf70ab": {
 "id": "204799bf70ab",
 "s": "theblock",
@@ -6410,6 +6420,16 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"7f045745c219": {
+"id": "7f045745c219",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+"d": 1798373080,
+"to": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+"so": "Lido plans to ask Launchnodes to reimburse stETH holders, who are already earning less as validators sit offline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798374746
 },
 "7fd25eb0b0cb": {
 "id": "7fd25eb0b0cb",
