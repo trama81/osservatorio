@@ -1,21 +1,21 @@
 {
  "aisi": {
-  "down": null,
-  "err": null,
-  "n": 3,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "ansa_tech": {
-  "down": null,
-  "err": null,
-  "n": 100,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "anthropic": {
-  "down": null,
-  "err": null,
-  "n": 97,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "arstechnica": {
   "down": null,
@@ -24,28 +24,28 @@
   "ok": true
  },
  "axios": {
-  "down": null,
-  "err": null,
-  "n": 10,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "darioamodei": {
-  "down": null,
-  "err": null,
-  "n": 1,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 100,
   "ok": true
  },
  "epoch": {
-  "down": null,
-  "err": null,
-  "n": 66,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 404: Not Found; HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "filippo": {
   "down": null,
@@ -96,15 +96,15 @@
   "ok": true
  },
  "ilpost": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -144,10 +144,10 @@
   "ok": false
  },
  "ncsc": {
-  "down": null,
-  "err": null,
-  "n": 5,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "netflix": {
   "down": null,
@@ -168,16 +168,16 @@
   "ok": true
  },
  "pagellapolitica": {
-  "down": null,
-  "err": null,
-  "n": 7,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "politico": {
-  "down": null,
-  "err": null,
-  "n": 55,
-  "ok": true
+  "down": 1798405359,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "simonw": {
   "down": null,
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
