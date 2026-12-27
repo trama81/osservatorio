@@ -146,7 +146,7 @@
  "ncsc": {
   "down": null,
   "err": null,
-  "n": 4,
+  "n": 5,
   "ok": true
  },
  "netflix": {
@@ -192,16 +192,16 @@
   "ok": true
  },
  "yt_aiexplained": {
+  "down": 1798342340,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
+ },
+ "yt_karpathy": {
   "down": null,
   "err": null,
   "n": 15,
   "ok": true
- },
- "yt_karpathy": {
-  "down": 1798340538,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
  },
  "zvi": {
   "down": null,
