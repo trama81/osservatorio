@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 17,
+  "n": 16,
   "ok": true
  },
  "darioamodei": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 1,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 65,
   "ok": true
  },
  "filippo": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798498946,
-  "err": "TimeoutError: The read operation timed out",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "hfblog": {
   "down": null,

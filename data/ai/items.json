@@ -14271,6 +14271,17 @@
 "lang": "it",
 "seen": 1798484541
 },
+"6d30b833ec75": {
+"id": "6d30b833ec75",
+"s": "hackernews",
+"u": "https://github.com/LayoutXML/Umber-Finch-check",
+"d": 1798490216,
+"to": "Check if Claude's trojan ran on your device",
+"so": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 395 Comments: 130",
+"lang": "en",
+"seen": 1798500744,
+"ac": "sicurezza"
+},
 "6d612a289445": {
 "id": "6d612a289445",
 "s": "ilpost",
@@ -19647,6 +19658,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"97331db791ca": {
+"id": "97331db791ca",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WLTFkdTB3NkJXM0RCNVRrVHY2M042WEZHanUtckU4aHF2VzJ2ek5QWmZYeWY2X2stanRwTG9ZbGtLLXpjOTkxWk15Sm5nSXR1NERtMnJUMDdqS1E?oc=5",
+"d": 1797323423,
+"to": "VeriActa",
+"so": "",
+"lang": "en",
+"seen": 1798500744,
+"ac": "modelli"
+},
 "973dc56a0932": {
 "id": "973dc56a0932",
 "s": "ansa_tech",
@@ -23620,6 +23642,17 @@
 "lang": "it",
 "seen": 1798045357
 },
+"b669ebe3e0a2": {
+"id": "b669ebe3e0a2",
+"s": "epoch",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbHBxU2lIOVRUbGdhRGpKQWZwSzE0TUcwQV9ZV2MtcGNTWTVyZ28wY0x5UlhyUGpHeHMyelNGQjhkTE90QUNHbFZQZ2RKQnY0VkNpMUpVNmVkM01la3VmZnhIRnBHeVJiWVluMm1vNUhsbUJ1OTA0S21n?oc=5",
+"d": 1798471262,
+"to": "Benchmark Reviews documentation – External reviews of Epoch benchmarks",
+"so": "",
+"lang": "en",
+"seen": 1798500744,
+"ac": "evaluation"
+},
 "b66e0be6b107": {
 "id": "b66e0be6b107",
 "s": "hfpapers",
@@ -25269,6 +25302,17 @@
 "lang": "it",
 "seen": 1797894138,
 "ac": "policy"
+},
+"c216fceb4fe8": {
+"id": "c216fceb4fe8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FWEZERUlaWWhQQ01YODhjR212MkFKYUwtZWNtV3pVMkV4dkdQd01MLUZtbnpTTmk2c0NqdU1XM0c4MVVBcWFLcDR6dHJWR0lQLUo0VWtoRHdSc25PbmRqaVhfXy1ZWlNKTnBIS092SQ?oc=5",
+"d": 1798193144,
+"to": "Swift LSP",
+"so": "",
+"lang": "en",
+"seen": 1798500744,
+"ac": "strumenti"
 },
 "c226ed6d151d": {
 "id": "c226ed6d151d",
