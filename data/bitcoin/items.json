@@ -6931,6 +6931,16 @@
 "seen": 1797975146,
 "ac": "mercato"
 },
+"84f67aea7c3e": {
+"id": "84f67aea7c3e",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWENSSnFJZUNCbENRS0lDRnNIdktvbjd2SDlCb1dyTFNxaTc1Q0hSQWZWZmx1SmZhbzNUaWV6RE5GeFI5TXZEZ0VQSGtSbHdQQ0dULW5BdG9DcC11QjFWQV91YWZaWERCNHRLa1EzbFZFMlBzUnh5M1FzZnVodmFobUVrMDNuSTNfcEpMMm5FanZPTVY0TGxQOVJFZEZucFBOT3k4TWtHNFB4QQ?oc=5",
+"d": 1798144545,
+"to": "Singapore healthcare data breach impacts 1.1 million people",
+"so": "",
+"lang": "en",
+"seen": 1798430547
+},
 "85146fb91c01": {
 "id": "85146fb91c01",
 "s": "thn",
@@ -12225,6 +12235,17 @@
 "so": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.",
 "lang": "en",
 "seen": 1798014739
+},
+"e5a3b6ba1ec4": {
+"id": "e5a3b6ba1ec4",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798428504,
+"to": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+"so": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+"lang": "en",
+"seen": 1798430547,
+"ac": "mercato"
 },
 "e5adae28d471": {
 "id": "e5adae28d471",
