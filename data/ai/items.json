@@ -137,6 +137,17 @@
 "seen": 1798117341,
 "ac": "sicurezza"
 },
+"00fe3f34e7c0": {
+"id": "00fe3f34e7c0",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GWXFNNkM0UlJsbHVzdFh3dVBKWDd2c21haHZUUnFybUJsR1JlaU1QRkkwaEdGRmpiZG02U0hxa2xOODNrYjBuYTJMaW16LWlDcVBfZVdJdw?oc=5",
+"d": 1797948310,
+"to": "Bruno",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
+},
 "010832f12c45": {
 "id": "010832f12c45",
 "s": "ansa_tech",
@@ -2092,6 +2103,17 @@
 "lang": "en",
 "seen": 1798039943
 },
+"1107c535c7fa": {
+"id": "1107c535c7fa",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ySFZpclQ4V0dWbnhUcTdtN05NREdPaThLNG5fa1cwQzY2ZHhadEFGZHNUU1FKUGU0bDRBYTBMWHFBR1hHUUlpNFppZmluQmNqamppRkthX1l1SWtyRi1sN2tiTG0taFNxNEE?oc=5",
+"d": 1797922970,
+"to": "Rapid7 Platform MCP plugin",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
+},
 "112281aa07ed": {
 "id": "112281aa07ed",
 "s": "anthropic",
@@ -2948,6 +2970,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"174b930821be": {
+"id": "174b930821be",
+"s": "hackernews",
+"u": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+"d": 1798443571,
+"to": "US launches airstrikes on Cuba",
+"so": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 504 Comments: 1489",
+"lang": "en",
+"seen": 1798486341
+},
 "175f3a2452a1": {
 "id": "175f3a2452a1",
 "s": "ansa_tech",
@@ -3010,6 +3042,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "media"
+},
+"17d204cca462": {
+"id": "17d204cca462",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BMEJOVVpDYTVuRkRLTmp1dTZ0WWdSUnRMeWloOU82dnlpOWM1S1F1Ml9fVHNwaU1RUTJ0ZHdYQmRzdHhuMUNoMkItREoxWW5uODROdGZMaGpFd182WkJCWXRJT3pRQQ?oc=5",
+"d": 1798416169,
+"to": "Recruiter BFF",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
 },
 "17e19deb73af": {
 "id": "17e19deb73af",
@@ -7206,6 +7249,17 @@
 "lang": "it",
 "seen": 1798376544
 },
+"386a47e8675a": {
+"id": "386a47e8675a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XNjlabHJDSkRWTk1tZ3FaOVJQRmtMSzBEbUFPYUJEOVBsOXlrU00zTzRfS2J5V1NzMm9iVmdGdktKR1lRM3pTejg0X1Vma3d5SnB5bHBuZmJsMXZ5TV9z?oc=5",
+"d": 1798393567,
+"to": "Just Listed",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
+},
 "38967cf66865": {
 "id": "38967cf66865",
 "s": "ansa_tech",
@@ -8212,6 +8266,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798205566
+},
+"3fc564507c07": {
+"id": "3fc564507c07",
+"s": "hackernews",
+"u": "https://github.com/fournarin/claymation",
+"d": 1798476769,
+"to": "Claymation with Three.js",
+"so": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 281 Comments: 65",
+"lang": "en",
+"seen": 1798486341
 },
 "4004579a9262": {
 "id": "4004579a9262",
@@ -10443,6 +10507,16 @@
 "so": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 345 Comments: 402",
 "lang": "en",
 "seen": 1798142541
+},
+"4fb36155faa1": {
+"id": "4fb36155faa1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcTFTM19PU2dNQzEyZ04tMzh1eG9kOW5YMkY5ellPa0NScmhZSUNGUVpfZC16OG81NDF1LUd5cFpKa0pSNHNBcF9IeVVTdDNObmdwak5xSzBrWTI0TEVVbUhYRkM1Nk1FSTQ1NEtWTm0xSGdQd05DeWtEa1RWN3M3YVZXZUYxTVgyNHpwRkJwb05vTW56eEpISzhsX2czMHlUMGRrSDFsZkl4UVo4RHAySWp5UlRKWGc3eW5ROTIxdUd5ZVRSaVo2YW9mRV8xakUwaXZYNVRQMmZFa0wyZmpOd2VIMnlVVC1PQ0tHOHZzdmRYU2JhTzZ6Mm9uWdIBgAJBVV95cUxPQm1WOTRXTlZfM2tPWk1HNDRsdlRpcDhYNTVqZHdnYXBDTDFYbUtTRTNuU2k3dHNEYTgwUWNMdlE3YXJJNnhfbmxiV0VuLUg0Q19OdU5wNk5NZElLcHFZN20wZno2dnRDdkZSRG5jbGlHTExCTFNjbDMxQjZ0eG54SlVFaWFHSzhHX0RFZFQxZm1QT29lRGoxX0x4MDFoMXZmZVhkN1FLNFlKdENkN3NGaDhLMGlud3pob0t3eG1VTmhPVDktWFc0M3BVMnUtVEFNMkpSbTFmMm9pQ1BvNkFxR3B4RUZHSjVBYnFfV2JPVG1HaUhBRHRJQXh6M2lHRlZ1?oc=5",
+"d": 1798482720,
+"to": "Italiano a Cuba, 'gli attacchi hanno rotto una finta normalità'",
+"so": "",
+"lang": "it",
+"seen": 1798486341
 },
 "4fc6bab84b76": {
 "id": "4fc6bab84b76",
@@ -12958,6 +13032,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798367543
+},
+"6449750fe323": {
+"id": "6449750fe323",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10cTNRdkJKc3NqN0gxekVza3lkMmxGeUIwWkZpY2dPTV9jOVB2XzJDZnB2cFQ2TkM2bXRaTHZMOGd3OVVBQWJNZndaVG90WTEzYmI4VjlHZlVoVXQ4MWUwRw?oc=5",
+"d": 1798004000,
+"to": "Auxi",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
 },
 "644fdcddd5fe": {
 "id": "644fdcddd5fe",
@@ -18611,6 +18696,17 @@
 "seen": 1797966143,
 "ac": "evaluation"
 },
+"9223d73e9ea1": {
+"id": "9223d73e9ea1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DdmZSU1Y0S1VPVVVfU0lwOWRnSVUyQTBTcVU5UkxrOVpsaDhxRlNDQ0FzVXBaZlc2VHZLSkEzRHlyNFhiNFpVdHJwaXQ4Y3UxWHBBcEJZNmF1R0t3SFNNcGNR?oc=5",
+"d": 1798393839,
+"to": "Sight Reading",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
+},
 "92292f7ab629": {
 "id": "92292f7ab629",
 "s": "guardian",
@@ -22205,6 +22301,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"ae3d52b7150b": {
+"id": "ae3d52b7150b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BMWNTM3gwZFh6RlVDLVNibW1aS3diWUhmcnZ0S3hPMFFmNW5qRGNtaUE0MmZrVVpGUV9UdnJxWV9QNEx1Z1lTQ0dkTkFkWDM1cnFCc2Rn?oc=5",
+"d": 1798436856,
+"to": "Turf",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
+},
 "ae51f3f7f2b9": {
 "id": "ae51f3f7f2b9",
 "s": "ansa_tech",
@@ -23059,6 +23166,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b4d046b7f81b": {
+"id": "b4d046b7f81b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IT3B1b2RIQ3JLSFRoZ3E4bDNtUmx0QUZwMFZiMktCT0Fud3FBLTZ0QkJ3UUlsSm5yaFN2dGtHUXplWGFDWG9UZEVyMFBPb0tXMGhYaGhwZHY?oc=5",
+"d": 1797380898,
+"to": "Motley",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
 },
 "b4d4a4eae78e": {
 "id": "b4d4a4eae78e",
@@ -26798,6 +26916,17 @@
 "lang": "en",
 "seen": 1797612445,
 "ac": "modelli"
+},
+"d0fc56c7d32d": {
+"id": "d0fc56c7d32d",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WQzljcDBid0RVTjJ4VzNwQ0ZsTm5LbHNtWjlPcjRETDljbTNLOVZhcDMycWdqTk93dmtteXU2aGNCeUUyR0ctdERBQ3pyY0tvdzh2QThBV3hkZFJtN3JpYnVNRWFCM0E?oc=5",
+"d": 1798070705,
+"to": "MSApps Python LSP",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
 },
 "d105611e904f": {
 "id": "d105611e904f",
@@ -30777,6 +30906,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"f100a8438cd0": {
+"id": "f100a8438cd0",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14MjJ6eUJZMlBTOVNFVDI1alQ3cTVKd1o2dDI0bXJQTE1KbWRTU0NnSHVUNUJKUERTSWRpbnh5bG9kdmppR3pNZ24xQ09QXzBCcGdQdGljSHdQb3JhLTg2ekNn?oc=5",
+"d": 1798415262,
+"to": "Unpaid Intern",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
+},
 "f1097f293c23": {
 "id": "f1097f293c23",
 "s": "hfpapers",
@@ -30850,6 +30990,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798115543
+},
+"f1bf118bd794": {
+"id": "f1bf118bd794",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdWZNR0hFTy1YNERhUjRCSF9QbG5HWUg5eGNjTDJ0bkVkWmZiMkJTSmVSNEw4N3BWdjBhRUhwRUppdlJoVFZocjRwcXU0eUdsN0hUQXpFSHhPbHR3N1FLUy12X0M1c1U?oc=5",
+"d": 1798154593,
+"to": "myiDecide Builder",
+"so": "",
+"lang": "en",
+"seen": 1798486341,
+"ac": "strumenti"
 },
 "f1f71e3760ac": {
 "id": "f1f71e3760ac",
