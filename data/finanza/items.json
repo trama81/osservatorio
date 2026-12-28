@@ -499,6 +499,17 @@
 "seen": 1798241563,
 "ac": "fisco"
 },
+"0e1a11cadb4a": {
+"id": "0e1a11cadb4a",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnlsOXo5RmtBZV9vMF93R2dVZno0RFZFRjlPUmI2MTd2dmFyamU3UFlCVklDYUhPcWRtWlNNdVZfZlk5Y2haRWhLeFlUT3MzRzJuenQwYWNKZktNaUdjT1REWThEblNRemNJNkFCa0Z0M2dCWmVReW84WURQSzhlZFRWeGJPQ0U?oc=5",
+"d": 1798421697,
+"to": "ENAV SPA Capitale Sociale",
+"so": "",
+"lang": "it",
+"seen": 1798452144,
+"ac": "fisco"
+},
 "0e2c23b08fca": {
 "id": "0e2c23b08fca",
 "s": "quifinanza",
@@ -1869,6 +1880,17 @@
 "lang": "it",
 "seen": 1797777646,
 "ac": "risparmio"
+},
+"34f98b587df9": {
+"id": "34f98b587df9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/intesa-sanpaolo-con-elite-di-euronext-per-la-crescita-delle-imprese_1bac4a4d-6692-410d-aa16-bd2f06e902f3.html",
+"d": 1798451298,
+"to": "Intesa Sanpaolo con Elite di Euronext per la crescita delle imprese",
+"so": "Nel 2026 nella lounge della banca in 45 tra Pmi e startup",
+"lang": "it",
+"seen": 1798452144,
+"ac": "investimenti"
 },
 "35558b43cde4": {
 "id": "35558b43cde4",
@@ -3720,6 +3742,16 @@
 "so": "Giugni, 'Aree marine protette e biodiversità restano fuori'",
 "lang": "it",
 "seen": 1797949942
+},
+"62877cb1f6d7": {
+"id": "62877cb1f6d7",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Acquisizione-di-una-soluzione-di-Data-Governance-per-la-piattaforma-Acquisti-in-rete-ID-2959-CIG-Lotto-1-BE77FD1E09/",
+"d": 1798450906,
+"to": "Acquisizione di una soluzione di Data Governance per la piattaforma Acquisti in rete – ID 2959 [CIG: Lotto 1 BE77FD1E09]",
+"so": "",
+"lang": "it",
+"seen": 1798452144
 },
 "62d52a6b6a42": {
 "id": "62d52a6b6a42",
@@ -8484,6 +8516,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"dc8356813b5f": {
+"id": "dc8356813b5f",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/depressione-mobbing-lavoro-risarcimento-inail-cassazione-sentenza/1029088/",
+"d": 1798451223,
+"to": "Depressione per colpa del lavoro, quando spetta il risarcimento Inail",
+"so": "Depressione da mobbing: la Cassazione distingue quando spetta l'indennizzo Inail e quali obblighi di tutela restano a carico delle aziende",
+"lang": "it",
+"seen": 1798452144
 },
 "dd7a6031bf2c": {
 "id": "dd7a6031bf2c",
