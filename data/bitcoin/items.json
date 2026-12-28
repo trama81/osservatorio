@@ -4998,6 +4998,16 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"586e6b05ca49": {
+"id": "586e6b05ca49",
+"s": "decrypt",
+"u": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+"d": 1798495921,
+"to": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+"so": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
+"lang": "en",
+"seen": 1798497156
+},
 "58b0bc072e70": {
 "id": "58b0bc072e70",
 "s": "theblock",

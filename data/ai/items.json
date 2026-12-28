@@ -1,4 +1,15 @@
 {
+"000de5001aca": {
+"id": "000de5001aca",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jdktiNFJzbkptWWhmWU4wTU56NWpiMldiOW5LMHQ4cDg3NUxOc2xSVjlMR3Z4OWkxRFowOGdHY3pDd1RNMkVuMk8xZ0Y5V3hsbGwwSUJYU2c0SmxfZHc?oc=5",
+"d": 1797855135,
+"to": "Blockworks",
+"so": "",
+"lang": "en",
+"seen": 1798497156,
+"ac": "altro"
+},
 "002418f5c047": {
 "id": "002418f5c047",
 "s": "epoch",
@@ -9112,6 +9123,17 @@
 "lang": "it",
 "seen": 1798455753
 },
+"4534ed39f70b": {
+"id": "4534ed39f70b",
+"s": "hackernews",
+"u": "https://de-claude.net/",
+"d": 1798490167,
+"to": "Time to DeClaude",
+"so": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 430 Comments: 78",
+"lang": "en",
+"seen": 1798497156,
+"ac": "societa"
+},
 "453be73e1ecc": {
 "id": "453be73e1ecc",
 "s": "hfpapers",
@@ -14710,6 +14732,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798216365
+},
+"7040a22b57de": {
+"id": "7040a22b57de",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04eE1MT2l4MUV3TTBkUlFtYnlqS1JZbEhsWFNPV0lVVGlYQUpEdjB2OWF5aUlMSkpFQktFN200VS1uQUw4MTlscUlYWExqRGo2c29OTWlSWVRtQQ?oc=5",
+"d": 1798099200,
+"to": "Bondery",
+"so": "",
+"lang": "en",
+"seen": 1798497156,
+"ac": "altro"
 },
 "704453f54db2": {
 "id": "704453f54db2",
@@ -21372,6 +21405,17 @@
 "seen": 1797676337,
 "ac": "evaluation"
 },
+"a5afb46d3620": {
+"id": "a5afb46d3620",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+"d": 1798497028,
+"to": "AI’s gift to workers in 2027 could be more security holes to patch",
+"so": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+"lang": "en",
+"seen": 1798497156,
+"ac": "societa"
+},
 "a5ca2d94d740": {
 "id": "a5ca2d94d740",
 "s": "nature",
@@ -23419,6 +23463,16 @@
 "so": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 273 Comments: 171",
 "lang": "en",
 "seen": 1798225345
+},
+"b558230ee69f": {
+"id": "b558230ee69f",
+"s": "hackernews",
+"u": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+"d": 1798488985,
+"to": "Linux man-pages are no longer maintained due to lack of funding",
+"so": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 315 Comments: 144",
+"lang": "en",
+"seen": 1798497156
 },
 "b5648863c5c6": {
 "id": "b5648863c5c6",
@@ -31932,6 +31986,16 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"f6b0436ac905": {
+"id": "f6b0436ac905",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsT1V5d2hEVEpieU9pQ0N6N0syRTBXeXZoOEZMdDdCN1c3RWhieTJUZWRYOUNVSUlUclg4c2VOLUpIUnYzOVNaNm1EVUtCT3U0OHZacXNYQUU4STZQS1RBV0xjNnk0cUxHU0l4VHNITmVod2s?oc=5",
+"d": 1798475287,
+"to": "Exclusive: Hate crimes jump in multiple categories in 2026",
+"so": "",
+"lang": "en",
+"seen": 1798497156
+},
 "f6b3d36cef43": {
 "id": "f6b3d36cef43",
 "s": "ansa_tech",
@@ -32033,6 +32097,17 @@
 "lang": "en",
 "seen": 1797861738,
 "ac": "sicurezza"
+},
+"f793d52a3745": {
+"id": "f793d52a3745",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LaW5sX25ZLUJqVnBabjdDX2ZfMEktb3ozdllPSGNkVHJQNXp0S3dWLW9XaG0yQVVBc2NhMk1nbWVwcDZZLVRjQUdiNDVOZDI2VkVlenlZYUFNMWw5Yjc1N1Q3NVRubHV2RFNjdlRR?oc=5",
+"d": 1798496549,
+"to": "Claude Workshop, Level 2: From Tasks to Projects",
+"so": "",
+"lang": "en",
+"seen": 1798497156,
+"ac": "prodotti"
 },
 "f7bfe5350e60": {
 "id": "f7bfe5350e60",
