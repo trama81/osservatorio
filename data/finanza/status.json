@@ -2,13 +2,13 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 44,
+  "n": 45,
   "ok": true
  },
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 8,
   "ok": true
  },
  "consob": {

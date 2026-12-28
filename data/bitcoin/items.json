@@ -10080,6 +10080,17 @@
 "k": "scadenza"
 }
 },
+"b5d43ca9f4e9": {
+"id": "b5d43ca9f4e9",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQc2xQckNZUXVuektnVVRIU0xya3JMLThYNVduLU9kWnJtdVFnZF9FQk8zb1RRNk5yUTZVQlMtSmZZUmk5SVdfNzYwUnlsWEI1N0JZSDREeFRfQ3k2ajJ3?oc=5",
+"d": 1798477039,
+"to": "Ronnie Mdawida",
+"so": "",
+"lang": "en",
+"seen": 1798479143,
+"ac": "altro"
+},
 "b6064c793f3d": {
 "id": "b6064c793f3d",
 "s": "cointelegraph",
@@ -12805,6 +12816,17 @@
 "lang": "en",
 "seen": 1798466544
 },
+"e43ec6cf4b9a": {
+"id": "e43ec6cf4b9a",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197723/guardian-critica-bitcoin-ciclo/",
+"d": 1798478220,
+"to": "Bitcoin alla ricerca di nuovo carburante: il Guardian apre il dibattito sul 2027",
+"so": "Debito pubblico, crisi geopolitiche e incertezza globale non sono bastati. Per il giornale britannico serve nuovo carburante. L'articolo Bitcoin alla ricerca di nuovo carburante: il Guardian apre il dibattito sul 2027 proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798479143,
+"ac": "macro"
+},
 "e4e53587c096": {
 "id": "e4e53587c096",
 "s": "cryptoslate",
@@ -14051,6 +14073,16 @@
 "so": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.",
 "lang": "en",
 "seen": 1798030941
+},
+"f868e750df49": {
+"id": "f868e750df49",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ09oNkNwSGxySEh5WlJLc3hDNG95eUtqeDhyR2M3WXg1eTB1UlpyTGtlYUZZRjBaQTQ5TFo5eElxcVpIR3Q0MHZYNy12dndhV0hzVW55VWpLU0drbFd3TzhXRVdJMk5MWkg5WXpsdnpDdXFhdk1UcVEwa0hZQWV6QXplSlFrTF9QYkd1QjRtWWlqNkZ2SzcwUS12QWkxYmc?oc=5",
+"d": 1798477339,
+"to": "Stablecoin Payments Shouldn't Need a Three-Vendor Stack",
+"so": "",
+"lang": "en",
+"seen": 1798479143
 },
 "f86ae3236a7c": {
 "id": "f86ae3236a7c",
