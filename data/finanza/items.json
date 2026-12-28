@@ -951,6 +951,16 @@
 "seen": 1797681748,
 "ac": "macro"
 },
+"1bc081d91a26": {
+"id": "1bc081d91a26",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-europa-contrastata-in-apertura-parigi-011-francoforte-014_63c6c79e-509d-4bb4-af5b-113594b58e2d.html",
+"d": 1798445754,
+"to": "Borsa: Europa contrastata in apertura, Parigi -0,11%, Francoforte +0,14%",
+"so": "Lonmdra chiusa per festività, fiacca Madrid (-0,08%)",
+"lang": "it",
+"seen": 1798446744
+},
 "1bcdbabf8bee": {
 "id": "1bcdbabf8bee",
 "s": "inps",
@@ -1021,6 +1031,16 @@
 "so": "Vendite su Stm e Technoprobe, male Bff, corre la Juventus",
 "lang": "it",
 "seen": 1797958950
+},
+"1d7fa8f2a89d": {
+"id": "1d7fa8f2a89d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-si-orienta-al-rialzo-025-bene-stellantis-giu-nexi_61793aa5-9a86-4eec-97a8-6e33e5341ed0.html",
+"d": 1798445906,
+"to": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi",
+"so": "Sale anche Eni, banche in ordine sparso, tiene Prysmian dopo acquisizione",
+"lang": "it",
+"seen": 1798446744
 },
 "1df8215cd727": {
 "id": "1df8215cd727",
@@ -1409,6 +1429,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"26bc709a4cde": {
+"id": "26bc709a4cde",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-asia-debole-future-contrastati-dopo-lattacco-usa-a-cuba_d0a88e65-5618-41a4-b6b6-c41aecdaa70d.html",
+"d": 1798445055,
+"to": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba",
+"so": "Tokyo cede lo 0,49%, Hong Kong, ancora aperta, l'1,54%, chiuse Sidney e Londra",
+"lang": "it",
+"seen": 1798446744
 },
 "26cae9a4cf6e": {
 "id": "26cae9a4cf6e",
@@ -3507,6 +3537,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "reddito"
+},
+"5f8a475d2f52": {
+"id": "5f8a475d2f52",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-apre-poco-mossa-003_d70429b4-f32b-4165-af29-958bb2757dc5.html",
+"d": 1798445161,
+"to": "Borsa: Milano apre poco mossa, +0,03%",
+"so": "Indice Ftse Mib a 51.208 punti",
+"lang": "it",
+"seen": 1798446744
 },
 "5fb10cb586a1": {
 "id": "5fb10cb586a1",
@@ -5902,6 +5942,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798036345
+},
+"a033d03e26a5": {
+"id": "a033d03e26a5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/corte-conti-nel-2023-25-migliorati-equilibri-finanziari-enti-locali_e662d1f4-d89f-45f5-8f44-6c44a193a2ef.html",
+"d": 1798445039,
+"to": "Corte Conti, nel 2023-25 migliorati equilibri finanziari enti locali",
+"so": "Magistratura contabile, sale capacità riscossione e crescono investimenti",
+"lang": "it",
+"seen": 1798446744,
+"ac": "fisco"
 },
 "a0d3aabba9a1": {
 "id": "a0d3aabba9a1",
@@ -8418,6 +8469,16 @@
 "lang": "it",
 "seen": 1797890539,
 "ac": "pensioni"
+},
+"e23592362139": {
+"id": "e23592362139",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/mimit-prezzi-carburanti-poco-mossi-benzina-self-a-1865-euro_a3cdb508-f83c-4ba8-ab93-02e3b6516eaa.html",
+"d": 1798445724,
+"to": "Mimit, prezzi carburanti poco mossi, benzina self a 1,865 euro",
+"so": "Gasolio venduto in media a 2,122 euro",
+"lang": "it",
+"seen": 1798446744
 },
 "e24ed2d3ef66": {
 "id": "e24ed2d3ef66",

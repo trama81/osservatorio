@@ -3504,6 +3504,16 @@
 "seen": 1798378361,
 "ac": "etf"
 },
+"425ccd75d68b": {
+"id": "425ccd75d68b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
+"d": 1798446028,
+"to": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
+"so": "Strategy’s 3.8 years of coverage measures interest and dividends. The first repayment option alone could absorb nearly all its flexible cash. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798446744
+},
 "42629f96d5a3": {
 "id": "42629f96d5a3",
 "s": "bitcoindev",
@@ -12724,6 +12734,16 @@
 "so": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.",
 "lang": "en",
 "seen": 1798439548
+},
+"ec1141ae0057": {
+"id": "ec1141ae0057",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/11242/previsioni-binance-coin/",
+"d": 1798445846,
+"to": "Previsioni Binance Coin (BNB): Proiezioni prezzi 2027/2030",
+"so": "La scheda previsionale su Binance Coin mette a confronto gli scenari di prezzo ribassista, base e rialzista, con supporti e resistenze da seguire. L'articolo Previsioni Binance Coin (BNB): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798446744
 },
 "ec487f274288": {
 "id": "ec487f274288",
