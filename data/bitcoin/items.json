@@ -6940,6 +6940,16 @@
 "seen": 1798432347,
 "ac": "macro"
 },
+"7da8ce1baf3a": {
+"id": "7da8ce1baf3a",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+"d": 1798483516,
+"to": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+"so": "",
+"lang": "en",
+"seen": 1798484541
+},
 "7df030751b5e": {
 "id": "7df030751b5e",
 "s": "thn",
@@ -9367,6 +9377,16 @@
 "lang": "it",
 "seen": 1798032738
 },
+"a7ba8a4f4ac4": {
+"id": "a7ba8a4f4ac4",
+"s": "decrypt",
+"u": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+"d": 1798484190,
+"to": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+"so": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
+"lang": "en",
+"seen": 1798484541
+},
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
 "s": "coindesk",
@@ -9449,6 +9469,16 @@
 "lang": "en",
 "seen": 1797635855,
 "ac": "mercato"
+},
+"a943aed31b70": {
+"id": "a943aed31b70",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197737/haseeb-qureshi-previsioni-bitcoin/",
+"d": 1798483620,
+"to": "Bitcoin a 80.000$ e “guerra civile” sui BTC di Satoshi: le previsioni di Dragonfly per il 2027",
+"so": "Haseeb Qureshi prevede un anno ideologicamente difficile per Bitcoin, con le altcoin protagoniste. L'articolo Bitcoin a 80.000$ e “guerra civile” sui BTC di Satoshi: le previsioni di Dragonfly per il 2027 proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798484541
 },
 "a9b4f9b5bcd5": {
 "id": "a9b4f9b5bcd5",
@@ -11149,6 +11179,17 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
+},
+"c6a31606b7aa": {
+"id": "c6a31606b7aa",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
+"d": 1798484449,
+"to": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
+"so": "Two December cuts lowered the subsidy-only electricity threshold by about $7,400 for a standard Antminer S21 paying six cents per kilowatt-hour. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798484541,
+"ac": "mining"
 },
 "c6b519c4bcbb": {
 "id": "c6b519c4bcbb",
