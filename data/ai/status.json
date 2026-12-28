@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 62,
+  "n": 65,
   "ok": true
  },
  "filippo": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 54,
+  "n": 53,
   "ok": true
  },
  "simonw": {
@@ -198,10 +198,10 @@
   "ok": true
  },
  "yt_karpathy": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798426941,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "zvi": {
   "down": null,
