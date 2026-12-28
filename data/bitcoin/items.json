@@ -7702,6 +7702,17 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"93fc88218d6b": {
+"id": "93fc88218d6b",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
+"d": 1798416721,
+"to": "[BIP Draft] P2MR fields for PSBT",
+"so": "BIP 360 doesn’t say how a PSBT carries a P2MR input or output, so I started a draft BIP for that: bip-p2mr-psbt.mediawiki . It only has the fields and the rationale so far. It adds two input fields, and , and reuses BIP 371 for the derivations of X-only keys and for the output tree.",
+"lang": "en",
+"seen": 1798417943,
+"ac": "protocollo"
+},
 "940c93a27412": {
 "id": "940c93a27412",
 "s": "theblock",
