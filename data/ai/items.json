@@ -11437,6 +11437,16 @@
 "seen": 1798149745,
 "ac": "societa"
 },
+"5fc071eb9060": {
+"id": "5fc071eb9060",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRUFsUEc3a21qWFJBbkE2b1JtRUgyUEhSZVV1T0p4ZlpUVUp6UWJISU9LLUJUb0tWdlVYMFRzQjFLaW5NOWJsamJZdEZIRlRrSU5YQXQyVHNoS1A2dW0zOHZhdFNyWVVub3U0cUFMTTc2ak5OdzhuaGowUEpwMV9rWVFxQVZTQ045aTExaF9GZWR4QnhQLXFNcjAwZDhkZjhHRDRTSVlRMkwzQ214enBXRUJSanhSaWVSRnFEMTNrNUhNRDNJTnM4c2h1M1hDQ2JPVkVWYVg1dV9qTTFRRWs00gHkAUFVX3lxTE9zbFpPQVl2Wnd2ZVQ2R0xrNFBtSk5EckF2VHZqckJ6bmNKci1jYlJDczNUODF1ZHBjUkJBQnI5cFQ4b0ZmNVktNkIzNUlKd3VlSTdxZlBMOGdYZ3BENENpeEpiUTBwLVBUaE5sM1dkVmZSM01IYlJGVWdscDIwZEIzdHRFU2V2dHRPUzh5VFI0NmVsWFlHSS1sbEZsTFhWUTBkTHdERDZSTWhxOHpRZEFDM01fSTBVcWNFMUgwb1NNVWtVWEQ4OGRkdXJPMklmb3dLbTcwX09DcFJPWkMwaUJzT1kwZg?oc=5",
+"d": 1798413720,
+"to": "Femminicidio a Torino, il marito si consegna alla polizia",
+"so": "",
+"lang": "it",
+"seen": 1798416142
+},
 "602f2a66bd06": {
 "id": "602f2a66bd06",
 "s": "ansa_tech",
@@ -16734,17 +16744,6 @@
 "lang": "en",
 "seen": 1797642141,
 "ac": "strumenti"
-},
-"8e49ed977203": {
-"id": "8e49ed977203",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/agent-evals-on-the-hub",
-"d": 1795824000,
-"to": "Evaluating agents entirely on the Hub",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "evaluation"
 },
 "8e76d0bb9b04": {
 "id": "8e76d0bb9b04",
