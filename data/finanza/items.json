@@ -3047,6 +3047,16 @@
 "seen": 1798412541,
 "ac": "banche"
 },
+"4e630537e8de": {
+"id": "4e630537e8de",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/scambi-italiani-con-cuba-ai-minimi-ma-i-sigari-resistono_3ffc0dbc-e577-4527-93a0-fca3731a2e2f.html",
+"d": 1798463322,
+"to": "Scambi italiani con Cuba ai minimi, ma i sigari resistono",
+"so": "Azzerate le importazioni in Italia di petrolio, prodotti minerari e di prodotti alimentari",
+"lang": "it",
+"seen": 1798464745
+},
 "4ee439c0ffd8": {
 "id": "4ee439c0ffd8",
 "s": "ansa_economia",
@@ -3313,6 +3323,16 @@
 "so": "Il provvedimento in vigore da domani, mercoledì nuovo controllo",
 "lang": "it",
 "seen": 1798461141
+},
+"54e8f83bc8b7": {
+"id": "54e8f83bc8b7",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBEcG5teElLTHpUMDNiMmhvcENDeGlicmtnS2ttRXJvYVhxZ29TSGNFLWk4SEw0UVV0cXJvRVVhYWJJdjExQU9fYzU4UXQyMHdiMU9WbDVfN3RoTVpLcHlLM1ZaNW04c0tRbzRlaXRKQTVVXy1rTkRwLU56QWc1cjMwMTloV0pac3pxanFsTURRNldpODNCeQ?oc=5",
+"d": 1798459210,
+"to": "Nella Gazzetta della Vigilia di Natale, indici Istat e cambi",
+"so": "",
+"lang": "it",
+"seen": 1798464745
 },
 "55393437d50a": {
 "id": "55393437d50a",
@@ -10134,5 +10154,15 @@
 "so": "Dal 1 dicembre 2026 al 31 maggio 2027",
 "lang": "it",
 "seen": 1797847342
+},
+"ffb18cecaec2": {
+"id": "ffb18cecaec2",
+"s": "quifinanza",
+"u": "https://quifinanza.it/sport-economy/kimi-antonelli-costo-superlicenza-f1-2027/1029468/",
+"d": 1798464281,
+"to": "Kimi Antonelli, perché la sua patente di Formula 1 costa più di un milione di euro",
+"so": "Quanto costa la Superlicenza di Kimi Antonelli per il Mondiale di Formula 1 del 2027, come si calcola la cifra e chi paga il rinnovo alla FIA",
+"lang": "it",
+"seen": 1798464745
 }
 }
