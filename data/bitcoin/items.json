@@ -2141,6 +2141,16 @@
 "seen": 1798054340,
 "ac": "macro"
 },
+"267d60bcf346": {
+"id": "267d60bcf346",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmRURkxib1JuaUNxRUZxMzQydFladFVoVjJoUEZ4b1QzT0FXdndWcGZVU1JJRW04bzViYl9OT2lXMFhOUW1vQTAzTnVWMTRGVTFaQ3Ztc2o1bHhoa251aUc3RVZkOTlhd0NqYWd4SEhlVW1URWVTbG45UkRDOFg2SDhwZmVhU3hDcDZfcnVsVlA2ckxXdGNHQWpqT1VsSHFsWHRob2pRR0JwV29XUjB4cjRTMG5CTzVfWlZiUDdHS0w?oc=5",
+"d": 1798453249,
+"to": "ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare",
+"so": "",
+"lang": "en",
+"seen": 1798453943
+},
 "26bf23420961": {
 "id": "26bf23420961",
 "s": "btcmag",
@@ -6268,6 +6278,16 @@
 "seen": 1797593707,
 "ac": "altro"
 },
+"779df341b791": {
+"id": "779df341b791",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798452134,
+"to": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+"so": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+"lang": "en",
+"seen": 1798453943
+},
 "77b5b945903b": {
 "id": "77b5b945903b",
 "s": "cryptoslate",
@@ -9720,6 +9740,22 @@
 "lang": "en",
 "seen": 1797598845,
 "ac": "mercato"
+},
+"b59cffd1967e": {
+"id": "b59cffd1967e",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197662/freedom-visa-bitcoin-stop/",
+"d": 1798453020,
+"to": "El Salvador verso lo stop ai Freedom Visa legati a Bitcoin? Meno di 10 passaporti nella fase iniziale",
+"so": "Il programma potrebbe chiudere entro fine dicembre. A rivelarlo è un report della Commissione europea. L'articolo El Salvador verso lo stop ai Freedom Visa legati a Bitcoin? Meno di 10 passaporti nella fase iniziale proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798453943,
+"ac": "adozione",
+"ev": {
+"d": "2026-12",
+"t": "Possibile chiusura programma Freedom Visa El Salvador",
+"k": "scadenza"
+}
 },
 "b6064c793f3d": {
 "id": "b6064c793f3d",

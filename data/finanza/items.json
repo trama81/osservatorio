@@ -2711,6 +2711,16 @@
 "lang": "it",
 "seen": 1797903142
 },
+"473436f887dd": {
+"id": "473436f887dd",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Procedura-aperta-per-la-conclusione-di-un-Accordo-Quadro-ai-sensi-dellart.-59-comma-4-lett.-a-del-D.Lgs.-n.-36-2023-avente-ad-oggetto-laffidamento-dei-servizi-di-gestione-delle-trasferte-di-lavoro-per-le-Pubbliche-Amministrazioni-ID-SIGEF-3017-CIG-Lo/",
+"d": 1798452358,
+"to": "Procedura aperta per la conclusione di un Accordo Quadro ai sensi dell’art. 59, comma 4 lett. a), del D.Lgs. n. 36/2023, avente ad oggetto l’affidamento dei servizi di gestione delle trasferte di lavoro per le Pubbliche Amministrazioni - ID SIGEF 3017 [CIG: Lotto 1 BE75901699]",
+"so": "",
+"lang": "it",
+"seen": 1798453943
+},
 "474adce597b8": {
 "id": "474adce597b8",
 "s": "quifinanza",
@@ -4018,6 +4028,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "macro"
+},
+"6bf2bc5abf83": {
+"id": "6bf2bc5abf83",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajRfdm43MGJldXotYi0yaW4tVGdYVFpsZ0JDQWpqNXkwdng0T1hqNmlwUDR3TTcxd1UyTVNURzY1a2s2Z1dqeTBDRHlBdWdRRlpGQkhSLTZYVk9VUEpuTnBWRVFsMV9UdFo1VlV4R1FOcXlaeS1FbGQtZ21jTnk5VVNyVW41Qk9FZlBlVGhqRlhlN3A0a19XU2dBVmo5MFNPUDhLdHV6LWlBN2ZtUHdv?oc=5",
+"d": 1798453393,
+"to": "Fattura reperita presso il cliente traccia della contabilità occultata",
+"so": "",
+"lang": "it",
+"seen": 1798453943
 },
 "6c2685d25187": {
 "id": "6c2685d25187",
@@ -5517,6 +5537,16 @@
 "so": "Secondo accordo Praru in Italia tra Regione Sardegna e Demanio dopo quello di Bagnoli",
 "lang": "it",
 "seen": 1797681748
+},
+"8f1ecfe0a863": {
+"id": "8f1ecfe0a863",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-si-conferma-in-rialzo-025-sale-cucinelli-cede-nexi_248f5965-f17a-4fca-ba83-64c5303ecedf.html",
+"d": 1798452451,
+"to": "Borsa: Milano si conferma in rialzo (+0,25%), sale Cucinelli, cede Nexi",
+"so": "Acquisti anche su Stellantis, Eni e Leonardo, cedono Technoprobe ed Stm",
+"lang": "it",
+"seen": 1798453943
 },
 "8f74a4d76cc5": {
 "id": "8f74a4d76cc5",
