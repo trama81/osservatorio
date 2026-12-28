@@ -2093,6 +2093,16 @@
 "lang": "it",
 "seen": 1798455753
 },
+"10d1112b02bc": {
+"id": "10d1112b02bc",
+"s": "hackernews",
+"u": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+"d": 1798472605,
+"to": "Magic the Gathering and D&D staff have unionized",
+"so": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 251 Comments: 101",
+"lang": "en",
+"seen": 1798489963
+},
 "10e56e1a61e7": {
 "id": "10e56e1a61e7",
 "s": "politico",
@@ -5774,6 +5784,17 @@
 "lang": "it",
 "seen": 1798282940
 },
+"2b28a0c337ab": {
+"id": "2b28a0c337ab",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40S09VaU5icVBfMk41TlowalJWbHJ1ck1OY0lSWEljM0ZpWE9McVdMRUIwRHZ5R0hUY08wWGJ0ZlMtZTR3N3ZaTEhrODd0dkdaNWJsaTVsUGw?oc=5",
+"d": 1797324353,
+"to": "Movena",
+"so": "",
+"lang": "en",
+"seen": 1798489963,
+"ac": "modelli"
+},
 "2b4cef4cb939": {
 "id": "2b4cef4cb939",
 "s": "ansa_tech",
@@ -6195,6 +6216,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798286540
+},
+"2eb29aada607": {
+"id": "2eb29aada607",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMmZ4QWFfeDNXQUpzVTBuNW9CZFdtMDFpVEtENjlnVm4zdEQzZWR4b1h5ZzlTS2h6aV9BczJSODhYcmNTemo5cEd5NlF0OURoOUlCWkJQY3BXM0F5MjNXT19mbkZmNG01b0pnbVVqZUk0RGZsdzd1dHVLZmZOMl9xdkEwS2xKMHE3M2lEM0lvZENXSkR4ZmlCdklfTDNJY3ktQVF2ekRvZDUyUGdsdzhhRTBZRjRkaTJtbnQ2VFRlSlhxNmdFR1VuV2tWQWtDS1BNYmJMV1N3OXkzTXFmWHVLS2pnc05vaE5NSGNrejdLUnlzMXcw0gH6AUFVX3lxTE91U3ZfTEtTZXkyOGRkMmRraVdMcFJ1SU96NXBwUVNYWU5aUHhrQXNiejdUSHdVR1AxUm41dWl5REhxSE5oVkJ2OFp3cXNkeUFNR1lkZVNxTzZIcWl6a0ZOaTRFOWJacEs0NGJvQU15OU5RV3FmSDRtNGZmLURqUW94T3dRUXc3cDdrSGUtdW93c2p3anQ5YUprSUpRQ05kZEJQaXZ6RXNDUm5TalZBaTktdGFDWVlKWnkxTlQ2QXJUZnpmYmJWYkQxVXQ1TXY2ZnlUdjlXTWNhN3hieW5CT1ZxcWRKNlRlVGdrdmdhUlh3Z1F0TTRsQjZ3U1E?oc=5",
+"d": 1798488780,
+"to": "Il Consiglio regionale approva il Documento di economia e finanza 2027/2029",
+"so": "",
+"lang": "it",
+"seen": 1798489963
 },
 "2ee710a67b46": {
 "id": "2ee710a67b46",
@@ -7657,6 +7688,16 @@
 "so": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 212 Comments: 62",
 "lang": "en",
 "seen": 1798322540
+},
+"3b791cabaf7b": {
+"id": "3b791cabaf7b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTWs4RWdGT3pmV1dlRzdYY08wcG5qVUhZWERmTF9pTzdSbkNId2J3bzlEc3hnVnBidFFqWFJjamRWTHFWWmVERk4yUV9CR283Xy1BdTRhN1FZcGdueEZoVFJHUUJLa1Z1dDhDbHpzdndHeXBpNEF5MDM3XzJNdlRmNW9CUnpWc1E4cXl3Q1MydHktVkRCejdUV0hNblNnRzBaVENjWXMtbkRrOXdsZGQ1SXhDSllBdzRRR2JzMjBxSVdpcU1sT2tGUktsWlhmQzk5Yk5Gek1teklNeWJGVjRTV2YyM3RnWGtLVlFRNlk5ZjBkc1nSAfgBQVVfeXFMTUJqOVpMTWluOVc3VHZxZWtvVURrdUpzeFZ2V0tjX2pYVmNsRTVtS3RkY3dldFhLb0JndG1ZYUhaQzlKc0RLZm5DUEtTeTJsTzlZN0QxNVRJUmszRjl2UVV1TG9EeGFOOXRoQlhLUURMalBZanlVeXozbXRMeTNtOHREcDRsRTFxWkRpRE9qQkxiVTRIWWZJeklmemhTYXpjcXNWcUNfZU1uTjE0QXFTcm9qMkpWNGVGVXEtVER6X0hFbTdzQWcycUcwNWQ2b05aRnVYS2dmd3NCbmp3VzdDT2VFNnFTbzUwZFEzQU1iUHZ4TTdNLU05TUs?oc=5",
+"d": 1798488840,
+"to": "Piergallini (Pd), 'Documento economia e finanza è elusivo e arriva in ritardo'",
+"so": "",
+"lang": "it",
+"seen": 1798489963
 },
 "3b941ca3a849": {
 "id": "3b941ca3a849",
@@ -14925,6 +14966,16 @@
 "lang": "en",
 "seen": 1798045357
 },
+"728d3357184f": {
+"id": "728d3357184f",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
+"d": 1798394834,
+"to": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+"so": "",
+"lang": "en",
+"seen": 1798489963
+},
 "7317d0d4912e": {
 "id": "7317d0d4912e",
 "s": "hfpapers",
@@ -17024,6 +17075,16 @@
 "seen": 1797895940,
 "ac": "ricerca"
 },
+"82dd9c6550ab": {
+"id": "82dd9c6550ab",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXd1VWswM2VEaTh1eWtBM2xsVzZLU1lqS1BEbHVqMXl0SkY5X2ZrajJGdFJsV016SWtzX2FZTkZtT3JLWEVJLW9ZaTEwRjNfa3M2MGp3TEpLcnd0RHNzaHFRVGw3RGh4WGJCNF9QdG9ZakpGT2RKREY5SU5sc1lrQVItUnhvemJENzM0NXpvQVRsbEpkM09mWFNTb0FJQ1Q0YmVIWU8xaW93czlubEFGSk1oRGVJdHdUcmNVMXNNRExRbXRnQXNKMjRMWkxSZk5nam5wcENrbjNadWs?oc=5",
+"d": 1798464720,
+"to": "Gli Usa attaccano Cuba, le voci dall’isola",
+"so": "",
+"lang": "it",
+"seen": 1798489963
+},
 "82e2cb2d4ded": {
 "id": "82e2cb2d4ded",
 "s": "ansa_tech",
@@ -18208,6 +18269,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798443143
+},
+"8e67f779ee63": {
+"id": "8e67f779ee63",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2c4OUgzb1M0U2RodThIZGZVVFBGRFFWV0x1dzRnelZ4UEVnTzNwZ2lpSXY5RU9nTXhZZEdYUGlYZ2otUVVHSUpnRTMtQ19BOWhPLUcwdVMtMEN1aFhIc0NJMmRFOU5rWUhERElrSTFYU0VQWk5TUFJ5UWg3Q0x4bkdBRlUzQ3JVXzkwYXVxbGpMbU45QmN2cERickstdw?oc=5",
+"d": 1798482698,
+"to": "Surgery Partners weighs engaging with UnitedHealth's counteroffer",
+"so": "",
+"lang": "en",
+"seen": 1798489963
 },
 "8e76d0bb9b04": {
 "id": "8e76d0bb9b04",
@@ -25014,6 +25085,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798464745
+},
+"c1ed85b262fa": {
+"id": "c1ed85b262fa",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XMEF0YjRQcURhYmJBbXcxM0o5VVVPdG9RZm9XWFd1NUJ0Y0MyMEgtM1RMdHBKb0RUV3VNejNLZHFnTWpjaTdDaGxmaFcwU0VRRHI3VGxxcWdvcGs3dWU1Y0VaY3ZJX3NveVE4?oc=5",
+"d": 1797200040,
+"to": "Search Quality Rater",
+"so": "",
+"lang": "en",
+"seen": 1798489963,
+"ac": "strumenti"
 },
 "c1ef8c1715ff": {
 "id": "c1ef8c1715ff",

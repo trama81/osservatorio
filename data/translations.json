@@ -1046,6 +1046,7 @@
 "70b32a2d23d5d5e2": "Aggiunta di supporto GraphQL a Datasette, e l'assemblaggio di domande con Datasette Agent (Advent Day 11)",
 "70b9e359df765d19": "Può le mappe del cervello umano guidare come un grande modello di lingua risponde ai questionari psicologici? Utilizzando un encoder cerebrale fisso, abbiamo addestrato adattatori per allineare le risposte del cervello prevedibili al testo neutro con le mappe corticali derivate da studi neuroimaging funzionali. Non abbiamo fornito elementi di questionario o risposte di esempio durante la formazione.",
 "70d8fc896504d1b4": "Automatizzazione di CI/CD e AgentOps per gli agenti di dati BigQuery",
+"70edf8739adcb277": "Come la tokenizzazione rimodella i mercati dei capitali; gli agenti AI cominciano a fare trading al dettaglio",
 "70f7dbdaec873c06": "Portare punti a più persone in ChatGPT",
 "71109cf096f4a713": "La separazione della sorgente musicale è formulata convenzionalmente come un problema di apprendimento puramente supervisionato, dove i modelli si allenano su miscele abbinate a steli isolati a terra.",
 "71206d2a920c78f7": "La scalata di calcolo di test-time migliora le prestazioni del modello di lingua di grandi dimensioni, assegnando più computazione durante l'inferenza. Per la diffusione di grandi modelli linguistici (dLLMs), la riparazione sequenziale offre un'istantazione naturale: esso rimescola in modo iterativo i gettoni a bassa fiducia e li rigenera mantenendo il completamento circostante.",
