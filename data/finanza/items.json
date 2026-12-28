@@ -2773,6 +2773,22 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"47b6c73d93bc": {
+"id": "47b6c73d93bc",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-senato-legge-bilancio/1029474/",
+"d": 1798465715,
+"to": "Manovra 2027 al Senato: quando si vota e cosa cambia per pensioni, stipendi e bonus",
+"so": "La Legge di Bilancio 2027 arriva al Senato per l'ultimo passaggio parlamentare. Il voto definitivo è atteso martedì 29 dicembre, con tempi stretti per evitare l'esercizio provvisorio.",
+"lang": "it",
+"seen": 1798466544,
+"ac": "fisco",
+"ev": {
+"d": "2026-12-29",
+"t": "Voto definitivo Manovra 2027 al Senato",
+"k": "voto"
+}
+},
 "47fbd908d975": {
 "id": "47fbd908d975",
 "s": "consob",
@@ -6516,6 +6532,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"a49876fcfa2f": {
+"id": "a49876fcfa2f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-europa-cauta-con-londra-chiusa-e-future-in-rosso-milano-03_767afed7-fe90-4733-be19-833f97215a16.html",
+"d": 1798464997,
+"to": "Borsa: Europa cauta con Londra chiusa e future in rosso, Milano +0,3%",
+"so": "L'attacco a Cuba spinge il dollaro e il gas. Timori sui microchip",
+"lang": "it",
+"seen": 1798466544
 },
 "a49f8bd08031": {
 "id": "a49f8bd08031",

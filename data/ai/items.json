@@ -639,6 +639,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"0520e074dc5f": {
+"id": "0520e074dc5f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2gwVUl3cTBzN2JrcEw1aHVIcXRhaXlfeU1kcWU2V0lWeGgzeVdJS0drdDlXMHBEZFpmNS1ySmJFV21OSjI1ZnBfdGt3LU5lX2RxQ2lpTFRGcUo3VHhjbDl2aU9kbERneTRqNlB0eWw4MkNXd1ZyMHFra0xmelBTSTcyejBtMHo2b0pwYW9KLWMxNVZhVFFHUUFDdEJXYjVQZ2ZDR09uaVFULTg0UU8tSl9Zd3A2ZFBOM0dXWTk3V0lSWWpmLTVudExnaWJVQnFhYXZfMUNZYkZVUQ?oc=5",
+"d": 1798465320,
+"to": "Proietti: \"L'attacco Usa a Cuba non porta certo pace\"",
+"so": "",
+"lang": "it",
+"seen": 1798466544
+},
 "052871fcf081": {
 "id": "052871fcf081",
 "s": "anthropic",
@@ -3714,6 +3724,17 @@
 "lang": "en",
 "seen": 1797962544,
 "ac": "scienza"
+},
+"1e12bf1171a6": {
+"id": "1e12bf1171a6",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+"d": 1798466423,
+"to": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+"so": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constantly destabilised.",
+"lang": "en",
+"seen": 1798466544,
+"ac": "societa"
 },
 "1e2fc83465d7": {
 "id": "1e2fc83465d7",
@@ -22405,6 +22426,17 @@
 "k": "rilascio"
 }
 },
+"b6d3259fa7a3": {
+"id": "b6d3259fa7a3",
+"s": "guardian",
+"u": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+"d": 1798465271,
+"to": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+"so": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber attacks.",
+"lang": "en",
+"seen": 1798466544,
+"ac": "strumenti"
+},
 "b6d44c326e36": {
 "id": "b6d44c326e36",
 "s": "hfpapers",
@@ -28412,6 +28444,17 @@
 "seen": 1798288338,
 "ac": "scienza"
 },
+"e78178514621": {
+"id": "e78178514621",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ha3ZoLWE2WWlxNjAtdVd3Tm1Sa2ExbW5OUFd5NDM5SnowWG01RFppTFpGVVZYVVNXNDBEcTdON0tYZWZnSkc2ZjRvQ0ZQM3JfUnY0RU5GckVFMlJLNlA0SldLQnRGbk0?oc=5",
+"d": 1798438424,
+"to": "3D Print Designer",
+"so": "",
+"lang": "en",
+"seen": 1798466544,
+"ac": "modelli"
+},
 "e7a88b737b96": {
 "id": "e7a88b737b96",
 "s": "ansa_tech",
@@ -29170,6 +29213,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"ece4d56435cf": {
+"id": "ece4d56435cf",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWDdDbVVJSU9CTTZCVmJkeWhYTmtkeTdITnQ0VU1tNXBsRl9jaUJlRmY5QjNzRS02RWVlR2l4cTE2UGQzZWkxZE0wSGowMExIU0JHWnRfS25xekdibDkzQ1pHanVjVWRoZVJONTJ4RUJ6Vzl3QlN6VTZkYTdmN1dkMGEtVmxlZDVjX2U4aXNvdU5YdFp4ZzYzQlh3QzJJTkhRS0tpSVlBTnBaQlFvT3dWNDJLTjNJUGNCYXVVYkhSTTJGVlZ0c3RkUjNwbTYwdlA1NUpsS2xxU2tscEd6TFA1QUphSHBUTHdWZ3NSeWs4XzbSAfYBQVVfeXFMTVBjRGR3LTd3OVVubkVxRlcydjdUS1R6bnpEdi00Ym9uM3N6YkZDa2Jpb3pKOUFJTFpwOFh4ZkhDTU9COGdLZGRCNmtiMEVCdnU0SmtqMzVmblJKZmVHeXIwWFN1RTJ1WThyQ2xOTXh2TzNTOFBRLTNtUTNobWNIUjJ2SEVpb042cXBUMGNlMTEzWFRZMDRTU3pnM3F6OWprVlVySDRSaGo1X3ByM0hxLWU3ZERRNDVhSndQeUp1OWxyT29SZFZ4Q3F0clZvVWdnaGc4d2tELXdKTXBiaHlSQl9jaHlGbk15YWdxazBpZk1hNWpzUVVR?oc=5",
+"d": 1798464660,
+"to": "Borsa: Europa cauta con Londra chiusa e future in rosso, Milano +0,3%",
+"so": "",
+"lang": "it",
+"seen": 1798466544
 },
 "eceeb8d3bfcf": {
 "id": "eceeb8d3bfcf",
@@ -30474,6 +30527,16 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"f7fdd1e594a2": {
+"id": "f7fdd1e594a2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHdZTlNpVlNENHpSZDNmRkhzeG9yN0xuaVNQWVA4bXJuSE9PSHVPREpmcTlPdWZmVnpOT1E5amp1ZGVkVUluU01uVk5DYmVmTHU4allnUHp4VVJHb0hVZXFTOEVXaE9RZkszcEhCa2lEVHdKOElGRVQtSHFxNE1TeW5rVDVWSE0?oc=5",
+"d": 1797979245,
+"to": "Claude in Chrome troubleshooting | Claude Help Center",
+"so": "",
+"lang": "en",
+"seen": 1798466544
+},
 "f8189f33512c": {
 "id": "f8189f33512c",
 "s": "anthropic",
@@ -30750,6 +30813,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "scienza"
+},
+"f99cc67f1631": {
+"id": "f99cc67f1631",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+"d": 1798466423,
+"to": "Black Box: The Chatbots | Spirals | Episode 1",
+"so": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm.",
+"lang": "en",
+"seen": 1798466544,
+"ac": "societa"
 },
 "f9b5583b2306": {
 "id": "f9b5583b2306",
