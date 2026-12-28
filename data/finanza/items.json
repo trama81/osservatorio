@@ -2349,6 +2349,16 @@
 "lang": "it",
 "seen": 1798448543
 },
+"3d522544dfe8": {
+"id": "3d522544dfe8",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo-_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
+"d": 1798477142,
+"to": "Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo",
+"so": "L'euro è debole sul dollaro, sale il prezzo del gas",
+"lang": "it",
+"seen": 1798477368
+},
 "3d54e4549216": {
 "id": "3d54e4549216",
 "s": "ansa_economia",
@@ -5288,6 +5298,17 @@
 "seen": 1797777646,
 "ac": "fisco"
 },
+"835dede2508b": {
+"id": "835dede2508b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/mef-inflazione-principale-fattore-di-rischio-caro-energia-puo-frenare-consumi_d2622d33-5b1d-404b-b59b-2759485da002.html",
+"d": 1798476953,
+"to": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
+"so": "Trascinamento del 2026 migliora le prospettive 2027 ma resta incertezza",
+"lang": "it",
+"seen": 1798477368,
+"ac": "macro"
+},
 "83660739c428": {
 "id": "83660739c428",
 "s": "ansa_economia",
@@ -5842,6 +5863,17 @@
 "so": "Acquisti anche su Stellantis, Eni e Leonardo, cedono Technoprobe ed Stm",
 "lang": "it",
 "seen": 1798453943
+},
+"8f510e830915": {
+"id": "8f510e830915",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/metodi-e-fonti-note/metodi-note-2026/STAFINRA_note-met_20261228.pdf",
+"d": 1798477200,
+"to": "Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori - note metodologiche [pdf, 784.0 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798477368,
+"ac": "altro"
 },
 "8f74a4d76cc5": {
 "id": "8f74a4d76cc5",
@@ -8124,6 +8156,16 @@
 "so": "Una 'contro spesa' da 3,6 miliardi di euro",
 "lang": "it",
 "seen": 1798275738
+},
+"ca532092ba23": {
+"id": "ca532092ba23",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-chiude-a-040-con-leonardo-in-testa_84ff878a-1004-4493-be7c-759dfb1dfbdb.html",
+"d": 1798476795,
+"to": "Borsa: Milano chiude a +0,40% con Leonardo in testa",
+"so": "Ftse Mib a 51.396 punti. Bene anche Amplifon, Technoprobe",
+"lang": "it",
+"seen": 1798477368
 },
 "ca647c26412c": {
 "id": "ca647c26412c",
