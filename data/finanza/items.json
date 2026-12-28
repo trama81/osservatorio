@@ -426,16 +426,6 @@
 "lang": "it",
 "seen": 1797964344
 },
-"0c1dcc1383b9": {
-"id": "0c1dcc1383b9",
-"s": "inps",
-"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRURSWFBzUjZ0WGJJYWdXRjdnbXUxTFVjX1gxR1pxTUp6WHBYTlcxd3V6U1hSTjFXTXpaQTRWME5CY0JqZm9VUE9fclVoOHRmNW1CTGJwTTZtZ3Vpc2FTUFk5Ym9mNV9hOHVreF9CWVpQaG5UMlU5T2J4NFJOOVhrc1I1ZklrZUViRUhKM0ZuR19Tc24ya3JJN1RBN3JfOVQ2Xy0tS3Z0cE8tWk9PZGI5NElud2FCTjJzWEszUG84MEJXc2VwNjlrSmNXYW5HNHoxbDFpcGgwX2NoZ0hOMjE5ZUE0Um9TYjhfVW12bjdqeFRhSE9SLVZWRU9VMA?oc=5",
-"d": 1795826412,
-"to": "6774 - Gara 6774 del 26/11/2026 (SDAPA) | Dettaglio Bando di Gara",
-"so": "",
-"lang": "it",
-"seen": 1797890539
-},
 "0d003fb9c394": {
 "id": "0d003fb9c394",
 "s": "bancaditalia",
@@ -7170,6 +7160,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"c2f1ad8102c2": {
+"id": "c2f1ad8102c2",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-tokyo-apertura-in-calo-041_1f36b065-b062-4f28-9ee1-78bbc346c5d5.html",
+"d": 1798418229,
+"to": "Borsa: Tokyo, apertura in calo (-0,41%)",
+"so": "Cautela su tecnologia e Ia. Yen poco variato su dollaro ed euro",
+"lang": "it",
+"seen": 1798419739
 },
 "c2fd6645f87b": {
 "id": "c2fd6645f87b",

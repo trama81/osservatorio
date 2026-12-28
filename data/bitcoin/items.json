@@ -11779,6 +11779,17 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"dd203a6de14f": {
+"id": "dd203a6de14f",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+"d": 1798419040,
+"to": "RegScript: A formally verified, register-based Bitcoin Script upgrade for post-quantum signatures",
+"so": "Hi everyone, I’ve been plugging away on RegScript, and I’m excited to share an alpha of it here. jeremyrubin.github.io Register Script · Draft BIPs and runnable Bitcoin spends Run a Bitcoin spending program, explore post-quantum signature examples, and read the consensus and wallet draft BIPs.",
+"lang": "en",
+"seen": 1798419739,
+"ac": "protocollo"
+},
 "dd33cfb92065": {
 "id": "dd33cfb92065",
 "s": "btcmag",

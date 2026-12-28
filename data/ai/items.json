@@ -282,6 +282,17 @@
 "lang": "en",
 "seen": 1797838367
 },
+"0227d6c071c8": {
+"id": "0227d6c071c8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajhvcFREWjhTUXdwZTd2V3QzNkgxTEJnOXpnVUpUNFROMUp1eDhkQllqS1VxaDhrdU85c0MyNFpidnhpWENHUThHNFVvZ0k2eldiaUpXWDd3SzRXTXFrcjVpNjhuLVVFM0NzdmNkTmtKRmItekZJRWpGRG11bHlyWGdqZ0VRT1FoNmc?oc=5",
+"d": 1797355010,
+"to": "Claude Rearview Roadmap Review: December 2026",
+"so": "",
+"lang": "en",
+"seen": 1798419739,
+"ac": "prodotti"
+},
 "025316c907bf": {
 "id": "025316c907bf",
 "s": "politico",
@@ -1721,6 +1732,17 @@
 "lang": "en",
 "seen": 1798376544,
 "ac": "media"
+},
+"0f2d813e5199": {
+"id": "0f2d813e5199",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOYW05blZNeDljYllLN1RyREFPQnFGMUU1NS1IQVF6ZnNud2Z5SFRyNGVvQzhqWkxheXFFLXAtRXFFb2Ewb2gxcm8wZGdaWW1KUGpuRnRTanpISzhmQjh3bWdLcndOa2tVaVJZQXhScFV3T1RyTHdoc2R5dm8tU0ZqbHRlWUx6aDdZRzNRekdwX2ZUSm0xVk9vR2lkYzNRdkFMTlNxOHpXVHRWM3pRUEZpOWtnMF9uS2NDUEhUcVdhUGNsd3E4WXljU1NFVml0VG9PMEZNV3hsby1xdWIyMWNDeHhENUJaMUJyWUhfall6NXZINXJSNEl2b1J0RFE2SGkwNkI3WElpc1NoY2ZhbVRHWGxfNU9TeURKMXVjTW1qX3hwT0IydjQwZ3l1VDhtZWNzRlZTOG93REwzdWdFaVdfclk2QU0yTEloSk85WjR0X2NCUEwzazRMeXpJSE9fRGNvYnJfU0xZMEFfQ1BhTl9YQ3ktVU4yZWNlcWRocXRzSnZwdzdPdU0yb2hxU01IRmVNWkZWWVYtdTM5Y3VhMWMybjUtVm9aWUtPV3RObUhIbjZhMWh0eUdaQWlvZ2ItV1BEcjZROUpkZXZnOHRDMkR1c2Rmcnh3ZkxZM2xCTTdhSGxROUtNaVRJak5aWDdtaWVRRUFMVFVheFJFZWliZ01TYThkYkRiNlZIdXJYMjRBNE9kRWFwaDFzWFc0ckhBYnJ3RklPVHA3QmJKQkdBejZDb3lSM283czNNbGRfUUk1V080UG9fajNxMGthTXBqOWNiNDJlcWJ3YXc5QWUtYmUwdHYzRTNiODRuVGtzcHBTcGxtcy1MUUdwSUU3MjBUQQ?oc=5",
+"d": 1798284363,
+"to": "Claude Marketplace",
+"so": "",
+"lang": "en",
+"seen": 1798419739,
+"ac": "prodotti"
 },
 "0f49f6b62704": {
 "id": "0f49f6b62704",
@@ -12152,6 +12174,17 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"66eabc78d0dc": {
+"id": "66eabc78d0dc",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xNkFvd2EyOGc0enZQa0hHV1FiNU1mTkMwdFNEMFMxUkJZd2s4SU1NTjlOaWNMN3YyWkh4N2JFUWJxMnByejg4eWMzdzNIR2lKZVVRWEZ1Y2ZIOGhsNmNIZVR3?oc=5",
+"d": 1798328675,
+"to": "Video to Text",
+"so": "",
+"lang": "en",
+"seen": 1798419739,
+"ac": "prodotti"
+},
 "66f200d06a8c": {
 "id": "66f200d06a8c",
 "s": "axios",
@@ -17847,6 +17880,16 @@
 "lang": "it",
 "seen": 1798198343
 },
+"9715a9f88bb0": {
+"id": "9715a9f88bb0",
+"s": "hackernews",
+"u": "https://events.ccc.de/congress/2026/infos/startpage.html",
+"d": 1798383927,
+"to": "Model_Citizens: 40th Chaos Communication Congress",
+"so": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 217 Comments: 97",
+"lang": "en",
+"seen": 1798419739
+},
 "97200483c96c": {
 "id": "97200483c96c",
 "s": "anthropic",
@@ -22472,6 +22515,17 @@
 "seen": 1797706945,
 "ac": "evaluation"
 },
+"be0c899e3043": {
+"id": "be0c899e3043",
+"s": "guardian",
+"u": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+"d": 1798418386,
+"to": "Trump says he will not veto bill to toughen controls on AI chip exports",
+"so": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law.",
+"lang": "en",
+"seen": 1798419739,
+"ac": "policy"
+},
 "be1221868922": {
 "id": "be1221868922",
 "s": "ansa_tech",
@@ -22975,6 +23029,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "scienza"
+},
+"c17a49148f65": {
+"id": "c17a49148f65",
+"s": "hackernews",
+"u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+"d": 1798397194,
+"to": "New stool test detects 90% of colorectal cancer cases",
+"so": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 250 Comments: 88",
+"lang": "en",
+"seen": 1798419739
 },
 "c17f645a59d3": {
 "id": "c17f645a59d3",
@@ -27135,6 +27199,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"e5f244309cd9": {
+"id": "e5f244309cd9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSjJySU5JNFc3TVVQZnUwdVFsdlpEcmVzUG91RjhZeHU2bFVReUxObV8wYVBZQm04TE1rNG5RZ0lvMGxDdzJFWUt1a0xQMDhfRU81UXIxeDNEN3F0d0lYY3V0Z1NNSUZ5S2VudnFFX25yVW1fMDIxMlgyOG5pcE1xMlNuVVZpRHIyU1FiRGFsX1BGeFMzRElwU0RoTndTMVZfWmFxS0lWQ3dubE5Oc0QxVmN0Wm9aSmRkQzlzekFQR0EtR2FD?oc=5",
+"d": 1798418160,
+"to": "Borsa: Tokyo, apertura in calo (-0,41%)",
+"so": "",
+"lang": "it",
+"seen": 1798419739
+},
 "e61c792cf336": {
 "id": "e61c792cf336",
 "s": "guardian",
@@ -27960,6 +28034,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"ebdd660ad148": {
+"id": "ebdd660ad148",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
+"d": 1798408688,
+"to": "Exclusive: Trump warns chip bill could lead to World War III",
+"so": "",
+"lang": "en",
+"seen": 1798419739
 },
 "ebe3f0e51b86": {
 "id": "ebe3f0e51b86",
