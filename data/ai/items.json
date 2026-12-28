@@ -293,6 +293,17 @@
 "lang": "it",
 "seen": 1798191147
 },
+"021f34debe2c": {
+"id": "021f34debe2c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iM3pPX2ZVM3NabUpmODJzZUhwdUlPNUtZc0J5WlBlNl9IQkE0c2k3NVNNRVJPN1ZEXzBzU2M2R3lNN1pSMXhSRXB2VnVBTDRrTE1yU1pHX3BLRE1weEdEZGllWk9PdFk?oc=5",
+"d": 1798072312,
+"to": "Our World in Data",
+"so": "",
+"lang": "en",
+"seen": 1798493543,
+"ac": "altro"
+},
 "022098f0b2b0": {
 "id": "022098f0b2b0",
 "s": "politico",
@@ -18726,6 +18737,16 @@
 "seen": 1798090343,
 "ac": "bio"
 },
+"919cf138cf12": {
+"id": "919cf138cf12",
+"s": "hackernews",
+"u": "https://lava.security/blog/ansible-galaxy-compromise",
+"d": 1798477254,
+"to": "Major breach of Ansible's official registry",
+"so": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 300 Comments: 69",
+"lang": "en",
+"seen": 1798493543
+},
 "91a9d3acbc95": {
 "id": "91a9d3acbc95",
 "s": "ansa_tech",
@@ -25264,6 +25285,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798304542
+},
+"c31b7f736d1e": {
+"id": "c31b7f736d1e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xNWVYUGpFQldXSE8xY1B1ejJ0UERGV2FHaGM2MGVZSlBRWkVfeDJnZXRPd1NBYm42ZzFlaExFR3EyQnkyaWQ2S1kxSnFpX245blZVX3JQSklMaHgwT2c?oc=5",
+"d": 1797356697,
+"to": "Salesforce",
+"so": "",
+"lang": "en",
+"seen": 1798493543,
+"ac": "business"
 },
 "c327c9ea5870": {
 "id": "c327c9ea5870",
