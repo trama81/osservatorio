@@ -14741,6 +14741,17 @@
 "seen": 1797769943,
 "ac": "sicurezza"
 },
+"70ad04e1beb9": {
+"id": "70ad04e1beb9",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92V2J3ajhmaGZaMmlfWTNpM0dKZXBFcWtleDJ4ZFRGSHp1aVJveC1DMEJ1cFdzLXdkeU5qOEVXOE9NdEtOMmZZeHYxSF9CU1g0dEJGRjlZRnpfai14bUtacHU1aUNkTnFQ?oc=5",
+"d": 1797571278,
+"to": "Background Remover",
+"so": "",
+"lang": "en",
+"seen": 1798491747,
+"ac": "prodotti"
+},
 "70cd79a77096": {
 "id": "70cd79a77096",
 "s": "ansa_tech",
@@ -17777,6 +17788,17 @@
 "lang": "en",
 "seen": 1798201939,
 "ac": "ricerca"
+},
+"89a3a6fec923": {
+"id": "89a3a6fec923",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+"d": 1798448100,
+"to": "Can a word-guessing game keep AI under control?",
+"so": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+"lang": "en",
+"seen": 1798491747,
+"ac": "evaluation"
 },
 "89b84e528391": {
 "id": "89b84e528391",
@@ -25652,6 +25674,17 @@
 "lang": "en",
 "seen": 1797614242
 },
+"c628bcec5d5b": {
+"id": "c628bcec5d5b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84dnFmeXpGWmZtRXF1TlRkNVUwcXNLakRwbkhnQ2VMUlNkMzVReDBveDVnc2p0b2Rab0ZqUnNfSHhoTW9aNzNWTGxkd01HV0F2UHNNaTE4ay0wSkRpQUVWYnBvdWRTOExZbDJJVQ?oc=5",
+"d": 1797898238,
+"to": "Paycor WISE Assistant plugin",
+"so": "",
+"lang": "en",
+"seen": 1798491747,
+"ac": "strumenti"
+},
 "c651b7e88111": {
 "id": "c651b7e88111",
 "s": "hfpapers",
@@ -25756,6 +25789,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738,
+"ac": "business"
+},
+"c7432ebaf234": {
+"id": "c7432ebaf234",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+"d": 1798489981,
+"to": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+"so": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+"lang": "en",
+"seen": 1798491747,
 "ac": "business"
 },
 "c79d53db1178": {

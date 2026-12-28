@@ -1863,6 +1863,16 @@
 "seen": 1797791545,
 "ac": "mercato"
 },
+"2234d1b87574": {
+"id": "2234d1b87574",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
+"d": 1798491650,
+"to": "Coinbase closes third Solana transfer alert since Christmas Day",
+"so": "The latest warning stayed open for 15 hours and 4 minutes. Solana’s status page listed no network incident over the three days. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798491747
+},
 "223d3acd6029": {
 "id": "223d3acd6029",
 "s": "cryptoslate",
@@ -5637,6 +5647,16 @@
 "seen": 1798021967,
 "ac": "policy"
 },
+"62d26e105e59": {
+"id": "62d26e105e59",
+"s": "decrypt",
+"u": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+"d": 1798489792,
+"to": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+"so": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro.",
+"lang": "en",
+"seen": 1798491747
+},
 "62d3a9ee5217": {
 "id": "62d3a9ee5217",
 "s": "thn",
@@ -5841,6 +5861,17 @@
 "so": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.",
 "lang": "en",
 "seen": 1797933740
+},
+"68fa98998e7b": {
+"id": "68fa98998e7b",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHU1WTVGU2F5WlJ2VWhzUkExNjJpQURQdHJSam93VHZsbEgyTjE0V0lyY2xBc3pucmRzVDA4azkzeFFpTWhySHF0ZXlEdURoOFZjMXUtdFdzNDZUNUNmWVJnMVR2UEpUbVBNdkU2Zm1pSEgtNUNkVjBHbjE0YXlLeTdSeXp6UUJReGpYNXM5bXBtcEI2ZHJERF9qTUhVb2h5aWxxQXlWRUdncWZYUUFnczctckdtRm1rcHBjb1hlSUtDbjVzVkU3Q3dYeGltT3h2OEdvc0dn?oc=5",
+"d": 1798490064,
+"to": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts",
+"so": "",
+"lang": "en",
+"seen": 1798491747,
+"ac": "policy"
 },
 "68ff4429cb28": {
 "id": "68ff4429cb28",
@@ -7378,6 +7409,16 @@
 "so": "Some ADA holders need a new governance choice to withdraw rewards. Their decisions could also shift Mithril’s Dec. 30 funding vote. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797958950
+},
+"8464d2735023": {
+"id": "8464d2735023",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QT0tndWwtaG1YQUMzb0R6cFBxNm1WS3NzaUR5ZzhwZ3A4RHZzSVVmUF9rYnVWbVFvUk1aOGh3LTh1eHozODJYMGtvMjNTckhwdzBHRmZjcGFWS2M?oc=5",
+"d": 1798488525,
+"to": "Arm Holdings plc (ADR) price today, ARM to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1798491747
 },
 "8473cb2aadae": {
 "id": "8473cb2aadae",
@@ -12505,6 +12546,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798414339
+},
+"dc34620c527e": {
+"id": "dc34620c527e",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPakRYbnIweWFDdWNFNWdHVVZhYzFTOEx0X3IyeFNlMWZKclZCb3phT0F3WVJhcnlJR0RaT2R1NUlfVG9QYWh4V3BDajRaRDVnRFJjU3B2WDM4MVBqSmpJdjM2ZEREZnB0LV96TFRYSUJHakYtZktWQ0IyWmZQRGphSVdjT1FpdUJJX2c?oc=5",
+"d": 1798012800,
+"to": "Sorry Ransomware (.sorry; README.md) Support Topic - Page 5 - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1798491747
 },
 "dc47dc18eef1": {
 "id": "dc47dc18eef1",
