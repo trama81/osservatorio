@@ -4808,6 +4808,16 @@
 "seen": 1797777646,
 "ac": "fisco"
 },
+"83660739c428": {
+"id": "83660739c428",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-tedeschi-scende-a-1056-punti-in-apertura_ae762afb-35ec-4050-b79c-cc0b83df7e33.html",
+"d": 1798443713,
+"to": "Lo spread tra Btp e Bund tedeschi scende a 105,6 punti in apertura",
+"so": "Il rendimento annuo italiano cede 3,2 punti al 4,29%",
+"lang": "it",
+"seen": 1798444945
+},
 "8366ec75b923": {
 "id": "8366ec75b923",
 "s": "bancaditalia",
@@ -6323,6 +6333,16 @@
 "lang": "it",
 "seen": 1797861738
 },
+"aa0f4db975cc": {
+"id": "aa0f4db975cc",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-petrolio-poco-mosso-wti-scambiato-a-8113-dollari_2c686d67-7eed-47c2-ab9b-f62ffbc79bbf.html",
+"d": 1798444322,
+"to": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
+"so": "Brent passa di mano a 90,77 dollari",
+"lang": "it",
+"seen": 1798444945
+},
 "aa24ae2b91ee": {
 "id": "aa24ae2b91ee",
 "s": "inps",
@@ -6586,6 +6606,22 @@
 "so": "Lo spread tra Btp e Bund è aumentato a 103 punti base, con i rendimenti italiani ancora una volta sopra 4,20%",
 "lang": "it",
 "seen": 1797928358
+},
+"b18c2a059209": {
+"id": "b18c2a059209",
+"s": "quifinanza",
+"u": "https://quifinanza.it/pensioni/modello-red-2027-scadenza-video-guida-inps/1029403/",
+"d": 1798444638,
+"to": "Assegno sociale, nuovi controlli: quali redditi comunicare entro il 1° marzo 2027",
+"so": "Alcuni pensionati devono inviare il Modello RED entro il 1° marzo 2027 o rischiano il blocco delle prestazioni INPS. Ecco chi è obbligato",
+"lang": "it",
+"seen": 1798444945,
+"ac": "pensioni",
+"ev": {
+"d": "2027-03-01",
+"t": "Scadenza invio Modello RED",
+"k": "scadenza"
+}
 },
 "b1caee436e17": {
 "id": "b1caee436e17",
@@ -6963,6 +6999,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798065173
+},
+"bd5e391185fc": {
+"id": "bd5e391185fc",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/leggi/mantenimento-nipote-recupero-soldi/1028971/",
+"d": 1798444856,
+"to": "Mantengo mio nipote da anni, posso recuperare i soldi spesi?",
+"so": "I nonni finanziano il welfare familiare attingendo a risorse destinate anche alla propria vecchiaia. Quando il sostegno economico dura anni, la possibilità di recuperare quelle somme diventa una questione di tutela del patrimonio personale.",
+"lang": "it",
+"seen": 1798444945,
+"ac": "risparmio"
 },
 "bd85125297e7": {
 "id": "bd85125297e7",
@@ -9017,6 +9064,16 @@
 "so": "Trattative su componenti e alleanza, Toyota non prevede quote",
 "lang": "it",
 "seen": 1798101141
+},
+"f139250485d8": {
+"id": "f139250485d8",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html",
+"d": 1798444109,
+"to": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
+"so": "I contratti future sul mese di gennaio guadagnano l'1,4%",
+"lang": "it",
+"seen": 1798444945
 },
 "f1b7854ce65b": {
 "id": "f1b7854ce65b",

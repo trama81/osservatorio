@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 13,
+  "n": 10,
   "ok": true
  },
  "darioamodei": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 63,
   "ok": true
  },
  "filippo": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 56,
+  "n": 55,
   "ok": true
  },
  "simonw": {
@@ -192,16 +192,16 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1798437748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
-  "down": 1798437748,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
