@@ -736,6 +736,16 @@
 "lang": "it",
 "seen": 1798297343
 },
+"06cbd5ca918f": {
+"id": "06cbd5ca918f",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HYUozYmlxRmM2d1BVQml6NDloeURtdU5Id1ZaRVJqNkJmWU5Qdlh6bEd6UDVjUDNGT2VZN19YNmZPN2xGb2c3QkdhUjJkM0FPeHk1eUctdi1yVVZKRFVyT0tPUWEwcTREVzlLNjc2Rzl1Yl9pXzltQVNsNGU?oc=5",
+"d": 1798426800,
+"to": "The best books Westminster read in 2026",
+"so": "",
+"lang": "en",
+"seen": 1798428737
+},
 "06ff275b5189": {
 "id": "06ff275b5189",
 "s": "ansa_tech",
@@ -9956,6 +9966,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"522784e822cb": {
+"id": "522784e822cb",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51080871",
+"d": 1798425429,
+"to": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+"so": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 248 Comments: 62",
+"lang": "en",
+"seen": 1798428737,
+"ac": "sicurezza"
 },
 "5235a3fa2b64": {
 "id": "5235a3fa2b64",

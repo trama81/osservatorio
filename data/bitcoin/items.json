@@ -1020,6 +1020,16 @@
 "lang": "en",
 "seen": 1797958950
 },
+"1535b36aa7ac": {
+"id": "1535b36aa7ac",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+"d": 1798427069,
+"to": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+"so": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.",
+"lang": "en",
+"seen": 1798428737
+},
 "154effde1e5b": {
 "id": "154effde1e5b",
 "s": "criptovaluta",
