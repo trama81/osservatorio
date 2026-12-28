@@ -849,6 +849,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"1616514daaf3": {
+"id": "1616514daaf3",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/ferrovie-inaugurazione-nodo-di-genova-sestuplicato-a-fine-gennaio_03dabcaf-5339-4070-8360-6d964b89f0ff.html",
+"d": 1798481330,
+"to": "Ferrovie, inaugurazione nodo di Genova sestuplicato a fine gennaio",
+"so": "Lo ha annunciato il presidente della Regione Liguria, Marco Bucci",
+"lang": "it",
+"seen": 1798482743
+},
 "1617fac13520": {
 "id": "1617fac13520",
 "s": "fiscooggi",
@@ -6339,6 +6349,16 @@
 "k": "voto"
 }
 },
+"9bf88dc85eb6": {
+"id": "9bf88dc85eb6",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html",
+"d": 1798482191,
+"to": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+"so": "Ad Amsterdam i contratti Ttf segnano un +4,3%",
+"lang": "it",
+"seen": 1798482743
+},
 "9bfa549c36fa": {
 "id": "9bfa549c36fa",
 "s": "inps",
@@ -6773,6 +6793,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "risparmio"
+},
+"a65efb849a1e": {
+"id": "a65efb849a1e",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/bucci-primo-treno-sul-terzo-valico-tra-fine-2028-e-inizio_1243f213-a32d-44c6-ad52-871d7c0a8cb4.html",
+"d": 1798481998,
+"to": "Bucci, 'primo treno sul Terzo Valico tra fine 2028 e inizio 2029'",
+"so": "'I cantieri ripartiranno il 4 gennaio 2027'",
+"lang": "it",
+"seen": 1798482743
 },
 "a708ef3204d8": {
 "id": "a708ef3204d8",
