@@ -4308,6 +4308,17 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"4dd222331af8": {
+"id": "4dd222331af8",
+"s": "decrypt",
+"u": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+"d": 1798480247,
+"to": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+"so": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+"lang": "en",
+"seen": 1798480942,
+"ac": "macro"
+},
 "4e0bafc498a8": {
 "id": "4e0bafc498a8",
 "s": "coindesk",
@@ -6538,6 +6549,17 @@
 "lang": "it",
 "seen": 1798306337
 },
+"77df198d4030": {
+"id": "77df198d4030",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+"d": 1798479636,
+"to": "Why the IRS can count a Bitcoin futures gain before you close the trade",
+"so": "A $1,000 move per bitcoin can mean a $5,000 gain or loss on one qualifying CME contract held into January. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798480942,
+"ac": "policy"
+},
 "77e687429966": {
 "id": "77e687429966",
 "s": "btcmag",
@@ -6916,6 +6938,16 @@
 "lang": "en",
 "seen": 1797865347,
 "ac": "sicurezza"
+},
+"7eaa7eb58abd": {
+"id": "7eaa7eb58abd",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+"d": 1798477239,
+"to": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+"so": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages?",
+"lang": "en",
+"seen": 1798480942
 },
 "7ee7ea736fa1": {
 "id": "7ee7ea736fa1",
@@ -13375,6 +13407,17 @@
 "so": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.",
 "lang": "en",
 "seen": 1798180342
+},
+"ed8a827b4b11": {
+"id": "ed8a827b4b11",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTTVRVk1jN2hBd3FBbkJvTGp4SF82NnhXQndYckJKY1I4UWpidlFJMWVUWnpmWkFaSnNEdzByMFd3RXdaYkVaUFJDdWcwVEpkZ2czLXVtTGxpUVJ2ZWc3OGtfTnIyS0lyUUVISU94Vk1hWVNyd1A4b21PRjJTQjhTNw?oc=5",
+"d": 1798477698,
+"to": "U.S. strikes Cuba, bitcoin and gold still slide | CoinDesk Videos",
+"so": "",
+"lang": "en",
+"seen": 1798480942,
+"ac": "macro"
 },
 "edaf0763cebe": {
 "id": "edaf0763cebe",
