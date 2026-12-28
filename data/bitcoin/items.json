@@ -12671,6 +12671,16 @@
 "seen": 1797850961,
 "ac": "adozione"
 },
+"ebbd21dbb85f": {
+"id": "ebbd21dbb85f",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+"d": 1798436815,
+"to": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+"so": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.",
+"lang": "en",
+"seen": 1798439548
+},
 "ec487f274288": {
 "id": "ec487f274288",
 "s": "cryptoslate",

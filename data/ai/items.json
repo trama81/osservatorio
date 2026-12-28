@@ -11942,6 +11942,22 @@
 "lang": "en",
 "seen": 1798236139
 },
+"636277351f5e": {
+"id": "636277351f5e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRFo1QjF6YXVyU1VoQmk0aTM2WUNKZ3NLTldPR3p6QnhYNDJpVFZqVjhkRzFibHFjczJqMUtzckRmMHhvTnVBQVdZc0ViRTUwVWpKOWt5czZocHUtV09saUsxRHJOaGM1SkZGR0lrMS05R2l1bHJQRmEtYlBYSWpuWS1YczhpdmUzUzhTYjU0T0RSRllVWHIwRHJHUGVqNnE5Q21SUldnZWZwWjlRdFQ2UGlLcGgxejVpV0NpS2N3eGExa2pma0Q1SjRUd1pmbW9SUFlTa1EwaE1qT2ZRYjlrOWd3?oc=5",
+"d": 1798044050,
+"to": "Plugins | Claude Marketplace",
+"so": "",
+"lang": "en",
+"seen": 1798439548,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12",
+"t": "Claude Marketplace Plugins",
+"k": "rilascio"
+}
+},
 "636b255efa5e": {
 "id": "636b255efa5e",
 "s": "hfpapers",
