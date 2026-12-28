@@ -12918,6 +12918,17 @@
 "seen": 1798376544,
 "ac": "modelli"
 },
+"6888ba84126b": {
+"id": "6888ba84126b",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+"d": 1798468519,
+"to": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+"so": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.",
+"lang": "en",
+"seen": 1798470168,
+"ac": "policy"
+},
 "68b223ca4c39": {
 "id": "68b223ca4c39",
 "s": "googleai",
@@ -17259,6 +17270,16 @@
 "lang": "it",
 "seen": 1797798739
 },
+"8c631c8e7bd1": {
+"id": "8c631c8e7bd1",
+"s": "hackernews",
+"u": "https://ivysly.com/blog/i-give-up-on-games",
+"d": 1798454997,
+"to": "I Give Up on Games",
+"so": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 287 Comments: 242",
+"lang": "en",
+"seen": 1798470168
+},
 "8c79506abb0e": {
 "id": "8c79506abb0e",
 "s": "googlecloud",
@@ -19706,6 +19727,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798354939
+},
+"a0ae90904515": {
+"id": "a0ae90904515",
+"s": "latentspace",
+"u": "https://latent.space/p/ai-media-2026/",
+"d": 1798470000,
+"to": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+"so": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+"lang": "en",
+"seen": 1798470168,
+"ac": "media"
 },
 "a0b59f8d6d20": {
 "id": "a0b59f8d6d20",
