@@ -1052,6 +1052,17 @@
 "lang": "en",
 "seen": 1797958950
 },
+"151aa34b8b87": {
+"id": "151aa34b8b87",
+"s": "theblock",
+"u": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+"d": 1798473508,
+"to": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+"so": "",
+"lang": "en",
+"seen": 1798473746,
+"ac": "etf"
+},
 "1535b36aa7ac": {
 "id": "1535b36aa7ac",
 "s": "thn",
@@ -4052,6 +4063,17 @@
 "so": "The Dec. 20 checks covered Ethereum transfers, and neither exchange gave customers a recovery timetable. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797849144
+},
+"4a700505f646": {
+"id": "4a700505f646",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
+"d": 1798472587,
+"to": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+"so": "The post-quantum migration debates keep getting stuck on the same question: what do we do with coins whose public keys are already exposed, Satoshi’s coins being the obvious case? I’d like to propose a simpler framing. 1. Stop treating Satoshi’s coins as a blocker.",
+"lang": "en",
+"seen": 1798473746,
+"ac": "sicurezza"
 },
 "4a7c7601cb5c": {
 "id": "4a7c7601cb5c",
@@ -7603,6 +7625,17 @@
 "seen": 1797942744,
 "ac": "sicurezza"
 },
+"8ade9350f39a": {
+"id": "8ade9350f39a",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197697/just-quant-crypto-rialzo-2026/",
+"d": 1798472820,
+"to": "Crypto: JUST sale di oltre il 300% nel 2026 e Quant resta in verde nonostante il calo dai massimi",
+"so": "Bitcoin ed Ethereum sono in perdita, ma Quant e JUST si muovono in controtendenza. I buyback di JUST, i supporti e le resistenze da monitorare. L'articolo Crypto: JUST sale di oltre il 300% nel 2026 e Quant resta in verde nonostante il calo dai massimi proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798473746,
+"ac": "mercato"
+},
 "8ae148f23c0f": {
 "id": "8ae148f23c0f",
 "s": "coindesk",
@@ -8241,6 +8274,16 @@
 "lang": "en",
 "seen": 1797703348,
 "ac": "mercato"
+},
+"969598d1bb29": {
+"id": "969598d1bb29",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
+"d": 1798472434,
+"to": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
+"so": "CryptoSlate’s analysis shows why an approval could survive a key change even if the wallet holds no Dai at the time. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798473746
 },
 "9716068b7121": {
 "id": "9716068b7121",
@@ -11057,6 +11100,17 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "macro"
+},
+"c80ed66a5a9f": {
+"id": "c80ed66a5a9f",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061",
+"d": 1798472555,
+"to": "Completing Waystone (P2MR): Post-Quantum Non-Aggregation, Two TRUC Policy Cliffs, and a Pure-Hash Fix for OP_CCV",
+"so": "Abstract Prevailing consensus vs. our thesis: The prevailing view around ( / + ) is “signatures first, covenants later” —treating signatures as a modular swap while deferring covenants ( , ) to a future soft fork.",
+"lang": "en",
+"seen": 1798473746,
+"ac": "protocollo"
 },
 "c8ae27052736": {
 "id": "c8ae27052736",

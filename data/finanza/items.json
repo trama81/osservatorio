@@ -2967,6 +2967,22 @@
 "lang": "it",
 "seen": 1798065173
 },
+"4b87c1942aee": {
+"id": "4b87c1942aee",
+"s": "mef",
+"u": "http://www.mef.gov.it/ufficio-stampa/comunicati/2026/Titoli-di-Stato-programma-trimestrale-di-emissione-I-Trimestre-2027/",
+"d": 1798471393,
+"to": "Titoli di Stato: programma trimestrale di emissione - I Trimestre 2027",
+"so": "",
+"lang": "it",
+"seen": 1798473746,
+"ac": "investimenti",
+"ev": {
+"d": "2027-01",
+"t": "Programma emissione Titoli di Stato I Trimestre 2027",
+"k": "rilascio"
+}
+},
 "4bb7ebfa04b4": {
 "id": "4bb7ebfa04b4",
 "s": "consob",
@@ -5967,6 +5983,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "reddito"
+},
+"93d87cca21a5": {
+"id": "93d87cca21a5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/neos-cancella-i-voli-da-e-per-cuba-fino-al-4-gennaio_6e929055-537b-4b97-877f-a24cae02648c.html",
+"d": 1798472380,
+"to": "Neos cancella i voli da e per Cuba fino al 4 gennaio",
+"so": "Stop dopo le raccomandazioni Easa. 'Sicurezza al primo posto'",
+"lang": "it",
+"seen": 1798473746
 },
 "940a57d9ff29": {
 "id": "940a57d9ff29",

@@ -2,7 +2,7 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 41,
+  "n": 40,
   "ok": true
  },
  "bancaditalia": {
@@ -38,7 +38,7 @@
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 46,
   "ok": true
  },
  "ilpost_economia": {
