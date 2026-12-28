@@ -2043,6 +2043,17 @@
 "lang": "en",
 "seen": 1798054340
 },
+"25cf694fff4d": {
+"id": "25cf694fff4d",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTJrNmxROFN6dTdOY2NfMjJ4SHJuUGdOZWcxWEZFaTBMUldsN0RqWG8xQVA3Y3pkUzRkaGg2R3hjd1FSbk9nYkZKVV9DYXR4ZEFWeENxcXpIcnNMWWc3bkZpVDNqc01rbXNfZm1QLWRkMS1Fdng1Rl9TYS05YV9kLTRyWmFwMFRYM0duTVlDUVV5U25BYzRPMjV5aFZZQmZmS3R0UDBDWXJaQ2tUOTl5WG54d3JOekVGNThtb0JvVDFIVkV4?oc=5",
+"d": 1798434604,
+"to": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+"so": "",
+"lang": "en",
+"seen": 1798435945,
+"ac": "mining"
+},
 "25f04498522f": {
 "id": "25f04498522f",
 "s": "cryptoslate",
@@ -2265,6 +2276,16 @@
 "so": "Guida operativa semplificata su come prelevare fondi (denaro) in valuta fiat su Kraken e su Kraken Pro. L'articolo Come prelevare fondi in valuta fiat da Kraken in pochi step [Guida 2027] proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797964344
+},
+"28c1c0e3862a": {
+"id": "28c1c0e3862a",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"d": 1798431380,
+"to": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+"so": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.",
+"lang": "en",
+"seen": 1798435945
 },
 "293a42fd6052": {
 "id": "293a42fd6052",
@@ -9759,6 +9780,16 @@
 "lang": "en",
 "seen": 1798342340
 },
+"b8ecf05da1d9": {
+"id": "b8ecf05da1d9",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+"d": 1798432496,
+"to": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+"so": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.",
+"lang": "en",
+"seen": 1798435945
+},
 "b938f7a0f9b2": {
 "id": "b938f7a0f9b2",
 "s": "coindesk",
@@ -12058,6 +12089,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797694351
+},
+"e0e651f89c24": {
+"id": "e0e651f89c24",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+"d": 1798429764,
+"to": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+"so": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.",
+"lang": "en",
+"seen": 1798435945
 },
 "e12329769ba5": {
 "id": "e12329769ba5",
