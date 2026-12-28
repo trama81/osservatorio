@@ -2908,6 +2908,17 @@
 "lang": "en",
 "seen": 1797795140
 },
+"3616250b6df3": {
+"id": "3616250b6df3",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197615/buongiorno-borse-28-dicembre-2026/",
+"d": 1798439899,
+"to": "Buongiorno Borse, 28 dicembre: Asia e USA riaprono in rosso, Bitcoin segue | La diretta",
+"so": "Bitcoin perde i 50.000$ con la riapertura delle borse, mentre si entra nel territorio pieno del Santa Claus Rally. L'articolo Buongiorno Borse, 28 dicembre: Asia e USA riaprono in rosso, Bitcoin segue | La diretta proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798441341,
+"ac": "mercato"
+},
 "363b895fcfa6": {
 "id": "363b895fcfa6",
 "s": "decrypt",
@@ -13161,6 +13172,17 @@
 "so": "QSAVE is an in-place upgrade to Bitcoin Core that protects Bitcoin against quantum computers (and now potentially AI) without requiring an initial migration. It buys time for an orderly migration to post-quantum addresses and resolves the Satoshi coin problem by holding those coins in trust.",
 "lang": "en",
 "seen": 1797593707,
+"ac": "sicurezza"
+},
+"f49f005fcda1": {
+"id": "f49f005fcda1",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+"d": 1798441302,
+"to": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+"so": "",
+"lang": "en",
+"seen": 1798441341,
 "ac": "sicurezza"
 },
 "f4bc978282aa": {

@@ -1607,6 +1607,22 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"2de1d4345afd": {
+"id": "2de1d4345afd",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/assegno-unico-gennaio-2027/1029389/",
+"d": 1798440869,
+"to": "Assegno unico di gennaio 2027, quando arriva il pagamento e quanto pesa la rivalutazione",
+"so": "Il calendario dell'Assegno unico di gennaio: la data del pagamento cambia fra chi già lo riceve e chi ha subìto variazioni nella domanda",
+"lang": "it",
+"seen": 1798441341,
+"ac": "reddito",
+"ev": {
+"d": "2027-01",
+"t": "Pagamento Assegno unico di gennaio 2027",
+"k": "scadenza"
+}
+},
 "2e2e675f0ffe": {
 "id": "2e2e675f0ffe",
 "s": "inps",
@@ -3889,6 +3905,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"6dbb248a72eb": {
+"id": "6dbb248a72eb",
+"s": "quifinanza",
+"u": "https://quifinanza.it/salute/medicina-precisione-test-genomici/1028873/",
+"d": 1798441256,
+"to": "Medicina di precisione, con i test genomici cala di oltre un terzo il ricorso alla chemioterapia",
+"so": "I test genomici per il tumore al seno entrano nei Lea e diventano un diritto per tutte le pazienti eleggibili: possono ridurre del 35% il ricorso alla chemioterapia.",
+"lang": "it",
+"seen": 1798441341
 },
 "6dcd3ea28cba": {
 "id": "6dcd3ea28cba",
@@ -9162,6 +9188,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"f7f61c47d1e3": {
+"id": "f7f61c47d1e3",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXJoeEFDXzd3ZlFLT21xUXFwRU9ZM2l6M1lXc2RnQUNfWHQtNXp2QW8zQ182X2FhVlU4R2JYOUJjYngyMG1xWUhOSHFyeUc5VDRxRE9SVHFqLTQ4aVp3TFprRjVjNlJ6ZUNtVFJhRHpvb0VFd3VDM1pTX2NjQzdWcnJ6X0FsalpQMi14djRWOWY3aVFBOElZUg?oc=5",
+"d": 1798440163,
+"to": "Agevolazioni prima casa precluse dalla dichiarazione falsa",
+"so": "",
+"lang": "it",
+"seen": 1798441341
 },
 "f812f5315399": {
 "id": "f812f5315399",
