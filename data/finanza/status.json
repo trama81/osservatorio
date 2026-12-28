@@ -18,10 +18,10 @@
   "ok": true
  },
  "covip": {
-  "down": null,
-  "err": null,
-  "n": 1,
-  "ok": true
+  "down": 1798459341,
+  "err": "feed vuoto",
+  "n": 0,
+  "ok": false
  },
  "ecb": {
   "down": null,

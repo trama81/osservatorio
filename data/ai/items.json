@@ -84,6 +84,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"00b3e1b238e3": {
+"id": "00b3e1b238e3",
+"s": "hackernews",
+"u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+"d": 1798448945,
+"to": "U.S. Has Launched Military Strike on Cuba",
+"so": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 343 Comments: 264",
+"lang": "en",
+"seen": 1798459341
+},
 "00d2492f8a0a": {
 "id": "00d2492f8a0a",
 "s": "axios",
@@ -15731,6 +15741,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"7ff9d49ca7cd": {
+"id": "7ff9d49ca7cd",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMWRFZ2tUNXpEVWVUUDNOUl9rLWxCcE91MEsxN2dvRjliVWVlY0ZCZ21vRHRvX1h2ZnRPMmFaSlpxMTh1N202VzlEWExfZmNTVzBoU0YzbE9WMjNQWnMxNEp0T2F2R1VHdXZrSHFQOXhWQXBEQjFCMW9ja0xabEw0a3d3VXBPM21kbTkzTG83RWMyTm01M2dIejBCaVRXSzZJUThmUTVweGxld0pKMHlMNEhTT0NJZW1QbmlYV2JzZGdZaDZHRTcxbWdYOFk2djBvc2RUaHlBS0tBSnhxdk5FeVA1UUlmeThCMkh6dDBCZlljZlRy0gH6AUFVX3lxTE1BN2xZWFVRdHlWbjl4MG54dkhnSERTUDNUU0JnY2JSSzQwWHlkeHhiUDJBWU9XTEw2RWYwZUdBNG5JYlJKdVpCcUE5X25RN1otdkFyR3dXZFk2elFQVUVXLU5wbGxtXzdWTVQ0M0VMREVPZ2dTenBIdU5qVTFRSE12bjlyNjQyVndYR2NldmJjYnU2VDU4UDc1T0hqRVk5VGdEWV9wVzAtVnRFNHduZjdPdUg3ME5VTWxzUjRHU0JOZ1ZCMmcwSlRGOUE3V0tNMjNUZmN5czlwMGZweE9DVDlMZW9oMFd0OW5uR2doaDM4VmtkWkRwTXJhNlE?oc=5",
+"d": 1798451220,
+"to": "Intesa Sanpaolo con Elite di Euronext per la crescita delle imprese",
+"so": "",
+"lang": "it",
+"seen": 1798459341
+},
 "80414d2a9dc8": {
 "id": "80414d2a9dc8",
 "s": "axios",
@@ -16984,6 +17004,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798272143
+},
+"8bc2317b485c": {
+"id": "8bc2317b485c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd19DakxlWG5WeHRzYUxGNU1ERnItWDhMalhycHBYMUtCeW1qUTREalc2NHZObTZZT3BHZGk2Y0hsVWRMdWp2WVdDczRMWHBIYmt1eFdJQnNzX0VBc205WGp0UEFzRHFJOXhjekRBQnVWQ1J5QUs5OGVSN3hDTnhUcUs5Y1RjcFFjNkgyRkp6SEh2cVZ0bk9aU3d5NXZQU3lWcDhuTzRPNkV5UEFybXk1VHN2UmpPUkVCU1V1MThIZlpZVmRjcXRLREVQQ2p3Q2V1Y1pYUmpzTjNtTlR4dTYtVFpBTG5PaElFbXlXWU1fXzRaaU56ZGlrblRsY3ExZ9IBgwJBVV95cUxOU29uanJ0NEI2a0ZVYjYySGNiM1BONmZJQjhfUGswVTZuWTNDbE1XcVdyZHM4WFA4TTVmOGJhRUtCNXZzS0l6bUFVWXJxdExxZUVvQnFva0ltamFEd19FVmh1YTRLdjcwUkd0YTUxczMwRnhnX1VpMGVHNXZJcFRvbW9QNWpGM2phVjI4RjdYd2wyQ0VfOWJvNHF1bDZETjNKZWJ3U2laVmo4cko1Ync2STA1MmtqMmNyVm5EN3VKbHA5ay1kMG90akpQX1VGSUNKMExrUE1PNGFWNjZ2LS1QYXdub2RJZ0tBQ1B0Sjc2cFg2YXplSnAxV3ZSb0NmZU1Od3RZ?oc=5",
+"d": 1798455540,
+"to": "All'Italia l'ultima rata del Pnnr. Fitto: 'Un percorso importante per il Paese'",
+"so": "",
+"lang": "it",
+"seen": 1798459341
 },
 "8bc6c311dea4": {
 "id": "8bc6c311dea4",
@@ -25347,6 +25377,16 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"cff0d8e44150": {
+"id": "cff0d8e44150",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd3FMSzZwbjkxRW9BMU9CZTE1OVBGMHVXOU85Nl9PVjNuYlNFMTNvR2V4akE4Q1NwaWd4Zmx5SllyNzQzZFdWTDVPcDg5Zzh2QVpSVjlCXzVnS0p6b2lGbjN3OEtRcE4ybERTYWVGOVB1ckpscTd1UDJuUWJuQUlBT1g0TWQyT1d6TkxORlRqYVhZUXFEVVlaY1RBZUg5R05FVTIwR0x3WjVhbERaWU15SUxkSHZWYXZvbFpyLUh2a0ZpRG1wRDFDOGxyV3FIajREYWJsODBDaWxtNTZwVjd4Z19nNmUtWDd6WWt1ODlEN3B3QQ?oc=5",
+"d": 1798457280,
+"to": "Imprenditore denuncia il pizzo nel Palermitano, arrestato un 28enne",
+"so": "",
+"lang": "it",
+"seen": 1798459341
+},
 "d005e02abc0d": {
 "id": "d005e02abc0d",
 "s": "axios",
@@ -26548,6 +26588,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798212744
+},
+"d9bfd831d35b": {
+"id": "d9bfd831d35b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONjk0ZkpRcWpFcXlwTFI5NFZ1b2FybVFReE9YVHNKOUJfdi1kcTdzbFpNRjNMQW80cFBLY1lwVjMwcGhyWHVXbTZScHJNa1kxY25UcGFSdWlWQ3QyXzgzSnBoU2xDU284ak1SNjVnaHpJMFBZUllXRzZYaEZrYkRwMGFRbTUyWUhfa2pJZjZqSE41YXZ0NXE0ekM5eU5rY3VlZ3BGaFBlVTZIZV9lS0hJd0xWM1l0bDVJSU5sZmk4akFjS0hDMGZyMW1pVmI1UUdfOVFtSzNuc21ZX3lBaGFfYWNWTFZSbzQ?oc=5",
+"d": 1798458600,
+"to": "Pechino: \"Gli Usa gestiscano questione Taiwan con cautela\"",
+"so": "",
+"lang": "it",
+"seen": 1798459341
 },
 "d9c08b1ba8ad": {
 "id": "d9c08b1ba8ad",
@@ -29117,6 +29167,16 @@
 "seen": 1797598342,
 "ac": "business"
 },
+"ef3eb4585b10": {
+"id": "ef3eb4585b10",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZFBXV2xZdWM3eFM1S2xNQWQ4ZTM3OEVFSGh6LUtqTUpCYkdtSmFvMkhnaVVpUUhQR1hpM0hJQ1NxZDNDZ1RIclo2QjMwdVNtWWlmbFRILVNCTkxYS3lDUk81b3NyYkdEZWlpMDJ1UUNhZDNwcElDX1AyNW94cVVUYVEzOW5WeGwxZTd1NGxtLVQ4czNHOFNNZy01dEJqV1FkbnhiOXpneFoyc0UwTmhINHZMRjhYbk9mdWtxSWpyTWFGWHBhd3FzbEtsUERSdXJNNW8yRThXLUhmVExhM0F4MnN5M3V3d0VQWjM2WQ?oc=5",
+"d": 1798458660,
+"to": "Cuba, time-lapse del traffico aereo dopo lo stop ai voli Usa",
+"so": "",
+"lang": "it",
+"seen": 1798459341
+},
 "ef676d38f15d": {
 "id": "ef676d38f15d",
 "s": "axios",
@@ -29716,6 +29776,17 @@
 "lang": "en",
 "seen": 1797690737,
 "ac": "strumenti"
+},
+"f4c1b49b4c0a": {
+"id": "f4c1b49b4c0a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTTJlVGxHT28yWXZteXNoUXE3eWxNVDhscXF0akJua0hrbkVlb3RTUGJieHBNMWgtNzItN0R1MWwzR1U5NnZzSk9pUnVWU3Vob0F2dVJEeEU0UHdhd1BzaTZhTGI1UFZCZy00aUxyd3VOOFpCeHB6V1F4SlBoX0c4YVBFX3VNNF9fUHpNQ2hta2JLM2o1eWdQX1BMTzZiUjNBQjF4UklxMXhaX0s5OU1rbDZFbzhwQ25xa05PWU9zazFHTV9JRFVLT2tqdkM0RHRhUmNEYjd5dENuZUhORWpGV1gyNFhhMVRvQTBPRVh6M1h2QVIzb1dCaWp4UVFkcWcxcU1LWHNDd2dUNEpCREdRRFlKRXJlaUNMRnk2RVROWUs2alHSAagCQVVfeXFMTlExNDItc1dyU0ZtanZJWGRkNE13UnFWQ1dHRlJ5R0RwVTU2RXUxYUxWVms3WTNHci0tbi1SN01UYm1mV3pHZ2JnMmJTOUM0SXBUZldnc1Y0UHpnVGNQOEo5bnpDSVdTYUppRE1WZm9MaXl4TktDNnVGWXYxX3JPSHp0N1g0amZLVnhfMnpLWnhiN0UzQTZ4RWpkV0RxaXBldXQ2QlJiQjdySmU1enRwXzkxNDNReDdIMldLOFhTTUdDRUZURGFTWlpoWlYyaWo2OVRQWUk2NURuZUR6UE5xdTJxTXBHaVVvZ0JLYkNvaU1YN3ZESFJmLU5tOUVFLU11MGZkX1YwcXZVeGExeldUYTEwTHJkRWxSODU1UHVyTXhJMXJMbUQ3ck0?oc=5",
+"d": 1798457760,
+"to": "Hacker con intelligenza artificiale colpiscono oltre 50 società di pagamento in Cina",
+"so": "",
+"lang": "it",
+"seen": 1798459341,
+"ac": "sicurezza"
 },
 "f4c9c3eff5a4": {
 "id": "f4c9c3eff5a4",
@@ -30425,6 +30496,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"fa502ca499fe": {
+"id": "fa502ca499fe",
+"s": "guardian",
+"u": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+"d": 1798459219,
+"to": "Bakers bemoan impossible cake designs inspired by AI",
+"so": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.",
+"lang": "en",
+"seen": 1798459341,
+"ac": "societa"
+},
 "fa6b69d94380": {
 "id": "fa6b69d94380",
 "s": "ansa_tech",
@@ -30964,6 +31046,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797939140
+},
+"fe850cdb882a": {
+"id": "fe850cdb882a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVW5vX0VPTUJGWVl3V1E3QmxnRjJhbGRGX2RzZHZieE1TME1IaTVaNWZUYmZnS2k0dGkzSHFiWm5fTHNHZFNEbEZ0LXhuT3gta3lIXzByTW5IMlNwVEYxLWY0Z0dPYnc5UThTR3RxclM1MGZKcVRpYUltMC1QYVRxY0dEQU1NUGlBaDVoSXpEMG92R1Q2Z1ltNG9HVXI5cnliRThobkRPd1pPSnBPZ2FRVjVWa29pZHd4THhkRGhKcU5oVm5ISHdLem0zMWpHSVpTekdpX1JqU0Nib2JXQ3JnOG16UERKblNoRVIzUXlsOUU5RTJtM2fSAfsBQVVfeXFMTVp4cnZ4eElLclNjRnRhcnFreFYxaDFVTW4tNlR0NGdSMlVMbGFiQm9kOGNtanVRUWxvenZtV2N3VHZrN1Q1UDVqU0ZSVjBpN3VfblM0YzEtakFUU3d0VG1HLWhKMmNlZ2lFQkN6VVNqU1B5TF91Z1dOV1NzYjV4Y3VYZWRvX0hyMG9mU0hTYlJSdk05VUYyQlBtV01MOXFQR2d5WkJmRE5TVVNWZ01zd0NNNmdCZ2tZRWkwNGN6ZE93eDBwR0VrbUY5SXBjblpSMmowSVNHdVp4TjBJdE04NDBxeElrQUtEbk8yeURHTDBEZkNzNEZULUNJU1U?oc=5",
+"d": 1798457280,
+"to": "Borsa: Europa a ranghi ridotti senza Londra, future in rosso, Milano +0,3%",
+"so": "",
+"lang": "it",
+"seen": 1798459341
 },
 "fe881c165309": {
 "id": "fe881c165309",
