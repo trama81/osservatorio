@@ -4635,6 +4635,16 @@
 "lang": "it",
 "seen": 1798443143
 },
+"7cb9edf31853": {
+"id": "7cb9edf31853",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/AQ-Stent-coronarici-e-palloni-medicati-ID-3022-CIG-Lotto-1-BE769D9CF7-Lotto-2-BE769DADCA-Lotto-3-BE769DBE9D-Lotto-4-BE769DCF70-Lotto-5-BE769DD048-Lotto-6-BE769DE11B/",
+"d": 1798448478,
+"to": "AQ Stent coronarici e palloni medicati – ID 3022 [CIG: Lotto 1 BE769D9CF7; Lotto 2 BE769DADCA; Lotto 3 BE769DBE9D; Lotto 4 BE769DCF70; Lotto 5 BE769DD048; Lotto 6 BE769DE11B]",
+"so": "",
+"lang": "it",
+"seen": 1798450340
+},
 "7cc2720f28e9": {
 "id": "7cc2720f28e9",
 "s": "mef",
@@ -4695,6 +4705,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797746560
+},
+"7df8c6b56949": {
+"id": "7df8c6b56949",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/rottamazione-quinquies-2027-tributi-locali/1029310/",
+"d": 1798449943,
+"to": "Rottamazione quinquies, quali Comuni possono riaprire i termini per Imu e Tari",
+"so": "Rottamazione quinquies 2027, quali debiti per Imu, Tari e multe rientrano nella misura e come cambiano le scadenze per chi ha liti col Fisco",
+"lang": "it",
+"seen": 1798450340,
+"ac": "fisco"
 },
 "7e100ce0868b": {
 "id": "7e100ce0868b",
@@ -8427,6 +8448,16 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "altro"
+},
+"da6d81ae6ed6": {
+"id": "da6d81ae6ed6",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_57c0815c-25a3-415d-a3e8-619a8b1b8a42.html",
+"d": 1798448557,
+"to": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%",
+"so": "Londra chiusa per festività, Future Usa in rosso, balzo del dollaro",
+"lang": "it",
+"seen": 1798450340
 },
 "db3022a3417e": {
 "id": "db3022a3417e",
