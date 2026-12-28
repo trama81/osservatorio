@@ -731,6 +731,16 @@
 "seen": 1797800540,
 "ac": "protocollo"
 },
+"0e97bd79cdf9": {
+"id": "0e97bd79cdf9",
+"s": "decrypt",
+"u": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+"d": 1798474935,
+"to": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+"so": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
+"lang": "en",
+"seen": 1798475555
+},
 "0ebbe21d0de7": {
 "id": "0ebbe21d0de7",
 "s": "delving",
@@ -6617,6 +6627,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"79314947bbb5": {
+"id": "79314947bbb5",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+"d": 1798473890,
+"to": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+"so": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack.",
+"lang": "en",
+"seen": 1798475555
+},
 "795b3d225634": {
 "id": "795b3d225634",
 "s": "cryptoslate",
@@ -6949,6 +6969,16 @@
 "lang": "en",
 "seen": 1798009340,
 "ac": "sicurezza"
+},
+"808f946c905a": {
+"id": "808f946c905a",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197719/maybank-attacco-soldi-rubati/",
+"d": 1798475400,
+"to": "Cade un’altra banca tradizionale: a Singapore spariti i fondi dei clienti | Continua a mancare la trasparenza crypto",
+"so": "150.000 euro in trasferimenti non autorizzati. Crescono i dubbi sulla sicurezza e sulla trasparenza del sistema bancario. L'articolo Cade un’altra banca tradizionale: a Singapore spariti i fondi dei clienti | Continua a mancare la trasparenza crypto proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798475555
 },
 "80a5faaad9d1": {
 "id": "80a5faaad9d1",
@@ -8285,6 +8315,16 @@
 "lang": "en",
 "seen": 1798473746
 },
+"96b8247017b7": {
+"id": "96b8247017b7",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5",
+"d": 1798472722,
+"to": "Mistral AI discloses breach, asks users to rotate credentials",
+"so": "",
+"lang": "en",
+"seen": 1798475555
+},
 "9716068b7121": {
 "id": "9716068b7121",
 "s": "criptovaluta",
@@ -8489,6 +8529,16 @@
 "lang": "en",
 "seen": 1798047143
 },
+"9a1e48027e23": {
+"id": "9a1e48027e23",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+"d": 1798475260,
+"to": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+"so": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.",
+"lang": "en",
+"seen": 1798475555
+},
 "9a48867c9b57": {
 "id": "9a48867c9b57",
 "s": "decrypt",
@@ -8570,6 +8620,16 @@
 "lang": "en",
 "seen": 1797629542,
 "ac": "altro"
+},
+"9b7b9b9f1b1d": {
+"id": "9b7b9b9f1b1d",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+"d": 1798474164,
+"to": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+"so": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.",
+"lang": "en",
+"seen": 1798475555
 },
 "9ba5b22409e9": {
 "id": "9ba5b22409e9",
@@ -10031,6 +10091,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"b6826d73b546": {
+"id": "b6826d73b546",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLUtfOUhleXc3UHVIWUtvMGRROUc0S3ZqTGQ2OHlGU0FyV3pQb3FfU1pjdmRteDZBUUNGaU9SeGlrN3M0eVRabUJtMFJVQl95blR4aXlQMTNDaTBXR0dVSURvSDdQMkdxakYtc3VDTFFVX19UN3Q1UV9MenRHZw?oc=5",
+"d": 1798473821,
+"to": "Coinbase Confirms Christmas Day Exploit Of Corporate Cash",
+"so": "",
+"lang": "en",
+"seen": 1798475555,
+"ac": "sicurezza"
 },
 "b6881dc7913a": {
 "id": "b6881dc7913a",
@@ -13343,6 +13414,16 @@
 "lang": "en",
 "seen": 1798470168,
 "ac": "etf"
+},
+"ef7a1a5b4d10": {
+"id": "ef7a1a5b4d10",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+"d": 1798472825,
+"to": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+"so": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.",
+"lang": "en",
+"seen": 1798475555
 },
 "efc071c6f4b3": {
 "id": "efc071c6f4b3",
