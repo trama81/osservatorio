@@ -7141,6 +7141,16 @@
 "lang": "it",
 "seen": 1798471946
 },
+"3222956589fe": {
+"id": "3222956589fe",
+"s": "hackernews",
+"u": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+"d": 1798496002,
+"to": "The recovery of the Morris Worm's original source code, after 38 years",
+"so": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 333 Comments: 64",
+"lang": "en",
+"seen": 1798563741
+},
 "3231da4afaf5": {
 "id": "3231da4afaf5",
 "s": "ansa_tech",
@@ -18038,6 +18048,16 @@
 "t": "Lancio di Devin su iPhone e iPad",
 "k": "lancio"
 }
+},
+"810c7bcafdd9": {
+"id": "810c7bcafdd9",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWt3dFNpYWhFYVk1SzdIWmQ5X3NsaVllVEtGU2tyVzR0eGduWWh0VS04VUJMQXdlVlp4LUFmM1JNczRQU2c4MjJXbWhVTEpyTDF3N3pneHNqNTUtMG9RMm9Kb1VKaWhGMHZHblZIb3NTRmtFanpzeUZOcV9pelFSaE1fUjdQa01CcjUxNWtfX2hSVzhES1h2ZHZlWQ?oc=5",
+"d": 1798558494,
+"to": "💭 Thought bubble: Clearance for takeoff",
+"so": "",
+"lang": "en",
+"seen": 1798563741
 },
 "8116b653a2e2": {
 "id": "8116b653a2e2",
@@ -34355,6 +34375,17 @@
 "lang": "en",
 "seen": 1797903142,
 "ac": "modelli"
+},
+"f81ceaf7f01b": {
+"id": "f81ceaf7f01b",
+"s": "guardian",
+"u": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+"d": 1798563603,
+"to": "New AI tool spots heart inflammation years before it can cause heart attack",
+"so": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack.",
+"lang": "en",
+"seen": 1798563741,
+"ac": "bio"
 },
 "f823badda2ed": {
 "id": "f823badda2ed",

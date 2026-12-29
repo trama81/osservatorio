@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 25,
+  "n": 26,
   "ok": true
  },
  "darioamodei": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 62,
+  "n": 60,
   "ok": true
  },
  "filippo": {
@@ -138,10 +138,10 @@
   "ok": true
  },
  "nature": {
-  "down": 1798198343,
-  "err": "HTTPError: HTTP Error 404: Not Found",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 30,
+  "ok": true
  },
  "ncsc": {
   "down": null,
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 45,
   "ok": true
  },
  "simonw": {

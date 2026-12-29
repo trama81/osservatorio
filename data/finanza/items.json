@@ -4037,6 +4037,16 @@
 "lang": "it",
 "seen": 1798378361
 },
+"5c742d449cb9": {
+"id": "5c742d449cb9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html",
+"d": 1798562737,
+"to": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+"so": "L'indice dei titoli principali di Piazza Affari a 51.582 punti",
+"lang": "it",
+"seen": 1798563741
+},
 "5c8c2ce67e69": {
 "id": "5c8c2ce67e69",
 "s": "inps",
@@ -4243,6 +4253,17 @@
 "so": "L'Authority americana autorizza il passaggio delle licenze da Tim a Mef e Retelit",
 "lang": "it",
 "seen": 1798016541
+},
+"62062f8b35ef": {
+"id": "62062f8b35ef",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWXA1VXFEekxqV3FTRmZ5ejZQNHAtc0l1cjRfQ1R4UjBMR3BRTk9MTHN3dFpzOXJCVmctUV9jSVZURjdCTmpONGgxYnRoenpEQ0VvSHNNYmN3RnBNdkcyWEhJSEQ2NG8wYU43MUVJS3JvN2NycnZKN0g2MnBoN29wR2NxTUdXdV91bmJrSmxXb1ZWUGZBc0JFOFpNc21zdWVmcHc?oc=5",
+"d": 1798563589,
+"to": "Pensioni estere, il fondo belga beneficia dell’imposta sostitutiva",
+"so": "",
+"lang": "it",
+"seen": 1798563741,
+"ac": "pensioni"
 },
 "621b8d822747": {
 "id": "621b8d822747",
@@ -8493,6 +8514,16 @@
 "lang": "it",
 "seen": 1798020142,
 "ac": "tutela"
+},
+"c0653b98abfd": {
+"id": "c0653b98abfd",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_4414cc31-2dc4-4e48-bd50-a16003ee6901.html",
+"d": 1798562758,
+"to": "Borsa: l'Europa conclude cauta, Francoforte +0,2%",
+"so": "Attorno alla parità Londra, Parigi e Madrid",
+"lang": "it",
+"seen": 1798563741
 },
 "c06e0d71c99e": {
 "id": "c06e0d71c99e",

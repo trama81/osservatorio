@@ -2216,6 +2216,16 @@
 "seen": 1798372940,
 "ac": "adozione"
 },
+"248e80a20b90": {
+"id": "248e80a20b90",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+"d": 1798560708,
+"to": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+"so": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.",
+"lang": "en",
+"seen": 1798563741
+},
 "249b5f06f4cb": {
 "id": "249b5f06f4cb",
 "s": "criptovaluta",
@@ -2793,6 +2803,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798311743
+},
+"2d0133163d92": {
+"id": "2d0133163d92",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjdqNkRIYW85V2tBLXJxSDhZMnFZNVllVzVqdC0yOEhmNzByS2F2OFFKQ2xVcnZHZVh6TjVXSUt5M0VvYXpfbjBTWGxKa1pRUC1mLUFCbm9GYkJBYUJ6RUxiS25NZTdfbUNmN2hHTjVDYXVCaDhaSWNSZFMteXk3NUZ2SlpQS0FxdXBQZFJvOTBSdnp1dFZHY2ZiSEZyVGJ1bUNCMFI3bDlCR2FfLTRRWQ?oc=5",
+"d": 1798561963,
+"to": "Wyoming declares state of emergency after flood of cyberattacks",
+"so": "",
+"lang": "en",
+"seen": 1798563741
 },
 "2d2a14fdf71b": {
 "id": "2d2a14fdf71b",
@@ -3935,6 +3955,16 @@
 "so": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
 "lang": "en",
 "seen": 1797593707
+},
+"42c3c152ce0f": {
+"id": "42c3c152ce0f",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+"d": 1798560473,
+"to": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+"so": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself.",
+"lang": "en",
+"seen": 1798563741
 },
 "4338d761dee1": {
 "id": "4338d761dee1",
@@ -6729,6 +6759,17 @@
 "lang": "en",
 "seen": 1797865347
 },
+"7085916efb83": {
+"id": "7085916efb83",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798563151,
+"to": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+"so": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+"lang": "en",
+"seen": 1798563741,
+"ac": "mercato"
+},
 "70903435edf6": {
 "id": "70903435edf6",
 "s": "bitcoindev",
@@ -7058,6 +7099,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "altro"
+},
+"77748fb838d2": {
+"id": "77748fb838d2",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHVVOEt1TXJfVmFjNWlzMEJMdE4yaFJDMUlfWkFldXVrLU9qb1oxcHk2NEhELTNpbUowUmZpOENfSUV6akk0bmx0S3RrYTNpSWxSb1lFakxzLXM2V1dveWFZZUFNaEN0eW1sdTBjX21QcDVNZ2MtcVkxU2hxOVFCRHdJRDJINWRFbVlVcThNTGk0ZUctaDZsNEMyWHQ?oc=5",
+"d": 1798532040,
+"to": "News in the Security category",
+"so": "",
+"lang": "en",
+"seen": 1798563741
 },
 "779df341b791": {
 "id": "779df341b791",
@@ -12196,6 +12247,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"c8ea47fc7227": {
+"id": "c8ea47fc7227",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+"d": 1798560705,
+"to": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+"so": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.",
+"lang": "en",
+"seen": 1798563741
+},
 "c9099d959d79": {
 "id": "c9099d959d79",
 "s": "criptovaluta",
@@ -15171,6 +15232,16 @@
 "lang": "en",
 "seen": 1797593960,
 "ac": "sicurezza"
+},
+"f7a1407be044": {
+"id": "f7a1407be044",
+"s": "decrypt",
+"u": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+"d": 1798562077,
+"to": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+"so": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+"lang": "en",
+"seen": 1798563741
 },
 "f7a9bb245e38": {
 "id": "f7a9bb245e38",
