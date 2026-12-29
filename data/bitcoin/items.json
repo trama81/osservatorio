@@ -4787,6 +4787,16 @@
 "seen": 1798047143,
 "ac": "mercato"
 },
+"52e2cd28c515": {
+"id": "52e2cd28c515",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTY2YmwtaUl6WXZhZHhOOFhjOHR5VlVhaEt6Yk5nMzdQMXBlTnEzaFQwMzhTWS11SzdsX2RtTjBIcnJIVFFWb1A3UmtsUThyTzBaTzBhTW8tdVZJUWlLUGVBMFo1RVJXVkdhSXV5SFpLWFZMcEFpLVFEUV80OG9zMGF2NFBEbmNBLTBJTTloM0Z6STBETGpaYlg4UkFZR0FYcUI2cXVSTHZsMnJyaG1lRFNJT1kzZlBEek9xU3VjdmNkRldvUlE?oc=5",
+"d": 1798527449,
+"to": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+"so": "",
+"lang": "en",
+"seen": 1798527758
+},
 "5305620928e9": {
 "id": "5305620928e9",
 "s": "coindesk",
@@ -7079,6 +7089,17 @@
 "so": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.",
 "lang": "en",
 "seen": 1797595023
+},
+"7c6e42ac2931": {
+"id": "7c6e42ac2931",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197755/buongiorno-borse-29-dicembre-2026/",
+"d": 1798526022,
+"to": "Buongiorno Borse, 29 dicembre: in Asia corrono ancora i chip, Bitcoin ritenta i 50.000$ | La diretta",
+"so": "Per i mercati asiatici è una buona giornata, mentre si separano dagli andamenti delle borse USA. Bitcoin in attesa. L'articolo Buongiorno Borse, 29 dicembre: in Asia corrono ancora i chip, Bitcoin ritenta i 50.000$ | La diretta proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798527758,
+"ac": "mercato"
 },
 "7c882282404a": {
 "id": "7c882282404a",

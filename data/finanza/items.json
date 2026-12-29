@@ -4492,6 +4492,22 @@
 "seen": 1797850961,
 "ac": "macro"
 },
+"7007d8e6e7db": {
+"id": "7007d8e6e7db",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/decreto-bollette-tetto-prezzo-gas-gennaio-2027/1029521/",
+"d": 1798527501,
+"to": "Bollette luce, da gennaio arriva il tetto al gas: chi risparmia davvero e di quanto",
+"so": "Da gennaio 2027 entra in vigore il tetto al prezzo del gas del Decreto bollette bis per tagliare la luce. Ecco chi risparmia e di quanto",
+"lang": "it",
+"seen": 1798527758,
+"ac": "risparmio",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore tetto prezzo gas",
+"k": "legge"
+}
+},
 "707304ce6667": {
 "id": "707304ce6667",
 "s": "inps",
