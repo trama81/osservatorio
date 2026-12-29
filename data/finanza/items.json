@@ -5162,6 +5162,16 @@
 "lang": "it",
 "seen": 1798461141
 },
+"7d1ea4dc5c0f": {
+"id": "7d1ea4dc5c0f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/per-il-cenone-di-capodanno-la-spesa-media-a-famiglia-e-di-93-euro_6f14d800-2fc1-4cef-96c2-c245c777ea43.html",
+"d": 1798539712,
+"to": "Per il cenone di Capodanno la spesa media a famiglia è di 93 euro",
+"so": "Coldiretti: a livello territoriale, la più elevata si registra al Centro, con una media di 110 euro. Stimato un consumo di 1,2 milioni di chili di lenticchie",
+"lang": "it",
+"seen": 1798540346
+},
 "7d36fdebddb9": {
 "id": "7d36fdebddb9",
 "s": "bancaditalia",
@@ -6986,6 +6996,17 @@
 "lang": "it",
 "seen": 1797841939
 },
+"a59f787e7ab3": {
+"id": "a59f787e7ab3",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/exit-tax-2027-residenza-estero/1029315/",
+"d": 1798539038,
+"to": "Exit tax al 26%, cosa cambia per chi trasferisce la residenza in Paesi black list",
+"so": "Exit tax 2027, come si calcola la soglia di 2 milioni di euro, quali Paesi sono nella lista e quando si può evitare il pagamento anticipato",
+"lang": "it",
+"seen": 1798540346,
+"ac": "fisco"
+},
 "a62305ad8b92": {
 "id": "a62305ad8b92",
 "s": "quifinanza",
@@ -8100,6 +8121,16 @@
 "lang": "it",
 "seen": 1797890539,
 "ac": "pensioni"
+},
+"c112740625c0": {
+"id": "c112740625c0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-europa-in-cauto-rialzo-future-usa-in-rosso-milano-02_f7f1f29a-c952-43b7-805a-24d20d6e6600.html",
+"d": 1798538671,
+"to": "Borsa: Europa in cauto rialzo, future Usa in rosso, Milano +0,2%",
+"so": "Accelera il greggio, rallenta il gas. Spread a 106 punti, salgono i rendimenti",
+"lang": "it",
+"seen": 1798540346
 },
 "c123d0393a20": {
 "id": "c123d0393a20",

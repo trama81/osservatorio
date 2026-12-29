@@ -1241,6 +1241,17 @@
 "seen": 1797854540,
 "ac": "bio"
 },
+"09b2f33b2bd2": {
+"id": "09b2f33b2bd2",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+"d": 1798539012,
+"to": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+"so": "",
+"lang": "en",
+"seen": 1798540346,
+"ac": "prodotti"
+},
 "09bb1ccc6a59": {
 "id": "09bb1ccc6a59",
 "s": "ansa_tech",
@@ -5103,6 +5114,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798203764
+},
+"24ef65fa53ee": {
+"id": "24ef65fa53ee",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+"d": 1798538986,
+"to": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+"so": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.",
+"lang": "en",
+"seen": 1798540346,
+"ac": "business"
 },
 "24f0e9118707": {
 "id": "24f0e9118707",
@@ -11534,6 +11556,17 @@
 "lang": "en",
 "seen": 1798291936
 },
+"53d0be68a622": {
+"id": "53d0be68a622",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WdlBXRVFUQjFkMWVISzQ0S0hJMGI0M3VndW9vSjYyNkJrclV0dEZRcWloMjhFNVA5YW1YVzRqQjNOTklVTjNlVEdqTjhNNF9jdUpQbzBmUWR6M0U?oc=5",
+"d": 1797336536,
+"to": "Equibles",
+"so": "",
+"lang": "en",
+"seen": 1798540346,
+"ac": "altro"
+},
 "53dfe9db2734": {
 "id": "53dfe9db2734",
 "s": "axios",
@@ -11988,6 +12021,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"579c7de3de9d": {
+"id": "579c7de3de9d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEVHTDhUQjU2azlGSEtVWW5fUHBmdTVkQzBHZ2xZN1NJdEZNeUtVLWkzQTA3bGlTZkQ0a3F3RFVCUVNxVVFvZHkyaDNtbTNOTGFaaFFNWU5zYzRVak9lZXg3bE53X3QwYXM3V0k5bG9uSGlJdjJ4QTdPUmFFc2NaUUZzTUFXWDZwbzRDUTBnSy1vb3dfNUswNlF1SG5PZEhuWmZUMDhSLXg5cTdGZTduYXQwYk51ZFBfX3pHSXdfWHY3b3VqU21wRURQenNPTkF3clHSAdcBQVVfeXFMT3lGY2J5WFBLZ0tXTzQ4c3A1eUk0X1lVR29MZk5wMEJKZVBoVlpoSzcxcEtxQ2kxTVplcmFISm9YdnBONVZVaENnSUdsZUlBSTNfalBkQWU4RVNSSTRFUzdRdDU0VEI3V19HVUxVSzFuN1FXaGZYSmV5VnVlZ2VpV2pkMUd2MzBUby1KM2pNYmpyZEtmcUZ2bGtlYnBJclZzSl90VWhuMWxmYk1CLUtJdVFQVFRaZnFJN3E3MVd1cnVkNmdpQU1XODR4NVNPQ09SR204R1J5anM?oc=5",
+"d": 1798529700,
+"to": "Euro poco mosso, scambiato a 1,0665 dollari",
+"so": "",
+"lang": "it",
+"seen": 1798540346
 },
 "57ba4130dcfc": {
 "id": "57ba4130dcfc",
@@ -13243,6 +13286,16 @@
 "lang": "en",
 "seen": 1798288338,
 "ac": "strumenti"
+},
+"6251b7c3bcf9": {
+"id": "6251b7c3bcf9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR0ttVFg0cGdiYWlBT1FrTEtocW52OWUtTi13NXBVVWVfS0V2OTNxVkZUQURPNVQ4SG5XOHBuSll5a0RXbmhBbTFpcGVqajV4Z29feHpoQUdDVGxRb1NPWVpUaldiQW9nZWlSRTdOVEt0MTZzOFFXRExsdTdNZ2tIVjZFb3IwcUFNWXRzZUxjXy0zOFQtNXk1NXZsNUNYcHRHN1ZCNG5qSWxJLWdFVkl3QXFsa1FmY1I0RjRZSVRId2xtNlZnVDR4VlhRN01zMGl4WGpYZlVfNVfSAd4BQVVfeXFMTVZXQS1iMkJVTURiWVV1TWhNcDBKNmhLU0ZQeDZMdFdsc1k0X1dMS2FzSnZmV0xXbU1YTldxQ3FZNC1zb2ViaXEtQndEX2FkTXpLQnE0RGJKU2dTQkxWQlMtUWs4QWtWa1Q3MGxiVV80ZmpFSEg4eXhJcWw2ZU5tbV9iaGMtbE1Kc1RFZFhKS0ZvVG5JQUloc3JpT0xIU0xjZzVrQ2xXRVdvNHBnNEh6cWlya3U1TzZoV2Z2cEd6ZjdHSGNlX04xUGhnZTN1UndBcGNEVXhMN2FhcGNVZTZR?oc=5",
+"d": 1798538220,
+"to": "Confcooperative, spesa cenoni vale 2,75 miliardi",
+"so": "",
+"lang": "it",
+"seen": 1798540346
 },
 "62539adae627": {
 "id": "62539adae627",
@@ -24208,6 +24261,16 @@
 "lang": "it",
 "seen": 1798039943
 },
+"b5b4b259ebaa": {
+"id": "b5b4b259ebaa",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYnZaSTVwVTlMaTJtd1B5UExfOXRIdU42VXk1czZEV0pYbFFsRDZNbjBEV0tNV0UydDJJVGFuLVhlS2ltYnQyUlVMLVdWQzU3WlM2ZWpDbVZlTlNlb2ptVzVkbGY5X1BvajBkcF85aHlScElyZTAxMndqWWJFSVFTR0MxaW93ellvdEIteHJVY3pTdklaVHJTZW9hWlNxdjRreDI3WU1HVEM0SDNUX3ktX3daZzhFaGRsLVQ3cWxiOTJHMEdTckw1Sk4wcEN1WHBoZXMyRGN2MGU2WEt2djFPdWE3aVZaTGsz0gHuAUFVX3lxTE5GZHlhYVY3WFo4RkdWUVJrSmRLb2pqRy1OaWxzUklVWHVzLWNnTHROaVJSdkh2SlNaMTBhQ2VvVm9Eb0FDcGdzSVVvR3JzVjNyem9QLU0yMjNWWEd2THFNR2ZYRHBHTUZEN0dXNnBYd0p3NjJzTWFXSEIzekl0N21ucklSMUxCRE1qM1dEYTI1eEJvdWxOUzNwb18yUElZRmlYU0d5MlJCbmQ1eXlpaEJ3ak5tVE5tRFc5aXVSSjZiSWtmQUxGOUFacFB0XzF4YjBhRmpLV1lqWGlzQW9Da0lmc2dITEdOdThsT1VXSEE?oc=5",
+"d": 1798538520,
+"to": "Borsa: Europa in cauto rialzo, future Usa in rosso, Milano +0,2%",
+"so": "",
+"lang": "it",
+"seen": 1798540346
+},
 "b5bd8a025f35": {
 "id": "b5bd8a025f35",
 "s": "hackernews",
@@ -26604,6 +26667,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"c7265494040a": {
+"id": "c7265494040a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQeUNXLW1jOGJhLS11eGd0TnZoaWpmMU9Ld2tuaF8xRzFlaVJvd3ZjVmhtbzRFeUdhWWlRYkhhVUd0TUFuUk9XY2JGQS11cTZuMFhTX1FUQUtzaE1fVUhLbW1Nay1lei1EM2tmRGp3TnZocTc1NldxZTRwOWJrYnpsbklDNU5kT3pFa29PUzVwNXdlM3draktLdEVJTXdDNmlRTTFkQTFCY3lSWGtNRGs2SFRaMmhJYVRHNFFPNXktcWhpeHJmdHR3cVlLQzVIaE1ieExkeXljczNWRDNBOUNHUjVidVAzMXFhRUZyX28tSktHWVh2enIzcE9ockppRWhqUmk1UFJkZTNxSUo0M0VHa0l3NDkycjJ2TGtuckdRQlNlSDlQZEE?oc=5",
+"d": 1798538760,
+"to": "Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Delegated Tasks in 60 Days",
+"so": "",
+"lang": "it",
+"seen": 1798540346,
+"ac": "prodotti"
+},
 "c72e2ebb211b": {
 "id": "c72e2ebb211b",
 "s": "axios",
@@ -28306,6 +28380,16 @@
 "seen": 1798214539,
 "ac": "media"
 },
+"d3b8f5adb98f": {
+"id": "d3b8f5adb98f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVWhZQUthb3BtOV9qZXJ5OUtFUDVmVi1HU1Rnb25HVkFWQmVWZml1U25xQ3FxcjBCaVl5VTJIc0FFOFk3NjU2akpFeE02cTlycDZBcks2TmYwcUYtek1nRExvelB5V0I3YWxfeVM2cGRLd3Z4cW1OVGNHeGRFa250SHhTUXZ4bFVjUXpKZmxfd3A1a2xDZjl6OTJlU3BJNEN6VDNTWDExZjZScHlIdUkzUXdlVHNjQjlSTURSM0FjejRvUmo3VUNOUUMwbHlHaVVZbGktZVUzd1hqb1UzcnBuRtIB5gFBVV95cUxQWDlQcmRyVEhIWG5hZTctR21vOUhxWXJTWVVBcnZYZkhSRER1S3QtVklsemhWdm5UQ245dWphbXNCaFpHdWdCVEZRc2prTzVWRE4zY0NDekNCMGZrQ0JoWV9HSzRmSndsblVQcEtZdGV6SXJmTS1qOHJpZm9IY0ZqSjJHal9LZ0tXNlZrWHkwRFhzRUNvazBtU3FfSVV4Yk16dU1mMm5hZzQ4SGppMlZQeVUwWUJwU0RyY012TU91dlJEUW9taUxqWW5FZGU4YzNMeUQ4QmpUWHhqSEJHTnVMbDc2Ql9LUQ?oc=5",
+"d": 1798531800,
+"to": "Borsa: Europa cauta in apertura, Parigi +0,02%, Londra +0,29%",
+"so": "",
+"lang": "it",
+"seen": 1798540346
+},
 "d3bebb6f1165": {
 "id": "d3bebb6f1165",
 "s": "ansa_tech",
@@ -28989,6 +29073,16 @@
 "seen": 1798477368,
 "ac": "ricerca"
 },
+"d8acb46a39c6": {
+"id": "d8acb46a39c6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSEtoS0p4T3pqOHFZaU5DNmhBMHhnVlU1ajNybExxSVBJeDZtWFZCTEszS2gybjlwOENKNW9takRpVmFpQ1RmdkFuQU5jU2NQRGQxbTRqdXd6NmpWNzZXUkdzczVWVlU1Y0VuOUgzNnBTYVdBekMyR2dfTHdKTWpld0RYRFhvUld1STdhT1RaVWRkSjFaRzE1WV9QOTRRMDBxSVVPcGRnMFd3VWtkV2EycEloWHpNLUNZRDJDWjFRcEdGVWpFRnpzUEM3UUJqV3V4WEwxYTRXdVZ1Zm_SAeABQVVfeXFMTUt0YXJyUmFxQkRvWV9MSlQ1VEpZc08xWHRFNzJSMUp5X2Y0TzJVN2lXaUg1anZ1bUhYUlNDdC1lZE1IblBkVUtqS2ZXZzYtcHdmLXhFWU9GcFBUQlp6TDRCbnY0Y2EzSGlKM3A3NzF5Uk5lWk95Uk5BY3gxN19OTElRWWhyVGJsUmNoTmJURkI4eDJHY3lsWjRIbWdmWWtjWXJsVEVjV0NIYVFXSTVfQWlia1ZoSktWS2ZkamxMY3VRcGtZbm9ubmZTTWpwUlViT1Mwd0U4Z2Ftckk0dUJGSGk?oc=5",
+"d": 1798528920,
+"to": "Prezzo dell'oro in aumento, Spot scambiato a 3.618",
+"so": "",
+"lang": "it",
+"seen": 1798540346
+},
 "d8bb5bc31996": {
 "id": "d8bb5bc31996",
 "s": "hackernews",
@@ -29361,6 +29455,16 @@
 "lang": "en",
 "seen": 1797598538,
 "ac": "ricerca"
+},
+"db7a3a116024": {
+"id": "db7a3a116024",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV09xdHZ4bTNoX1VoeDdBNmZnWGgwaXNBQjc1ZTRwOTVEOGJHQm8zbl84QmFhX19BZy13YUVlanNXSVR6ejBqR0szeTByZnpzTjJJdzBudWxqaFQ4bGN4X2hMa3pBX0V5VFF6UndRaUVTQUhQQkxMZjFyazZ3VjRmeWVKV0lzdUhFWFlHMk9tcGxZbVlmNVlwRTRmVk0tR3FaRnNJX1oyTEJwbF9vSkMtbUh5QnBNUzhSVC16ZlFyYVhPM01KRFJ6Y1EwcG1ESThza0FCaUpOMHV5a21kZS1WMWhSaXh5Y1NlZExocNIB8gFBVV95cUxPbk8wMHpmR19MeHhtUGxYb0RCZEJnMUM5NjBNdlRzYURZY3JaMmVZWFJlWDlpR0QxX19aNVN6VWxHMTlaMDBKcTRGQUdJVUs2N2wzbVNUQjh2QUZCdzExZjh5WUJ6cFVHb1NEQ0NJaDE5NjRBdlNwbE5pQWpJbjVpLVVTN0FfMDI1MXJ4RlQxbVhOTDE3c3lRRnc4MkZHanBuMjZ0WWZSckNxWDNxSzBHNnA3c28xNzhucEh5M2lBVVlMTVlOLXJYZ3BjaElmMTlXVmw5NktoZUdWMW9Cdi03blFaVU1ONlNrWnNMdFNHYzFIdw?oc=5",
+"d": 1798527840,
+"to": "Il gas sale sopra quota 68 euro sulla Piazza Ttf di Amsterdam",
+"so": "",
+"lang": "it",
+"seen": 1798540346
 },
 "db812162e119": {
 "id": "db812162e119",
@@ -33480,6 +33584,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"fae67f5e4336": {
+"id": "fae67f5e4336",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSX0NiUmVneUZJQ00zSWVfclVURlB5dlBuU21DMlkxVUJKRi12YjdVV1FlZ2FWVUhYX2xnSFEtQzgxcXJWRmJqOTJ2b2k5UXlQT3JpQlZCd2xPM19FNUNPSVpGMUdPVHVuS2c0eA?oc=5",
+"d": 1798538994,
+"to": "5 key questions the market faces in 2027",
+"so": "",
+"lang": "en",
+"seen": 1798540346
 },
 "fafafe91ce4b": {
 "id": "fafafe91ce4b",
