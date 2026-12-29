@@ -10213,6 +10213,16 @@
 "seen": 1798376544,
 "ac": "bio"
 },
+"4c5082050828": {
+"id": "4c5082050828",
+"s": "hackernews",
+"u": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+"d": 1798486772,
+"to": "What will enter the public domain in 2027?",
+"so": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 315 Comments: 97",
+"lang": "en",
+"seen": 1798513340
+},
 "4c652b419848": {
 "id": "4c652b419848",
 "s": "openai",
@@ -15851,6 +15861,16 @@
 "seen": 1798376544,
 "ac": "sicurezza"
 },
+"787d4e352798": {
+"id": "787d4e352798",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQW1OZU9NcTlkMnBjQ0FZY280cFhIZzhRZVRodmpTRktoTXVva3V1VGM5dVRvUUlOak81QWs2dnd0dU54c0tpYzh6ZFZWS1JHX3ZwM0xqbl9vTzd5SG9Hd2t5dXJ5clM4YjBHMDFONTcxTk1wSGRvYVV6N1M2VVc2Qjkwc2ZtdS11cy1samFQTjVxZ3NqaFBtdmJHQlpVaDlDZjBDeFIxYjZoOUozc20yTDZ2QTRsYUdTMWprQTdXaFBTaGRZRnpPSXY1cGxySVhmdmE4Z0dKcjU4dkszYzhYTXlNTl9OamNzZGxzbm1XSmdvOEctX3RTNA?oc=5",
+"d": 1798509180,
+"to": "Auto: in Giappone cresce l'import di componenti, Cina primo fornitore",
+"so": "",
+"lang": "it",
+"seen": 1798513340
+},
 "787dad72b369": {
 "id": "787dad72b369",
 "s": "axios",
@@ -17384,6 +17404,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798282940
+},
+"843deebb182a": {
+"id": "843deebb182a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNenp6aFo1X0s5YmhBaGpJY00zTnBaRXBVa2NNb0stcWw3OVJ0QnZ0cDVBaEtmZVRIMUV6Y2xXRUwtVjB4LW1sV2hxN3dBbW5OcWNBZ191NlU0TzA5aE9VTFBBbS15U2hySEFMS0wwN0ItRlVnRHp4c180YUZORV94S1c0b2I5MThpNUxKczgyRHhWX1E2NWY3MFFDTHhMZG1tODBrSUxuVG44QVBnR0ZIT0hiOXhvVzlrY01XaHFybVVGcHhCTGl3NmxleUxTVDZjU05nUXlXZHlMeVZtUFBiNEhHQlRvNXNoMkxqdjdGLUtVUXd3TlhNTjRmazBRLUhLSDdUY3hsbXR6VzgwRFE?oc=5",
+"d": 1798484160,
+"to": "Ambasciatore Cubano a Roma: “Non solo noi, ma il diritto internazionale è sotto attacco”",
+"so": "",
+"lang": "it",
+"seen": 1798513340
 },
 "847e0e2c4546": {
 "id": "847e0e2c4546",
@@ -26277,6 +26307,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798200139
+},
+"c8c40c234765": {
+"id": "c8c40c234765",
+"s": "guardian",
+"u": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
+"d": 1798513237,
+"to": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+"so": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. It was from Google, inviting him to try the company’s AI chatbot, Gemini.",
+"lang": "en",
+"seen": 1798513340,
+"ac": "societa"
 },
 "c8c84f9757f2": {
 "id": "c8c84f9757f2",
