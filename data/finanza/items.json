@@ -5416,6 +5416,17 @@
 "lang": "it",
 "seen": 1797696138
 },
+"82c26f2ee64b": {
+"id": "82c26f2ee64b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/la-holding-di-alwaleed-vende-partecipazioni-globali-per-2-miliardi-dollari_98c14860-5745-4fc3-8619-9de133e991b6.html",
+"d": 1798543311,
+"to": "La holding di Alwaleed vende partecipazioni globali per 2 miliardi dollari",
+"so": "Meta, Uber, Alibaba, Baidu tra le azioni cedute dal principe saudita",
+"lang": "it",
+"seen": 1798543942,
+"ac": "investimenti"
+},
 "82df64c3055d": {
 "id": "82df64c3055d",
 "s": "inps",
@@ -6923,6 +6934,22 @@
 "so": "Migliori nuovi hotel di lusso al mondo 2026, l'Italia domina la classifica LTI con 6 strutture premiate e Venezia conquista il primo posto",
 "lang": "it",
 "seen": 1797681748
+},
+"a2db863ffb60": {
+"id": "a2db863ffb60",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-mamme-2026-720-euro-scadenza-domanda-inps/1029512/",
+"d": 1798542651,
+"to": "Bonus mamme fino a 720 euro, ultimi giorni per la domanda Inps: chi può anche a gennaio",
+"so": "Il bonus mamme vale 60 euro per ogni mese di lavoro, fino a 720 euro. Chi può fare domanda all’Inps entro il 31 gennaio e chi deve farla ora",
+"lang": "it",
+"seen": 1798543942,
+"ac": "reddito",
+"ev": {
+"d": "2027-01-31",
+"t": "Scadenza domanda Bonus mamme INPS",
+"k": "scadenza"
+}
 },
 "a2e6ee05dc75": {
 "id": "a2e6ee05dc75",
@@ -8711,6 +8738,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"cecae0f25314": {
+"id": "cecae0f25314",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-riduce-il-rialzo-01-frenano-tim-ed-enel_07ea2d17-67da-48ac-bf1c-484e753376be.html",
+"d": 1798542166,
+"to": "Borsa: Milano riduce il rialzo (+0,1%), frenano Tim ed Enel",
+"so": "Proseguono gli acquisti su Saipem, Technoprobe, Eni e Stellantis",
+"lang": "it",
+"seen": 1798543942
 },
 "cf3c1a79e9a0": {
 "id": "cf3c1a79e9a0",
