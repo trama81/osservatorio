@@ -1262,6 +1262,17 @@
 "seen": 1798542145,
 "ac": "strumenti"
 },
+"0996f1caac69": {
+"id": "0996f1caac69",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44305",
+"d": 1798437688,
+"to": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting",
+"so": "Unsupervised hand retargeting trains a feed-forward map from the operator's hand, the leader, to a robot hand, the follower, using geometric objectives alone. These objectives constrain fingertip positions but leave the hand posture ambiguous.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "robotica"
+},
 "09b2f33b2bd2": {
 "id": "09b2f33b2bd2",
 "s": "axios",
@@ -1283,6 +1294,17 @@
 "lang": "it",
 "seen": 1798191147
 },
+"09f4fe2bb52b": {
+"id": "09f4fe2bb52b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45134",
+"d": 1798476519,
+"to": "Consciousness in the Light of a Theory of Brain Function",
+"so": "This conceptual article argues that consistency is a central principle of brain function and a bridge between neural activity and consciousness.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "societa"
+},
 "09f904365f3f": {
 "id": "09f904365f3f",
 "s": "ilpost",
@@ -1292,6 +1314,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797834740
+},
+"0a0589807aaa": {
+"id": "0a0589807aaa",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45090",
+"d": 1798474552,
+"to": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+"so": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "0a30a6e2e1fc": {
 "id": "0a30a6e2e1fc",
@@ -1497,6 +1530,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"0be6a4a2659b": {
+"id": "0be6a4a2659b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44250",
+"d": 1798433613,
+"to": "Same Weights, Different Tokens: How Silent Library Changes Distort Multilingual Evaluation",
+"so": "A multilingual benchmark score is read as a property of a model, but it also depends on the library that turns text into token ids.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "evaluation"
 },
 "0bfc2d7997df": {
 "id": "0bfc2d7997df",
@@ -2045,6 +2089,17 @@
 "seen": 1798419739,
 "ac": "prodotti"
 },
+"0f3a9540c87e": {
+"id": "0f3a9540c87e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45092",
+"d": 1798474663,
+"to": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+"so": "Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead. Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "strumenti"
+},
 "0f49f6b62704": {
 "id": "0f49f6b62704",
 "s": "hackernews",
@@ -2231,6 +2286,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"10b1ca9479f5": {
+"id": "10b1ca9479f5",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44844",
+"d": 1798465059,
+"to": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+"so": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "evaluation"
 },
 "10c96f0e697e": {
 "id": "10c96f0e697e",
@@ -3266,6 +3332,17 @@
 "seen": 1798486341,
 "ac": "strumenti"
 },
+"17dd6887faeb": {
+"id": "17dd6887faeb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45194",
+"d": 1798478806,
+"to": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+"so": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "scienza"
+},
 "17e19deb73af": {
 "id": "17e19deb73af",
 "s": "hfpapers",
@@ -3904,6 +3981,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798045357
+},
+"1c491ccaaad4": {
+"id": "1c491ccaaad4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44595",
+"d": 1798452793,
+"to": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+"so": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suffer serial decoding bottlenecks, whereas fixed-depth parallel policies spend uniform compute regardless of ambiguity.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "robotica"
 },
 "1c5a4a096516": {
 "id": "1c5a4a096516",
@@ -4930,6 +5018,17 @@
 "seen": 1797706945,
 "ac": "robotica"
 },
+"22f48c977f71": {
+"id": "22f48c977f71",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44750",
+"d": 1798460624,
+"to": "Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding",
+"so": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision. This reduces computation but also removes potentially valuable visual evidence before the grounding model can assess it.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "2311d667b147": {
 "id": "2311d667b147",
 "s": "googleai",
@@ -4993,6 +5092,17 @@
 "lang": "en",
 "seen": 1797808215,
 "ac": "societa"
+},
+"239b290a1dbf": {
+"id": "239b290a1dbf",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44248",
+"d": 1798433497,
+"to": "RefineICL-2: Thinking in Two Spaces",
+"so": "A tabular foundation model can view the same feature in its original units or as a percentile. When these views disagree, which should it trust? When they agree and still fail, what did they miss? We introduce RefineICL-2, a general-purpose tabular foundation model for classification and regression.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "modelli"
 },
 "23c41bf21635": {
 "id": "23c41bf21635",
@@ -7052,6 +7162,17 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"328c63c15199": {
+"id": "328c63c15199",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44094",
+"d": 1798422451,
+"to": "PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials",
+"so": "Inspecting continuous surveillance video streams imposes two competing demands: high-frequency temporal prioritization to surface salient moments, and on-demand visual question answering (QA) to interrogate selected intervals.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "strumenti"
+},
 "329e4a7f8ebf": {
 "id": "329e4a7f8ebf",
 "s": "anthropic",
@@ -7345,6 +7466,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"34dbdc397bf8": {
+"id": "34dbdc397bf8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44902",
+"d": 1798467652,
+"to": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
+"so": "A universal machine learning model of the electron density, the central quantity of density functional theory, requires an accurate, fast and transferable architecture. Here we introduce FERNO, a field-conditioned equivariant reciprocal-space neural operator.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "scienza"
 },
 "34e8cd1d1312": {
 "id": "34e8cd1d1312",
@@ -7651,6 +7783,17 @@
 "so": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
 "lang": "en",
 "seen": 1797598342,
+"ac": "ricerca"
+},
+"3802df83260d": {
+"id": "3802df83260d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45034",
+"d": 1798472640,
+"to": "Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods",
+"so": "Large Language Models understand many low-resource languages to some extent but still struggle to generate them. Continual pre-training of instructed models narrows this gap for a single language, but extending one model to several languages still remains a challenge.",
+"lang": "en",
+"seen": 1798551145,
 "ac": "ricerca"
 },
 "380ceefecb58": {
@@ -7960,6 +8103,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798533141
+},
+"3a7ac04c6dc8": {
+"id": "3a7ac04c6dc8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45357",
+"d": 1798483750,
+"to": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+"so": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "3a7bdd31f949": {
 "id": "3a7bdd31f949",
@@ -8631,6 +8785,17 @@
 "so": "Welcome to this rare double edition of RTFB (Read the Bill). We got two important bills on December 7 in California, AB 1 and SB 27. This post examines them both. We also got SB 11, which would impose an …",
 "lang": "en",
 "seen": 1797598342
+},
+"3f548dd3c5a5": {
+"id": "3f548dd3c5a5",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45386",
+"d": 1798484345,
+"to": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+"so": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "3f57449a12e2": {
 "id": "3f57449a12e2",
@@ -9310,6 +9475,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797831139
+},
+"43afdd7fa7f7": {
+"id": "43afdd7fa7f7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45238",
+"d": 1798480054,
+"to": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+"so": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "43bbe3d2f124": {
 "id": "43bbe3d2f124",
@@ -10530,6 +10706,17 @@
 "seen": 1797706945,
 "ac": "bio"
 },
+"4b39fdac95ce": {
+"id": "4b39fdac95ce",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45073",
+"d": 1798473817,
+"to": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+"so": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "policy"
+},
 "4b45708fadb5": {
 "id": "4b45708fadb5",
 "s": "ansa_tech",
@@ -11068,6 +11255,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "ricerca"
+},
+"4f657563be4c": {
+"id": "4f657563be4c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44506",
+"d": 1798447884,
+"to": "SOLPA: Learning Proactive Assistance from Video with Optional Task Graphs",
+"so": "Proactive assistants must choose useful actions without waiting for explicit requests. Helping a person complete a task requires knowing what has already been done and which unfinished steps can proceed alongside the person's current activity.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "robotica"
 },
 "4f7e52462092": {
 "id": "4f7e52462092",
@@ -12192,6 +12390,17 @@
 "seen": 1798288338,
 "ac": "sicurezza"
 },
+"57dba09b6601": {
+"id": "57dba09b6601",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45342",
+"d": 1798483402,
+"to": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+"so": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "57e54e8d24de": {
 "id": "57e54e8d24de",
 "s": "ansa_tech",
@@ -12304,6 +12513,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"58bdf1c3bfb7": {
+"id": "58bdf1c3bfb7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44586",
+"d": 1798452427,
+"to": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+"so": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "58c2d8b4df49": {
 "id": "58c2d8b4df49",
@@ -13154,6 +13374,17 @@
 "lang": "it",
 "seen": 1798416142
 },
+"6001f499a8fc": {
+"id": "6001f499a8fc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44086",
+"d": 1798421076,
+"to": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
+"so": "Large language models (LLMs) have shown strong performance in single-table reasoning but struggle to generalize to multi-table scenarios due to schema heterogeneity, long input contexts, and the lack of structural awareness.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "602f2a66bd06": {
 "id": "602f2a66bd06",
 "s": "ansa_tech",
@@ -13163,6 +13394,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"6035226274c8": {
+"id": "6035226274c8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45150",
+"d": 1798477193,
+"to": "When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition",
+"so": "Hybrid speech recognizers carry a transducer head and an auxiliary CTC head on one encoder. The head is often chosen by greedy accuracy. This case study shows one system where that choice changes once a language model (LM) is added.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "6038bf24f14a": {
 "id": "6038bf24f14a",
@@ -14007,6 +14249,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"67060432bf39": {
+"id": "67060432bf39",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44491",
+"d": 1798447013,
+"to": "QRFusion: Low-Intrusion QR Code Embedding into Existing Visual Designs",
+"so": "QR codes provide a ubiquitous scan-to-access interface, yet their high-contrast module patterns often disrupt existing visual designs when inserted as standalone overlays. Existing aesthetic QR methods mainly generate QR-centric images rather than integrate codes into existing visual designs.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "media"
 },
 "6724cd09768c": {
 "id": "6724cd09768c",
@@ -16959,6 +17212,17 @@
 "lang": "it",
 "seen": 1798318944
 },
+"7c2cd2574547": {
+"id": "7c2cd2574547",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45266",
+"d": 1798480794,
+"to": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+"so": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "robotica"
+},
 "7c36cd12bcd2": {
 "id": "7c36cd12bcd2",
 "s": "epoch",
@@ -17170,6 +17434,17 @@
 "lang": "it",
 "seen": 1798369346
 },
+"7d8aaf067292": {
+"id": "7d8aaf067292",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44534",
+"d": 1798449497,
+"to": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+"so": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "evaluation"
+},
 "7d93116c9855": {
 "id": "7d93116c9855",
 "s": "ansa_tech",
@@ -17349,6 +17624,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798194744
+},
+"7edc01aa51e8": {
+"id": "7edc01aa51e8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44947",
+"d": 1798469214,
+"to": "TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers",
+"so": "Tree-structured speculative decoding can improve token acceptance over linear chains by verifying branching continuations in one pass; however, in language models with recurrent layers, in-place state updates overwrite parent states needed by sibling branches, forcing snapshot-based verifiers to clone large per-node states across layers…",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "7ee71dd6d91e": {
 "id": "7ee71dd6d91e",
@@ -18803,6 +19089,17 @@
 "lang": "en",
 "seen": 1797832941
 },
+"8ac527012f03": {
+"id": "8ac527012f03",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44744",
+"d": 1798460450,
+"to": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
+"so": "Predicting metal-containing interfaces, such as high-$k$/metal-gate (HKMG) stacks, accurately requires HSE06 calculations at the scale of $\\sim 10^3$ atoms.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "scienza"
+},
 "8afd950883a7": {
 "id": "8afd950883a7",
 "s": "simonw",
@@ -18976,6 +19273,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798446744
+},
+"8ca0810258b2": {
+"id": "8ca0810258b2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44769",
+"d": 1798461418,
+"to": "Adapting Molecular Foundation Models for Macrocyclic Peptide Affinity Prediction via Robust Proxy Rehearsal",
+"so": "Adapting a molecular foundation model to macrocyclic peptides should improve peptide affinity prediction without losing the small-molecule accuracy the model already has. We call keeping that accuracy retention.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "bio"
 },
 "8ccf0022c03d": {
 "id": "8ccf0022c03d",
@@ -21603,6 +21911,17 @@
 "lang": "en",
 "seen": 1797994937
 },
+"a06378956bad": {
+"id": "a06378956bad",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44709",
+"d": 1798458489,
+"to": "EvoFX: Evolving Effects for Streaming Video Editing",
+"so": "Effects such as water flooding a room or armor assembling around a moving person require video edits to depict gradual transformations and preserve established changes. We study evolving-effect streaming editing, in which a model generates outputs incrementally as the source scene changes.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "media"
+},
 "a064e7997338": {
 "id": "a064e7997338",
 "s": "techcrunch",
@@ -22114,6 +22433,17 @@
 "lang": "it",
 "seen": 1798374746
 },
+"a34ba013b04a": {
+"id": "a34ba013b04a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45006",
+"d": 1798471548,
+"to": "Learning to Drive from the Future, Planning Trajectories in One Forward Pass",
+"so": "World-action models (WAMs) enrich autonomous-driving policies with future-state supervision, yet it remains unclear which future representations best support action learning and whether their benefits require future rollout or iterative action generation.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "robotica"
+},
 "a3677fe8d3c1": {
 "id": "a3677fe8d3c1",
 "s": "axios",
@@ -22311,6 +22641,17 @@
 "seen": 1798027342,
 "ac": "media"
 },
+"a4c5c220db71": {
+"id": "a4c5c220db71",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44314",
+"d": 1798438537,
+"to": "Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing",
+"so": "A task policy uses training data to choose one language model per task. A query router can choose a different model for each question. On LLMRouterBench, the router gains 0.19 percentage points in accuracy over the task policy at the same mean cost. We take the median gain over budgets for each fit.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "evaluation"
+},
 "a4eac8afee67": {
 "id": "a4eac8afee67",
 "s": "hackernews",
@@ -22331,6 +22672,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "sicurezza"
+},
+"a52a6632a53f": {
+"id": "a52a6632a53f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44169",
+"d": 1798427987,
+"to": "Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill",
+"so": "Prefill-decode (PD) disaggregation eliminates interference between prefill and decode, improving the overall throughput of online serving systems. Meanwhile, executing prefill and decode on heterogeneous hardware to meet SLAs reduces inference cost.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "strumenti"
 },
 "a5389621ee4d": {
 "id": "a5389621ee4d",
@@ -22523,6 +22875,17 @@
 "lang": "en",
 "seen": 1798477368,
 "ac": "ricerca"
+},
+"a7168f269d75": {
+"id": "a7168f269d75",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44721",
+"d": 1798459263,
+"to": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+"so": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker).",
+"lang": "en",
+"seen": 1798551145,
+"ac": "modelli"
 },
 "a733323c217d": {
 "id": "a733323c217d",
@@ -24539,6 +24902,17 @@
 "lang": "en",
 "seen": 1798066955
 },
+"b5b0b266b322": {
+"id": "b5b0b266b322",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44590",
+"d": 1798452594,
+"to": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+"so": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "b5b280070d87": {
 "id": "b5b280070d87",
 "s": "ansa_tech",
@@ -25556,6 +25930,17 @@
 "lang": "it",
 "seen": 1798464745
 },
+"bccb58b3bc24": {
+"id": "bccb58b3bc24",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44395",
+"d": 1798442557,
+"to": "Shortcut Learning Across Recurrent Depths in Language Models",
+"so": "Looped language models allow additional computation at inference time by repeatedly applying a shared set of parameters. While increasing computational depth can improve reasoning performance, its effect on how models interpret information in a prompt remains less understood.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "bcd8c163608e": {
 "id": "bcd8c163608e",
 "s": "hfpapers",
@@ -26095,6 +26480,17 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"c087cf804226": {
+"id": "c087cf804226",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44574",
+"d": 1798452092,
+"to": "PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas",
+"so": "Sparse panoramic RGB-D capture enables efficient indoor scene digitization from only a few stations, yet the resulting 3D assets often fail to produce photorealistic novel-view renderings.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "c0a3720a89ed": {
 "id": "c0a3720a89ed",
 "s": "hackernews",
@@ -26411,6 +26807,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798057943
+},
+"c25cfa9ee9e0": {
+"id": "c25cfa9ee9e0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44540",
+"d": 1798450278,
+"to": "Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series",
+"so": "The easiest series to forecast should be those that are almost completely determined by their past. We show that the neural forecasters we tested fail on exactly these series: on simulated autoregressive series of this kind, the avoidable error is larger than the noise itself in 50-95% of the forecasts of 18 public foundation models and…",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "c2651ec3ed16": {
 "id": "c2651ec3ed16",
@@ -26798,6 +27205,17 @@
 "so": "Video temporal grounding (VTG) asks a model to find the video moment that a text query describes. Recent methods based on multimodal large language models (MLLMs) report improvements, but often together with new training data, inputs, or base models, so it is unclear what produces a gain.",
 "lang": "en",
 "seen": 1797854540,
+"ac": "evaluation"
+},
+"c5c62813cc7a": {
+"id": "c5c62813cc7a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44940",
+"d": 1798468933,
+"to": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+"so": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation.",
+"lang": "en",
+"seen": 1798551145,
 "ac": "evaluation"
 },
 "c5dd11cfe308": {
@@ -28293,6 +28711,17 @@
 "lang": "it",
 "seen": 1798308142
 },
+"d051122481e9": {
+"id": "d051122481e9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45081",
+"d": 1798474101,
+"to": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",
+"so": "End-to-end autonomous driving requires compact representations that preserve planning-relevant spatial and temporal context. Recent ViT-based E2E planners often introduce trajectory queries only after visual feature extraction, which limits the interaction between planning intent and visual representation learning during encoding.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "robotica"
+},
 "d06ce4079344": {
 "id": "d06ce4079344",
 "s": "techcrunch",
@@ -28449,6 +28878,17 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "bio"
+},
+"d15f13f9eb99": {
+"id": "d15f13f9eb99",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44776",
+"d": 1798461724,
+"to": "Peaklaw: Pricing Forecast Revisions from the Law of Their Peaks",
+"so": "We introduce Peaklaw, a construction that minimizes the expected saving from the last forecast when a single calibrated report can reproduce a given finite distribution of peaks, each the highest probability through settlement.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "d169be521bf2": {
 "id": "d169be521bf2",
@@ -28828,6 +29268,17 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"d4ae5c66ed97": {
+"id": "d4ae5c66ed97",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44310",
+"d": 1798438077,
+"to": "Tomographic supervision expands what models learn from chest radiographs",
+"so": "Radiographs can contain findings that their reports omit. Yet chest-radiograph models typically learn from, and are tested against, radiologists' readings. Here we use same-patient computed tomography (CT) as a teacher during training only.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "bio"
+},
 "d4fbf0a740af": {
 "id": "d4fbf0a740af",
 "s": "ansa_tech",
@@ -28847,6 +29298,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798313538
+},
+"d52ac2f9bac9": {
+"id": "d52ac2f9bac9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45229",
+"d": 1798479793,
+"to": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
+"so": "Detecting hate speech is necessary for understanding social attitudes and extremification, countering misinformation and terrorist content, and informing policy and model construction. Proper detection requires both datasets and classifiers.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "strumenti"
 },
 "d55b57d62dc0": {
 "id": "d55b57d62dc0",
@@ -29278,6 +29740,17 @@
 "lang": "en",
 "seen": 1797624143,
 "ac": "evaluation"
+},
+"d7f5b05987bd": {
+"id": "d7f5b05987bd",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44471",
+"d": 1798446433,
+"to": "LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models",
+"so": "Answer correctness and description-driven localization do not establish whether medical multimodal large language models (MLLMs) can discover all required lesions and support their judgments with complete 3D evidence.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "bio"
 },
 "d808f8bf1d68": {
 "id": "d808f8bf1d68",
@@ -30470,6 +30943,17 @@
 "lang": "it",
 "seen": 1798185748
 },
+"e1382c3c8472": {
+"id": "e1382c3c8472",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44191",
+"d": 1798429199,
+"to": "When Does a Fourth Symbol Reduce Mean Squared Error? Learning from Calibrated Two-Bit Monte Carlo Reports",
+"so": "Can two-bit Monte Carlo reports with identical conditional means and variances differ in learning efficiency? For unbiased reports with constant conditional variance, three labels force quadratic probabilities, while a fourth can encode a second moment near the current weights.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "matematica"
+},
 "e141c222dd5c": {
 "id": "e141c222dd5c",
 "s": "hfpapers",
@@ -30935,6 +31419,17 @@
 "seen": 1797706945,
 "ac": "bio"
 },
+"e523eadd49fe": {
+"id": "e523eadd49fe",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44408",
+"d": 1798443251,
+"to": "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark",
+"so": "Tracking adversarial unmanned aerial vehicles (UAVs) from a moving pursuer UAV is critical for low-altitude security, yet existing benchmarks are largely restricted to single-modality RGB inputs or assume perfectly aligned multi-modal sensors.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "sicurezza"
+},
 "e5363de00ac8": {
 "id": "e5363de00ac8",
 "s": "axios",
@@ -31389,6 +31884,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798162341
+},
+"e8b0334579fb": {
+"id": "e8b0334579fb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44772",
+"d": 1798461601,
+"to": "Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN",
+"so": "The increasing heterogeneity of jamming and interference behaviors poses a growing challenge to the security of LoRaWAN networks. Most existing approaches treat jamming as a binary problem or rely on coarse network-layer indicators, limiting their ability to characterize diverse attack strategies.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "sicurezza"
 },
 "e8bf12e25216": {
 "id": "e8bf12e25216",
@@ -31929,6 +32435,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798419739
+},
+"ebe33217b7f2": {
+"id": "ebe33217b7f2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44509",
+"d": 1798447950,
+"to": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
+"so": "Classifier-Free Guidance (CFG) is standard in Diffusion Transformers, yet running conditional and unconditional passes doubles compute. Prior alternatives rely on guided teachers, modified losses, or multi-block adapters.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "ebe3f0e51b86": {
 "id": "ebe3f0e51b86",
@@ -32473,6 +32990,17 @@
 "lang": "it",
 "seen": 1798090343
 },
+"f0549255c650": {
+"id": "f0549255c650",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45041",
+"d": 1798472910,
+"to": "A Utility-Grounded Language Model for Mode Choice Across Heterogeneous Travel Surveys",
+"so": "We develop a utility-grounded language model (UGLM) for mode choice that learns from heterogeneous travel surveys within a single architecture while retaining survey-specific variables and explicitly accommodating missing information.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
+},
 "f092023f472e": {
 "id": "f092023f472e",
 "s": "axios",
@@ -32629,6 +33157,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f1f9030cfac2": {
+"id": "f1f9030cfac2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45385",
+"d": 1798484345,
+"to": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+"so": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "f213a33d371c": {
 "id": "f213a33d371c",
@@ -34416,6 +34955,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798309942
+},
+"fe11e60dae26": {
+"id": "fe11e60dae26",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44233",
+"d": 1798432375,
+"to": "Harnessing General Foundation Models as World Models",
+"so": "A foundation model can forecast the effects of an action, but repeated calls make it costly to compare many actions. We present a harness for physical prediction from structured observations. It uses past errors and task rules to choose a local program, a frozen foundation model or a blend.",
+"lang": "en",
+"seen": 1798551145,
+"ac": "ricerca"
 },
 "fe22329a900c": {
 "id": "fe22329a900c",

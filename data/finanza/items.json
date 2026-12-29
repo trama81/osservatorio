@@ -1569,6 +1569,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"26b92abdf459": {
+"id": "26b92abdf459",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXhRR003NXd1emxhbUZIU19rTFRZYVU0RUxuX0d1OGxOX3pKZUhSbkhTWmlRWTQ0MlNvZHZpcDNUakVGSTk3VmFoaGFjckFNUEh6LV9OOGlkeGZqaTVZNHczQWYxdWVwbzlQQXNwQUtFbEpSU1ZqN2hsakZ6WDg4SWFvd05CVGRremc?oc=5",
+"d": 1798546815,
+"to": "Comunicato stampa del 29 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798551145
+},
 "26bc709a4cde": {
 "id": "26bc709a4cde",
 "s": "ansa_economia",
@@ -5643,6 +5653,17 @@
 "lang": "it",
 "seen": 1798101141
 },
+"85c450e6e206": {
+"id": "85c450e6e206",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWjJ6aG1WSXRsTWlrU2NrU29LZDZVaVVZVjJYMUhlR1FHY3JxcDFMeHZUNEFRekcycF84UzV1UEZRWlo3QklIZVdVUHY3Z3hWc3huZjQ1OXRwM01YcHBZMWROYU82VHB2dUI2SHNPNlVoSVdUb1E?oc=5",
+"d": 1798545494,
+"to": "Aggiornamenti fiscali in pausa",
+"so": "",
+"lang": "it",
+"seen": 1798551145,
+"ac": "fisco"
+},
 "85c45ba1ebe8": {
 "id": "85c45ba1ebe8",
 "s": "inps",
@@ -8930,6 +8951,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"d10f3364e408": {
+"id": "d10f3364e408",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUpwVGRsOUdjN1kyWE5TOTZmeHZYd3ZvRkEtNnZDR0VHd3pidkJVU3pwWGhvMnZESHUzeURYclk3dzFTSzhMUFhOaDlHYmo1c0NZLVZfSU5iUXNJcGtUQmU3bnhpS2VSUUdaMkl2TmxDWXpQM2NpbmRtRGI1bS1pVXQxWV9vTTV6Mk82aGJVYVNlSUJ3c0E?oc=5",
+"d": 1798550108,
+"to": "Australia, in un report dell’Ato tutti i numeri del Fisco",
+"so": "",
+"lang": "it",
+"seen": 1798551145,
+"ac": "fisco"
 },
 "d19878067f2d": {
 "id": "d19878067f2d",
