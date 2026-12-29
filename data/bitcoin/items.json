@@ -2975,7 +2975,8 @@
 "to": "Google DeepMind ferma la ricerca AI sulla crittografia: Bitcoin e crypto più tranquille",
 "so": "Ormai quasi tutti i lab di frontiera hanno messo dei paletti, ma per chi? L'articolo Google DeepMind ferma la ricerca AI sulla crittografia: Bitcoin e crypto più tranquille proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1798556540
+"seen": 1798556540,
+"ac": "sicurezza"
 },
 "31472bf1e922": {
 "id": "31472bf1e922",
@@ -9675,6 +9676,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"a051bfe7e8d4": {
+"id": "a051bfe7e8d4",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
+"d": 1798557932,
+"to": "Bitcoin bears could predict the selloff correctly and still lose money",
+"so": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798558347,
+"ac": "mercato"
+},
 "a0e27e1dc582": {
 "id": "a0e27e1dc582",
 "s": "glassnode",
@@ -10829,7 +10841,8 @@
 "to": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
 "so": "",
 "lang": "en",
-"seen": 1798556540
+"seen": 1798556540,
+"ac": "adozione"
 },
 "b4246e46b342": {
 "id": "b4246e46b342",
@@ -12798,6 +12811,16 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"d424cb728357": {
+"id": "d424cb728357",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOWZ6VzhkOUNXcWtUVExTY3NKTVlfb0pNdjhzZTF1OFF3RXJTSFZjbzNyLXhKQVA2eTN0cDJtWVd0ZExHNERFUU9sTXVRUy1mWVMzN01HQkJndUZWS0V4YVV1M0Z4TVNkVWNmd0ZHNWJfVTF1NE5IQnU2WGN5WUlNanhzYzJiaDFkUWxoWEoySWNSbUV5Z2pmUXlLdlRIemdZQUlxMVdvWGgtRWhXeTZnN3ZUdGRabzduQlY3ZHk2QkhGMXdRaEE5c1pCWVBPT185WGtzNG5adXk1TzZfRGc?oc=5",
+"d": 1797926400,
+"to": "ARGENTES I ANTONIA",
+"so": "",
+"lang": "it",
+"seen": 1798558347
+},
 "d45b196e28e3": {
 "id": "d45b196e28e3",
 "s": "bitcoindev",
@@ -13423,6 +13446,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"de70a859b723": {
+"id": "de70a859b723",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+"d": 1798556416,
+"to": "Google confirms hackers stole Gemini 4 AI model code in breach",
+"so": "",
+"lang": "en",
+"seen": 1798558347
 },
 "de8e20b25b52": {
 "id": "de8e20b25b52",

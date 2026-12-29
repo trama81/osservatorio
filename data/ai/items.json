@@ -11605,7 +11605,8 @@
 "to": "The future of clinical AI may be regulated",
 "so": "",
 "lang": "en",
-"seen": 1798556540
+"seen": 1798556540,
+"ac": "policy"
 },
 "518e8c5d5b0b": {
 "id": "518e8c5d5b0b",
@@ -12929,6 +12930,17 @@
 "lang": "en",
 "seen": 1797823952
 },
+"5afd834fcdf2": {
+"id": "5afd834fcdf2",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GOWZZenVkZzA5b0tIMlk5emZfNC0xa0d0S3ZTNUwwTlpSS3ZhT0N4d3pieGE5VHl3VUNGZDRFTHhhRlZraVRwN0tqRFpYTFl5Y1dWQnQtc08?oc=5",
+"d": 1798505456,
+"to": "Ploten",
+"so": "",
+"lang": "en",
+"seen": 1798558347,
+"ac": "modelli"
+},
 "5b08f1191efa": {
 "id": "5b08f1191efa",
 "s": "hackernews",
@@ -14195,6 +14207,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598538
+},
+"65fe00c9a571": {
+"id": "65fe00c9a571",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS2xZZURhUm1KVElzbld3Sk1Ua20zUVQxSlQzZG0tWm9JV1JEZFRfN0FzcFJnTFVoOFFpam1PeFAzZ1Jvc2RPeGpYRFM5TURGcVpuWVlUZFVacVpmdEtsUVRuY2Npd0FMTTV3VGxMWDFvLU5wTlpsQlFFZjhSUVhNN1laeUpNYjI5YkExby1iLTVUU2x4VEhvUGR2RnJLQVowSGpSbmpqYjZEejNNNTRLb2s5VmZnSTIzSHcxMm9YZ2R2U1BZc2s2RUE2V0Q2MkN6dmdtUDdxbUZNMUdjOWFmU0t6Z2o2UnVpOWlNQndR0gHzAUFVX3lxTFAzS2ZsY21hUkY1Q1JLSkI0ZGhsUnplT0NiUHhGMWpXUzNDb2ZFVldUd3lmZ09uaWxFX3RzZTh5RkE5Z0hyWnYtWm9EQi1DUmhidmpnYW5ybjZZazFRU0VSa0llNVhsYlNQYWp1akZEbGRTZ2wwRl9SU3dSUy1LOTh4d3ZwY2tLVVQxMDNhRlAtOWs0MHhvbVlWSDdadWhzNktZSWJ6RHdxU0piYlhHZU15SW1Xa2tXcU1HNTVQTUVWN2R2MnpNREo2MVJGSTN1dTZKdmc3ZHFPbmUzbWhrOTFnTWMtejFQUlJfSmRkbFFHYndNWQ?oc=5",
+"d": 1798476840,
+"to": "Borsa: l'Europa prosegue cauta dopo Wall Street, cala il petrolio",
+"so": "",
+"lang": "it",
+"seen": 1798558347
 },
 "6612d3e5a023": {
 "id": "6612d3e5a023",
@@ -28403,7 +28425,8 @@
 "to": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
 "so": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 357 Comments: 202",
 "lang": "en",
-"seen": 1798556540
+"seen": 1798556540,
+"ac": "policy"
 },
 "cd2da7871ea3": {
 "id": "cd2da7871ea3",
@@ -28621,6 +28644,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798383739
+},
+"cf3e235077f3": {
+"id": "cf3e235077f3",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pYy1hOHl3X25NYk5ZRXExN0cxa0tpVEEzWUd3Q2Y2NWNYZ1U0T2dlclpvSS1TLXg0dmQwX0tjbTZFdG0xLW5hS2d3SHBqMnkyTWdGcWpyY05YMjQ?oc=5",
+"d": 1798221078,
+"to": "Supersql",
+"so": "",
+"lang": "en",
+"seen": 1798558347,
+"ac": "modelli"
 },
 "cf4c73d79350": {
 "id": "cf4c73d79350",

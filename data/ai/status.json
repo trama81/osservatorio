@@ -139,7 +139,7 @@
  },
  "nature": {
   "down": 1798198343,
-  "err": "HTTPError: HTTP Error 503: Backend is unhealthy",
+  "err": "HTTPError: HTTP Error 404: Not Found",
   "n": 0,
   "ok": false
  },
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 45,
   "ok": true
  },
  "simonw": {
