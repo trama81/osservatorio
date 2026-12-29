@@ -3851,6 +3851,17 @@
 "lang": "it",
 "seen": 1798380144
 },
+"1ba1f04ddad8": {
+"id": "1ba1f04ddad8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXOXVLeDY4aXpGQ3ZVRVJvMy11a1RvV3QyWFFaRUwzUnh0UmR0ZEI5SlpSS1I5OHk2ZWN2WFVsa0hOTUtBSnRZZDRya21HdFZsTldPYUpn?oc=5",
+"d": 1798541188,
+"to": "Deid",
+"so": "",
+"lang": "en",
+"seen": 1798569141,
+"ac": "altro"
+},
 "1ba380494426": {
 "id": "1ba380494426",
 "s": "arstechnica",
@@ -5667,6 +5678,22 @@
 "seen": 1798288338,
 "ac": "strumenti"
 },
+"26b295a4abdc": {
+"id": "26b295a4abdc",
+"s": "guardian",
+"u": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+"d": 1798567907,
+"to": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+"so": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial…",
+"lang": "en",
+"seen": 1798569141,
+"ac": "policy",
+"ev": {
+"d": "2027-01",
+"t": "Udienza congressuale USA su AI con CEO tech",
+"k": "udienza"
+}
+},
 "26e317ba0107": {
 "id": "26e317ba0107",
 "s": "ansa_tech",
@@ -5771,6 +5798,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798308142
+},
+"27680cc5bdda": {
+"id": "27680cc5bdda",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3p0bDA2d0lLN2pXRERlMDBWOS0xazRQcEsxMzJ6Z2ZGdlZtYV9iajRuSHozNDRSNWdhaFdNcnZKOTIyZ0ZMQkFnUG10SWxmdDhVTWVyM01iVUVYZ2dCX012MUpMN0Q5ODF2WS1lM3pZeHpSak1LUHozX3o0X0l4QUdFTDZEN1NTcmU4V29EZ2Y4bVRqZGdrMUNyMG1oQXBCak9ydThzenBZQnZrWFJoQw?oc=5",
+"d": 1798567620,
+"to": "Putin condemns US attack on ‘sovereign and independent UN member state’",
+"so": "",
+"lang": "en",
+"seen": 1798569141
 },
 "2768a50b01aa": {
 "id": "2768a50b01aa",
@@ -9690,6 +9727,17 @@
 "lang": "en",
 "seen": 1798376544,
 "ac": "evaluation"
+},
+"446e19f95642": {
+"id": "446e19f95642",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWFCY044dWJJM29RTXpEWlMzbDdXa2lFT1llR3RuNkV3SnVGcjM2ajZPbkhwT096cGR2TV9uMUJVRHFKYVd2VkVtRE5kZy1WZTlTUHpvQ1hiUlZiNTBSRHR3bTIxSnhsQXhqZDVkVHJrWEhRWkI0XzJMMFdhM0l3Q1ZB?oc=5",
+"d": 1798358400,
+"to": "Opus Growth for Meta Ads: Facebook & Instagram Ads",
+"so": "",
+"lang": "en",
+"seen": 1798569141,
+"ac": "prodotti"
 },
 "446ec20471af": {
 "id": "446ec20471af",
@@ -14868,6 +14916,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"6ab626855a1a": {
+"id": "6ab626855a1a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3MS1CQW10bkd1VFc4X0h4R2JIU0NNcUhReWpkX3JaeXFiakhaQmpjZV9LUkV0aHhDZzN4WldUc0xaVzhrUm02Y1N2dTUyTGV2SFhXOTZ0Z01tUjRLY2JmS256bXE4UEFtWkNobmlIVndtU1R5VUkyVnl2OA?oc=5",
+"d": 1798268964,
+"to": "Bulk Photo & Video Upload for Etsy",
+"so": "",
+"lang": "en",
+"seen": 1798569141,
+"ac": "prodotti"
 },
 "6ac8274066a7": {
 "id": "6ac8274066a7",
@@ -26026,6 +26085,17 @@
 "lang": "en",
 "seen": 1797948150,
 "ac": "policy"
+},
+"bbb046d56ebe": {
+"id": "bbb046d56ebe",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uVnE0OFliZUNrcU5NOXA3aEt2Q195aG9LaHR2LWhIS192VGRtdnE5YWdQVXM1RTQ2VUlTNTFnVUVlQWVzZ2IxSnJyakVqbF9ISXRHM25zQTI3UGZQN2txOWZUQUREZnZMaWp1YWVsTXpGdTJxLWxwd1R2Mmc?oc=5",
+"d": 1798480429,
+"to": "What If the Odds-Maker Built This",
+"so": "",
+"lang": "en",
+"seen": 1798569141,
+"ac": "societa"
 },
 "bbbad3ec58a2": {
 "id": "bbbad3ec58a2",
