@@ -10827,6 +10827,16 @@
 "seen": 1798009340,
 "ac": "mercato"
 },
+"b1fe1220a755": {
+"id": "b1fe1220a755",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197696/aggiungere-bybit-card-apple-pay-google-pay/",
+"d": 1798564020,
+"to": "Come aggiungere Bybit Card ad Apple Pay e Google Pay",
+"so": "Scopriamo la procedura completa per aggiungere Bybit Card EU ad Apple Pay e Google Pay. L'articolo Come aggiungere Bybit Card ad Apple Pay e Google Pay proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798565557
+},
 "b238c93d052b": {
 "id": "b238c93d052b",
 "s": "coindesk",
@@ -11826,6 +11836,16 @@
 "seen": 1797625938,
 "ac": "governance"
 },
+"c22f8fad033f": {
+"id": "c22f8fad033f",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
+"d": 1798565118,
+"to": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
+"so": "At Dec. 28 supply, Solana could recapture its $70.09 billion year-end valuation at $117.45 per SOL, below the $124.48 entry price. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798565557
+},
 "c23ae8e672db": {
 "id": "c23ae8e672db",
 "s": "cointelegraph",
@@ -12011,6 +12031,17 @@
 "so": "Due to the rapid improvement in LLM-based bug finding, the 0.3 release features a large number of bug fixes ranging from minor to nontrivial. Also thanks to the rapid improvement in LLM-based development tools, we expect LDK users to have an easier time adapting to API changes and upgrade more painlessly to new major versions.",
 "lang": "en",
 "seen": 1797593707
+},
+"c5522326ae85": {
+"id": "c5522326ae85",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090",
+"d": 1798565440,
+"to": "Post-Quantum Payjoin Message Encryption",
+"so": "",
+"lang": "en",
+"seen": 1798565557,
+"ac": "protocollo"
 },
 "c56c5ab286a0": {
 "id": "c56c5ab286a0",

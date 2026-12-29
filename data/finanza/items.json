@@ -82,6 +82,17 @@
 "lang": "it",
 "seen": 1797777646
 },
+"01f3bf0b7e0e": {
+"id": "01f3bf0b7e0e",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNERyZm42VEFBOVlHcHVUVlM1ZGhRMUNJVlM4ZGMzX2Q1Q2NkX0w5Rk9EQ1JYalVzVmtRWlNOU0NKc0hqTUdIeGpLVzNYekR4eFc2N3RpMHI2WEp6TEM1U3hIbmJZMDU0cHFmcnJMbjQ1eDJ4VDhEbTFQc3k5VFlMb3UtWEg4SnhKWnZVYmVUOU1fa2k4bmxLU3dSRDNjVC0yVFBwXzNGQk9EYm43bTdIU2lhaFNMUXJvUlI1bUZMUVdNTlk?oc=5",
+"d": 1798462485,
+"to": "Società Servizi di Pagamento S.p.a.",
+"so": "",
+"lang": "it",
+"seen": 1798565557,
+"ac": "banche"
+},
 "01fed726b4e3": {
 "id": "01fed726b4e3",
 "s": "inps",
@@ -310,6 +321,16 @@
 "lang": "it",
 "seen": 1798061551,
 "ac": "fisco"
+},
+"082056bf365a": {
+"id": "082056bf365a",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqbFVkei1hWmR3ZkZKUkhsaFY3cXBLNUVnSUJwVjJwZFU5N2taUzZsc21nVnhDT2tQVWZmYnE3cU93QVNLYWZ3WVM0MVp3N1FDX1ppTVc3Szl0Q0pqVnFoZy13XzNudFBWLXpzckRfQm41UkVr?oc=5",
+"d": 1798313578,
+"to": "N. 1100",
+"so": "",
+"lang": "it",
+"seen": 1798565557
 },
 "085203451a89": {
 "id": "085203451a89",
@@ -1051,6 +1072,16 @@
 "lang": "it",
 "seen": 1797960739
 },
+"19390ef6ca3d": {
+"id": "19390ef6ca3d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a10a470c-18d9-4c1d-8e4e-2eea6d892174.html",
+"d": 1798564182,
+"to": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
+"so": "Il rendimento del prodotto del Tesoro è al 4,35%",
+"lang": "it",
+"seen": 1798565557
+},
 "1955031c232f": {
 "id": "1955031c232f",
 "s": "fiscooggi",
@@ -1567,6 +1598,16 @@
 "lang": "it",
 "seen": 1797793360
 },
+"23c10ed48527": {
+"id": "23c10ed48527",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vdXE2RnpNNklhbDQtNWVKUTRhQ2Z2R1FkVE12VEkwOTRhTEJNZmhLUDlYc2Y5cVY0eXNGZ1NPQUFFazRjR0J5RDJhZXQ2UGxvb3NncDIwd3dSWmhTckkxTjQtYUJiWHFXdjFmT3FIT1JPNTh2?oc=5",
+"d": 1798346845,
+"to": "N. 1098",
+"so": "",
+"lang": "it",
+"seen": 1798565557
+},
 "23f1008abd22": {
 "id": "23f1008abd22",
 "s": "ansa_economia",
@@ -1907,6 +1948,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "fisco"
+},
+"2db1ec56da9b": {
+"id": "2db1ec56da9b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html",
+"d": 1798564362,
+"to": "Manovra, famiglie, imprese, sanità, scuola: tutte le misure",
+"so": "Dal taglio Irpef allo stop al bollo auto e al condono, ma qualche nodo resta",
+"lang": "it",
+"seen": 1798565557
 },
 "2de1d4345afd": {
 "id": "2de1d4345afd",
@@ -3440,6 +3491,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797872540
+},
+"4f78c3dda89b": {
+"id": "4f78c3dda89b",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDN3WEtFbXFIS1YtMjgwbmxnWl9hcWh5akViME45aXhzMHhqQmV5UlFucmg3em9aMjk3QnVPSE9qOXZLMDI3YTR0blpKWHhvY1lGUkNGRGV1WnJjQlJ6VnNyNWRIRDliZW1LT08yelpockdmWU5NSURqajdzYUtJSmlXdl8?oc=5",
+"d": 1798530239,
+"to": "Cambi di riferimento del 28 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798565557
 },
 "4f81635c40aa": {
 "id": "4f81635c40aa",
@@ -6223,6 +6284,27 @@
 "lang": "it",
 "seen": 1798448543
 },
+"8af3fee09e28": {
+"id": "8af3fee09e28",
+"s": "ivass",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yV1F4cHk0VDl4VExNVXhHWUJkTlZ2UnNhTlRfMU9USTZ1OGFvNl8xbE1PQ2pQcVQtbDFBU0FSUXROdm00Y1hQU2syY1Iwc3k3RkFfZGhQQ01ha0l3dEt0cjBVTUo1X1lmVzJBdE9PRTZLdw?oc=5",
+"d": 1798022817,
+"to": "L’IVASS ORDINA l’OSCURAMENTO DI N. 2 SITI INTERNET ABUSIVI IVASS ha ordinato l’oscuramento dei seguenti siti web perché o",
+"so": "",
+"lang": "it",
+"seen": 1798565557,
+"ac": "tutela"
+},
+"8ba4a1ac8feb": {
+"id": "8ba4a1ac8feb",
+"s": "ivass",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNDAzQTEybndVbHZSTnFLZ1c4UGdEMDV2UUNzcTdBV2lMMXgxeUhWS3ZZT1hxMWRLellJVWthME5ZbzFhZmw1ODg3NjQxMVBHRnRqZ1loeEtCWjQweUpTSmMwQXpTUGVQa1hGQjUxQ2ZoN1ZBU0NPczZTVjlBb2F1WkpKcWVTdnFBMmc?oc=5",
+"d": 1798012800,
+"to": "Pagina 1 di 12 23/12/2026",
+"so": "",
+"lang": "it",
+"seen": 1798565557
+},
 "8bfc77e2ce91": {
 "id": "8bfc77e2ce91",
 "s": "ansa_economia",
@@ -6790,6 +6872,16 @@
 "lang": "it",
 "seen": 1797948150
 },
+"9857db31cdda": {
+"id": "9857db31cdda",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVVRrU3pKTm44U2wtd1UwTnd5NFhrb0hSc0xhV21RX3pXZGRISERwSjh3NjNqODNNOGx0NGw3bERGV0ZTb0ExSlZ2VkNDdEY1ajhCLWVaNlRPMEpJWlh1dldMOC02MXFMdDVpWGZhM2xueDVpdWRDUTBHRnV4dlluQk01dm1qdU80djhLUw?oc=5",
+"d": 1798346847,
+"to": "N. 1551",
+"so": "",
+"lang": "it",
+"seen": 1798565557
+},
 "98dcdbacf40a": {
 "id": "98dcdbacf40a",
 "s": "ansa_economia",
@@ -7097,6 +7189,17 @@
 "lang": "it",
 "seen": 1798446744,
 "ac": "fisco"
+},
+"a0bef079b571": {
+"id": "a0bef079b571",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0ZjdFRlM05KYU1wV2tDZEhMYkhEU3JmSWVTZF8xT3hSZ201T1ZUQkVEQkc4UXQzYkJmNGNiSzIzOHdZVlZ3YU5tV2t0cHJDb1JrbF8za3EwalVXelgwNk9jYlRRQVZfTjZGa2Y2TjNCZUhlTjM4WDBCeGtabWJfYzNRbDM0dlpMWk5ZbDdKQTdsLTNvYk5ZYjBROHFHcVdfejA3RmxpUXhQdE92Tnc?oc=5",
+"d": 1798494029,
+"to": "Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori1 Dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798565557,
+"ac": "credito"
 },
 "a0d3aabba9a1": {
 "id": "a0d3aabba9a1",
@@ -8084,6 +8187,17 @@
 "lang": "it",
 "seen": 1798455753
 },
+"b6865c38d278": {
+"id": "b6865c38d278",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mazzi-esulta-per-il-turismo-investimenti-e-gestione-flussi_13d086e9-2c1e-4b3c-888c-67c7eeb35892.html",
+"d": 1798565202,
+"to": "Mazzi esulta per il turismo, 'investimenti e gestione flussi'",
+"so": "'È il primo governo nella storia ad aver investito tanto'",
+"lang": "it",
+"seen": 1798565557,
+"ac": "investimenti"
+},
 "b6aed237451e": {
 "id": "b6aed237451e",
 "s": "inps",
@@ -8280,6 +8394,16 @@
 "so": "Dal 20 luglio 2027 le infrazioni stradali perseguibili oltreconfine passano da 8 a 18: a deciderlo una direttiva europea",
 "lang": "it",
 "seen": 1797868944
+},
+"bc36a5ec7671": {
+"id": "bc36a5ec7671",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU1VrNVRZSElQUWhQR0R4a0ZELXZUeHZHblV1NVFiUk5rcHNodWphdld4dWZVVXNOQmZXdU9NckNRYUpYX0dqWVlYSHhvRkNScExfcFN3TXlCeGxyM1BlQ3pESV9ZaldNa0U4Z2FfcWN1cHQwVXExU1ZyLTBuQ19xVWRUcUI?oc=5",
+"d": 1798099200,
+"to": "Cambi di riferimento del 24 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798565557
 },
 "bc49c70ed283": {
 "id": "bc49c70ed283",
@@ -8808,6 +8932,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"c6380230d7f5": {
+"id": "c6380230d7f5",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOFpCVWVCdEJDMXRnZXJRUFdlaU9Ka2Q5a0tiRHU3RHl6dmoxSnZKMER6aGRLQlpfeVpzVTFEX2ZrMmV3TW1nMDdJYnB3NUFYYUZMN0F6Sjd3b1U3N1ExSkx1bnVSRzEyOXdDXzQ3UUhadlluTGtoUjg5SElicUYzRUpR?oc=5",
+"d": 1798549127,
+"to": "Informativa sulla privacy relativa alla gestione delle informazioni relative agli esposti della clientela",
+"so": "",
+"lang": "it",
+"seen": 1798565557
+},
 "c6aa3567e151": {
 "id": "c6aa3567e151",
 "s": "ansa_economia",
@@ -8855,6 +8989,16 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"c7f4437cb586": {
+"id": "c7f4437cb586",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWmJlaE1GSUNmRWh2Nk9LREVIMGlFZ0V2THhIS0dLQi02aDVGejBSQ3g0MVNyNlVGS05NRFpudHdZSmNyQnZkaEVRak1NTWF2Yl94ZmxKSjJnYmhfZXAweHJQRXFEblNIZ1c0ZEhISHp0ZmlEM0V6VkhZR3V1MG00Um9XY0o?oc=5",
+"d": 1798433027,
+"to": "Debito estero dell'Italia",
+"so": "",
+"lang": "it",
+"seen": 1798565557
+},
 "c884feaa6fca": {
 "id": "c884feaa6fca",
 "s": "ansa_economia",
@@ -8885,6 +9029,17 @@
 "so": "Tra Samsung e Biogen, e Genentech e Novartis, finalizzata alla ripartizione dei mercati",
 "lang": "it",
 "seen": 1798018344
+},
+"c95bbf7bce2e": {
+"id": "c95bbf7bce2e",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMTRMYVcxNE83RFhSbmhxRHNTb09GdFVnRVl5dUswRmM2TGNQM29DS2pHZHpHcGtvRjE5bU5TLUNFeE9wSWZrTG8zVk1XODNsRWlYcFlVM0g3WVpWUU1hZ1JrTTRGbHRMSUJmY29hNXJROFFhSk9XOG5USWppZVUxcXIzeDNnbTUxS3UxR0FQdTBuTGZqbWRqcHQ4TFplNllWMVRRX1lwdF9QejAzV1VwdVJPMGw3SmY0ZFhzZEgzc3F1Q0V4VTZMX3BXR050TUZtTzJB?oc=5",
+"d": 1798486656,
+"to": "SOCIETA’ SERVIZI DI PAGAMENTO S.P.A. Accertamento della sussistenza dei presupposti per un regolare svolgimento della liquidaz",
+"so": "",
+"lang": "it",
+"seen": 1798565557,
+"ac": "banche"
 },
 "c95dd37be69e": {
 "id": "c95dd37be69e",
@@ -9738,6 +9893,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"d9c020a72e82": {
+"id": "d9c020a72e82",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aaEFfSmo0MjhNSFhkdHhzNmZjZ0dRaWc5S2p2SE5hRTRYWVNya081MkFYd2dtUDdjNWxqYVpWOTE2YjExTVVzMlZ0dnB1QkREWGZ1UE5ta0N5MTVGaVktWG05d1ZnakZnRWJzeTEwV3pQNXEy?oc=5",
+"d": 1798346846,
+"to": "N. 1096",
+"so": "",
+"lang": "it",
+"seen": 1798565557
 },
 "d9e38944495c": {
 "id": "d9e38944495c",
@@ -10983,6 +11148,16 @@
 "so": "A dieci anni dalla morte, la direttrice che portò Vogue Italia nel mondo ha una targa nel verde, in uno dei luoghi milanesi che amava di più",
 "lang": "it",
 "seen": 1798025548
+},
+"f755e7c003d8": {
+"id": "f755e7c003d8",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSExoWERFRi1JZHIyMW1SMDBNeDV6ajd6Qi1VZlZONHJUX2NqVWRObkRTTTY1b01FaURGQk11NEYxdEFfYUlxMXRvN2NWaTI3NXc4a1kzZGpnME8tQlBNS0dRa3lHdVQ3VjJyQUprb1lrUW51a0Y1OF9RUUdFUXVBUzkzTDhqQjFUQ2xZeE5feUhWXzZ0b2JXVmVPNW1meVh4akE4MUFqanFGZGJHUVE?oc=5",
+"d": 1798494029,
+"to": "Statistiche",
+"so": "",
+"lang": "it",
+"seen": 1798565557
 },
 "f76a73a3a924": {
 "id": "f76a73a3a924",
