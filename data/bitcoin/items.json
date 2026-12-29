@@ -5060,6 +5060,17 @@
 "seen": 1797593707,
 "ac": "mercato"
 },
+"51303119a751": {
+"id": "51303119a751",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798582363,
+"to": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+"so": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+"lang": "en",
+"seen": 1798583544,
+"ac": "etf"
+},
 "517aaad79e5f": {
 "id": "517aaad79e5f",
 "s": "theblock",
@@ -15447,6 +15458,17 @@
 "lang": "en",
 "seen": 1797595023,
 "ac": "sicurezza"
+},
+"f5f7438adbe8": {
+"id": "f5f7438adbe8",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
+"d": 1798582148,
+"to": "Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+"so": "Hi all, I built a small research POC to test whether SHRINCS is practical on an air-gapped signer without a secure element. I used the Kendryte K210 (dual-core RV64 at 400 MHz, 6 MiB SRAM + 2 MiB AI SRAM, hardware SHA-256/AES), the chip used by Krux, a codebase I actively contribute to. Other MCUs (e.g. ESP32) are a planned follow-up.",
+"lang": "en",
+"seen": 1798583544,
+"ac": "protocollo"
 },
 "f632cd64e286": {
 "id": "f632cd64e286",

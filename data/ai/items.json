@@ -12196,6 +12196,17 @@
 "lang": "en",
 "seen": 1798453943
 },
+"54657b794109": {
+"id": "54657b794109",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wMnRyMUdhVWhxOUJLdHRDWUdoMkZvV1BXUWk2M01IMHJjWUFvYU04TWJna2NIbmZaMlU3VnN5SDY1azlETGVOMmx2bmVNT1IyN3NxLVMwS3Q4dzRXcU1aOA?oc=5",
+"d": 1797617071,
+"to": "AgentsVerify – Email Verification & Catch-all Email Validation",
+"so": "",
+"lang": "en",
+"seen": 1798583544,
+"ac": "strumenti"
+},
 "54673a1a146d": {
 "id": "54673a1a146d",
 "s": "politico",
@@ -15084,6 +15095,17 @@
 "so": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 322 Comments: 303",
 "lang": "en",
 "seen": 1797661952
+},
+"6addeb0fd17a": {
+"id": "6addeb0fd17a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UXzc2bk5yLUx1bXctWDFmSlRsb2VTWVV1Q0lHclVQalp1Z1Uwd0ZUNzBPZEo1T1BZbzNYYkdKMURrbXozcDVyenJIa1B6TEU5R2t3SXRNV1VfaUdPWWtkY1ZOOHBqMloxblJZdjdOSnlhYzlXb002TzZR?oc=5",
+"d": 1798099200,
+"to": "Email Campaigns - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798583544,
+"ac": "strumenti"
 },
 "6afbaa755177": {
 "id": "6afbaa755177",
@@ -22543,6 +22565,17 @@
 "lang": "en",
 "seen": 1798115543
 },
+"a11ff9fa88ed": {
+"id": "a11ff9fa88ed",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+"d": 1798582189,
+"to": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+"so": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by…",
+"lang": "en",
+"seen": 1798583544,
+"ac": "societa"
+},
 "a123c3cfef34": {
 "id": "a123c3cfef34",
 "s": "hackernews",
@@ -26070,6 +26103,17 @@
 "lang": "en",
 "seen": 1798095742,
 "ac": "societa"
+},
+"ba1488b8e819": {
+"id": "ba1488b8e819",
+"s": "hackernews",
+"u": "https://github.com/simeronAI/marlin",
+"d": 1798559109,
+"to": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+"so": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 391 Comments: 105",
+"lang": "en",
+"seen": 1798583544,
+"ac": "modelli"
 },
 "ba1718e86912": {
 "id": "ba1718e86912",
