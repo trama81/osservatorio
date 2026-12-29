@@ -4723,6 +4723,16 @@
 "lang": "it",
 "seen": 1798470168
 },
+"73c06e7548f6": {
+"id": "73c06e7548f6",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/stipendio-mansioni-superiori-coordinamento-cassazione-sentenza/1029204/",
+"d": 1798541662,
+"to": "Niente promozione? Perché dirigere un gruppo non ti basta a guadagnare di più",
+"so": "La Cassazione spiega quando il coordinamento dà diritto a un livello superiore e da quando decorrono i cinque anni per gli arretrati",
+"lang": "it",
+"seen": 1798542145
+},
 "741e84d57064": {
 "id": "741e84d57064",
 "s": "ansa_economia",
@@ -5591,6 +5601,16 @@
 "so": "Codacons fa i conti, introiti a 1,7 miliardi. Milano al top, seguono Roma e Firenze",
 "lang": "it",
 "seen": 1797681748
+},
+"8549b8760022": {
+"id": "8549b8760022",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/29/ultima-rata-pnrr-italia-unione-europea/",
+"d": 1798532026,
+"to": "È stata erogata l’ultima rata del PNRR all’Italia",
+"so": "",
+"lang": "it",
+"seen": 1798542145
 },
 "85a0dec3d3bc": {
 "id": "85a0dec3d3bc",
@@ -9320,6 +9340,22 @@
 "lang": "it",
 "seen": 1797840143
 },
+"dda1502b473f": {
+"id": "dda1502b473f",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-300-euro-equisiti-domanda/1029548/",
+"d": 1798540843,
+"to": "Bonus da 300 euro over 75, l’annuncio di Meloni: chi resta escluso anche se ha l’età giusta",
+"so": "Il bonus 300 euro per anziani over 75 va richiesto entro maggio 2027, ma chi non spende l'intera cifra la perde. Ecco come fare la domanda",
+"lang": "it",
+"seen": 1798542145,
+"ac": "fisco",
+"ev": {
+"d": "2027-05",
+"t": "Scadenza domanda bonus 300 euro over 75",
+"k": "scadenza"
+}
+},
 "ddd63555cf84": {
 "id": "ddd63555cf84",
 "s": "quifinanza",
@@ -9622,6 +9658,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"e7415043fec3": {
+"id": "e7415043fec3",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.addizionale-sui-diritti-di-imbarco-indicazioni-per-i-gestori.html",
+"d": 1798542145,
+"to": "Addizionale sui diritti di imbarco: indicazioni per i gestori",
+"so": "",
+"lang": "it",
+"seen": 1798542145
 },
 "e7419661b892": {
 "id": "e7419661b892",
@@ -10559,6 +10605,22 @@
 "d": "2027-01",
 "t": "Divieto stipendio su conto cointestato in Manovra",
 "k": "legge"
+}
+},
+"fae00c5053ff": {
+"id": "fae00c5053ff",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/inps-da-4-gennaio-domande-assegno-ordinario-invalidita-precompilate_72555701-dc88-47c6-88e1-c28746427417.html",
+"d": 1798541361,
+"to": "Inps, da 4 gennaio domande assegno ordinario invalidità precompilate",
+"so": "Prestazione previdenziale a chi ha riduzione capacità lavorativa",
+"lang": "it",
+"seen": 1798542145,
+"ac": "reddito",
+"ev": {
+"d": "2027-01-04",
+"t": "Apertura domande assegno ordinario invalidità",
+"k": "lancio"
 }
 },
 "faf244a1d947": {
