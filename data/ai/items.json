@@ -1058,6 +1058,17 @@
 "lang": "it",
 "seen": 1798358541
 },
+"07ce10aac585": {
+"id": "07ce10aac585",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KQ3VMelpCQ2hzM0dnZVJPVlVOT3RYUkQ3ZGtUVjdPYTlNUXJwT0dfMU5FdnhjcjdrY0hyNEVFWGRjNnFBSmdFUG1nYnBxanR6VmZBVElFRHpkeXlH?oc=5",
+"d": 1798134544,
+"to": "Diversion",
+"so": "",
+"lang": "en",
+"seen": 1798587140,
+"ac": "modelli"
+},
 "07e37a1095e8": {
 "id": "07e37a1095e8",
 "s": "hfpapers",
@@ -14387,6 +14398,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"64ebc72ed8fe": {
+"id": "64ebc72ed8fe",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+"d": 1798586636,
+"to": "We dug, we pestered, we published: our favorite scoops of 2026",
+"so": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+"lang": "en",
+"seen": 1798587140,
+"ac": "altro"
+},
 "64fc86aa0b3c": {
 "id": "64fc86aa0b3c",
 "s": "ansa_tech",
@@ -14700,6 +14722,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"67e7c195776c": {
+"id": "67e7c195776c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRDQ2N1dSbW9vSUNPV2djUnVHQ3gyZFBDSE5lVG9KMEFCUk9BbjdQNU9PNk80X1RSTmVuUm1fVk9nSXlpcnVFYXc5eFdUUE1mcXZvYy0wLTlFQQ?oc=5",
+"d": 1797361386,
+"to": "Sitelas",
+"so": "",
+"lang": "en",
+"seen": 1798587140,
+"ac": "modelli"
 },
 "67f8abe35edd": {
 "id": "67f8abe35edd",
@@ -15509,6 +15542,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797861738,
+"ac": "modelli"
+},
+"6d726be92cef": {
+"id": "6d726be92cef",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpNDZ4cDU2NUl0TmtTdk1vSmZrQXB6aWxhc3JWSlRRNWVqYUNHYm9HYklHS0I0UGE5ckZTNWw1YXhPa0pxSWRJeWEyOEtSOUxFNXJjcjBfUFBTaDMzVHhLeg?oc=5",
+"d": 1797526030,
+"to": "Assemble Pro",
+"so": "",
+"lang": "en",
+"seen": 1798587140,
 "ac": "modelli"
 },
 "6d7b29daeff3": {
@@ -19542,6 +19586,16 @@
 "lang": "en",
 "seen": 1797897740,
 "ac": "modelli"
+},
+"8aff43deddca": {
+"id": "8aff43deddca",
+"s": "hackernews",
+"u": "https://wakefield.co/research/glibc-local-privilege-escalation",
+"d": 1798574490,
+"to": "A 26-year-old glibc bug that gives you root without a password",
+"so": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 493 Comments: 169",
+"lang": "en",
+"seen": 1798587140
 },
 "8b0f41d012e2": {
 "id": "8b0f41d012e2",
