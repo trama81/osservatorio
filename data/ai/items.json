@@ -9053,6 +9053,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"4079601c7c4d": {
+"id": "4079601c7c4d",
+"s": "hackernews",
+"u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+"d": 1798553795,
+"to": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+"so": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 442 Comments: 261",
+"lang": "en",
+"seen": 1798560150,
+"ac": "sicurezza"
+},
 "40830b9440a2": {
 "id": "40830b9440a2",
 "s": "axios",
@@ -15833,6 +15844,17 @@
 "lang": "en",
 "seen": 1798029139
 },
+"711573dcb633": {
+"id": "711573dcb633",
+"s": "hackernews",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+"d": 1798542773,
+"to": "Anthropic removes Claude feature that silently scanned your devices",
+"so": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 346 Comments: 126",
+"lang": "en",
+"seen": 1798560150,
+"ac": "sicurezza"
+},
 "71177b8c63a9": {
 "id": "71177b8c63a9",
 "s": "hfpapers",
@@ -21086,6 +21108,16 @@
 "seen": 1798338744,
 "ac": "strumenti"
 },
+"988bc9dfe0a3": {
+"id": "988bc9dfe0a3",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYRVJjbGVjb0JkMnNQTUdhSmxrRWJxblo5MjVteExyNVdvUE50S09LYTVqYjU4WFdjbzRGRW5FLVBRUTN3ZENnUzdJYlQ4SVRjc0xFUEhSYm1LcWVoLXI3Q0l3NlBkaExYOExueWhWam00S292Q0Q0UkRFNTY?oc=5",
+"d": 1798558200,
+"to": "Brussels clears way for major EU Parliament renovation",
+"so": "",
+"lang": "en",
+"seen": 1798560150
+},
 "98a186685887": {
 "id": "98a186685887",
 "s": "hfpapers",
@@ -22387,6 +22419,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798309942
+},
+"a2a1b4eb5669": {
+"id": "a2a1b4eb5669",
+"s": "github",
+"u": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"d": 1798560000,
+"to": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+"so": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+"lang": "en",
+"seen": 1798560150,
+"ac": "sicurezza"
 },
 "a2a7c2e44911": {
 "id": "a2a7c2e44911",
@@ -25844,6 +25887,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"bb7cf6f444d2": {
+"id": "bb7cf6f444d2",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+"d": 1798559100,
+"to": "AI will get cheaper to use, and pricier to build, in 2027",
+"so": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+"lang": "en",
+"seen": 1798560150,
+"ac": "business"
+},
 "bb7d1ad33bac": {
 "id": "bb7d1ad33bac",
 "s": "guardian",
@@ -25896,6 +25950,22 @@
 "lang": "en",
 "seen": 1797719537,
 "ac": "societa"
+},
+"bbd93c30b7df": {
+"id": "bbd93c30b7df",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjAxUTdadldUZ2x5dnhubU01VmxxLThiSU5XV012VklNa19ud280eEpwWUowWHdMWUowV1pCcFNjVHFtOXU4ZWdLRWxBdDR2RWtLcXcxNWJCOTVvM3ZpNWlWVU1KOXpMTEpoVW9xYUdSaEF6NFNnbURRS09wdTVsRlVVTQ?oc=5",
+"d": 1798559821,
+"to": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+"so": "",
+"lang": "en",
+"seen": 1798560150,
+"ac": "policy",
+"ev": {
+"d": "2027-02-09",
+"t": "Udienza al Congresso su AI con Amodei, Altman, Musk e Zuckerberg",
+"k": "udienza"
+}
 },
 "bbd949bbee37": {
 "id": "bbd949bbee37",
@@ -35113,6 +35183,17 @@
 "lang": "en",
 "seen": 1798401741,
 "ac": "strumenti"
+},
+"fe4336d7ce5c": {
+"id": "fe4336d7ce5c",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
+"d": 1798559093,
+"to": "Google reports cyber-attack on two of its AI Gemini models",
+"so": "Tech company says an ‘attacker exploited a vulnerability involving an employee credential to obtain copies of code’ Google has reported a cyber-attack on two of its AI Gemini models and the tech company said in a filing to US regulators that the “attacker exploited a vulnerability involving an employee credential to obtain copies of…",
+"lang": "en",
+"seen": 1798560150,
+"ac": "sicurezza"
 },
 "fe633c5f5c20": {
 "id": "fe633c5f5c20",

@@ -1491,6 +1491,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1af091d46849": {
+"id": "1af091d46849",
+"s": "glassnode",
+"u": "https://research.glassnode.com/the-week-onchain-week-52-2026/",
+"d": 1798558629,
+"to": "Range High",
+"so": "Bitcoin pushed out of its narrowing December range into Christmas to test the ceiling near $51K before pulling back toward $48K. Holding in the upper $40Ks is constructive while spot demand builds, though a breakout still waits on fresh inflows.",
+"lang": "en",
+"seen": 1798560150,
+"ac": "mercato"
+},
 "1b0a9848ed03": {
 "id": "1b0a9848ed03",
 "s": "coindesk",
@@ -4792,6 +4803,16 @@
 "seen": 1798047143,
 "ac": "sicurezza"
 },
+"4fbcb5b2557b": {
+"id": "4fbcb5b2557b",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmQ0swWkU2c2ljVU5Ucnc1bDlDUmVfOHgyR1Fwb2hhU3dzMzd2NFcyajg4Wm9uWTB6cFJDam05WHRRR1dyMFZJM0dhdk1kM3gwYlNSdlFNcGktSF9vZm13VHd0Rl9PXzlXbkYw?oc=5",
+"d": 1798553700,
+"to": "null price today, NOC to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1798560150
+},
 "4fc10123b4c7": {
 "id": "4fc10123b4c7",
 "s": "criptovaluta",
@@ -6317,6 +6338,16 @@
 "so": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.",
 "lang": "en",
 "seen": 1797595023
+},
+"6ad7f9f8a783": {
+"id": "6ad7f9f8a783",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTUx5SzRCaHZHTEo2ZmhINGVraEFHSmJIbjdXOFNBVG1JYTJOWl9oTlQ3QWpyYjFseE51LUh0U1RfZDhON1VjckhHb2pwVHp6QU9BTE01OGxVYkt1QlpJcHVBUHdrTHlpNTFoWkpUTjFuM3lRNFRLWjd1amJpTE5oOU1veVlaZXVPNVpFRmMwX2xtaFgtSWI5QkJLQzVuTTJVTW5xVHRvSDRnSndHM3NYNmdqSlpzTjN4TmRhdTRObTY5XzBvN0pV?oc=5",
+"d": 1798558565,
+"to": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+"so": "",
+"lang": "en",
+"seen": 1798560150
 },
 "6aed06ac9711": {
 "id": "6aed06ac9711",
@@ -9936,6 +9967,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"a53d883c9a04": {
+"id": "a53d883c9a04",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197893/coinbase-target-btig-analisi/",
+"d": 1798559507,
+"to": "Coinbase, BTIG taglia il target a 170$ ma conferma il “buy”: volumi migliori delle attese",
+"so": "Il multiplo scende da 20x a 15x, tra crypto deboli e timori sulla sicurezza. I volumi spot però viaggiano a +17% sul trimestre. L'articolo Coinbase, BTIG taglia il target a 170$ ma conferma il “buy”: volumi migliori delle attese proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798560150
 },
 "a5a638c276e0": {
 "id": "a5a638c276e0",
