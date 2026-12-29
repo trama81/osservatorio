@@ -5444,6 +5444,16 @@
 "lang": "en",
 "seen": 1798497156
 },
+"588841e9c541": {
+"id": "588841e9c541",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlBoZXltSUdsRVJ0dmdaZHE4SmJzcU9TdHRFeFdOTTUxLWVFVU5hcHh4RTNBMzh0X1RCTWE0MWtxUkhuczZ6Ulh5c0E2TnNmak5IenVCcjBIVEdwZEJmRW9Ia0VuRVVnNmtuc1p0RnFhbXM2UkhUU2oxY1BzWjVtVklKZkZWRWszaHNocFR5MjcwS3N5bGVCZG1RbHN2UFpkUEl2WDN5MVo2VHBwS2dTSTdyeWZaOHdxUEdsS1dmWQ?oc=5",
+"d": 1798571501,
+"to": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+"so": "",
+"lang": "en",
+"seen": 1798572744
+},
 "58b0bc072e70": {
 "id": "58b0bc072e70",
 "s": "theblock",
@@ -5920,6 +5930,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"5fb417e01583": {
+"id": "5fb417e01583",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVdmajBpRTdFbVk3MkxJZjlDU2kwMWdNeG9RSDZ6QzRmRXp0RDl2ZUtwaFM0Q2NKQ09IX2lsd2NfYXVDNHpQRnpOSFhhX05EM3UzeURpWWk1SlVVSEZ2RjRoNUNZV2d5M3FaZVZsbmViaTBfWS1tS2JUMWt6U21SU3dsSGl5a0VHSFp4Qm03Qy10VDUwUnNjSWV6bXJleWtTeG9rNG1B?oc=5",
+"d": 1798571852,
+"to": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+"so": "",
+"lang": "en",
+"seen": 1798572744
 },
 "5ff579821f8c": {
 "id": "5ff579821f8c",
@@ -12086,6 +12106,16 @@
 "seen": 1797800540,
 "ac": "protocollo"
 },
+"c42a63641e81": {
+"id": "c42a63641e81",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
+"d": 1798571739,
+"to": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
+"so": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798572744
+},
 "c4623458923d": {
 "id": "c4623458923d",
 "s": "coindesk",
@@ -12705,6 +12735,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797892342
+},
+"cdaa93f6ce73": {
+"id": "cdaa93f6ce73",
+"s": "decrypt",
+"u": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+"d": 1798571763,
+"to": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+"so": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+"lang": "en",
+"seen": 1798572744,
+"ac": "mining"
 },
 "ce634bfb465f": {
 "id": "ce634bfb465f",
