@@ -1397,6 +1397,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"18fb949c6251": {
+"id": "18fb949c6251",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRdGh6UVlQTEdTQkdGX0lKWDh5aVRZNV9yZnZfMUZKTDVGWE1SQ1ZsX3F1MG85Q2FBUl9OSkRCMUhrcE1EVmZ5RmxRMkFnYndTZTQ1ajluUjlKTWp5MTZBOXRn?oc=5",
+"d": 1798547280,
+"to": "Latest Ansible Galaxy news",
+"so": "",
+"lang": "en",
+"seen": 1798552943
+},
 "193f6a86ad77": {
 "id": "193f6a86ad77",
 "s": "criptovaluta",
@@ -3007,6 +3017,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "macro"
+},
+"32046c2cdd31": {
+"id": "32046c2cdd31",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798552005,
+"to": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+"so": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+"lang": "en",
+"seen": 1798552943,
+"ac": "adozione"
 },
 "321ae64ed904": {
 "id": "321ae64ed904",
@@ -4824,6 +4845,22 @@
 "seen": 1798282940,
 "ac": "etf"
 },
+"509ea8e5d769": {
+"id": "509ea8e5d769",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kNjhHT2g0UHFONkpSQW1mejlqczlXMTdZX1FRZ3VkTGxlTUdNWU9lR3Z4Mmpma2N0Yjh1dEFlejJwQjlQNm1OcnE3N2U4eHVOYnpkOU9VUXF0LXhLeEo2MThJekhpY1kyWUtONlFBMjdGVFY3NDNKRnJTdnVlbmM?oc=5",
+"d": 1798551900,
+"to": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
+"so": "",
+"lang": "en",
+"seen": 1798552943,
+"ac": "policy",
+"ev": {
+"d": "2026-12",
+"t": "Legge sul mining illegale in Russia",
+"k": "legge"
+}
+},
 "50ee3bd300cf": {
 "id": "50ee3bd300cf",
 "s": "cointelegraph",
@@ -5373,6 +5410,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"59afe375d82b": {
+"id": "59afe375d82b",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+"d": 1798552803,
+"to": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+"so": "If BlackRock’s Bitcoin ETF closes below $18.613 on Dec. 24, 2029, holders would absorb its entire decline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798552943,
+"ac": "etf"
 },
 "59f071f9a9c0": {
 "id": "59f071f9a9c0",
