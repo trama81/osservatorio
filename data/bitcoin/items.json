@@ -3884,6 +3884,16 @@
 "lang": "en",
 "seen": 1798020142
 },
+"4370c708615b": {
+"id": "4370c708615b",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+"d": 1798546511,
+"to": "A Defensive Framework to Mitigate Agentic Attacks",
+"so": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job.",
+"lang": "en",
+"seen": 1798549344
+},
 "43c2eca42ce6": {
 "id": "43c2eca42ce6",
 "s": "cryptoslate",
@@ -4028,6 +4038,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797872540
+},
+"46362e3be2a6": {
+"id": "46362e3be2a6",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development/",
+"d": 1798548646,
+"to": "Crypto lending’s $53 billion market is creating new ways for projects to finance development",
+"so": "Laser Digital says it collected monthly cash interest and the staking rewards on the pledged tokens. A wallet balance alone would miss that cost. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798549344
 },
 "463b8ad41bef": {
 "id": "463b8ad41bef",
@@ -5416,6 +5436,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797957142
+},
+"5c20871dabb9": {
+"id": "5c20871dabb9",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+"d": 1798545785,
+"to": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+"so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
+"lang": "en",
+"seen": 1798549344
 },
 "5c23c34e3191": {
 "id": "5c23c34e3191",
@@ -10634,6 +10664,17 @@
 "lang": "en",
 "seen": 1797894138
 },
+"b35fcadabbfd": {
+"id": "b35fcadabbfd",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80Z0NtN01BSDMzWDE2WHFjeE1IZkV5U1BsdVdzOVpQdmxnNnJBaERfdFdUSkZRbENCTkZDSzR4eUJrVVJJbUtQWWxKZ3JJLUpxMVVZOUNXSk1za2xUY0J0Qzg2RXNMazJBc3diV0tXRGtxWFFZNFBHLWVvYTU?oc=5",
+"d": 1798548105,
+"to": "Nomura Agrees To Sell Crypto Unit Laser Digital To Marex",
+"so": "",
+"lang": "en",
+"seen": 1798549344,
+"ac": "etf"
+},
 "b3be4a76b0b1": {
 "id": "b3be4a76b0b1",
 "s": "cln_rel",
@@ -11400,6 +11441,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"bed8313f9c32": {
+"id": "bed8313f9c32",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+"d": 1798548399,
+"to": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+"so": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.",
+"lang": "en",
+"seen": 1798549344
 },
 "bf297919e1ac": {
 "id": "bf297919e1ac",
@@ -13942,6 +13993,16 @@
 "seen": 1798326146,
 "ac": "protocollo"
 },
+"eae6832c990f": {
+"id": "eae6832c990f",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+"d": 1798547475,
+"to": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+"so": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.",
+"lang": "en",
+"seen": 1798549344
+},
 "eaf38ad04b22": {
 "id": "eaf38ad04b22",
 "s": "coindesk",
@@ -14243,6 +14304,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"ee30fa129d01": {
+"id": "ee30fa129d01",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRqU08zckhzTDVqQnp0WWRYbUJ5RkpPZFh4VnNUOXIwRnBwZlBjdXkzUHNfLTQzLVJCbkhiTTNfOGVzS3ZYT19XSjVQSjBCUlU0M2NNQ2JLQVdDbzFfRlBJOS1seDkxYXhkQUc5THR5bzNFT1hwQlJwc0pQYVVmVkJ2SVdEdWQ5d1ZsaU5zc1N6OWxqV1pGWlJCQ2N5ME1pOTNXWmd4S2txVklvbU5XOGhEbXE?oc=5",
+"d": 1798549132,
+"to": "BTC news: Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+"so": "",
+"lang": "en",
+"seen": 1798549344,
+"ac": "adozione"
 },
 "ee42f6a67b52": {
 "id": "ee42f6a67b52",
