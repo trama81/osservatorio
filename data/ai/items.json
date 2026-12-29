@@ -19090,6 +19090,17 @@
 "lang": "en",
 "seen": 1798027342
 },
+"92c771ae9b48": {
+"id": "92c771ae9b48",
+"s": "hackernews",
+"u": "https://edison-land.github.io/fraude/?lang=en",
+"d": 1798490397,
+"to": "Fraude – Anthropic Wall of Shame",
+"so": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 274 Comments: 50",
+"lang": "en",
+"seen": 1798504345,
+"ac": "sicurezza"
+},
 "9337c9f9163f": {
 "id": "9337c9f9163f",
 "s": "ilpost",
@@ -24008,6 +24019,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798457543
+},
+"b8d9437d27d1": {
+"id": "b8d9437d27d1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVGYyck9hdXE0VU5vVVlCS3F4Tm5Bc1d4VEs0RmE1V2dVS1F6Nm9ra2lQbTg4alNhYV9ZZDY3ZHJBcEl0NEZZVXk4M0p6ZUU1RkQ5eGNfZFJhTE5XWk0wSDRfZnBxSVZnRmlRaENNYXBkc2ZKV3dmX19POG9tNFNlN0dtcjVERHhIX2FlT0hTSERCOEFWdVpDZWViUWh4RGVybzB5b3hjV0c1eHlvQWZKQ3V0T2FXWVpzZTF1YkVwVmN3aEw0d1lTelJHN0lXRFZ4NEpxQjdmMnhWN3BkSDBQeW9PQ3dmQUF1S21xdUdpY0hScHJHQjRJUXhHdw?oc=5",
+"d": 1798472280,
+"to": "Sicurezza stradale e lavoro, accordo triennale tra Inail e Aci Trento",
+"so": "",
+"lang": "it",
+"seen": 1798504345
 },
 "b8ff748a23cc": {
 "id": "b8ff748a23cc",
@@ -33364,6 +33385,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"ffb9fb15bcf5": {
+"id": "ffb9fb15bcf5",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CY1pLSVhLSDJWWkJwMHJEd2drc2lSM1FfUHI2TkMwcnBUSHB0UE1Hd1RRNWYzMkRCN1Y0RzZQYkhlcVhPZHFwWXZzUDk3ZHlzQVdfcGdFSTZEcFFrR0dNVDRROG5OekpJSVdGM2MyTklGYmJmYUlEYg?oc=5",
+"d": 1798272000,
+"to": "AI Search & SERP - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798504345,
+"ac": "prodotti"
 },
 "ffd7f431e6f6": {
 "id": "ffd7f431e6f6",
