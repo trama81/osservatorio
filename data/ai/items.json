@@ -14917,6 +14917,17 @@
 "lang": "it",
 "seen": 1797840143
 },
+"6a5350d33f00": {
+"id": "6a5350d33f00",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLURBT0R1aEczZWo5NTFsTEh1cUpKVFhjLUdia3ZoNF94R0FkRW8xOU1GUXFtb0lCQllEVjZZSm9TTVNJVzJ2d2d1OFZDbUJvVEVPVkdrcFpMWmtNeXhWWmpFdXBxOVdwUHBYU0s4a3pDN2dod05DWFdpTVZFNi1fdGRR?oc=5",
+"d": 1798047194,
+"to": "Mastodon Posts Skills - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798578142,
+"ac": "strumenti"
+},
 "6a7ddc8f7b88": {
 "id": "6a7ddc8f7b88",
 "s": "latentspace",
@@ -20332,6 +20343,17 @@
 "seen": 1798486341,
 "ac": "strumenti"
 },
+"9228559bb965": {
+"id": "9228559bb965",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+"d": 1798575300,
+"to": "XPeng CEO says humanoid robots could become more profitable than its cars",
+"so": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+"lang": "en",
+"seen": 1798578142,
+"ac": "robotica"
+},
 "92292f7ab629": {
 "id": "92292f7ab629",
 "s": "guardian",
@@ -21949,6 +21971,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"9d770bc14e48": {
+"id": "9d770bc14e48",
+"s": "hackernews",
+"u": "https://380kv.eu/",
+"d": 1798563377,
+"to": "Europe's Electricity, Live",
+"so": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 346 Comments: 139",
+"lang": "en",
+"seen": 1798578142
 },
 "9d8294588bf0": {
 "id": "9d8294588bf0",
@@ -33797,6 +33829,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797872540
+},
+"f2389889a12a": {
+"id": "f2389889a12a",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GejlsNXpuUkhDVnVfNW9MNVd6VjZLQi1CVUZvcXV4U1MwNVlTMjBtTkVEOGVzdDM2WE1EVjB6NFMtSWluLTZSbWVpSFROaTJnLUhOVXJEYjFKbTZ4Q3ZV?oc=5",
+"d": 1798068640,
+"to": "Gadget Flow",
+"so": "",
+"lang": "en",
+"seen": 1798578142,
+"ac": "strumenti"
 },
 "f249af648197": {
 "id": "f249af648197",

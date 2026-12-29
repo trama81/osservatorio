@@ -116,6 +116,16 @@
 "seen": 1797606164,
 "ac": "protocollo"
 },
+"02d07c9b97cd": {
+"id": "02d07c9b97cd",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XdzNZQ1Zvd1FNdXpZeVVYUlhsSDJTUW9feHhaMGUxYVlCcmQwcWQwMTF3S1lfY3R1amJ0QjFScUpLV01NTHN3bVZWZklRVXhRSkxwbThSUFN0NUduck1TVzM0MW9MLWZuT1E?oc=5",
+"d": 1798574022,
+"to": "Bank of America Corporation price today, BAC to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1798578142
+},
 "02f577df0603": {
 "id": "02f577df0603",
 "s": "thn",
@@ -2980,6 +2990,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798529543
+},
+"2f58f0618843": {
+"id": "2f58f0618843",
+"s": "fidelity",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRG1LSXd3NmZxOFlZLU5zU1E4dmd0RkNIenh5ZUJkUVduVjBaSTN3WS1RTFkyQzFqdjhJNkwyZGl4QS1BUFNsSkREWDVwVHo3ZEloTVVIUk1DQmJNZ213b0JFMzNncHVDelcwWE9CMlptTnNsdXI3RnRkc2VoTjlyTHNPYS1wWkktczVHcEJjXzBPYnRQOXVGbUpTVm9UVGxSeGF1NQ?oc=5",
+"d": 1798570320,
+"to": "Solana Look Back: Notable Developments in 2026",
+"so": "",
+"lang": "en",
+"seen": 1798578142
 },
 "2f6f947e56f9": {
 "id": "2f6f947e56f9",
@@ -6278,6 +6298,16 @@
 "lang": "it",
 "seen": 1797701541
 },
+"64d9e18a15f1": {
+"id": "64d9e18a15f1",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblVFLXkwT1Myb0VRdkhtZFVTaDVyV1BpNExOUU5Ma3lIOW13c25HLTZvdC0tNmZENzNTSng5NFVxdFBsdXQ2QklMdWRvSzlZWmIzamJwcF9SbWcxVTZiX2pFeWxvUjBqbkhBLVpnek1CekpFWlhvemxCQlduXzZlRWNCeC1jMFZUTFBKWGZZYWh0X2VyUUMxck5yZkZsYkHSAaQBQVVfeXFMT3ZUUlcyclhHRTBxM2hIbENYMi1JT2lFZzNyTzZWb1k0cTRXUWVBaXZjb0NPRXlOUXV1aVQxM1pyVFRma0RsVWNJbGYxeHdxWlhrSFJTbmNIZnZvQ1U5eWJOZXRKa2U0T2Q3WlI2TnE0WU5vdV9Ddll1dDU1YUU4T090NnVBeHVyTVpTNXBWTDFmVjhvR1VkZVlCSUxVLXpVYjBHcEg?oc=5",
+"d": 1798571180,
+"to": "Get AI training built around your work for just $14.97",
+"so": "",
+"lang": "en",
+"seen": 1798578142
+},
 "65050b67350c": {
 "id": "65050b67350c",
 "s": "btcmag",
@@ -9044,6 +9074,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"93f65f3668ce": {
+"id": "93f65f3668ce",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWpfS2ZWQ0tqSHdydXpWQ2N0cm9XTUtzdmV6SDNvRWQwT2tPVS1oODQ5Z3dTRmxfZkRZaVBTRTJ3MXJBd3g3OUI1MXpZSWF6cmRiYjJ2QUlXbDl0Z0toQlJMVHlRRFo2ZGV2TDZPYmJzNExlVmo1aUhJQVY3UE5vTG9fa2plbXd2TlFFMDgzcUZwVmNQT3dFdkR4cm92ZFZPZlgxQVRKbkJlUQ?oc=5",
+"d": 1798576605,
+"to": "PaperCut patches seven flaws exploited in zero-day attacks",
+"so": "",
+"lang": "en",
+"seen": 1798578142
 },
 "93fb97f29b03": {
 "id": "93fb97f29b03",
@@ -13023,6 +13063,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797942744
+},
+"d1f2126eb58d": {
+"id": "d1f2126eb58d",
+"s": "decrypt",
+"u": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+"d": 1798576497,
+"to": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+"so": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
+"lang": "en",
+"seen": 1798578142
 },
 "d1f5042e6de0": {
 "id": "d1f5042e6de0",
