@@ -4479,6 +4479,16 @@
 "lang": "en",
 "seen": 1797879739
 },
+"1f1acd691f07": {
+"id": "1f1acd691f07",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+"d": 1798575875,
+"to": "Datasette video advent calendar retrospective",
+"so": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
+"lang": "en",
+"seen": 1798576343
+},
 "1f21146ef7d7": {
 "id": "1f21146ef7d7",
 "s": "hfpapers",

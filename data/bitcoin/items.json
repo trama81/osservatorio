@@ -3136,6 +3136,16 @@
 "seen": 1797867144,
 "ac": "protocollo"
 },
+"321f46e2010d": {
+"id": "321f46e2010d",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
+"d": 1798576231,
+"to": "Google traces Gemini 4 code theft to an employee credential vulnerability",
+"so": "Google found no signs of unauthorized access to customer data but has yet to say how much code the attacker copied. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798576343
+},
 "3233a36d421d": {
 "id": "3233a36d421d",
 "s": "esma",
@@ -5092,6 +5102,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"52044e62995b": {
+"id": "52044e62995b",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197803/asset-tokenizzati-treasury-azioni-2026/",
+"d": 1798574820,
+"to": "Asset tokenizzati, nel 2026 crescono Treasury USA e azioni mentre le crypto calano",
+"so": "Treasury USA tokenizzati a 15,5 miliardi di dollari e azioni tokenizzate a 3,61 miliardi, in un 2026 negativo per le crypto. L'articolo Asset tokenizzati, nel 2026 crescono Treasury USA e azioni mentre le crypto calano proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798576343
 },
 "520685a4c6d5": {
 "id": "520685a4c6d5",
@@ -11379,6 +11399,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"b81ca568a8b4": {
+"id": "b81ca568a8b4",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JYk45amVUTlFqc2xZUHVMS2hJVy1WME5CUnd4UmJ1dmhuTWEtWnFOS3NualhMWUhtWjRjblhNMTZ6bWNDVTNFUnRnUEhVeXRDQVpuZERnT3VHWkU?oc=5",
+"d": 1798571820,
+"to": "Latest ByteDance news",
+"so": "",
+"lang": "en",
+"seen": 1798576343
+},
 "b846de9a956a": {
 "id": "b846de9a956a",
 "s": "hashrateindex",
@@ -14435,6 +14465,16 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
+},
+"e8e453f18236": {
+"id": "e8e453f18236",
+"s": "decrypt",
+"u": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+"d": 1798574890,
+"to": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+"so": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
+"lang": "en",
+"seen": 1798576343
 },
 "e92486637417": {
 "id": "e92486637417",
