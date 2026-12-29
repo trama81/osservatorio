@@ -860,6 +860,17 @@
 "lang": "it",
 "seen": 1798187539
 },
+"0697d913ddab": {
+"id": "0697d913ddab",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzWGs3VUZqb2h3YlZVbk1zN2dpSUJiUHRjdVhJeGk0RGgtRC1XQ29JZmdDNnZ3YzBsVHpZVDFSMnFmbzkzOHdSR0xsODdnR3FpdVY3UUhOVWU?oc=5",
+"d": 1797745466,
+"to": "CoSens",
+"so": "",
+"lang": "en",
+"seen": 1798502539,
+"ac": "strumenti"
+},
 "06b043fafe42": {
 "id": "06b043fafe42",
 "s": "ansa_tech",
@@ -6337,6 +6348,17 @@
 "lang": "en",
 "seen": 1797687139
 },
+"2f6b357559d0": {
+"id": "2f6b357559d0",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fR1o5VzBJeHlLd0Q0SXhTN0pya1hrOEd0T1U4eFAtMDVvc1dGOXZkdW5RY0xRZjBPSGh6a0pQeWJ4UUR4YWJpeFEwVWlwcHdZSzliSmpXY29FWjlEWjVPTnJn?oc=5",
+"d": 1797941222,
+"to": "Abo Fles Pane",
+"so": "",
+"lang": "en",
+"seen": 1798502539,
+"ac": "strumenti"
+},
 "2f6ebd13e0f3": {
 "id": "2f6ebd13e0f3",
 "s": "axios",
@@ -7772,6 +7794,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"3bc388af3937": {
+"id": "3bc388af3937",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONnFtcHB0UkJQdEllV2xraXplV1hxUGVhWUVudm5zRDRxR01iYU5wNWtqSkU4MDlKMzU5THRIZ0pUcGMxMDJoemhtX3FxaDJyOFpPeTVvQmFNeU5vY21IOE8zc0NYVU5BMVdSSFVjcTBLaEd0cUdYZFdwSTdoT2QyTUdkVQ?oc=5",
+"d": 1797967361,
+"to": "Claude Tag domain fields and rules",
+"so": "",
+"lang": "en",
+"seen": 1798502539,
+"ac": "strumenti"
 },
 "3bd77699e650": {
 "id": "3bd77699e650",
@@ -28756,6 +28789,17 @@
 "seen": 1798288338,
 "ac": "ricerca"
 },
+"dcc779ba6a9c": {
+"id": "dcc779ba6a9c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05aGFVMHo4dHQtRzBCZ3pCZG9vNG4tZHd5NXM1S25URlAwQTczRTNSMXBhNTU2NHhMcS1HWE51czFWc21iWnVpaUNvY1Frd1E3Vnd4NlAwQndkc1h5?oc=5",
+"d": 1798090097,
+"to": "Ask Vazen",
+"so": "",
+"lang": "en",
+"seen": 1798502539,
+"ac": "prodotti"
+},
 "dce29ffe0cf0": {
 "id": "dce29ffe0cf0",
 "s": "anthropic",
@@ -32825,6 +32869,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798372940
+},
+"fc8f7e7eaf54": {
+"id": "fc8f7e7eaf54",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUWQ1aURWd25YeGVTSG9OSWdoZzF0di1fQkExNGY0a3lXZ2wwNk5uNFBhb1hzeE5SSWU4ODFZWUpLTGRNdXJGcm1WTUc4a3ZTSGM0RThnbVNlQQ?oc=5",
+"d": 1797922371,
+"to": "GetWhys",
+"so": "",
+"lang": "en",
+"seen": 1798502539,
+"ac": "strumenti"
 },
 "fca45f5e8376": {
 "id": "fca45f5e8376",
