@@ -6123,6 +6123,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"6d989c6d01fb": {
+"id": "6d989c6d01fb",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/A1A752F6-C37D-4641-84A0-FFE955888922@sunval.com/",
+"d": 1798484902,
+"to": "Idea: pay a bounty for quantum-recovered P2PK coins and burn the rest",
+"so": "Hi Bruce, Something close to this has been discussed. I posted a draft BIP here on 6 December, PWLR, built on the same idea: pay whoever recovers a P2PK coin a fixed share, set by consensus, so that working within the rules beats dumping.",
+"lang": "en",
+"seen": 1798506142,
+"ac": "protocollo"
+},
 "6d9a0554e191": {
 "id": "6d9a0554e191",
 "s": "bleeping",
@@ -7146,6 +7157,17 @@
 "so": "Bitwise accounted for 99.1% of the five funds’ Christmas week gain, and existing XRP could have supplied the increase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798495342
+},
+"7f8c9d766dab": {
+"id": "7f8c9d766dab",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
+"d": 1798506001,
+"to": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
+"so": "Glassnode traced the Christmas rally to spot and futures buying as active Bitcoin addresses hit their lowest level in a series beginning in 2020. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798506142,
+"ac": "mercato"
 },
 "7fd25eb0b0cb": {
 "id": "7fd25eb0b0cb",

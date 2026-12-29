@@ -880,6 +880,17 @@
 "seen": 1798016541,
 "ac": "macro"
 },
+"167433d9354f": {
+"id": "167433d9354f",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTmxoYm85anZaYV9GTm5vUzdteFp3UlBycmhFSVFsTnFmMnF1UHc1Y2hqVXZhWE4tbXk5S0E1ajBiNXk0N1JIczFBRlZSLWFaWDVyc3V0LV9rS2s?oc=5",
+"d": 1798385510,
+"to": "La Segreteria tecnica - acf - Liferay - Homepage",
+"so": "",
+"lang": "it",
+"seen": 1798506142,
+"ac": "tutela"
+},
 "168a43d1908f": {
 "id": "168a43d1908f",
 "s": "ansa_economia",
@@ -8340,6 +8351,16 @@
 "so": "La norma solo per il prossimo anno. Votazioni procedono spedite",
 "lang": "it",
 "seen": 1797681748
+},
+"cc3896933466": {
+"id": "cc3896933466",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html",
+"d": 1798504410,
+"to": "Borsa: Tokyo, apertura in rialzo (+0,77%)",
+"so": "Tecnologia in recupero e yen debole sostengono il listino",
+"lang": "it",
+"seen": 1798506142
 },
 "cc4b8172cc34": {
 "id": "cc4b8172cc34",
