@@ -2916,6 +2916,16 @@
 "lang": "it",
 "seen": 1797856360
 },
+"306bde9cbb61": {
+"id": "306bde9cbb61",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGhHU1ZXZlJlQTJRS3VQVWtKR0l6TXRWNENfWmRYUzMzcDEtTE10czBJS2tUQ2dSYkFnQTM4bFEtb2hHZTVpLTlYc1dFOUZEMDlHZWxmaXlZT191anFOOERfbEJmTVhQR3B4bGZHbUYzWDFvNHVtQzZWTkJPTDJQS21kdVFmMUZtazNCUzI1YWloSU5meEViTGRUeU45RlFRaEVKUHVad2ZRZUo1bEHSAbMBQVVfeXFMUEtPMnd5RTh2VmRGMUJvT1ZjQU1heVFiWFhZNDFqMnVmQmRfbl94cUZSN0V6ejVXSEFmenBxenhlTVRzUVpnVm5ha0llNy00ejN0Qm13OVpOQy02T3lGQkRSblFjUTdWcmdadGZaZ2staHFSelY4SDd1STlxcTFNdFFGU2FUd0JqUFJUY3ZSREh1dXdPRTJkcXhDUkZTSkY0eE9wNVdJcGJJZmxIMjZiMUdsUWc?oc=5",
+"d": 1798541810,
+"to": "Microsoft Defender fails to block malicious sites on iPhones",
+"so": "",
+"lang": "en",
+"seen": 1798545744
+},
 "31472bf1e922": {
 "id": "31472bf1e922",
 "s": "thn",
@@ -8612,6 +8622,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"93fb97f29b03": {
+"id": "93fb97f29b03",
+"s": "decrypt",
+"u": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+"d": 1798545664,
+"to": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+"so": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+"lang": "en",
+"seen": 1798545744
 },
 "93fc88218d6b": {
 "id": "93fc88218d6b",
