@@ -727,6 +727,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"0d9a14f6d855": {
+"id": "0d9a14f6d855",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798546314,
+"to": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+"so": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+"lang": "en",
+"seen": 1798547564,
+"ac": "adozione"
+},
 "0ddb38fc0258": {
 "id": "0ddb38fc0258",
 "s": "criptovaluta",
@@ -2460,6 +2471,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798421538
+},
+"2812456e354e": {
+"id": "2812456e354e",
+"s": "decrypt",
+"u": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+"d": 1798545706,
+"to": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+"so": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
+"lang": "en",
+"seen": 1798547564
 },
 "281469818a15": {
 "id": "281469818a15",
@@ -6422,6 +6443,16 @@
 "lang": "en",
 "seen": 1798477368
 },
+"6f1fc8bb9715": {
+"id": "6f1fc8bb9715",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qUXFTTmFVdzJxbXRXWjhQTjhqbHZzOGJ0dDZFU1hhbkp1bElsMURCcGdETERkaWhDVVN5Mm90MnBpRTdHaTFZdUJJMHVnRzcx?oc=5",
+"d": 1798538799,
+"to": "GenLayer price today, GEN to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1798547564
+},
 "6fa3cb180d7e": {
 "id": "6fa3cb180d7e",
 "s": "lnd_rel",
@@ -7571,6 +7602,16 @@
 "t": "Rilascio LND kvdb v1.7.1",
 "k": "rilascio"
 }
+},
+"81bfe927a435": {
+"id": "81bfe927a435",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yUUZfTzdFM3doSkpDYy12bnJwRTl1SnBwZ3NqN3JFeGxkTmFFeFNxY0dvSkk1Rks0d2FacmlSS2xCc1V1VEpuRU5UUkhEQ0FsblYyN25DaWRQUDJ0UUxGdUxpUnN1T3JO?oc=5",
+"d": 1798541760,
+"to": "Latest Connectivity Assist news",
+"so": "",
+"lang": "en",
+"seen": 1798547564
 },
 "81c3651b0fc6": {
 "id": "81c3651b0fc6",
@@ -13519,6 +13560,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"e356feae27fb": {
+"id": "e356feae27fb",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197848/carcere-russia-mining-illegale/",
+"d": 1798546774,
+"to": "Mining Bitcoin illegale: in Russia fino a 5 anni di carcere | La legge è stata promulgata",
+"so": "La Russia, secondo Paese al mondo per hashrate di Bitcoin, introduce sanzioni penali per il mining illegale. L'articolo Mining Bitcoin illegale: in Russia fino a 5 anni di carcere | La legge è stata promulgata proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798547564,
+"ac": "policy"
+},
 "e3c22076fb2a": {
 "id": "e3c22076fb2a",
 "s": "bleeping",
@@ -13868,6 +13920,16 @@
 "lang": "en",
 "seen": 1797984145,
 "ac": "protocollo"
+},
+"ea948c6442c5": {
+"id": "ea948c6442c5",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUR5TTNJcm5zbWZ4aGM3N2xNRVBZb3VBTVhHQ2FnTnZ5czhfMXktd2hIV1ZVSkphdHVTbVNFYmdlYUtKd0doYnppUko0OXg3anZEb1BuTzZZc3YxYzdMOTdpOGJZUnpUT2FYN1JqeWU0VmZrZU5BTVhQTWVGLUV3aWNrWTFnb3JfU0ZVdFY2Nm1QWkRVT3JCUG4tV0NUWXhleEhIWlJvRlZuQnBpVGZN?oc=5",
+"d": 1798547322,
+"to": "Red Hat takes Ansible Galaxy offline following security breach",
+"so": "",
+"lang": "en",
+"seen": 1798547564
 },
 "ead6a6478a7c": {
 "id": "ead6a6478a7c",
