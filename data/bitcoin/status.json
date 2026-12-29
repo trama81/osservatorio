@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 64,
+  "n": 63,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 36,
+  "n": 35,
   "ok": true
  },
  "cftc": {
