@@ -2667,6 +2667,16 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"42679614bf8d": {
+"id": "42679614bf8d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-prezzi-carburanti-in-lieve-calo-benzina-self-a-1864-euro_f31e7ef9-7cda-4fcf-a878-7aba92c71b23.html",
+"d": 1798533280,
+"to": "Mimit, prezzi carburanti in lieve calo, benzina self a 1,864 euro",
+"so": "Gasolio a 2,120 euro. Stabile sulla rete autostradale",
+"lang": "it",
+"seen": 1798534940
+},
 "426b22573aac": {
 "id": "426b22573aac",
 "s": "consob",
@@ -6039,6 +6049,16 @@
 "so": "Acquisti anche su Stellantis, Eni e Leonardo, cedono Technoprobe ed Stm",
 "lang": "it",
 "seen": 1798453943
+},
+"8f305fc2e0f4": {
+"id": "8f305fc2e0f4",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-da-inizio-legislatura-50-accordi-e-oltre-18.900-posti-di-lavoro-tutelati_2f902623-be87-4b8a-94fb-080192b1c040.html",
+"d": 1798533747,
+"to": "Mimit, da inizio legislatura 50 accordi e oltre 18.900 posti di lavoro tutelati",
+"so": "Urso, \"dalle crisi al rilancio, garantite nuove prospettive industriali\"",
+"lang": "it",
+"seen": 1798534940
 },
 "8f510e830915": {
 "id": "8f510e830915",
