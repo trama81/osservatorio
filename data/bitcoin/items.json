@@ -136,6 +136,16 @@
 "lang": "en",
 "seen": 1798347740
 },
+"030f867eac8e": {
+"id": "030f867eac8e",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJHS0hNR2NNamhEQ0NHcllXd3RVaXhpaFVvUHlLQldMM1ZMQzNQOFhSZzBMTEdmbUpRZHVFTUJTN3lmS25NLWtjc1ZGRlVxWUdVNkxPRkk0aHBuYnUyR0FBZ1d3OTllaWlIMzBSWnNkWTBkS2F4eXVwclNtU1hmWjZIemFSblYydWE2dlFsVUstRmI2WUl0OHpFQzhWczBhSmJJcTJPX2xHVjRz?oc=5",
+"d": 1798535792,
+"to": "CISA confirms SonicWall auth bypass now exploited in attacks",
+"so": "",
+"lang": "en",
+"seen": 1798537425
+},
 "0315b7cf339d": {
 "id": "0315b7cf339d",
 "s": "cryptoslate",
@@ -728,6 +738,17 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"0df7cafacbfd": {
+"id": "0df7cafacbfd",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197792/etf-bitcoin-ethereum-dati-28-dicembre/",
+"d": 1798535323,
+"to": "Bitcoin, tornano gli acquisti a Wall Street: 147,8 milioni di dollari negli ETF | Ethereum in negativo",
+"so": "Gli ETF Bitcoin ripartono dopo Natale e confermano i segnali positivi della scorsa settimana. L'articolo Bitcoin, tornano gli acquisti a Wall Street: 147,8 milioni di dollari negli ETF | Ethereum in negativo proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798537425,
+"ac": "etf"
+},
 "0e08de0e49ff": {
 "id": "0e08de0e49ff",
 "s": "btcmag",
@@ -1017,7 +1038,8 @@
 "to": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
 "so": "Buying STRC below its stated amount added an estimated 24 satoshis per share versus retaining cash, before preferred dividends. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
-"seen": 1798534940
+"seen": 1798534940,
+"ac": "etf"
 },
 "134ca0f25c53": {
 "id": "134ca0f25c53",
@@ -6164,6 +6186,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"6bf9a91cb3e1": {
+"id": "6bf9a91cb3e1",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVBfQU91SWxRY3pkNzRVckZ4LWp1Y0J1U1J2LVdsQVJNRWhuNW9meUdwQkNxcXI0clBfVnlYaENfa3lVNkhwQlFwdlhkWFVyQjBOdnpCR0F5VE50YUtBTmRYek1vZ3QzQTVxMDFxcWppTm12RVU4SzV5WVBhRkZ1Q0lYTGtMeEx1WkF1NmNpTFd6VXJIRVYtSG02aGpZYkdWeVliQkpqdjFVZi1NRVRMTVBnNVQ?oc=5",
+"d": 1798530918,
+"to": "Need help identifying ransomware - [Decryptionhelping@aol.com].VXk0P1kg - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1798537425
 },
 "6c8fa72750d3": {
 "id": "6c8fa72750d3",
@@ -12408,6 +12440,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"d337e963e2e4": {
+"id": "d337e963e2e4",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMFkxT2xnS3Y1Q2U0d3B2Q1lxWDhXREduU0ZFb29hZ0daaklQNTFMdFlrWFlWMGtQaGFwd0F2em85RkkySkRfdFNnVDNhb193R1MwRlZZUW5OZ3Y4LV8ycXdhdW0wanBuRnhucjRoM3dxZw?oc=5",
+"d": 1798532040,
+"to": "Latest Citrix Endpoint Management news",
+"so": "",
+"lang": "en",
+"seen": 1798537425
+},
 "d360ecb40c57": {
 "id": "d360ecb40c57",
 "s": "delving",
@@ -12592,6 +12634,16 @@
 "t": "Scadenza dichiarazione per holder UK",
 "k": "scadenza"
 }
+},
+"d67c17e6d2dc": {
+"id": "d67c17e6d2dc",
+"s": "theblock",
+"u": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+"d": 1798535877,
+"to": "Artemis shuts down crypto business following acquisition by Token Terminal",
+"so": "",
+"lang": "en",
+"seen": 1798537425
 },
 "d684604c9c04": {
 "id": "d684604c9c04",
