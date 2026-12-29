@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 59,
+  "n": 60,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 86,
+  "n": 87,
   "ok": true
  },
  "cointelegraph": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798520544,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,
@@ -180,9 +180,9 @@
   "ok": true
  },
  "unchained": {
-  "down": 1798520544,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 1,
+  "ok": true
  }
 }

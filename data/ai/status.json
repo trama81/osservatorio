@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 95,
+  "n": 94,
   "ok": true
  },
  "arstechnica": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 61,
+  "n": 63,
   "ok": true
  },
  "filippo": {
@@ -176,7 +176,7 @@
  "politico": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 48,
   "ok": true
  },
  "simonw": {
@@ -192,10 +192,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1798518747,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
   "down": 1798520544,
