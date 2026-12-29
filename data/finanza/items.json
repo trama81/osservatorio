@@ -879,6 +879,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"1631555eb30d": {
+"id": "1631555eb30d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/antitrust-multa-da-218-milioni-a-produttori-di-cavi-in-rame-e-anie-aice_2594e358-f579-4ebc-a2cf-6cac5b2fa508.html",
+"d": 1798532290,
+"to": "Antitrust, multa da 218 milioni a produttori di cavi in rame e Anie-Aice",
+"so": "Intesa segreta nel mercato italiano, immunità a Prysmian per la scoperta",
+"lang": "it",
+"seen": 1798533141
+},
 "1671b71abb50": {
 "id": "1671b71abb50",
 "s": "ansa_economia",
@@ -4630,6 +4640,16 @@
 "seen": 1797847342,
 "ac": "banche"
 },
+"7265224b0448": {
+"id": "7265224b0448",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-consolida-il-rialzo-04-con-technoprobe-e-fincantieri_81d42fa4-ef88-4b76-817a-9478567b1369.html",
+"d": 1798532913,
+"to": "Borsa: Milano consolida il rialzo (+0,4%) con Technoprobe e Fincantieri",
+"so": "Bene anche Prysmian ed Stm, contrastate Stellantis e Ferrari",
+"lang": "it",
+"seen": 1798533141
+},
 "726e53072b54": {
 "id": "726e53072b54",
 "s": "bancaditalia",
@@ -7749,6 +7769,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"bc1cade51f55": {
+"id": "bc1cade51f55",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-europa-cauta-in-apertura-parigi-002-londra-029_4616609f-6f28-43e0-a191-41e91e4dd222.html",
+"d": 1798531921,
+"to": "Borsa: Europa cauta in apertura, Parigi +0,02%, Londra +0,29%",
+"so": "Lieve rialzo per Francoforte (+0,12%) e Madrid (+0,07%)",
+"lang": "it",
+"seen": 1798533141
+},
 "bc1cde48be5f": {
 "id": "bc1cde48be5f",
 "s": "quifinanza",
@@ -8676,6 +8706,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"d0df8f87c018": {
+"id": "d0df8f87c018",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-apre-in-rialzo-02_a77aa927-9dc5-43d1-88b4-d370dbf70a27.html",
+"d": 1798531664,
+"to": "Borsa: Milano apre in rialzo, +0,2%",
+"so": "Indice Ftse Mib a 51.499 punti",
+"lang": "it",
+"seen": 1798533141
 },
 "d10401b4c25a": {
 "id": "d10401b4c25a",

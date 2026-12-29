@@ -632,6 +632,16 @@
 "lang": "en",
 "seen": 1798300945
 },
+"0c8e09ca2d55": {
+"id": "0c8e09ca2d55",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGZ3VXZXS3pTVnhkWnpIY2tuc2h3MXVSamJzRDFzeXNCU09meEttTzVfNjR4SDdNelB2WjFubDEwOFI0Q0VJNXpwLXNzekJyc2MyNmQ1ZVBLWEhwNGktNzNld05Fc3MtVEdCZnFOOHEtVy1MMGdGVXNvTzJnSld3OUg3bFdVMlNhYTd0MWc0bjlTOE9hUVRTaHlERGFEdUJvbHdjY3kxd2tjaU9oN2lZNU9BWngzSkFvR1A3QWxza9IBxAFBVV95cUxQblE3YWFXUTlJcnFDTGU2QXNFUjZqTEVMLXM5a3B6Y2dYc1FucnlsTGhjMldGNTZmUlRqd1AtTlhLaU9TTUFHLWVwRjBZbHg3ajdvemtPWDliLURGRjNIbTJyUlFSdEhRTjNXWEdqWVQ5d2FualZPVDI5RTV3cVA2UFJDVi1ueUhkNTZJM1BBNmpaaGJ4SUVvQVpQZ1hHdmJlRUprRGtqM1lJVUJkVnluQk1FWkJqLUpEbGFhVDRoUVZNTzlJ?oc=5",
+"d": 1798532098,
+"to": "Citrix discloses breach, urges customers to rotate credentials",
+"so": "",
+"lang": "en",
+"seen": 1798533141
+},
 "0cea1aba462e": {
 "id": "0cea1aba462e",
 "s": "coindesk",
@@ -905,6 +915,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798036345
+},
+"10b019e7896d": {
+"id": "10b019e7896d",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+"d": 1798530625,
+"to": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+"so": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.",
+"lang": "en",
+"seen": 1798533141
 },
 "1144481dc599": {
 "id": "1144481dc599",
@@ -2489,6 +2509,16 @@
 "lang": "en",
 "seen": 1798520544,
 "ac": "protocollo"
+},
+"29daa558654e": {
+"id": "29daa558654e",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+"d": 1798531951,
+"to": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+"so": "",
+"lang": "en",
+"seen": 1798533141
 },
 "2a1d0df9e5d4": {
 "id": "2a1d0df9e5d4",
@@ -5095,6 +5125,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mining"
+},
+"5865e638a753": {
+"id": "5865e638a753",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/8783/previsioni-tron/",
+"d": 1798532842,
+"to": "Previsioni Tron (TRX): Proiezioni prezzi 2027/2030",
+"so": "L'attività sulla rete Tron cresce rispetto al 2025 mentre il prezzo di TRX resta debole, con gli scenari per il 2027 e il 2030. L'articolo Previsioni Tron (TRX): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798533141
 },
 "586e6b05ca49": {
 "id": "586e6b05ca49",
