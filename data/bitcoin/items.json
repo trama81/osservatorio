@@ -1439,6 +1439,22 @@
 "lang": "en",
 "seen": 1797865347
 },
+"1b69910fe548": {
+"id": "1b69910fe548",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+"d": 1798519012,
+"to": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+"so": "",
+"lang": "en",
+"seen": 1798520544,
+"ac": "policy",
+"ev": {
+"d": "2026-12-29",
+"t": "Putin firma legge su sanzioni per mining illegale",
+"k": "legge"
+}
+},
 "1b77dfbcfb47": {
 "id": "1b77dfbcfb47",
 "s": "bleeping",
@@ -2462,6 +2478,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798090343
+},
+"29c87d56c2b5": {
+"id": "29c87d56c2b5",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
+"d": 1798519920,
+"to": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+"so": "",
+"lang": "en",
+"seen": 1798520544,
+"ac": "protocollo"
 },
 "2a1d0df9e5d4": {
 "id": "2a1d0df9e5d4",
@@ -8494,6 +8521,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"94b0dd7a8d64": {
+"id": "94b0dd7a8d64",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+"d": 1798516120,
+"to": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+"so": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.",
+"lang": "en",
+"seen": 1798520544
+},
 "94facd5c596a": {
 "id": "94facd5c596a",
 "s": "theblock",
@@ -9616,6 +9653,16 @@
 "lang": "en",
 "seen": 1798484541
 },
+"a7c67d3425c5": {
+"id": "a7c67d3425c5",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
+"d": 1798519254,
+"to": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
+"so": "Cheaper models and staffing changes helped push down the dollar value of researchers’ daily use, OpenAI says. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798520544
+},
 "a7c9c8c7f8f9": {
 "id": "a7c9c8c7f8f9",
 "s": "coindesk",
@@ -10507,6 +10554,16 @@
 "lang": "en",
 "seen": 1798029139,
 "ac": "mercato"
+},
+"b6e534469736": {
+"id": "b6e534469736",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+"d": 1798514225,
+"to": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+"so": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.",
+"lang": "en",
+"seen": 1798520544
 },
 "b7483e0068dc": {
 "id": "b7483e0068dc",
@@ -11645,6 +11702,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "protocollo"
+},
+"c9f91b395dcc": {
+"id": "c9f91b395dcc",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+"d": 1798517264,
+"to": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+"so": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today.",
+"lang": "en",
+"seen": 1798520544
 },
 "c9fdbdc87ac5": {
 "id": "c9fdbdc87ac5",
@@ -13403,6 +13470,16 @@
 "lang": "it",
 "seen": 1797610636
 },
+"e81137fbc70d": {
+"id": "e81137fbc70d",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+"d": 1798517884,
+"to": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+"so": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update.",
+"lang": "en",
+"seen": 1798520544
+},
 "e87e83cc972f": {
 "id": "e87e83cc972f",
 "s": "criptovaluta",
@@ -13929,6 +14006,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798032738
+},
+"f091482a287b": {
+"id": "f091482a287b",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmc1g5UjB6VG9RYzRpYU5TZEkxRlRZTWdRdnpXT3R6YTd4VXcxby1YbUhFd3BUdWQxUjlFQlJHUGZtYXZkNUtEV3FBQzhWbU5ZU2thMVhFMkI4Y3lnZk1jM1RB?oc=5",
+"d": 1798513880,
+"to": "Atlassian Corporation price today, TEAM to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1798520544
 },
 "f0a4309c33aa": {
 "id": "f0a4309c33aa",
@@ -14689,6 +14776,16 @@
 "seen": 1797595112,
 "ac": "protocollo"
 },
+"fc5254121ab1": {
+"id": "fc5254121ab1",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+"d": 1798514280,
+"to": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+"so": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard.",
+"lang": "en",
+"seen": 1798520544
+},
 "fc5aeb88fab0": {
 "id": "fc5aeb88fab0",
 "s": "coindesk",
@@ -14814,6 +14911,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797594246
+},
+"fe77d07c53a1": {
+"id": "fe77d07c53a1",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+"d": 1798515414,
+"to": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+"so": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical.",
+"lang": "en",
+"seen": 1798520544
 },
 "fe9532fdfd9a": {
 "id": "fe9532fdfd9a",
