@@ -116,6 +116,16 @@
 "seen": 1797606164,
 "ac": "protocollo"
 },
+"02f577df0603": {
+"id": "02f577df0603",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+"d": 1798513285,
+"to": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+"so": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.",
+"lang": "en",
+"seen": 1798515139
+},
 "03005e6f585e": {
 "id": "03005e6f585e",
 "s": "coindesk",
@@ -10598,6 +10608,16 @@
 "so": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.",
 "lang": "en",
 "seen": 1798435945
+},
+"b93530fb6140": {
+"id": "b93530fb6140",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+"d": 1798513843,
+"to": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+"so": "Ireland’s rules show how one withdrawal can raise two annual totals while the exchange keeps the wallet address on file. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798515139
 },
 "b938f7a0f9b2": {
 "id": "b938f7a0f9b2",
