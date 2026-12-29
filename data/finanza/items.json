@@ -828,6 +828,16 @@
 "lang": "it",
 "seen": 1797687139
 },
+"151a8cd1e0de": {
+"id": "151a8cd1e0de",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-asia-brillante-riparte-il-settore-tecnologico-tokyo-135_2fee8e01-b40d-4981-bec7-450f783cbd97.html",
+"d": 1798531018,
+"to": "Borsa: Asia brillante, riparte il settore tecnologico, Tokyo +1,35%",
+"so": "Future positivi in Europa, contrastati negli Usa, pochi dati in arrivo",
+"lang": "it",
+"seen": 1798531354
+},
 "15c57a0bd375": {
 "id": "15c57a0bd375",
 "s": "bancaditalia",
@@ -3207,6 +3217,16 @@
 "lang": "it",
 "seen": 1798464745
 },
+"4e9245a5c8a3": {
+"id": "4e9245a5c8a3",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-tedeschi-apre-in-rialzo-a-106-punti_273ac97b-a893-4e6a-870b-2c82cc1fab30.html",
+"d": 1798530016,
+"to": "Lo spread tra Btp e Bund tedeschi apre in rialzo a 106 punti",
+"so": "Il rendimento annuo italiano sale di 4 punti al 4,35%",
+"lang": "it",
+"seen": 1798531354
+},
 "4ee439c0ffd8": {
 "id": "4ee439c0ffd8",
 "s": "ansa_economia",
@@ -4921,6 +4941,16 @@
 "seen": 1797836558,
 "ac": "assicurazioni"
 },
+"785e624ed0de": {
+"id": "785e624ed0de",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/euro-poco-mosso-scambiato-a-10665-dollari_76551b06-1e68-4209-87c7-1945fa5de447.html",
+"d": 1798529789,
+"to": "Euro poco mosso, scambiato a 1,0665 dollari",
+"so": "Moneta unica passa di mano a 173,55 yen",
+"lang": "it",
+"seen": 1798531354
+},
 "78bc08b4ef06": {
 "id": "78bc08b4ef06",
 "s": "consob",
@@ -5963,6 +5993,22 @@
 "so": "Secondo accordo Praru in Italia tra Regione Sardegna e Demanio dopo quello di Bagnoli",
 "lang": "it",
 "seen": 1797681748
+},
+"8f140765745b": {
+"id": "8f140765745b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/stipendio-docenti-gennaio-2027/1029526/",
+"d": 1798531178,
+"to": "Stipendio docenti gennaio 2027, aumenti tra 38 e 65 euro in arrivo: gli importi",
+"so": "Da gennaio 2027 arriva l'aumento dello stipendio per docenti e personale ATA previsto dal CCNL scuola. Ecco le cifre delle nuove tabelle",
+"lang": "it",
+"seen": 1798531354,
+"ac": "reddito",
+"ev": {
+"d": "2027-01",
+"t": "Aumento stipendio docenti e personale ATA",
+"k": "rilascio"
+}
 },
 "8f1ecfe0a863": {
 "id": "8f1ecfe0a863",

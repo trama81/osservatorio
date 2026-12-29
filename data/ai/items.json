@@ -2590,6 +2590,17 @@
 "lang": "it",
 "seen": 1798320744
 },
+"13d046705dff": {
+"id": "13d046705dff",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKa2JvelB3SFBQcENub2ZaM1BYYmEySFRSNURwRzh1WlNDakRhYzZvdDVXUnVPajAyY0lxcFMwNXh3WnItQzE1U0tucFJCWXIyaGpwVzVWRjFsaGl1MFN5Z2NDbUJJVF93VFgxdkFhRnR0WTh4VVl0YXk4bVlsUQ?oc=5",
+"d": 1798394017,
+"to": "Email Campaigns & Newsletters - Poptin",
+"so": "",
+"lang": "en",
+"seen": 1798531354,
+"ac": "strumenti"
+},
 "13fff7672570": {
 "id": "13fff7672570",
 "s": "zvi",
@@ -6177,6 +6188,17 @@
 "lang": "en",
 "seen": 1798029139
 },
+"2da01075a68b": {
+"id": "2da01075a68b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SbUdTck9BcGxRTVgtMm9EWDVfVjBUcVRseFJ5am9qVTRmR2ZqWUFBc2FaSnBmNF9iWDFkTUhiX3J2ZUFKd2dlTk1uNDFvRHNwQ0R6cm5yTEhycTRpcjd1WFlHOUc?oc=5",
+"d": 1797617073,
+"to": "Fragua Data USA",
+"so": "",
+"lang": "en",
+"seen": 1798531354,
+"ac": "strumenti"
+},
 "2da322b66ced": {
 "id": "2da322b66ced",
 "s": "anthropic",
@@ -8344,6 +8366,16 @@
 "t": "Rilascio plugin autenticazione Datasette",
 "k": "rilascio"
 }
+},
+"3f2c668e412d": {
+"id": "3f2c668e412d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVJ0R0xsNFdESWJUV3RGRzQ1QThKTkRROE1aLVRUaF9vTlhudU94Vm80OEZhUTRBUTRUSzF1Wld6NFYwZ0tnNGVtV3BzNGJFMjBLNjBCTUNaSjVDOVpESHVRZXhycVNlY1lLaGFQcEpjX2RCNDhZaDUzZnVPUjQ3eEhOZlZXOVg1THQ0dFZCUHo4UV8wMGRqZTVkNURhWVgtMkJVcUNPS2tvbzZGX1dQck1XN2dOM1ZiMi10T3N3NjNkeUFmZ1dwYnZWTkhlVjEwWVBZcjBEZjEzUzhxVnVOOUEwcy1WSEU?oc=5",
+"d": 1798452900,
+"to": "Tajani, l'Italia chiede agli Usa di fermare attacchi su Cuba",
+"so": "",
+"lang": "it",
+"seen": 1798531354
 },
 "3f30a6934e72": {
 "id": "3f30a6934e72",
@@ -17482,6 +17514,16 @@
 "lang": "en",
 "seen": 1798288338,
 "ac": "modelli"
+},
+"8308d9952d41": {
+"id": "8308d9952d41",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQjBiU2FqanNRMmQtU0ZpcEc2MmlMQ3Z1SVJtTkxkOThLSF9jUHNlNWVDM2VqWGVidFcwbVhFdTY1YzlSLUZTYXlBZURtQkNybGNiYjllUkV1WWdTRU9qcFpZYWljcU13eVlmWjRxWVJKWm5JdUxVY1M1djFEeW5hZEkydGtDalBiR3JIWElIbXEwSnBTNk5ESGctamxOTm82OUtDX2ZLMTV6bGZMOXBPcmVxZ1hMY3BtNi14eXlTaGRZUlE4NGtfaG41S0U5M1AtbUdmZ2Z5MkV0R2YxcnpMdHVYc0ZFODVtUVJR?oc=5",
+"d": 1798529940,
+"to": "Lo spread tra Btp e Bund tedeschi apre in rialzo a 106 punti",
+"so": "",
+"lang": "it",
+"seen": 1798531354
 },
 "830bdf2dc004": {
 "id": "830bdf2dc004",
@@ -28580,6 +28622,16 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"d8877fbd2213": {
+"id": "d8877fbd2213",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOc3NhSmZNYlF6aTNfVENSaFVDaVVzZk1ITld1S25HdVljQ0FGSWE4NWhMd1NJUEhaUVpiWDVlT2dNRzlZaWZVQnc2Z0xGVlhhV3RFczNmLTVSbVhOVk44elR1bEFVaWpNTFBSQ09Rd2RPQ0xPdjRiLTZaNFVDdFdNN1YzOEtlYU1lVTVoZ1RQTUZLS2pGUVZkNTNBQlZ5eVlOcFd6UUdISjB0S0d6Z0ljSkpzOUVDQ0xYbXlNTUNQWFlra0xOU25vRzhsZmtFSjUtVkRTRE1mSFZ2b2lYRzBHejZQc3dXYUlFX0cxNzJyNU9LSVJkdXZ3cDhTeUFsY1hIZGdCMklWRdIBjAJBVV95cUxQQVF6WERFWnJjcUJIRENqMmlJTUxoV2luM2dkSHUtTFFCOGlsYVRwc2wtWnU4NkZTUXRPcVRoXzNvZXhzVEl4dDJKVXJjbmhpNnNoVWhJR1doSE5hVklnVEh0MEs1RWZLWWF1aDdwcTk4cnNMRjE5T0w2ZWhtRDZFSmx0OVZ0c2M2MFY1SUtYNV9RMHF3WUNsWEhOTTdlamEtTkI2QUMtUTBxeXZGdVJYam5TR2gzX2FnakVGdk5vVElrY2ZrUGFKNklUMXA4U1BZVmEzcEZqYnpBNS1DUG5XU0ktZWlneTlqTlA2VTBRRUhVM1NHbU95VF9WZS16b19GREMtVG5qaTJKbWZq?oc=5",
+"d": 1798459860,
+"to": "Macron, 'azione militare Usa contro Cuba viola il diritto internazionale'",
+"so": "",
+"lang": "it",
+"seen": 1798531354
+},
 "d88f6e65151f": {
 "id": "d88f6e65151f",
 "s": "axios",
@@ -29596,6 +29648,17 @@
 "seen": 1797598342,
 "ac": "societa"
 },
+"e0bc709fd5c4": {
+"id": "e0bc709fd5c4",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12akdvMTlmVzQ0THRYYng0WG5pbldDQ29JalRjXy10R1ZidW54aWYzYW9CaEZVOWZMMFdERUxxSkRocXVVdkNuaDVxTHpMRU95RHZITU5IUlFJTEk?oc=5",
+"d": 1797939115,
+"to": "Zebra BI",
+"so": "",
+"lang": "en",
+"seen": 1798531354,
+"ac": "strumenti"
+},
 "e0c22396f8d3": {
 "id": "e0c22396f8d3",
 "s": "ansa_tech",
@@ -30133,6 +30196,17 @@
 "lang": "en",
 "seen": 1797935540,
 "ac": "ricerca"
+},
+"e55020e1c32b": {
+"id": "e55020e1c32b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBZXNxUFFzeVZjSVdSSHJWNHFRelowb0N0aUdMeWdoSndLdzJiR3BSck5wSGJoTjM4MkQyTFJCVzZ4MXQxWnRNM25XazV0MThENW5MUUUyTG9xUQ?oc=5",
+"d": 1797495738,
+"to": "Clawifi",
+"so": "",
+"lang": "en",
+"seen": 1798531354,
+"ac": "strumenti"
 },
 "e5726087fcaa": {
 "id": "e5726087fcaa",
