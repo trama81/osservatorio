@@ -262,6 +262,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"02098b1a61cb": {
+"id": "02098b1a61cb",
+"s": "hackernews",
+"u": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+"d": 1798507133,
+"to": "Removing a fraud prevention test from Claude",
+"so": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 415 Comments: 283",
+"lang": "en",
+"seen": 1798529543,
+"ac": "sicurezza"
+},
 "02112c2c6776": {
 "id": "02112c2c6776",
 "s": "ansa_tech",
@@ -5814,6 +5825,17 @@
 "so": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 214 Comments: 57",
 "lang": "en",
 "seen": 1798356759
+},
+"2a7aeed3eaa8": {
+"id": "2a7aeed3eaa8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VWEdjUGtCRmY2Zk5VckhRVjV6a2ZTU1RNeXVhcWRwWDRLUVhDd3J3V2drbnYtVjMxSWhXZkZoX3IzOEwyR0JyODZxNXZyakpwb2tQNFNZZDFwUGIwem9FOA?oc=5",
+"d": 1798436861,
+"to": "Human Design",
+"so": "",
+"lang": "en",
+"seen": 1798529543,
+"ac": "societa"
 },
 "2a8905520cab": {
 "id": "2a8905520cab",
@@ -28127,6 +28149,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"d5f1aead8bb4": {
+"id": "d5f1aead8bb4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaXlMRVRJSnBpVkFWMHBiVFJleXl6a0hCbG4xVGwyT1RxR3Nxank3eGRXZFp5NzJyY3hwNmFoUUtWR3o2WFZ6RjVGY3BZSThlUVNYWDl4SmFIN0E1RnI3TldhcG9JTnpHMkRqT3hJMTJxNFdPVEIyQk5NRVl5TGc2STFNb3FnOVZobEhJZVZ2Q3FvWXh2ZEJMZFhYdlVQY1hYdFU5WnAyTWJCU1Y3X0l2T3pSbUU0LXVhN1htUVBhMlVabkswT2JCNFkxZHZaNUhLQWdXQzlWX0lwQmpVRTVPQ0p2OExMcFBpZHNkMVZUMEo3OXZQdjVXUzRnZVA?oc=5",
+"d": 1798528260,
+"to": "L'indice Pmi manifatturiero della Russia balza a 51,9 punti in dicembre",
+"so": "",
+"lang": "it",
+"seen": 1798529543
 },
 "d6043c67d719": {
 "id": "d6043c67d719",
