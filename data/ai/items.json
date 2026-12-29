@@ -630,6 +630,17 @@
 "lang": "en",
 "seen": 1797910346
 },
+"0405f75cf7a8": {
+"id": "0405f75cf7a8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9temlGZW5DMFVKZUxQZEQtc29uY2YyQW12ZjJRcHROeEZ6MzM5WnVrb2RPYmJEY1JpNjBCcVcwSm93MHRNc3pQTWlLM1hNWkRKTEdkbk1tQXBiUlVKbDVpWXdNMWFJNVRNQVBLWXJwNHk?oc=5",
+"d": 1797617073,
+"to": "MakeBox Telegram Bot MCP",
+"so": "",
+"lang": "en",
+"seen": 1798581742,
+"ac": "strumenti"
+},
 "040fc71a7766": {
 "id": "040fc71a7766",
 "s": "guardian",
@@ -10890,6 +10901,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"4b2aa1a98421": {
+"id": "4b2aa1a98421",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+"d": 1798581423,
+"to": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+"so": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week.",
+"lang": "en",
+"seen": 1798581742,
+"ac": "sicurezza"
+},
 "4b32496dc004": {
 "id": "4b32496dc004",
 "s": "axios",
@@ -19900,6 +19922,17 @@
 "lang": "en",
 "seen": 1797621439,
 "ac": "modelli"
+},
+"8f206ced244b": {
+"id": "8f206ced244b",
+"s": "interconnects",
+"u": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+"d": 1798580405,
+"to": "2026 Interconnects year in review",
+"so": "Four years writing every week about AI.",
+"lang": "en",
+"seen": 1798581742,
+"ac": "societa"
 },
 "8f3240f19593": {
 "id": "8f3240f19593",
@@ -31248,6 +31281,17 @@
 "lang": "it",
 "seen": 1798446744
 },
+"def1d2eaf418": {
+"id": "def1d2eaf418",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZU80MmJBWmRXWmI4cmhnekg5S3psQ0t3VlJNYzdIeTZYdE5CYVFlUU4wSDJZYlVMLUNMUXZpQnVkbW50aWRHMlpyc1NXUWZTLUUxWTZTamgtck53S0s4cUlkaHIzVHZJRnE1UlI4VlMyYXlfM20wcE1LYV9Idk5RelRUbFphM2l3UTUxT1JrS0h2ZExaZmphYm52VjhRMkZ6OHpvLUhCdkExenJGejFnaVhLSWlTamJOX1FDRkU2ODJxUi1wdmtYd01sdGdsaW1ydnBodW9VaFRDMWRJbzNfQndjS205Q19SNG12WWM3OFZoX2JYZUdqdThFVdIBgAJBVV95cUxQcnVMMEdKVnJqNXhiYXJLMzEyZllOY085Tzl0UGRfbFN2NzEweTNZekktUlBUdjNHellpZ3hmS3ZyV3ViTWxlQmZkWG5mcmlVakY1SVhCTzZ5aDUyRE9wOUdJOFczUEwzRkFiWDBOWmZBYVVDRHp5VUdKOW0xU2NKa2F1eU05SWFIdXRrekhJQU92N3hHci0yRTFwU0g1S2swelg2Z25NVFoxUEhhRDF3YVNLWHRzTDFyLWJuczY5RlhZQkx5NjVKQk0zZng0ZEFlM19CWU9RQS1Hcmg1SmlJT21nMUtvVXFGeFRPdlp5OTVKSUJXNjFUVG45WVczZmZz?oc=5",
+"d": 1798576740,
+"to": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker",
+"so": "",
+"lang": "it",
+"seen": 1798581742,
+"ac": "sicurezza"
+},
 "def93820d8b7": {
 "id": "def93820d8b7",
 "s": "ansa_tech",
@@ -31994,6 +32038,17 @@
 "lang": "en",
 "seen": 1798268538,
 "ac": "strumenti"
+},
+"e4cced0b6a36": {
+"id": "e4cced0b6a36",
+"s": "latentspace",
+"u": "https://latent.space/p/the_future_of_computing_is_a_conversation_kwindla_hultman_kramer_deepgram/",
+"d": 1798581426,
+"to": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+"so": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+"lang": "en",
+"seen": 1798581742,
+"ac": "societa"
 },
 "e4ee183736eb": {
 "id": "e4ee183736eb",
@@ -33128,6 +33183,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "strumenti"
+},
+"ec37d91366c1": {
+"id": "ec37d91366c1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fdTJVWUthSVVZZE8xTVB6NzRJdGNpWUIxXzc0ZUlEdFJmM1dVeXJoOXFMU1BLQ1QtNkJVdmdSZ1BxZ2IwSWcyUDNIVmxFYnVpNXF0LWEyMFNqOGZESVJIOG95ckh6eXZlbW1sSXpVek9Zbk5uQWdJbnJR?oc=5",
+"d": 1798449398,
+"to": "Appendixto“Anthropic Economic Indexreport: Undercurrents”",
+"so": "",
+"lang": "en",
+"seen": 1798581742,
+"ac": "business"
 },
 "ec4465f96944": {
 "id": "ec4465f96944",
@@ -34962,6 +35028,17 @@
 "lang": "en",
 "seen": 1798477368,
 "ac": "robotica"
+},
+"f9136b82dc59": {
+"id": "f9136b82dc59",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tZVFNdjZDLVhYdVNETHZHeHBLSU9tWmRENHhXMzh0ektDY1JwWmFYUWU3VlJSdjlnYWVmY1RqVmlRQ0ZJbFV0MGJhelM1ZXY2QzV2dUxkRVN5VEFWeVZmUUN4aw?oc=5",
+"d": 1798099200,
+"to": "Rtl Chat Fixer",
+"so": "",
+"lang": "en",
+"seen": 1798581742,
+"ac": "strumenti"
 },
 "f91c89c864a4": {
 "id": "f91c89c864a4",
