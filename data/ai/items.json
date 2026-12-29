@@ -23765,6 +23765,17 @@
 "k": "rilascio"
 }
 },
+"b6c833f32a3e": {
+"id": "b6c833f32a3e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZTWJFQ25DSGZUMzVOQ2owdU1aREJBLVRrZlVpaFhBSFYwM1FuaGctV05nTWZwVUJvSC0zaDFOUlpheXhNR2N0WmlMNG5rVnNYMjBjYzV2dTRMMTZScTZB?oc=5",
+"d": 1798185600,
+"to": "Flai Google",
+"so": "",
+"lang": "en",
+"seen": 1798509738,
+"ac": "modelli"
+},
 "b6d3259fa7a3": {
 "id": "b6d3259fa7a3",
 "s": "guardian",
@@ -28797,6 +28808,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"dc4de4e7eb58": {
+"id": "dc4de4e7eb58",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEX1pOWlFsWDVvMW43aFlWeTJaWWhoZy02MG1uam5ncnFXc0MtYkY2dEp1REJCaHJqdGJzR3NHOVdURk5QT285SERZRFpRVEV0MUIyZ2ZFM3RRMUc4UDhZcEh3M1VORnhEanVhazdqbzB6TE1nd2c?oc=5",
+"d": 1797788187,
+"to": "Snapchat Ads – Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798509738,
+"ac": "prodotti"
 },
 "dc4efb87ed77": {
 "id": "dc4efb87ed77",
