@@ -944,6 +944,17 @@
 "lang": "en",
 "seen": 1798428737
 },
+"06cd0a4c1e22": {
+"id": "06cd0a4c1e22",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSW10THhQR285blI3T24zSmZPWlpjRFhSVXhJbFdKVGxEbHZXMzNTdmtmWnl0emotY0laM3ctZE5iaEpIWU0zTWllWlNiR1BfRXRaQUxpbzUycmRuU1IyUFctd0lrOFJ5c0k2MGFMa21XbUdOcUlMQmVxMDBIbks2SnhVUEJib0ZQRFB3T2dtcw?oc=5",
+"d": 1798544163,
+"to": "WordPress Customer Support & Live Chat by Chatway",
+"so": "",
+"lang": "en",
+"seen": 1798561943,
+"ac": "prodotti"
+},
 "06ff275b5189": {
 "id": "06ff275b5189",
 "s": "ansa_tech",
@@ -7653,6 +7664,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"367326a5d6fc": {
+"id": "367326a5d6fc",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5peUozRkM3eFVMeWtSeDBINGRRMWxUZnhvNGU2WkE3T3BnSmVIWHFJU2tkYVlMMUJsQzN1MmpVcEROQ3lyNGl3RWhrZkhNU2dkd21qdlVPZFVkRHc?oc=5",
+"d": 1798544168,
+"to": "Obsignus",
+"so": "",
+"lang": "en",
+"seen": 1798561943,
+"ac": "strumenti"
 },
 "3690007a0499": {
 "id": "3690007a0499",
@@ -17244,6 +17266,17 @@
 "seen": 1798376544,
 "ac": "ricerca"
 },
+"7bb400675315": {
+"id": "7bb400675315",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+"d": 1798560300,
+"to": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+"so": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+"lang": "en",
+"seen": 1798561943,
+"ac": "business"
+},
 "7bb6e2ece382": {
 "id": "7bb6e2ece382",
 "s": "ansa_tech",
@@ -23123,6 +23156,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"a7a72a43f572": {
+"id": "a7a72a43f572",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+"d": 1798560743,
+"to": "Google says hackers stole code linked to Gemini AI models over Christmas",
+"so": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.",
+"lang": "en",
+"seen": 1798561943,
+"ac": "sicurezza"
+},
 "a7a9b289ad37": {
 "id": "a7a9b289ad37",
 "s": "ansa_tech",
@@ -23641,6 +23685,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798387351
+},
+"ab68fe1c74df": {
+"id": "ab68fe1c74df",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hbHFQaktTbmh5aVlScmJONHZoUGtTMWY5RDBaeXhQcURXXzlnWGR0ZEo0UGNoVVhjVnJadlY0cktGVWNoRGRXRTFCUjVaVHN0OS1sVHhfdGtKSXdzRDFnN1B3SUEyU2lwQW5XeFdSNDlkODA5Wmc?oc=5",
+"d": 1798543804,
+"to": "Patsnap Life Sciences Plugin",
+"so": "",
+"lang": "en",
+"seen": 1798561943,
+"ac": "strumenti"
 },
 "ab71b402b5d0": {
 "id": "ab71b402b5d0",
@@ -32133,6 +32188,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"e90b31c5e150": {
+"id": "e90b31c5e150",
+"s": "guardian",
+"u": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+"d": 1798561751,
+"to": "Big tech backlash, and even more datacenters: predictions for 2027",
+"so": "Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Today in tech, we’re talking about what might happen in 2027. ***",
+"lang": "en",
+"seen": 1798561943,
+"ac": "societa"
 },
 "e90cc7a92e91": {
 "id": "e90cc7a92e91",
