@@ -1221,6 +1221,16 @@
 "lang": "it",
 "seen": 1797867144
 },
+"1bd71f690bd1": {
+"id": "1bd71f690bd1",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-tiene-con-leuropa-in-attesa-dei-verbali-della-fed_fd8d2b86-9b14-4d05-bc95-e4d81bb17914.html",
+"d": 1798566693,
+"to": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+"so": "In forte calo (-4%) il gas, debole il petrolio. Ok Saipem, Eni e Unicredit, giù Cucinelli",
+"lang": "it",
+"seen": 1798567347
+},
 "1bfe0da7d719": {
 "id": "1bfe0da7d719",
 "s": "inps",
@@ -1322,6 +1332,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798048941
+},
+"1f22efd2c57f": {
+"id": "1f22efd2c57f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_7b632ed8-4527-473e-b8a2-978275248074.html",
+"d": 1798565724,
+"to": "Il gas in calo (-4%) a 64 euro al Megawattora",
+"so": "Sul mercato di Amsterdam di riferimento per l'Europa",
+"lang": "it",
+"seen": 1798567347
 },
 "1f3b023e34b4": {
 "id": "1f3b023e34b4",
@@ -2116,6 +2136,16 @@
 "so": "Seduta sospesa da un'ora e mezza dopo l'ultimo voto sull'idroelettrico",
 "lang": "it",
 "seen": 1797681748
+},
+"320621ad14ef": {
+"id": "320621ad14ef",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html",
+"d": 1798566788,
+"to": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
+"so": "Ora i soci sono Tim (45%), Leonardo (35%) e Poste Italiane (20%)",
+"lang": "it",
+"seen": 1798567347
 },
 "327c9cb43067": {
 "id": "327c9cb43067",
@@ -6932,6 +6962,22 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"9ae5831d9bd9": {
+"id": "9ae5831d9bd9",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/legge-bilancio-2027-novita-manovra-approvata/1029581/",
+"d": 1798565762,
+"to": "Legge di Bilancio 2027, tutte le novità della Manovra approvata: cosa cambia per gli italiani",
+"so": "Legge di Bilancio 2027, cosa cambia per stipendi, pensioni e famiglie. Dal taglio Irpef al bollo auto, i nuovi bonus e le scadenze da segnare",
+"lang": "it",
+"seen": 1798567347,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Entrata in vigore Legge di Bilancio 2027",
+"k": "legge"
+}
 },
 "9aeb6c1a8e9a": {
 "id": "9aeb6c1a8e9a",

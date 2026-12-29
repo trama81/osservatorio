@@ -3311,6 +3311,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"17a126bdef40": {
+"id": "17a126bdef40",
+"s": "googleai",
+"u": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+"d": 1798556400,
+"to": "60 of our biggest announcements in 2026",
+"so": "",
+"lang": "en",
+"seen": 1798567347,
+"ac": "altro"
+},
 "17b10a8b8f2d": {
 "id": "17b10a8b8f2d",
 "s": "axios",
@@ -5589,6 +5600,17 @@
 "so": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
 "lang": "en",
 "seen": 1797598342,
+"ac": "societa"
+},
+"267d9a2dafc2": {
+"id": "267d9a2dafc2",
+"s": "hackernews",
+"u": "https://twitter.com/dennisivy11/status/2137618379943084101",
+"d": 1798554414,
+"to": "I'm starting to feel like I need a lawyer present when talking to Claude",
+"so": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 460 Comments: 197",
+"lang": "en",
+"seen": 1798567347,
 "ac": "societa"
 },
 "267f7f412360": {
@@ -19736,6 +19758,17 @@
 "seen": 1797605239,
 "ac": "business"
 },
+"8f5e311dbe36": {
+"id": "8f5e311dbe36",
+"s": "googleai",
+"u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"d": 1798556400,
+"to": "The latest AI news we announced in December 2026",
+"so": "",
+"lang": "en",
+"seen": 1798567347,
+"ac": "altro"
+},
 "8f91077124a3": {
 "id": "8f91077124a3",
 "s": "hfpapers",
@@ -27506,17 +27539,6 @@
 "so": "",
 "lang": "en",
 "seen": 1798036345
-},
-"c5fd64b3a366": {
-"id": "c5fd64b3a366",
-"s": "zvi",
-"u": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
-"d": 1795974393,
-"to": "Monthly Roundup #48: November 2026",
-"so": "Yes, the world of non-AI things continues, for now, to exist.",
-"lang": "en",
-"seen": 1797603434,
-"ac": "societa"
 },
 "c60e22c320a4": {
 "id": "c60e22c320a4",

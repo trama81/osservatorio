@@ -527,6 +527,17 @@
 "lang": "en",
 "seen": 1797595023
 },
+"09e2256ae266": {
+"id": "09e2256ae266",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798566109,
+"to": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+"so": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+"lang": "en",
+"seen": 1798567347,
+"ac": "sicurezza"
+},
 "0a0266c73024": {
 "id": "0a0266c73024",
 "s": "coindesk",
@@ -1971,6 +1982,17 @@
 "seen": 1797906758,
 "ac": "sicurezza"
 },
+"21a609ce8cab": {
+"id": "21a609ce8cab",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/179855488246.56732.12357580757092309548@gmail.com/",
+"d": 1798558960,
+"to": "Revised draft + test vectors: OP_CHECKSIGPQ for P2MR (ML-DSA-44) - scope feedback vs P2QOP / ML-DSA-65",
+"so": "Hi all, I posted a draft in early December for an ML-DSA-44 verification opcode (OP_CHECKSIGPQ) for P2MR script trees. I have since revised it and would like to ask for focused feedback. PR 2381 was closed after the process point was raised; I am not re-opening it unless there is list support.",
+"lang": "en",
+"seen": 1798567347,
+"ac": "protocollo"
+},
 "21badddfa840": {
 "id": "21badddfa840",
 "s": "btcmag",
@@ -2482,6 +2504,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"27c5df226890": {
+"id": "27c5df226890",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/61c503a2-dfa1-4f61-aba7-d738f300f927n@googlegroups.com/",
+"d": 1798558922,
+"to": "Bitcoin Core v30.6 Released",
+"so": "Bitcoin Core version 30.6 is now available from: This release includes various bug fixes and performance improvements, as well as updated translations.",
+"lang": "en",
+"seen": 1798567347,
+"ac": "protocollo"
 },
 "27e97b13d7a8": {
 "id": "27e97b13d7a8",
@@ -3237,6 +3270,17 @@
 "so": "La scheda previsionale su Venice (VVV) riunisce scenari di prezzo, supporti e resistenze, con i burn in aumento e le emissioni in calo. L'articolo Previsioni Venice (VVV): Proiezioni prezzi 2027/2030 proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707
+},
+"34b2062a37d0": {
+"id": "34b2062a37d0",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/c8f06cd5-894c-4422-95f0-4d4706080c43n@googlegroups.com/",
+"d": 1798538093,
+"to": "Bitcoin Core v31.4 Released",
+"so": "Bitcoin Core version 31.4 is now available from: This release includes various bug fixes and performance improvements, as well as updated translations.",
+"lang": "en",
+"seen": 1798567347,
+"ac": "protocollo"
 },
 "34bdf53d11b5": {
 "id": "34bdf53d11b5",
@@ -8456,6 +8500,17 @@
 "seen": 1797863540,
 "ac": "sicurezza"
 },
+"8af739c0ed46": {
+"id": "8af739c0ed46",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAGCuQBg=_8qtVT3fJOfLdJPPf4bgLHgDAJpLOkDQ-BuKxjcszQ@mail.gmail.com/",
+"d": 1798558944,
+"to": "[BIP discussion] Trifold Q-Omega: dual-family, dual-quorum post-quantum authorization",
+"so": "Hello, Following my earlier Trifold signature discussion, I would like feedback on a separate, opt-in post-quantum authorization policy, Trifold Q-Omega. This is not a replacement for the earlier signature encoding, a BIP number request, or a consensus activation proposal.",
+"lang": "en",
+"seen": 1798567347,
+"ac": "protocollo"
+},
 "8b11da33e620": {
 "id": "8b11da33e620",
 "s": "coindesk",
@@ -9504,6 +9559,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"9c305eca7fe5": {
+"id": "9c305eca7fe5",
+"s": "decrypt",
+"u": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+"d": 1798565420,
+"to": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+"so": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+"lang": "en",
+"seen": 1798567347
 },
 "9c4c224a3a14": {
 "id": "9c4c224a3a14",
@@ -15284,6 +15349,17 @@
 "lang": "en",
 "seen": 1797953540,
 "ac": "policy"
+},
+"f7df6e7ce7af": {
+"id": "f7df6e7ce7af",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/77820ef0-abca-474d-bf8d-646476adb8e0n@googlegroups.com/",
+"d": 1798538086,
+"to": "Bitcoin Core v32.2 Released",
+"so": "Bitcoin Core version 32.2 is now available from: This release includes various bug fixes and performance improvements, as well as updated translations.",
+"lang": "en",
+"seen": 1798567347,
+"ac": "protocollo"
 },
 "f7efea7058b2": {
 "id": "f7efea7058b2",
