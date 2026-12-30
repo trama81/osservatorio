@@ -4454,6 +4454,16 @@
 "seen": 1798065173,
 "ac": "assicurazioni"
 },
+"5d2c6ab20a53": {
+"id": "5d2c6ab20a53",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/fipe-a-capodanno-saranno-stappate-14-milioni-di-bottiglie-nei-ristoranti_671966ae-07a0-450b-89d1-745495f5574f.html",
+"d": 1798640083,
+"to": "Fipe, a Capodanno saranno stappate 1,4 milioni di bottiglie nei ristoranti",
+"so": "ll 62,5% dei locali servirà esclusivamente spumante italiano",
+"lang": "it",
+"seen": 1798641145
+},
 "5e83beee77e2": {
 "id": "5e83beee77e2",
 "s": "consob",
@@ -4909,6 +4919,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798468368
+},
+"68058480c830": {
+"id": "68058480c830",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/de-meo-affermazioni-su-clienti-e-team-fuori-luogo-me-ne-scuso_b7c6ecd9-1091-4cec-addc-b41cc555de3e.html",
+"d": 1798640974,
+"to": "De Meo, affermazioni su clienti e team fuori luogo, me ne scuso",
+"so": "\"Quello che volevo dire era, in realtà, una critica rivolta a noi stessi\"",
+"lang": "it",
+"seen": 1798641145
 },
 "68128cd0fb14": {
 "id": "68128cd0fb14",
@@ -9109,6 +9129,16 @@
 "so": "Manca il 56% della manodopera da assumere. Oltre il 70% in Piemonte, Emilia e Abruzzo",
 "lang": "it",
 "seen": 1797681748
+},
+"beed7aa5849c": {
+"id": "beed7aa5849c",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html",
+"d": 1798639873,
+"to": "Cala la bolletta della luce, -7,6% nel primo trimestre 2027 per vulnerabili",
+"so": "'In calo i prezzi per l'acquisto delle materie prime energetiche'",
+"lang": "it",
+"seen": 1798641145
 },
 "bef42788fc38": {
 "id": "bef42788fc38",

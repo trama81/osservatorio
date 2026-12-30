@@ -1622,17 +1622,6 @@
 "lang": "en",
 "seen": 1797595023
 },
-"1b8ba32c38f9": {
-"id": "1b8ba32c38f9",
-"s": "hashrateindex",
-"u": "https://hashrateindex.com/blog/intelligent-mining-volume-ii-part-1-the-gearbox-on-the-s21-pro/",
-"d": 1796049042,
-"to": "Intelligent Mining, Volume II — Part 1: The Gearbox on the S21 Pro",
-"so": "In this blog post, we put the S21 Pro’s nine LuxOS gears on real ERCOT West Zone prices and show where an intelligent fleet actually runs.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mining"
-},
 "1bc2dc061310": {
 "id": "1bc2dc061310",
 "s": "delving",
@@ -4710,6 +4699,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797603434
+},
+"4a19b724fdfc": {
+"id": "4a19b724fdfc",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42WjRfREZNblFwXy1YelMwMWp1MDA3YTBiN2FjN3hGXzh0OU9KOWxVYmQyeGx6WmdNNlNwZ0JIN2dLd25Xdk5MTF9uaUUxbUpFQlpiYzBtYzgzT2xIU0gxNWdwRTIxVi1Ob2hzUjlNNE8ybW1uOUV5Vjh5UzJTenc?oc=5",
+"d": 1798640700,
+"to": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
+"so": "",
+"lang": "en",
+"seen": 1798641145,
+"ac": "etf"
 },
 "4a1da3b3d787": {
 "id": "4a1da3b3d787",

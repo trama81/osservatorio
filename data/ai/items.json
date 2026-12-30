@@ -5305,6 +5305,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"2364281c2b9c": {
+"id": "2364281c2b9c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5S0QyZmk5bWRCcUFLb0RoT1JKZzNCaXF6MFVrd2V6NVVGR2NXblVZcHo0UEZfSmluSmVIaDRyR1ItUGhmX1lLcV9ySjhNNHNCRUdpU0J2WENUUQ?oc=5",
+"d": 1798185600,
+"to": "Bookipi",
+"so": "",
+"lang": "en",
+"seen": 1798641145,
+"ac": "business"
+},
 "2365c4300d4b": {
 "id": "2365c4300d4b",
 "s": "hfpapers",
@@ -25489,6 +25500,16 @@
 "seen": 1798376544,
 "ac": "societa"
 },
+"afa079acf892": {
+"id": "afa079acf892",
+"s": "hackernews",
+"u": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+"d": 1798563992,
+"to": "Japan engineer behind QR code drew inspiration from Go board games with father",
+"so": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 353 Comments: 55",
+"lang": "en",
+"seen": 1798641145
+},
 "afb5de3acfc7": {
 "id": "afb5de3acfc7",
 "s": "techcrunch",
@@ -29696,6 +29717,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"cacf6fd1e1cf": {
+"id": "cacf6fd1e1cf",
+"s": "hackernews",
+"u": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+"d": 1798558436,
+"to": "The next wave of software innovation will come from removing layers",
+"so": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 338 Comments: 212",
+"lang": "en",
+"seen": 1798641145
 },
 "cadda574201a": {
 "id": "cadda574201a",
@@ -36802,17 +36833,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798376544
-},
-"fc5f805c35b9": {
-"id": "fc5f805c35b9",
-"s": "interconnects",
-"u": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-"d": 1796048128,
-"to": "My recent talks on the state of post-training & open models",
-"so": "Some things I’ve spent a lot of time on in the last few months.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "ricerca"
 },
 "fc78a4fd16e0": {
 "id": "fc78a4fd16e0",

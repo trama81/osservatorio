@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 70,
+  "n": 69,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 28,
+  "n": 30,
   "ok": true
  },
  "cftc": {
@@ -121,7 +121,7 @@
  },
  "hackernews": {
   "down": 1798633945,
-  "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
   "n": 0,
   "ok": false
  },
