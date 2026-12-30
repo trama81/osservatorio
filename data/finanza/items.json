@@ -4547,6 +4547,16 @@
 "seen": 1798018344,
 "ac": "tutela"
 },
+"5f6ee33e9112": {
+"id": "5f6ee33e9112",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_99d2dead-30a2-47c1-acb0-dcbca6e7c2fe.html",
+"d": 1798649237,
+"to": "Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce",
+"so": "Ftse Mib a 51.683 punti. In fondo al listino Technoprobe",
+"lang": "it",
+"seen": 1798650142
+},
 "5f712ca73524": {
 "id": "5f712ca73524",
 "s": "fiscooggi",
@@ -7311,6 +7321,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797890539
+},
+"942fe76114f1": {
+"id": "942fe76114f1",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-chiude-positiva-francoforte-035_93988af7-050b-4a00-83b9-e9e3a41592bc.html",
+"d": 1798649499,
+"to": "Borsa: l'Europa chiude positiva, Francoforte +0,35%",
+"so": "Parigi +0,11%, Londra marginale a +0,03%",
+"lang": "it",
+"seen": 1798650142
 },
 "9452abb9cb4d": {
 "id": "9452abb9cb4d",

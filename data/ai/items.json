@@ -8544,7 +8544,8 @@
 "to": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
 "so": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
 "lang": "en",
-"seen": 1798648349
+"seen": 1798648349,
+"ac": "strumenti"
 },
 "39069558a760": {
 "id": "39069558a760",
@@ -8749,16 +8750,6 @@
 "lang": "en",
 "seen": 1798174954,
 "ac": "societa"
-},
-"3a45bd27d175": {
-"id": "3a45bd27d175",
-"s": "netflix",
-"u": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
-"d": 1796058065,
-"to": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-"so": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface.",
-"lang": "en",
-"seen": 1797598342
 },
 "3a7188f77012": {
 "id": "3a7188f77012",
@@ -16118,6 +16109,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797804146
+},
+"6be40c4b0c11": {
+"id": "6be40c4b0c11",
+"s": "zvi",
+"u": "https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/",
+"d": 1798648878,
+"to": "Anthropic and Alignment",
+"so": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals. This became part of the backlog that I’ve now finally getting the opportunity to fix. Table of …",
+"lang": "en",
+"seen": 1798650142,
+"ac": "sicurezza"
 },
 "6beea8712156": {
 "id": "6beea8712156",
@@ -28822,6 +28824,16 @@
 "seen": 1798633945,
 "ac": "societa"
 },
+"c1797d1ceb43": {
+"id": "c1797d1ceb43",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CR09QbVZvSG8yNm9hMW82dUE3UzFwNlhTNGdobmFXdEM3Y0pHZXdxRWFENWpBY3F5ZXZOVjBSV3M2SnJkMkhHSU54U3lmaUtYbHhVbGVfQWtuVURwVTNSMWpVVTdxdjJZNVJILWVzdThWRm5fQThKV0RyU0M?oc=5",
+"d": 1796198400,
+"to": "Outsourced IT? Make Cyber Essentials easier",
+"so": "",
+"lang": "en",
+"seen": 1798650142
+},
 "c17a49148f65": {
 "id": "c17a49148f65",
 "s": "hackernews",
@@ -36460,6 +36472,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798457543
+},
+"f54e60c085ba": {
+"id": "f54e60c085ba",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wRVJkRVEyQUNSc1R0ZHVqY205X3ZBRWEzUFhjMWNLNmJUSjBpY3JKbVJzU2pIWlFuWEFF?oc=5",
+"d": 1798631163,
+"to": "MyNCSC portal",
+"so": "",
+"lang": "en",
+"seen": 1798650142
 },
 "f57f31f9fe20": {
 "id": "f57f31f9fe20",

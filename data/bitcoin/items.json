@@ -255,6 +255,16 @@
 "lang": "en",
 "seen": 1798615957
 },
+"04a5bc11f600": {
+"id": "04a5bc11f600",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWNyYk5CenBBV3R2aC1GRWh2TWVqMl8yVDVtR08xc2FGSGNuZFZrNDBHNERfSlFsNkt2YkpjN1lFYW9VekZFb2FRTlZnRC13WTFpamdpa1dfMDBXRnMyLVRLVS1UeEZ6Y3NrWnJjMklOQWNSM1k3QUVFV2d1LXQyOEpMRWUxb1liSkVHR3lrZkJVWThQbkhZMjdlZmlhQjZ4Q284eVBsZVFja0dheWI1Mg?oc=5",
+"d": 1798648302,
+"to": "Princess Cruises phishing emails use real customer booking data",
+"so": "",
+"lang": "en",
+"seen": 1798650142
+},
 "04be82b6bfc9": {
 "id": "04be82b6bfc9",
 "s": "delving",
@@ -5744,6 +5754,17 @@
 "lang": "en",
 "seen": 1798437748
 },
+"57bafd096e11": {
+"id": "57bafd096e11",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
+"d": 1798650050,
+"to": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
+"so": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798650142,
+"ac": "protocollo"
+},
 "58177c85c802": {
 "id": "58177c85c802",
 "s": "hashrateindex",
@@ -5907,7 +5928,8 @@
 "to": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
 "so": "",
 "lang": "en",
-"seen": 1798648349
+"seen": 1798648349,
+"ac": "sicurezza"
 },
 "5a13fd0c5f62": {
 "id": "5a13fd0c5f62",
@@ -6011,7 +6033,8 @@
 "to": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
 "so": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
 "lang": "en",
-"seen": 1798648349
+"seen": 1798648349,
+"ac": "policy"
 },
 "5c20871dabb9": {
 "id": "5c20871dabb9",
@@ -10036,6 +10059,16 @@
 "seen": 1798525941,
 "ac": "protocollo"
 },
+"9ab1aa5ff97e": {
+"id": "9ab1aa5ff97e",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkJ2ZlVGUi1DT3drMkJraGJhZkpMQzBxZ2laWnRPUUUzdXllSkp3U3JyYVNyWlAyNzJmVDFMYXEzdUJiU0t5b1dTRUdQU2pZa3JZMnk3LVFpLW9mclE0bVlDQnJsWW5abzdWWE1WRklTOFNzbDZJQkUxN2VJcWhIVHRYTGVUUDBQUFNKN2VQc2pSQ1hWWGF5QlhfUlVXdHBXbmxpRkZ2OTU0NjBtOTdBYWM3NmprSlhOYlBDU1ljU1RrMm5meU5sNjh0bHY?oc=5",
+"d": 1798646678,
+"to": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+"so": "",
+"lang": "en",
+"seen": 1798650142
+},
 "9ac0af6a7578": {
 "id": "9ac0af6a7578",
 "s": "delving",
@@ -11733,6 +11766,16 @@
 "k": "rilascio"
 }
 },
+"b3cd975ef5c9": {
+"id": "b3cd975ef5c9",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmJTUEYxclh6Wms3U2JNdk5CcmZoT0RPZU9wWjljTTNITjdkME5nSmVxMDYyVG91MGVoSnNyREhpd2tYOWJkeGNqQUpOSlNQTkdkMm1Oa1NqZnRNRzBnLUVqQl9aQlZvbWtDQmNWdGhrQWRFOTI1SUpGeFFiOC1WZHl5XzJYQ0U5ellPZThtTDdNNEdBZUZBd3lZSGhGOTRWdW9vekRkeHA?oc=5",
+"d": 1798649275,
+"to": "New York says new stablecoin regime meets GENIUS Act standards",
+"so": "",
+"lang": "en",
+"seen": 1798650142
+},
 "b3e208966aa0": {
 "id": "b3e208966aa0",
 "s": "btcmag",
@@ -12247,6 +12290,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797832941
+},
+"bb8430923593": {
+"id": "bb8430923593",
+"s": "decrypt",
+"u": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+"d": 1798648618,
+"to": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+"so": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+"lang": "en",
+"seen": 1798650142
 },
 "bbd84ee1d815": {
 "id": "bbd84ee1d815",
@@ -13449,6 +13502,17 @@
 "seen": 1798104744,
 "ac": "macro"
 },
+"cd2ac4a35273": {
+"id": "cd2ac4a35273",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4VXhZWEZrUU9UWURfZkdLOGcyLWNVT2puWnBpNXJaLWJ1WjJOQWM2Q25hQlhvMTIwUDlRSjlfYTZaSzg5SlVrMllCcHY5MWYzeEZR?oc=5",
+"d": 1798550652,
+"to": "NEWS",
+"so": "",
+"lang": "en",
+"seen": 1798650142,
+"ac": "altro"
+},
 "cd31145c0ba0": {
 "id": "cd31145c0ba0",
 "s": "criptovaluta",
@@ -14379,7 +14443,8 @@
 "to": "Bitcoin: i trader di Binance vendono e quelli di Coinbase comprano | la domanda spot sostiene i prezzi",
 "so": "La domanda statunitense continua a sostenere Bitcoin, mentre diminuisce la spinta dei perpetual futures. Glassnode individua i livelli di liquidità più importanti sul grafico di BTC. L'articolo Bitcoin: i trader di Binance vendono e quelli di Coinbase comprano | la domanda spot sostiene i prezzi proviene da Criptovaluta.it® .",
 "lang": "it",
-"seen": 1798648349
+"seen": 1798648349,
+"ac": "mercato"
 },
 "dbd99966b420": {
 "id": "dbd99966b420",
