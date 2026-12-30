@@ -10708,6 +10708,16 @@
 "lang": "it",
 "seen": 1798484541
 },
+"46ddb5d571c3": {
+"id": "46ddb5d571c3",
+"s": "hackernews",
+"u": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+"d": 1798587218,
+"to": "Happy 17th Birthday to Krebsonsecurity.com",
+"so": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 329 Comments: 28",
+"lang": "en",
+"seen": 1798644760
+},
 "46fe3ce28ee8": {
 "id": "46fe3ce28ee8",
 "s": "politico",
@@ -18760,17 +18770,6 @@
 "lang": "it",
 "seen": 1798358541
 },
-"7d9b2122caf5": {
-"id": "7d9b2122caf5",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-"d": 1796051401,
-"to": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "modelli"
-},
 "7daf5ec480a3": {
 "id": "7daf5ec480a3",
 "s": "ansa_tech",
@@ -22252,6 +22251,16 @@
 "so": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 217 Comments: 97",
 "lang": "en",
 "seen": 1798419739
+},
+"971b0be74e03": {
+"id": "971b0be74e03",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEtvNG1jM2gwWDdDVTI0NFdEclk4LWhCZTJiTkQ2SDEzOGw4d3Y4bDY1blVDclhDMUNpT25xeDFrdktWSjZGOWF5SzVZMDJac185T3ZGQThHRUljRlplR0pNUGhMLXlCWWQ0OVpydXVjQUE4S2RLV1ItWjN6dEJyb2txbjIwN1ZINlcyM1h3TmJJdjRpTktGYlp6Umd5S3lrZ0pMVHFDa1lGY1dYRFg3M2hIY29lQQ?oc=5",
+"d": 1798638326,
+"to": "Wall Street avvia gli scambi in moderato rialzo in attesa verbali Fed",
+"so": "",
+"lang": "it",
+"seen": 1798644760
 },
 "97200483c96c": {
 "id": "97200483c96c",

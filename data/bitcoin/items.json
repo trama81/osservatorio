@@ -176,6 +176,16 @@
 "lang": "en",
 "seen": 1797980544
 },
+"034e257d7a0d": {
+"id": "034e257d7a0d",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLW5vQnZjU0MxdTBWZEtnbElSZzJsNDBzUU9CTEQ2TUZMUm1uX0lnN1o0YjdxcURFeTlRa3hyN1l1cWdmVktPMnlzNGFOMVJiNHJtVUxyLTRyLUhPcGVEbUVXRUpGMmFnN2JiRGhqd2Fib05qcUdNTW9hU0hOd2ZXZEw0VkhxWDVubmJJeUNoczFIOGpGSzNQRlhsaDlWZzQ5bUlDUjRuaEJsZWNrd3BBSXNQa29SMkRyMmfSAb8BQVVfeXFMTTZvdXN0QUtQMGFyYTgwYS1rS0gzZTVpdUQxTEMzWTN0U3VTLXZRQVdiOVJERmg5VjJ3SmJRYS1kNEhmQ0xiejItdkdOcEg5SjBnOFB4a1lwWFBidThEaXRJeFVUbTFvdE9RUFhKMXdVZnU4ZGdtX21CWUFVWC05ckwtOWRZS0xYN2VSSG9JWG9YNk05RzV5SzdSVmpkUk9BOWZrd1lNdmtVTU44M0NzbnVaOGpqdndiVEg0dG4wc2s?oc=5",
+"d": 1798644378,
+"to": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+"so": "",
+"lang": "en",
+"seen": 1798644760
+},
 "0374bfee2646": {
 "id": "0374bfee2646",
 "s": "delving",
@@ -4321,6 +4331,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"447c5e149187": {
+"id": "447c5e149187",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
+"d": 1798643500,
+"to": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+"so": "",
+"lang": "en",
+"seen": 1798644760
+},
 "448445a3c1a8": {
 "id": "448445a3c1a8",
 "s": "bleeping",
@@ -6486,6 +6506,22 @@
 "so": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.",
 "lang": "en",
 "seen": 1797595023
+},
+"62fcad3a6359": {
+"id": "62fcad3a6359",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUko0ZjJGcDhYNnF2Y2dWWkNub2ZRelJwS3BqU2RiN3IybElmQ1NCc2g1T1lEeU8wU0JPa25FaVY3eV9TdVJLaC1sUEltVVBtOGgyV2Y0NmcxdlJyZkxlVWdHVEZmYWRnNl9UV2dFTGt1RTJDQ1NydGItYnljY1BsTA?oc=5",
+"d": 1798642800,
+"to": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
+"so": "",
+"lang": "en",
+"seen": 1798644760,
+"ac": "policy",
+"ev": {
+"d": "2027-01-05",
+"t": "Scadenza ricorso CFTC sui perpetual azionari",
+"k": "scadenza"
+}
 },
 "6327e56f34f2": {
 "id": "6327e56f34f2",
@@ -11068,6 +11104,16 @@
 "lang": "it",
 "seen": 1797768140
 },
+"aabb37d017cd": {
+"id": "aabb37d017cd",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHLVNtbmNYc3hidEZXbUVURDVPdlpiT0JfQ1Q4X2h0ZWl5ZFBBZ29sbWc1T1pXelc3Zkd0dmFfeEE2QW54ejFvU0pzbjEzLU5lTFUySG8zeDZadw?oc=5",
+"d": 1798635060,
+"to": "Latest glib*hit news",
+"so": "",
+"lang": "en",
+"seen": 1798644760
+},
 "aacaa7814702": {
 "id": "aacaa7814702",
 "s": "coindesk",
@@ -12711,6 +12757,16 @@
 "so": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798572744
+},
+"c43bd3153356": {
+"id": "c43bd3153356",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198061/hack-record-2026-analisi/",
+"d": 1798644420,
+"to": "Il 2026 anno peggiore per gli hack crypto: pesa però il mega attacco a Binance per 6,3 miliardi di dollari",
+"so": "Un anno da dimenticare, anche se pesa oltremodo l'attacco subito dall'exchange fondato da Changpeng Zhao. L'articolo Il 2026 anno peggiore per gli hack crypto: pesa però il mega attacco a Binance per 6,3 miliardi di dollari proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798644760
 },
 "c4623458923d": {
 "id": "c4623458923d",
