@@ -304,17 +304,6 @@
 "seen": 1797890539,
 "ac": "policy"
 },
-"02182dc8d46c": {
-"id": "02182dc8d46c",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-"d": 1796014800,
-"to": "A new model helps AI and humans team up effectively",
-"so": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
-},
 "021d2930592c": {
 "id": "021d2930592c",
 "s": "ansa_tech",
@@ -25911,6 +25900,17 @@
 "lang": "en",
 "seen": 1798509738,
 "ac": "modelli"
+},
+"b6cb00aba9b1": {
+"id": "b6cb00aba9b1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nNUFJSUwyV1NNOGhWWDZPSGZyV2MtLVpIczFaa1l1V1FuWm1QLU9Vc2FhZlNXYlJVMjJUY21hMF91S19yT0xSSzBVWUw3RXpqMEVDYlVwZWxIOW5F?oc=5",
+"d": 1798504788,
+"to": "Oktio.app",
+"so": "",
+"lang": "en",
+"seen": 1798606944,
+"ac": "prodotti"
 },
 "b6d3259fa7a3": {
 "id": "b6d3259fa7a3",
