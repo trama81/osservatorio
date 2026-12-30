@@ -9563,6 +9563,16 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"3f6c017946c5": {
+"id": "3f6c017946c5",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9oZDl6U001MVhIM1ZRQTFVdTNYdXg4UnNLZi1xaE14RkV2MHd0aV9WREdxX2Rpdi1kY3lXYy05dG4?oc=5",
+"d": 1798644302,
+"to": "Moda",
+"so": "",
+"lang": "it",
+"seen": 1798668164
+},
 "3f781e4232ce": {
 "id": "3f781e4232ce",
 "s": "ansa_tech",
@@ -11583,6 +11593,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798403539
+},
+"4b5e18e36cc9": {
+"id": "4b5e18e36cc9",
+"s": "hackernews",
+"u": "https://trinkle23897.github.io/beating-neural-nets/",
+"d": 1798612519,
+"to": "Beating Neural Nets with Code",
+"so": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 303 Comments: 94",
+"lang": "en",
+"seen": 1798668164,
+"ac": "ricerca"
 },
 "4b61b0a2dd78": {
 "id": "4b61b0a2dd78",
@@ -18177,6 +18198,16 @@
 "lang": "en",
 "seen": 1798632140,
 "ac": "robotica"
+},
+"783824bab575": {
+"id": "783824bab575",
+"s": "hackernews",
+"u": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+"d": 1798627065,
+"to": "A list of websites that are closed for the holidays",
+"so": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 350 Comments: 209",
+"lang": "en",
+"seen": 1798668164
 },
 "784bf6b69d39": {
 "id": "784bf6b69d39",
@@ -29013,6 +29044,17 @@
 "seen": 1798633945,
 "ac": "societa"
 },
+"c1761349393f": {
+"id": "c1761349393f",
+"s": "hackernews",
+"u": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+"d": 1798561826,
+"to": "Small, quirky, needy: building language models from scratch [video]",
+"so": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 295 Comments: 42",
+"lang": "en",
+"seen": 1798668164,
+"ac": "modelli"
+},
 "c1797d1ceb43": {
 "id": "c1797d1ceb43",
 "s": "ncsc",
@@ -34722,6 +34764,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"e8489d1ec8db": {
+"id": "e8489d1ec8db",
+"s": "hackernews",
+"u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+"d": 1798654174,
+"to": "SpaceX used Anthropic AI to train Grok",
+"so": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 342 Comments: 248",
+"lang": "en",
+"seen": 1798668164,
+"ac": "business"
 },
 "e86c773126ef": {
 "id": "e86c773126ef",
