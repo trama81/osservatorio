@@ -2921,17 +2921,6 @@
 "seen": 1798531354,
 "ac": "strumenti"
 },
-"13fff7672570": {
-"id": "13fff7672570",
-"s": "zvi",
-"u": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
-"d": 1796045524,
-"to": "OpenAI Shares Perplexity As Measure of Intelligence",
-"so": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
-"lang": "en",
-"seen": 1797603434,
-"ac": "evaluation"
-},
 "1400506aa1b8": {
 "id": "1400506aa1b8",
 "s": "axios",
@@ -4303,17 +4292,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798052539
-},
-"1cee467260cc": {
-"id": "1cee467260cc",
-"s": "importai",
-"u": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-"d": 1796045496,
-"to": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-"so": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National…",
-"lang": "en",
-"seen": 1797598538,
-"ac": "robotica"
 },
 "1cf9a29d93ae": {
 "id": "1cf9a29d93ae",
@@ -13772,17 +13750,6 @@
 "lang": "en",
 "seen": 1797616039
 },
-"5cc76b6f6547": {
-"id": "5cc76b6f6547",
-"s": "importai",
-"u": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-"d": 1796045496,
-"to": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-"so": "What else reaches back in time besides AI?",
-"lang": "en",
-"seen": 1797603434,
-"ac": "scienza"
-},
 "5cc8f3864939": {
 "id": "5cc8f3864939",
 "s": "pagellapolitica",
@@ -13917,6 +13884,16 @@
 "lang": "it",
 "seen": 1797962544,
 "ac": "prodotti"
+},
+"5dc8e1ccd47b": {
+"id": "5dc8e1ccd47b",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB3Y2xWNDJReTdnYkFEbWNycmwtbmVFYzc1YksycEt2Q2hVWXdZUUlBZE0xRTQ3SFFxZ3NsNGJaYlZ1TTli?oc=5",
+"d": 1798614242,
+"to": "peanuts",
+"so": "",
+"lang": "it",
+"seen": 1798637543
 },
 "5de6b74ee8ce": {
 "id": "5de6b74ee8ce",
@@ -16033,6 +16010,16 @@
 "lang": "en",
 "seen": 1798587140,
 "ac": "modelli"
+},
+"6d76d9c885ec": {
+"id": "6d76d9c885ec",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaHZMQ3hNVFFxeDlsS1NqOVpZY0xUQTFRSDNfeXNubUJxZHA1VE1WLW5CdmdqUHl1RWtMWGo4SHFxMnNxNHF1VjBuRW01UElRQ2hMZy04bTJkaTY0ZVg1NXV3a0swZkpGQUNFOTVqMVBGeExGSmZDQ2g2S05DYUs5eHdyX1B5dmZrMFpaRjlHWWRfVnZYenVUQnk0TEY4NUg2aXp0a1FsS05ac0FIQXE2V2dMaDdoaGVFYXVtMzFwSTBDYzJCLTFwYmFRRDZNQnlZU1FueU8yUzFFaWpMSDdGSl9RdEpKb1J3Xy1wRTZ6SlhWODjSAfgBQVVfeXFMT1R3anhJN0ZHaTFyajdOSy1OWnRKOEhzVmlDelB0NmxJS190M3UtVUx3MnUyMExZQ0FQSGN5YnFNOVdtRWpDeTFQa19CN2ZRWWRvcGpYdXhRa1JCTGdOSEFYeDdwTkhYSkp4ZzMxbXlBeHFCc3oxMEljamtkaWFDTlgwc3dvTXdDbDlWbjdScHJUYzdRb2xaTEU1Z2VpcDFBWmpEZHVPbHU4OElvYWF3OHctUzdaUlBfZ2Z1WDl0OGFMbDZXRXdCRXNpdW15NDRDUXpQcjhaMEZLLUZaVEFyTUNjYndVQUdqY1I1OEdtRUhkZmdVd1hDSXQ?oc=5",
+"d": 1798636140,
+"to": "Borsa: l'Europa resta cauta in attesa di Wall Street, giù il petrolio",
+"so": "",
+"lang": "it",
+"seen": 1798637543
 },
 "6d7b29daeff3": {
 "id": "6d7b29daeff3",
@@ -30554,6 +30541,16 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"d0c337464414": {
+"id": "d0c337464414",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdmFwcEJuNTByd196TTdfSXRIOGhCZG5JampXNWJJRVJYcjZqV2ctLWZ0NFBNY0JPQnNpSmpsbzdyTFVtRUE0bGxyR0Z6LUNucU5EUGU2aGhOamx4TU5VcG5KS2VLRjc1QVlFSVNURFh5bVpMa3FXaDV5MFNMYmtMb2R4WnhxTjFJOHBRd2lCeUVaeEZUSTdDRTMyU3QtZ0ZnTjkxcFFJOXN4RmVjalBj?oc=5",
+"d": 1798630981,
+"to": "SK Hynix effettua maxi ordine a ASML per scanner a ultravioletti",
+"so": "",
+"lang": "it",
+"seen": 1798637543
 },
 "d0e0c3863b68": {
 "id": "d0e0c3863b68",

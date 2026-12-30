@@ -457,6 +457,16 @@
 "seen": 1797935540,
 "ac": "fisco"
 },
+"09d21fd846a1": {
+"id": "09d21fd846a1",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-resta-cauta-in-attesa-di-wall-street-giu-il-petrolio_f874b947-2970-404a-9946-2ef1c84b4184.html",
+"d": 1798636254,
+"to": "Borsa: l'Europa resta cauta in attesa di Wall Street, giù il petrolio",
+"so": "Focus sui verbali della Fed, in saliscendi il prezzo del gas",
+"lang": "it",
+"seen": 1798637543
+},
 "0a8c983c2b61": {
 "id": "0a8c983c2b61",
 "s": "ivass",
@@ -5985,6 +5995,22 @@
 "lang": "it",
 "seen": 1797746560
 },
+"7dbecc86f34b": {
+"id": "7dbecc86f34b",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmdaTVRYRmxtQVJMbzBkeVg3SWFHVTJQU3JBaWNrWmxBclNHaWFMTGxQSmNlQnRmSGk0MHI5M0FBSmRKVVRaOTFGMFkwQW9adHFPQjN3UDhOdWFhNlBEY1ZLcnNDVVBrMDlGWDhWVHp1Y3ZaYnU5MXlxR2hoWHNLS3pYZGMyX25uS2Rocl9IbncwWjd1?oc=5",
+"d": 1798636832,
+"to": "Cassetto fiscale, in arrivo nuovi servizi per gli utenti",
+"so": "",
+"lang": "it",
+"seen": 1798637543,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Arrivo nuovi servizi nel cassetto fiscale",
+"k": "rilascio"
+}
+},
 "7df8c6b56949": {
 "id": "7df8c6b56949",
 "s": "quifinanza",
@@ -8783,17 +8809,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
-},
-"b851bd4a526e": {
-"id": "b851bd4a526e",
-"s": "economiapertutti",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUJxQzFfNzM5Nnc2UlBYQlc5c1lCUEFuX1I0c25WeGV0Wk1ibnFWeGJZRlNCTWszX3g5MDVUYzEzMWJTandjbUR4YzRfNndQSVo1TzFoRGNzMHRfbzVLRHpyd01CNVdhLWtLU0preWpRVWJJOG1yTlRKN3ZBV2pUZWlPSHp0MzVRb21najZrMno2Zms?oc=5",
-"d": 1796045503,
-"to": "Bari - Banca d'Italia",
-"so": "",
-"lang": "it",
-"seen": 1797841939,
-"ac": "altro"
 },
 "b894677f3451": {
 "id": "b894677f3451",
