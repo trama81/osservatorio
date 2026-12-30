@@ -8177,6 +8177,16 @@
 "lang": "en",
 "seen": 1797958950
 },
+"84533eb6083c": {
+"id": "84533eb6083c",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+"d": 1798589412,
+"to": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+"so": "LlamaRisk’s plan would lower the liquidation threshold for affected Ethereum loans to 93.5%, below StakeWise’s documented 94.5% exit trigger. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798590748
+},
 "8464d2735023": {
 "id": "8464d2735023",
 "s": "coindesk",
