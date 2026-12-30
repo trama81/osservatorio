@@ -149,6 +149,7 @@
 "0f26f87ec00864e7": "Mistral 5 Nano è un modello di lingua 95.2B-parametro che ha bisogno di 58 GB di precisione nativa a 4 bit - quasi il doppio della memoria di 32 GB di un consumatore RTX 5090. Spilling pesi per sistema RAM crolla velocità a 3.3 tok/s.",
 "0f36381496eeaf00": "URL dell'articolo: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Punti: 330 Commenti: 106",
 "0f3ceca2df9425a8": "Landsat-LeJEPA: Generalizzazione temporanea per la mappatura della copertura di terreni storici con dati di riferimento contemporanei",
+"0f5ea200d11b296f": "Strategy Game Design",
 "0f7091e37ad2dc93": "Imparare in natura richiede modelli di visione per adattarsi online a dati non stazionari, rimanendo robusti al cambiamento di distribuzione. In questa impostazione, ogni campione di dati viene osservato una volta e i dati passati non possono essere memorizzati, rendendo ingenuo fine-tuning di modelli pre-trained inclini a dimenticare e debole generalizzazione cross-domain.",
 "0f74a9a702094a44": "Unificare il movimento della punta delle dita e la postura articolare per retargere la mano dexterous",
 "0f76b16c290b4e0a": "URL dell'articolo: https://twitter.com/dennisivy11/status/2137618379943084101 Commenti URL: https://news.ycombinator.com/item?id=51104148 Punti: 460 Commenti: 197",
@@ -1434,6 +1435,7 @@
 "86c6585ff7c3c644": "Aussia",
 "86cd790af8183f2b": "Modello di linguaggio dell'operatore: un modello mondiale di PDEs con la precisione dei risolutori numerici",
 "86e307713798986e": "URL dell'articolo: https://openai.com/index/introduce-gpt-live-1-2/ URL dei commenti: https://news.ycombinator.com/item?id=50953208 Punti: 340 Commenti: 152",
+"870eab49d06d9781": "Inbox e-mail condiviso & team gestione e-mail tramite chatway",
 "870f873f5c10d113": "Documentazione di somiglianza del modello – Appendici",
 "871c3f4c5c84cb86": "Imparare le dinamiche hamiltoniane sui grafici con nodi non osservati",
 "875b6a78dc7c6e84": "Testimoni falsi: Quando i fatti irrilevanti cambiano le risposte del trasformatore",
@@ -2623,6 +2625,7 @@
 "ff3fdc7e4ddd2a79": "Supervisione spaziale da maschere di riferimento per segmentazione ippocampale 3D sotto budget di formazione limitati",
 "ff7bdce4a549819f": "BaseQuant: quantizzazione ad alto livello Fidelity per l'inferenza locale LLM",
 "ff9d765c42f57859": "Pari posizioni intermedie-dealer sarebbero di fronte a deduzioni diverse, mentre i titolari di qualifiche stabili dovrebbero ancora mancare l'assicurazione passa-attraversa sui depositi di riserva. Leggi la storia completa su CryptoSlate Comprendere le storie di cripto che importano e cosa guardare dopo. Ottieni il Catalizzatore nella tua casella di posta",
+"ffbf2e7f6b6515be": "Elmah.io",
 "ffc3891fdc319052": "Le macchine non sono fuori controllo in questo momento, gli esseri umani sono",
 "ffe93eee8d190083": "Tom lee's bitmine colpisce il 5% dell'offerta eterea con l'ultimo acquisto ETH"
 }
