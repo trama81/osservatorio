@@ -909,6 +909,22 @@
 "lang": "it",
 "seen": 1798045357
 },
+"14241507a794": {
+"id": "14241507a794",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bollo-auto-2027-esenzione-moto-famiglie/1029598/",
+"d": 1798623807,
+"to": "Addio bollo auto fino a 80 kW nel 2027: le regole su auto, moto e il bonus da 385,71 euro",
+"so": "Il bollo auto cambia dal 2027. I requisiti per ottenere l’esenzione fino a 80 kW e il contributo fino a 385,71 euro per le famiglie numerose",
+"lang": "it",
+"seen": 1798624951,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore nuove regole bollo auto",
+"k": "legge"
+}
+},
 "142dfce6a667": {
 "id": "142dfce6a667",
 "s": "inps",
@@ -1082,6 +1098,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798025548
+},
+"18624c435d99": {
+"id": "18624c435d99",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-si-muove-cauta-guarda-a-verbali-fed-e-a-quadro-geopolitico_a61aae88-7db7-4726-aabc-e63149df72f8.html",
+"d": 1798624520,
+"to": "Borsa: l'Europa si muove cauta, guarda a verbali Fed e a quadro geopolitico",
+"so": "Giù il petrolio, in recupero il gas, debole l'euro. Lo spread a 108 punti",
+"lang": "it",
+"seen": 1798624951
 },
 "190dcb142354": {
 "id": "190dcb142354",
@@ -3402,6 +3428,16 @@
 "so": "Stretta di Airbnb sugli affitti brevi per il 31 dicembre: ecco come funziona il filtro anti-party, chi rischia il blocco e cosa cambia.",
 "lang": "it",
 "seen": 1797784339
+},
+"4a30c6cd7eac": {
+"id": "4a30c6cd7eac",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/istat-a-dicembre-fiducia-consumatori-ai-minimi-dal-2022_f0f87dc2-270a-4f1e-bd69-b8b66d9c32c4.html",
+"d": 1798623725,
+"to": "Istat, a dicembre fiducia consumatori ai minimi dal 2022",
+"so": "Per consumatori cala da 91,3 a 89,8. Per le imprese aumenta da 93,9 a 95,0",
+"lang": "it",
+"seen": 1798624951
 },
 "4a3d100ccd8e": {
 "id": "4a3d100ccd8e",
@@ -9338,6 +9374,22 @@
 "lang": "it",
 "seen": 1798560150
 },
+"c5bfbd85b334": {
+"id": "c5bfbd85b334",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-mamme-assegno-unico-2027-cosa-cambia/1029595/",
+"d": 1798624579,
+"to": "Bonus mamme e Assegno unico: cosa cambia dal 2027 con due o tre figli a carico",
+"so": "Bonus mamme e Assegno unico 2027, come si calcolano gli importi per le famiglie con due, tre o quattro figli e quali maggiorazioni spettano",
+"lang": "it",
+"seen": 1798624951,
+"ac": "reddito",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore modifiche Bonus mamme e Assegno unico",
+"k": "legge"
+}
+},
 "c5ff17aa84c1": {
 "id": "c5ff17aa84c1",
 "s": "consob",
@@ -11724,6 +11776,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797964344,
+"ac": "tutela"
+},
+"f88901a48ca2": {
+"id": "f88901a48ca2",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1teWVoVnpveklKWFRLOVIwelRwcTlkN18xcEdNODJYM0xqRVp1b01rcnkycTd5cDZWbVBWWUh1dGMyTm9QdnlHdXhDdDBlVjFMRTNacjZOS3JZeUpfNnA0YmFZWTh5dw?oc=5",
+"d": 1798399159,
+"to": "Perchè ricorrere all'Acf - acf - Homepage",
+"so": "",
+"lang": "it",
+"seen": 1798624951,
 "ac": "tutela"
 },
 "f8f3c1d1e39d": {
