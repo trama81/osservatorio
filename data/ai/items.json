@@ -537,6 +537,17 @@
 "seen": 1797777646,
 "ac": "societa"
 },
+"03a6920f747c": {
+"id": "03a6920f747c",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+"d": 1798634662,
+"to": "Quoting Helen Toner",
+"so": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+"lang": "en",
+"seen": 1798635767,
+"ac": "sicurezza"
+},
 "03afca4ba2f6": {
 "id": "03afca4ba2f6",
 "s": "hfpapers",
@@ -1785,6 +1796,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797897740
+},
+"0cc58d68cd68": {
+"id": "0cc58d68cd68",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04dEYwNjFyeWJIX2hlUlg3U2Etc3lma3d4WEVUUWx5OWE0RnNNQV81bW93UkxmU1dJZWhZT09WWUhpUTJVNUtGLUtQbjFZaDdwcTdUaDlPbw?oc=5",
+"d": 1798587138,
+"to": "Lofty",
+"so": "",
+"lang": "en",
+"seen": 1798635767,
+"ac": "ricerca"
 },
 "0cd74e73e56d": {
 "id": "0cd74e73e56d",
@@ -23488,6 +23510,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798452144
+},
+"a20e19e86e54": {
+"id": "a20e19e86e54",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTFjbWtCNFUxWHJWZFI2QjFONnpxZTdMZlFINnRDUzFmdW5MTVlvVmRHX1JfbjRSOFkwVHFQM241RFlmVW9BaGVpSVBiYWxqZGNnSFZlWExBUHZxbV81VE5tcjRtUmkyS1RBalV1SmF5VzdiaWFQUF9xN3FtNUpOS1RleTlKSU1YODZvQnhGckRPTUZuVVNKYUsxeDNZRXZ6SU1CTnNkYlJBTDVZVnRWYjBiZlpwS2ti?oc=5",
+"d": 1798628844,
+"to": "Borse europee in marginale rialzo, a Milano spiccano Saipem e Stellantis",
+"so": "",
+"lang": "it",
+"seen": 1798635767
 },
 "a215c4d26077": {
 "id": "a215c4d26077",
