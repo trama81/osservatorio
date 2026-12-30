@@ -2999,6 +2999,22 @@
 "seen": 1797841939,
 "ac": "banche"
 },
+"414ea72225ed": {
+"id": "414ea72225ed",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/piu-tempo-per-le-cartelle-a-rate-basta-una-richiesta-per-pagare_f78df139-14c3-4dbe-99cc-3dc6dbe16261.html",
+"d": 1798629250,
+"to": "Più tempo per le cartelle a rate, basta una richiesta per pagare in 8 anni",
+"so": "Ag.Entrate-Riscossione, dal primo gennaio si potrà diluire da 84 a 96 pagamenti",
+"lang": "it",
+"seen": 1798630349,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Entrata in vigore dilazione cartelle a 96 rate",
+"k": "legge"
+}
+},
 "417f3197911d": {
 "id": "417f3197911d",
 "s": "quifinanza",
@@ -5620,6 +5636,16 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "altro"
+},
+"77267fb1ab98": {
+"id": "77267fb1ab98",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/gucci-nel-ciclone-dal-costo-della-gg-marmont-alle-mucche-da-mungere_699d0dde-2c4f-4a56-b163-1a1f80642695.html",
+"d": 1798629671,
+"to": "Gucci nel ciclone, dal costo della GG Marmont alle 'mucche da mungere' di De Meo",
+"so": "Bellettini al Corriere della Sera: 'Pochi secondi estrapolati dal contesto'",
+"lang": "it",
+"seen": 1798630349
 },
 "77390e240de1": {
 "id": "77390e240de1",
@@ -9360,6 +9386,16 @@
 "k": "scadenza"
 }
 },
+"c45e52f3b50d": {
+"id": "c45e52f3b50d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/kering-sotto-pressione-in-borsa-perde-il-4-e-scende-ai-minimi-da-luglio-2016_8e8ad810-8d77-46b6-97a0-9dd03cd67860.html",
+"d": 1798629112,
+"to": "Kering sotto pressione in Borsa, perde il 4% e scende ai minimi da luglio 2016",
+"so": "Il ceo De Meo è stato ripreso mentre definiva i clienti più facoltosi 'mucche da mungere'",
+"lang": "it",
+"seen": 1798630349
+},
 "c4ad85e5867e": {
 "id": "c4ad85e5867e",
 "s": "inps",
@@ -11514,6 +11550,17 @@
 "lang": "it",
 "seen": 1797766399,
 "ac": "altro"
+},
+"f07153783f41": {
+"id": "f07153783f41",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/ag.entrate-nel-2026-record-rimborsi-fiscali-erogati-27-miliardi_7eccd5d0-3c78-4a0c-868d-0787c0dd578a.html",
+"d": 1798629835,
+"to": "Ag.Entrate, nel 2026 record rimborsi fiscali, erogati 27 miliardi",
+"so": "Aumenta anche il numero dei pagamenti e supera quota 4,3 milioni",
+"lang": "it",
+"seen": 1798630349,
+"ac": "fisco"
 },
 "f0772181cc1d": {
 "id": "f0772181cc1d",
