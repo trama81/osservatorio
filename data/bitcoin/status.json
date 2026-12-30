@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 75,
+  "n": 74,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 31,
+  "n": 30,
   "ok": true
  },
  "cftc": {
@@ -96,10 +96,10 @@
   "ok": true
  },
  "esma": {
-  "down": null,
-  "err": null,
-  "n": 38,
-  "ok": true
+  "down": 1798673542,
+  "err": "feed vuoto",
+  "n": 0,
+  "ok": false
  },
  "fidelity": {
   "down": null,
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798671752,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,
