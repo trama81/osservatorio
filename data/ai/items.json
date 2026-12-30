@@ -33205,6 +33205,16 @@
 "seen": 1798376544,
 "ac": "robotica"
 },
+"dc9df1fe6328": {
+"id": "dc9df1fe6328",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRm5hNkNTb05DeC1ndE80X2J5N0J1NTg0ZmRrUld3d3FWOXVGeUVBUTlXX2s2TEUwdHVnRHVGZmk1LXlWUHpKZndJaVg5X2JsQWY3VF9FWEc2dnphUTgwVldScndGekFUQjhuN3NvUDg5Nzc2aV9MRjlqUUxWZWtKOFNpcG5RUFVHUVpTd3ZVcWxQOTNaWjJMckN2elk1OUE?oc=5",
+"d": 1798632000,
+"to": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+"so": "",
+"lang": "en",
+"seen": 1798669947
+},
 "dcc00ac1a234": {
 "id": "dcc00ac1a234",
 "s": "hfpapers",
@@ -33716,17 +33726,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797764560
-},
-"e093bb0035b6": {
-"id": "e093bb0035b6",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-"d": 1796076902,
-"to": "State of Open Source on Hugging Face: Fall 2026",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "societa"
 },
 "e09f7ecbf92c": {
 "id": "e09f7ecbf92c",
