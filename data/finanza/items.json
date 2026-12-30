@@ -2021,6 +2021,16 @@
 "seen": 1797683539,
 "ac": "fisco"
 },
+"2d0229c6b813": {
+"id": "2d0229c6b813",
+"s": "quifinanza",
+"u": "https://quifinanza.it/osservatorio-prezzi/prezzo-bollette-luce-gas-2027/1029645/",
+"d": 1798621467,
+"to": "Bollette luce e gas 2027, +34% sul prezzo fisso: cosa conviene scegliere",
+"so": "Nel 2027 le bollette di luce e gas tornano a pesare, soprattutto per chi blocca la tariffa fissa. Ecco quanto spenderà una famiglia tipo",
+"lang": "it",
+"seen": 1798623169
+},
 "2db1ec56da9b": {
 "id": "2db1ec56da9b",
 "s": "ansa_economia",
@@ -2295,6 +2305,16 @@
 "so": "Il Comune rivede la concessione dell'ex Cobianchi, accanto alla Galleria. Meno metri quadri, canone ritoccato e progetto atteso entro metà 2027",
 "lang": "it",
 "seen": 1798459341
+},
+"3554f17d6aa6": {
+"id": "3554f17d6aa6",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/stellantis-cede-a-samsung-sdi-la-sua-quota-nella-fabbrica-usa-di-batterie_80b63ecd-0b8f-416c-9dd0-aa0a7bb8982e.html",
+"d": 1798622424,
+"to": "Stellantis cede a Samsung Sdi la sua quota nella fabbrica Usa di batterie",
+"so": "L'operazione avrebbe un valore di 765 milioni di euro",
+"lang": "it",
+"seen": 1798623169
 },
 "35558b43cde4": {
 "id": "35558b43cde4",
@@ -3150,6 +3170,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"4614053f93a7": {
+"id": "4614053f93a7",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qbGlub1BNaHEybEduODAyVFF4TkNDalBjMkJ6WVdiU3N5SW5mU2NpQkU5a0RRa25yTGc2eUtzNjlMT0JsZlV3UF9kM0lKYjBSTmd2SWNuUkZtNnpFSUlIWmtDMGhPaGZQbjd3aFN1a0hEeV9LSzlCZTFhTGw?oc=5",
+"d": 1798623026,
+"to": "Trasferte all’estero dell’impatriato: dall’Agenzia le regole per il computo",
+"so": "",
+"lang": "it",
+"seen": 1798623169
 },
 "462ec4034e1b": {
 "id": "462ec4034e1b",
@@ -8779,6 +8809,16 @@
 "seen": 1797683539,
 "ac": "tutela"
 },
+"bcafd02dd8d1": {
+"id": "bcafd02dd8d1",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/stoccaggi-di-gas-ue-al-55-alla-vigilia-dello-stop-al-gnl-russo_fe5c3ac3-c155-469b-ba43-82ed4ab05512.html",
+"d": 1798622975,
+"to": "Stoccaggi di gas Ue al 55% alla vigilia dello stop al Gnl russo",
+"so": "Riserve sotto media stagionale. In attesa dell'embargo acquisti da Mosca +84% a novembre",
+"lang": "it",
+"seen": 1798623169
+},
 "bcb02a373a6f": {
 "id": "bcb02a373a6f",
 "s": "quifinanza",
@@ -9338,6 +9378,16 @@
 "lang": "it",
 "seen": 1797683539
 },
+"c74b50d08f5c": {
+"id": "c74b50d08f5c",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/listat-per-i-consumatori-fiducia-ai-minimi-dal-2022_f8c10188-667a-47e7-8866-b3e088d81306.html",
+"d": 1798622733,
+"to": "L'Istat: 'Per i consumatori fiducia ai minimi dal 2022'",
+"so": "L'indice è sceso sotto i 90 punti",
+"lang": "it",
+"seen": 1798623169
+},
 "c7b8971a2534": {
 "id": "c7b8971a2534",
 "s": "quifinanza",
@@ -9436,6 +9486,17 @@
 "so": "(aggiornato al 17.12.2026)",
 "lang": "it",
 "seen": 1797681748
+},
+"c96d9d50633d": {
+"id": "c96d9d50633d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/con-transizione-5.0-prenotati-investimenti-per-12-miliardi-da-oltre-28mila-imprese_f599a084-3dce-44fd-a999-f88e8891c11a.html",
+"d": 1798622809,
+"to": "Con Transizione 5.0 prenotati investimenti per 12 miliardi da oltre 28mila imprese",
+"so": "Urso: 'Straordinario volano per l'innovazione del nostro sistema produttivo'",
+"lang": "it",
+"seen": 1798623169,
+"ac": "fisco"
 },
 "c98f39456736": {
 "id": "c98f39456736",
@@ -11076,6 +11137,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797946346
+},
+"ec4445509a60": {
+"id": "ec4445509a60",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/taglio-irpef-2027-giovani-under-30/1029320/",
+"d": 1798610459,
+"to": "Taglio Irpef under 30, nel 2027 imponibile ridotto del 30% per il primo contratto",
+"so": "Taglio Irpef under 30 2027, come si calcola il risparmio per i neoassunti del settore privato e cosa succede se si cambia datore di lavoro",
+"lang": "it",
+"seen": 1798623169,
+"ac": "fisco"
 },
 "ec79f4c33115": {
 "id": "ec79f4c33115",
