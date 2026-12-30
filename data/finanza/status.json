@@ -8,7 +8,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 29,
+  "n": 31,
   "ok": true
  },
  "consob": {
@@ -38,7 +38,7 @@
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 47,
+  "n": 49,
   "ok": true
  },
  "ilpost_economia": {

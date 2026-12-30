@@ -2035,6 +2035,17 @@
 "lang": "en",
 "seen": 1798248745
 },
+"0e6701b79919": {
+"id": "0e6701b79919",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVZCTml5RWp5dXhVbExTTUMwaXZTLVB1NzJxNG9ZYkx2VDVBZTgySS1JRkNLSEpBMEhnbE43MFpOVy1saXFkdTJ5RUFVNXdqa3N4V0pCRXpfX3FnRzRuZjVDaTczbE5icnJ6elo2V1ItLUlSRmdJbWlxWXl4TWEtN0lLV2kybjBzTE5EaHFHWC16cGo3YjRiVQ?oc=5",
+"d": 1798616330,
+"to": "Google ha detto che un hacker ha rubato il codice di due suoi modelli di intelligenza artificiale molto avanzati",
+"so": "",
+"lang": "it",
+"seen": 1798626743,
+"ac": "sicurezza"
+},
 "0e69df5497b1": {
 "id": "0e69df5497b1",
 "s": "anthropic",
@@ -15501,6 +15512,16 @@
 "seen": 1798117341,
 "ac": "evaluation"
 },
+"6b437e485e55": {
+"id": "6b437e485e55",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50ekNpRkRRaGZaejE5RzRVQVpHZEhnVzA1NlZwQnN0ZWxHTW5VSlMzUTQ5SE83SEMyQmwtRTNTbF9HTThYRFhiSzhaY3dWWm5qYzBsUU5DU05oSWpNQ0VZ?oc=5",
+"d": 1798626354,
+"to": "Anche la musica pop ha una sua “classe media”",
+"so": "",
+"lang": "it",
+"seen": 1798626743
+},
 "6b47347d51fb": {
 "id": "6b47347d51fb",
 "s": "openai",
@@ -18888,6 +18909,17 @@
 "lang": "en",
 "seen": 1797957142,
 "ac": "sicurezza"
+},
+"81d6f765f6d5": {
+"id": "81d6f765f6d5",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Bc3NjNFNxWW1oSU8xMzgzUENqNlNYR211SXdndUdwT29QR3FTTG1YR2huLXVIbkNDUTFxQ1U0aW0tMVhxRFA2Tjd2bUR4MmRKcndRNEFxcU1hTGlPclhlNEJMU01CRjRrNkplTHdoVGlsMXNH?oc=5",
+"d": 1798625998,
+"to": "AI models are teaching themselves to drive real cars",
+"so": "",
+"lang": "en",
+"seen": 1798626743,
+"ac": "robotica"
 },
 "81dc07ec62ea": {
 "id": "81dc07ec62ea",
@@ -32242,6 +32274,16 @@
 "so": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 201 Comments: 128",
 "lang": "en",
 "seen": 1798291936
+},
+"e07888804207": {
+"id": "e07888804207",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVk1TVN5VV9WOHNYMF84MG95ZmlYTlVGR1JhY0daVHRTb3hZUW1PUU5PbEgwS1duSmx4S05CM3N6SWU5bkJiZlY5TVVzamdlcFNoUHc5MEItVEtLMTE5UUZ0YnB6LXU1ejk4eWJDN1c3WS1sQlAzQlQwa092WkEyXw?oc=5",
+"d": 1798624793,
+"to": "The stories that captured America's attention in 2026",
+"so": "",
+"lang": "en",
+"seen": 1798626743
 },
 "e07e6364180a": {
 "id": "e07e6364180a",

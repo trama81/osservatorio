@@ -1819,6 +1819,22 @@
 "lang": "it",
 "seen": 1797847342
 },
+"274282a1ea3a": {
+"id": "274282a1ea3a",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/stipendio-conto-cointestato-vietato-manovra-2027/1029663/",
+"d": 1798626449,
+"to": "Stipendio sul conto cointestato, il divieto resta nella Manovra: cosa fare prima di luglio",
+"so": "La Manovra 2027 blocca l'accredito dello stipendio sul conto cointestato da luglio, salvo modifiche. Ecco cosa cambia",
+"lang": "it",
+"seen": 1798626743,
+"ac": "reddito",
+"ev": {
+"d": "2027-07",
+"t": "Blocco accredito stipendio su conto cointestato",
+"k": "scadenza"
+}
+},
 "2751c029893f": {
 "id": "2751c029893f",
 "s": "consob",
@@ -5001,6 +5017,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"6d6bbe35e141": {
+"id": "6d6bbe35e141",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWdFMUM2b3ZRb2M0MzFndEVfdXppVDJjeS1uYTdIVDJuT0VVckREUXlteGhVVmItbFdGUXNOdURPVTd3ZGpOcERwZ0dnalF5eEdWYzNBWHR4MDJzMklZQjNiU3kzSTd2S0N6ZGlNUnVZaHUtbFZLS1pPM2F0YUh5QXJvQVgtVHdaaTRicTY4dnhkSXBk?oc=5",
+"d": 1798625147,
+"to": "Rimborsi fiscali da record: 27 miliardi di euro nel 2026",
+"so": "",
+"lang": "it",
+"seen": 1798626743,
+"ac": "fisco"
 },
 "6dbb248a72eb": {
 "id": "6dbb248a72eb",
