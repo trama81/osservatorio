@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 100,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 62,
+  "n": 61,
   "ok": true
  },
  "filippo": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -170,7 +170,7 @@
  "pagellapolitica": {
   "down": null,
   "err": null,
-  "n": 7,
+  "n": 6,
   "ok": true
  },
  "politico": {
@@ -192,21 +192,21 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": 1798610546,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "yt_karpathy": {
-  "down": 1798601560,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }

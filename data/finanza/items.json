@@ -1394,6 +1394,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"200b58c6e510": {
+"id": "200b58c6e510",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/a-saipem-contratto-offshore-in-africa-subsahariana-da-3-miliardi-dollari_406ee187-9de0-4bb3-b17e-9a19259e8c32.html",
+"d": 1798615277,
+"to": "A Saipem contratto offshore in Africa subsahariana da 3 miliardi dollari",
+"so": "Per le attività preliminari fino ad un valore massimo di 600 milioni",
+"lang": "it",
+"seen": 1798615957
+},
 "2035beab21ba": {
 "id": "2035beab21ba",
 "s": "bancaditalia",
@@ -4963,6 +4973,16 @@
 "lang": "it",
 "seen": 1797863540
 },
+"6f190ac325ce": {
+"id": "6f190ac325ce",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/il-prezzo-del-gas-viaggia-in-calo-a-63-euro-al-megawattora_9c6d1c61-5792-4ffc-b2df-0970ef2f836b.html",
+"d": 1798614795,
+"to": "Il prezzo del gas viaggia in calo a 63 euro al megawattora",
+"so": "Ad Amsterdam i contratti Ttf cedono l'1,27 per cento",
+"lang": "it",
+"seen": 1798615957
+},
 "6f4108460007": {
 "id": "6f4108460007",
 "s": "quifinanza",
@@ -5090,6 +5110,17 @@
 "so": "In autostrada benzina a 1,910 euro al litro e gasolio a 2,165 euro in modalità self",
 "lang": "it",
 "seen": 1797847342
+},
+"71a7a0b7f280": {
+"id": "71a7a0b7f280",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/leggi/quanto-costa-pacchetto-pensioni-legge-bilancio-2027/1029613/",
+"d": 1798615010,
+"to": "Legge di Bilancio 2027: quanto pesano le pensioni tra Quota 64 e rivalutazioni degli assegni",
+"so": "Pensioni 2027: guida agli aumenti per minime e assegni fino a 8 volte il minimo, nuovi coefficienti, Quota 64 e costi complessivi in Manovra.",
+"lang": "it",
+"seen": 1798615957,
+"ac": "pensioni"
 },
 "7243f2c828c3": {
 "id": "7243f2c828c3",
@@ -6203,6 +6234,16 @@
 "lang": "it",
 "seen": 1797683539,
 "ac": "reddito"
+},
+"87a0065a41c6": {
+"id": "87a0065a41c6",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/sondaggi-politici-30-dicembre-2026/1029610/",
+"d": 1798615408,
+"to": "Sondaggi politici, centrosinistra avanti di 2,8 punti: Tajani cerca il dialogo con Calenda e Marattin",
+"so": "Sondaggi elettorali, il centrodestra resta 2,8 punti dietro al Campo largo: e Tajani corteggia Calenda e Marattin",
+"lang": "it",
+"seen": 1798615957
 },
 "87a589ea780b": {
 "id": "87a589ea780b",
@@ -9299,6 +9340,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"c9b28a1f010f": {
+"id": "c9b28a1f010f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-tokyo-chiusura-in-rialzo-050_625efbc7-b8dd-4e99-a9eb-801633c8b597.html",
+"d": 1798615446,
+"to": "Borsa: Tokyo, chiusura in rialzo (+0,50%)",
+"so": "Record da inizio anno per l'indice di riferimento Nikkei +21,3%",
+"lang": "it",
+"seen": 1798615957
+},
 "c9e98d2ccc92": {
 "id": "c9e98d2ccc92",
 "s": "ansa_economia",
@@ -10367,6 +10418,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "fisco"
+},
+"e0c60d62c074": {
+"id": "e0c60d62c074",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/euro-in-lieve-calo-scambiato-a-10622-dollari_3ffa7061-83eb-4798-8e99-84bace470983.html",
+"d": 1798614765,
+"to": "Euro in lieve calo, scambiato a 1,0622 dollari",
+"so": "Flessione sullo yen a 172,5500",
+"lang": "it",
+"seen": 1798615957
 },
 "e10ae5267eb0": {
 "id": "e10ae5267eb0",
