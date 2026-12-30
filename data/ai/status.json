@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 94,
+  "n": 95,
   "ok": true
  },
  "arstechnica": {
@@ -38,13 +38,13 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 100,
+  "n": 1,
   "ok": true
  },
  "epoch": {
   "down": null,
   "err": null,
-  "n": 62,
+  "n": 61,
   "ok": true
  },
  "filippo": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798596137,
+  "err": "URLError: <urlopen error timed out>",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
