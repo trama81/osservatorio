@@ -9572,17 +9572,6 @@
 "lang": "en",
 "seen": 1798122741
 },
-"42e75c4eeacc": {
-"id": "42e75c4eeacc",
-"s": "openai",
-"u": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-"d": 1795996800,
-"to": "People must remain in control of the future",
-"so": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "42e7e69d1755": {
 "id": "42e7e69d1755",
 "s": "guardian",
@@ -31801,17 +31790,6 @@
 "lang": "it",
 "seen": 1798369346
 },
-"e1c113cf7eac": {
-"id": "e1c113cf7eac",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-"d": 1795996800,
-"to": "Smart Biz iT builds a cyber coach for small businesses with dots",
-"so": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
-},
 "e2064b9c76cf": {
 "id": "e2064b9c76cf",
 "s": "arstechnica",
@@ -35889,6 +35867,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798309942
+},
+"fe00794231f4": {
+"id": "fe00794231f4",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+"d": 1798588942,
+"to": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+"so": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+"lang": "en",
+"seen": 1798588942,
+"ac": "societa"
 },
 "fe11e60dae26": {
 "id": "fe11e60dae26",
