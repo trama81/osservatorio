@@ -252,6 +252,16 @@
 "seen": 1798117341,
 "ac": "matematica"
 },
+"01bbc1661e75": {
+"id": "01bbc1661e75",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+"d": 1798593563,
+"to": "Quoting Amos Wenger",
+"so": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency.",
+"lang": "en",
+"seen": 1798594340
+},
 "01e948f56401": {
 "id": "01e948f56401",
 "s": "simonw",
@@ -3163,6 +3173,17 @@
 "so": "What does it mean to pace the frontier? What concrete steps must be taken?",
 "lang": "en",
 "seen": 1797603434
+},
+"1651f3127d97": {
+"id": "1651f3127d97",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/30/jarvis/",
+"d": 1798594091,
+"to": "Jarvis",
+"so": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+"lang": "en",
+"seen": 1798594340,
+"ac": "strumenti"
 },
 "165a8b0fb604": {
 "id": "165a8b0fb604",
@@ -10170,6 +10191,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"468c166371c7": {
+"id": "468c166371c7",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2M3ZlNjNWdGNXpRcUtHNnJJelNRMTNGMkpha2E0M2p0SEtDdThja3lHRHloVk5KX2ZSZmpfNmlwTzViSU5lcUo1SXdST3VmT29oNk1FLTBNOEZhdDdSNk5uMW03aTNPM21aN3lHdW0zd3JQd185M2xjY00tYVpGMXNB?oc=5",
+"d": 1798068618,
+"to": "Content Writer Skills - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798594340,
+"ac": "business"
 },
 "469c39d5c658": {
 "id": "469c39d5c658",

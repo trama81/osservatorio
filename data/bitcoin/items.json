@@ -10039,6 +10039,16 @@
 "seen": 1797870742,
 "ac": "mercato"
 },
+"a1431298fda8": {
+"id": "a1431298fda8",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+"d": 1798592859,
+"to": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+"so": "",
+"lang": "en",
+"seen": 1798594340
+},
 "a15906a157d5": {
 "id": "a15906a157d5",
 "s": "esma",
@@ -11996,6 +12006,16 @@
 "so": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.",
 "lang": "en",
 "seen": 1798549344
+},
+"befc9e85fd80": {
+"id": "befc9e85fd80",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ba3ZfXzV6TDdLc2VLajdydjFoa3BvMGVtSnBkdGZNY2l2UmtzVWMxdEVyZ01JdUxOOXk1YWZFYUhRbmFxWU03M0lyMDRSWGEtNDNnMFFvV2xKbVhZ?oc=5",
+"d": 1798146000,
+"to": "GOOGL Stock Price Today",
+"so": "",
+"lang": "en",
+"seen": 1798594340
 },
 "bf297919e1ac": {
 "id": "bf297919e1ac",
