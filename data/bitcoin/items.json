@@ -11475,6 +11475,22 @@
 "lang": "en",
 "seen": 1797883345
 },
+"ac937b8e4769": {
+"id": "ac937b8e4769",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
+"d": 1798662625,
+"to": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
+"so": "Even after that rally, both funds would still target their minimum returns for investors who held from the start through January expiration. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798662744,
+"ac": "etf",
+"ev": {
+"d": "2027-01",
+"t": "Scadenza dei fondi ETF con protezione dal ribasso",
+"k": "scadenza"
+}
+},
 "ad41659bcc69": {
 "id": "ad41659bcc69",
 "s": "coindesk",
@@ -14039,6 +14055,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798537425
+},
+"d337f758566b": {
+"id": "d337f758566b",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107",
+"d": 1798662124,
+"to": "Should P2MR support odd-valued leaf versions?",
+"so": "TLDR P2MR uses the same leaf mask as P2TR, reducing the maximum number of leaf versions by ~50%, despite P2MR having no need for a parity bit. Given recent discussions around using leaf versions to implement tripwires, it seems prudent to maximize the number of available upgrade paths.",
+"lang": "en",
+"seen": 1798662744,
+"ac": "protocollo"
 },
 "d356768792e7": {
 "id": "d356768792e7",
