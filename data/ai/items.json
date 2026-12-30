@@ -1210,6 +1210,16 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"08ecd8af5312": {
+"id": "08ecd8af5312",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE13UTJoTExzLVQ5NXpsR2pJTThDOWUyc2xOZHBMZVRfbG5fc3dHdnYtT0ZuYzBSWGlNTWhxTVRhbGo?oc=5",
+"d": 1798545658,
+"to": "blog",
+"so": "",
+"lang": "it",
+"seen": 1798621342
+},
 "08fd1e8eb8b4": {
 "id": "08fd1e8eb8b4",
 "s": "ansa_tech",
@@ -5039,6 +5049,17 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "ricerca"
+},
+"2250bd1da023": {
+"id": "2250bd1da023",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUJhRGxFaTBLSUV1OVo3eWEzOFpFVTdQTVVMT3I2a1VLb2JBWDRVdDhPS1N2RmtzQ0JqZzZIY0hiaWVNeEF4SWhnMWZfb0RzMk0yWjZxWmlxNXgtWFBRRDlGb0FPcnZIendYVlNUVXowaUVKVkJMU2tDX1hFSUx5S3liZWZ2WEgyVjNPV2djc2xTb2xrRXVtRDdLNE5tMXN1eWc?oc=5",
+"d": 1798614728,
+"to": "Alphabet, Google conferma furto hacker di codici Gemini",
+"so": "",
+"lang": "it",
+"seen": 1798621342,
+"ac": "sicurezza"
 },
 "2274eb344008": {
 "id": "2274eb344008",
@@ -11852,6 +11873,17 @@
 "seen": 1797843738,
 "ac": "policy"
 },
+"507bff5c2041": {
+"id": "507bff5c2041",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmNGRFBwQW94N3QzRkdia3FnbnVFTGo2S2s0cVNKN0Z0b3NYeWRsaWtFTWZqQTlQejY2UVBqdzNpTUFTLTBNaUZNM3lTOU5qRmNQUUNnNkdrMmMwQlF2MnotLTFuOVh6QVpwRHhKUGhrQW1RUTZhZjQ1cGNwaWJtWA?oc=5",
+"d": 1797513265,
+"to": "Bing Webmaster Tools - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798621342,
+"ac": "strumenti"
+},
 "507daa256b82": {
 "id": "507daa256b82",
 "s": "anthropic",
@@ -13630,6 +13662,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798282940
+},
+"5d15ba3af120": {
+"id": "5d15ba3af120",
+"s": "hackernews",
+"u": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+"d": 1798605567,
+"to": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+"so": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 353 Comments: 162",
+"lang": "en",
+"seen": 1798621342,
+"ac": "sicurezza"
 },
 "5d2209092211": {
 "id": "5d2209092211",
@@ -18760,6 +18803,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798187539
+},
+"816d6e3ed628": {
+"id": "816d6e3ed628",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSVpoTDktS2dZZVg5QlV5RGVaYUh3NVk4SDBCMWpYemhJSllSWHUtQk9XeEQtRU9SU3JOd3c4M1plNU1ySkZQSWRVbXNRcWRDeWxLVDVUeTBlWHZkdGYteUlDU21wVG1ESlp2bVNCYkVEM0Q5UWxocEg4Sm4xUlZnX2hrdlY0NWRmSk54WlpoTm9BMUxTNnlZVXNhZi1RWjhxUk9WMS1vSHctZjlRRUYyZUxLSFhVYlk4MXdzNFF1V3Z1czRmckJkbl9ncGRyX2tTZjgtZjhYRGg1WDhLMENFNzlQQVcwUGI4ME1scThyNlFXdm04cFJFYms5azRvZDRFNmp2VVRWUDlSN1hzN2R0SjAzckc5Y3lH?oc=5",
+"d": 1798547640,
+"to": "L'Aster Guardians Global Nursing Award 2027 proroga al 31 gennaio 2027 il termine ultimo per la presentazione delle candidature al premio da 250.000 dollari statunitensi",
+"so": "",
+"lang": "it",
+"seen": 1798621342
 },
 "817e8a3aa3b1": {
 "id": "817e8a3aa3b1",
@@ -30600,6 +30653,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798200139
+},
+"d5871a9f55a0": {
+"id": "d5871a9f55a0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckVNcS0tRmpFaUd5emg2MVEzdzg2Mk5tcFQ1OWNCTEdYZ2dKbC1RX29Uam5iTUhpSkpkamsxa2xiYXY5dWpNY3RIU3JYTmRGVGt1ZnpDSTMzc0t5b3NXTl9fTGxsWEV0R1ZvWHpPazdsd01vTFFGYlFsM19HN0Q2VTd1Q3drbTNPY19fdjQzUDh3ckJ6d2hGMUpXOFhFN1Blb2ZTbUxfSGI3SGtMMl9peUFvWXFyZw?oc=5",
+"d": 1798615735,
+"to": "Borse europee positive senza spunti e volumi, attesa per i verbali Fed",
+"so": "",
+"lang": "it",
+"seen": 1798621342
 },
 "d58ad6eddb98": {
 "id": "d58ad6eddb98",
