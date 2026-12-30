@@ -1010,6 +1010,17 @@
 "seen": 1797593707,
 "ac": "protocollo"
 },
+"102b1dd6c3fa": {
+"id": "102b1dd6c3fa",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54TldJNDM2SGY5Y3dlX0tSeU1yVWhrOFlaZ3J4a2JKdUl5NTUxVDdSdVNlZ0Q5dGRhR3IxeWpXUjQ4Nkp5NjY5eThkZDFORm01Q1lVc3l6YXhSczk5WHl1ZmsyQmd6aDVHbFhYSFhrallFcXIzaTQw?oc=5",
+"d": 1798670185,
+"to": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+"so": "",
+"lang": "en",
+"seen": 1798671752,
+"ac": "mercato"
+},
 "102c1df53d96": {
 "id": "102c1df53d96",
 "s": "coindesk",
@@ -6098,6 +6109,16 @@
 "seen": 1797715941,
 "ac": "mercato"
 },
+"5b46f5232527": {
+"id": "5b46f5232527",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+"d": 1798671011,
+"to": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
+"so": "Farside data show heavier withdrawals at Fidelity, though funds outside ETHA took in money overall in the ten sessions through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798671752
+},
 "5b81129cd3d7": {
 "id": "5b81129cd3d7",
 "s": "esma",
@@ -7016,6 +7037,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797940961
+},
+"6b1a0adabf43": {
+"id": "6b1a0adabf43",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjZsWWZOb1Y5RXg3QWI4eFZ3aHN2U3Q2V2RVS2VqangzdWh4VjlZZXhXYlpTeGM0TURMaDVYWDlJY1FqaWVxSjFmMHFpbUY0WDFSNnNfdTk1WWJ0MGhScTg0TnBfXy1fYXAzdEQ1NFgtcm9NU1dwcVV6NXNDV05QQWc5TjA0T3hHbXNzQ2NqNFdEWmNuT2NSem9YSHpoZjhhb19hZjRQVnNtcDVwZVRoX21YeGw?oc=5",
+"d": 1798670848,
+"to": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+"so": "",
+"lang": "en",
+"seen": 1798671752
 },
 "6b7010fbbde8": {
 "id": "6b7010fbbde8",
@@ -8897,6 +8928,17 @@
 "so": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
 "lang": "en",
 "seen": 1797595023
+},
+"860235fad811": {
+"id": "860235fad811",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTMlNZZFJha3JPZW9rNldiVkVsNHN3WndTYTZDZlJpbHRSOThxMWxZU2JCVGg4OF9oVTZZQXc5S2RaTlp5ZFB6cXZ1QzlzUlJnT1VoNnRvSGFSZ1ZUM2paMzNzNTh5SC1pSkg1bkE3OHFsTXVBODl3NGt4NW8?oc=5",
+"d": 1798670193,
+"to": "NSA Urges Faster Post-Quantum Migration Over AI Risks",
+"so": "",
+"lang": "en",
+"seen": 1798671752,
+"ac": "sicurezza"
 },
 "8613bfc62b8e": {
 "id": "8613bfc62b8e",
@@ -10976,6 +11018,16 @@
 "lang": "it",
 "seen": 1797836558,
 "ac": "mercato"
+},
+"a483849990bd": {
+"id": "a483849990bd",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXdjSTBieGN6WXJybzJUSmZuVXVKdzBaOE10N0dPbDhCMjg5bmYwUjhIQ0llZVpfUUt1dW9XWXBCOHR5OGw1dkp1ZGNzQ1U5ZUM5MnBWZHVHX2pSZGt3MHhfQVFKM3czbDd0bHlReGtUOExYOHRaM1M2Q1RXRUZGYXB2dF9RWElud3JmRU5XU2xVT0VmREtXVDdBa3RkRzdvTWg1dDd3YXJtY3FpcGc?oc=5",
+"d": 1798659434,
+"to": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+"so": "",
+"lang": "en",
+"seen": 1798671752
 },
 "a4bb0fde3efd": {
 "id": "a4bb0fde3efd",
@@ -14701,6 +14753,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797769943
+},
+"db2a9520e7f1": {
+"id": "db2a9520e7f1",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaExxakN3NGJDYnFPNjQyRDktV19XQjhXZzMwOUJTMDhzLWR2WWxXVUZ5SFp6Sy1weXIyT09hZlM0U1ZZcndhdVNmVlE1RnhfZjJpNnk4RGR5WW1PUjRzUzVYRl9NN2F3U01DWW5rLVFFZ0YyRTVFLXcwNWplNEVfMno0NDZEZmN1?oc=5",
+"d": 1798670073,
+"to": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+"so": "",
+"lang": "en",
+"seen": 1798671752,
+"ac": "protocollo"
 },
 "db3c7c35f62f": {
 "id": "db3c7c35f62f",

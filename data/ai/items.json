@@ -12931,6 +12931,17 @@
 "lang": "en",
 "seen": 1797605239
 },
+"54706946f51d": {
+"id": "54706946f51d",
+"s": "latentspace",
+"u": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+"d": 1798670731,
+"to": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+"so": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+"lang": "en",
+"seen": 1798671752,
+"ac": "bio"
+},
 "5487fa39cd9d": {
 "id": "5487fa39cd9d",
 "s": "ilpost",
@@ -15040,6 +15051,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "scienza"
+},
+"6396aec831b3": {
+"id": "6396aec831b3",
+"s": "hackernews",
+"u": "https://github.com/xraymemory/shrooms.md",
+"d": 1798648475,
+"to": "Shrooms.md – recreational drugs for your agent",
+"so": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 314 Comments: 110",
+"lang": "en",
+"seen": 1798671752
 },
 "63a22b3cf46b": {
 "id": "63a22b3cf46b",
@@ -33403,6 +33424,17 @@
 "so": "Previous thread: Backdoor in upstream anacron since Dec 2025 - https://news.ycombinator.com/item?id=51041924 (272 comments) Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 247 Comments: 159",
 "lang": "en",
 "seen": 1798239744
+},
+"deb97699ae5b": {
+"id": "deb97699ae5b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkRXoxMk9LYVBoRFFidDYtWC1HcFY0N0RNcDlhTUNSTzVPbmRRaUV0Z3NYQWprdWk2d0k4UmVuX01wb0hPTGczR2d5a2ZSM1EtLWJ3SFR1U3N2TFNqWXc?oc=5",
+"d": 1797200040,
+"to": "GA4 Skills",
+"so": "",
+"lang": "en",
+"seen": 1798671752,
+"ac": "strumenti"
 },
 "debbf6f5de4c": {
 "id": "debbf6f5de4c",
