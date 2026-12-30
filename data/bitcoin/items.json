@@ -1582,6 +1582,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1a2007c07854": {
+"id": "1a2007c07854",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdERReFZ5Z0QzM0o1VWxyNnRsZHMtZjhxMEh0S1Ntb3RVaGxtQzFPR080WEsyVUZZN1dCVzBZSFVtVmppSVRKNHhEV05wU3NtYldCV3dzVVo0S1hDSDBQc1VXc015cWN5RmF2elJqN0VlOXZtTUdmOWZ1SFRUY3VOOTdDZGN1SC1pSmlBYkpISmRmb1BSZnVaWTdkX0h1WHZQMmFrU1NuaXR6Z9IBrwFBVV95cUxNM3BRajFlbUNDUnI4QWVDXzhQUWhyczlSMEY1VTFGM2V2RFd6bGN1Sm1Rd1AySnVZOGg2U2R6cTljMTlvclRrTFBxMDRpUG43TlI2ZEVRQ1JSaWJBbF8yOVdDSEZ1by1CWG1lblR2bkxqZ1pmaG1TY01OX0k1aXFuTEhCdWN5dHVsMkN0NVI3UDdUQ0VpS0RUN21SWjZTUnZ2SVNVWUh3b1hzSm5wLUU4?oc=5",
+"d": 1798657519,
+"to": "Study all eight CISSP domains with this $14.97 training bundle",
+"so": "",
+"lang": "en",
+"seen": 1798666346
+},
 "1a4bf0b8b5f7": {
 "id": "1a4bf0b8b5f7",
 "s": "bleeping",
@@ -1613,6 +1623,17 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"1adc5b05bed7": {
+"id": "1adc5b05bed7",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/predicated-shrincs/4111",
+"d": 1798664966,
+"to": "Predicated SHRINCS",
+"so": "The challenge with integrating SHRINCS in bitcoin is that scripts which always use both EC AND SHRINCS while conservative become impractically large (even with stateful SHRINCS), costing more in fees, and reducing transaction throughput.",
+"lang": "en",
+"seen": 1798666346,
+"ac": "protocollo"
 },
 "1af091d46849": {
 "id": "1af091d46849",
@@ -8648,6 +8669,17 @@
 "seen": 1798205566,
 "ac": "mining"
 },
+"83cf535ea1b9": {
+"id": "83cf535ea1b9",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113",
+"d": 1798666306,
+"to": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+"so": "Khalil brahim chergui cherguikhalilibrahim@gmail.com 22:18 (il y a 12 minutes) À bitcoindev Hello I am reaching out to introduce SHRINCS-ZK, an open-source post-quantum upgrade proposal for the Bitcoin protocol, and to share our technical repository for your review and feedback.",
+"lang": "en",
+"seen": 1798666346,
+"ac": "protocollo"
+},
 "83eb0f0ef92f": {
 "id": "83eb0f0ef92f",
 "s": "coindesk",
@@ -10005,6 +10037,17 @@
 "so": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
 "lang": "en",
 "seen": 1798196544
+},
+"97f871e81bd3": {
+"id": "97f871e81bd3",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198109/wall-street-journal-crisi-bitcoin/",
+"d": 1798665000,
+"to": "Bitcoin in crisi di mezza età? Il Wall Street Journal all’attacco",
+"so": "Intelligenza artificiale, volumi in calo e pressioni della Fed. Ma quanto c'è davvero di nuovo nella crisi di Bitcoin? L'articolo Bitcoin in crisi di mezza età? Il Wall Street Journal all’attacco proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798666346,
+"ac": "mercato"
 },
 "98457e2ee1d7": {
 "id": "98457e2ee1d7",
