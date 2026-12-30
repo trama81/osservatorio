@@ -1705,6 +1705,16 @@
 "seen": 1797593707,
 "ac": "adozione"
 },
+"1c84a3331c4f": {
+"id": "1c84a3331c4f",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GTmhQYkFUcG5WZjdYZ0dlNWg0aGFybkxadU1HSzg1UDN1NGtGYW5Dem9zZXFHM3BSTzNYVGZaRGN6eEYtVUFBWmtKUlVmWUU3UlhfUy14RXJqbjJBSzBQWF9B?oc=5",
+"d": 1798639080,
+"to": "Latest Apache Syncope news",
+"so": "",
+"lang": "en",
+"seen": 1798648349
+},
 "1cadd0c50e57": {
 "id": "1cadd0c50e57",
 "s": "theblock",
@@ -5889,6 +5899,16 @@
 "seen": 1798552943,
 "ac": "etf"
 },
+"5a0f3c604d09": {
+"id": "5a0f3c604d09",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uMVpKbkRrZEdROGhPZ0FFUzJrSVFUSEdxZXVEUWRpTXIwbWFUMUZHU0VhQVMyRGwtdDlOQjNOSmMyanFZS2pXZHFCdjFuNmMwZ3Jfak1nZllpMEJ3ZURITFptUFZsVnkteF8wV2RvZVJydmpONXNwVDhCVmQ0cWc?oc=5",
+"d": 1798647386,
+"to": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+"so": "",
+"lang": "en",
+"seen": 1798648349
+},
 "5a13fd0c5f62": {
 "id": "5a13fd0c5f62",
 "s": "bitcoindev",
@@ -5982,6 +6002,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797957142
+},
+"5bf8cabdeb74": {
+"id": "5bf8cabdeb74",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798647692,
+"to": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+"so": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+"lang": "en",
+"seen": 1798648349
 },
 "5c20871dabb9": {
 "id": "5c20871dabb9",
@@ -14340,6 +14370,16 @@
 "so": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798070537
+},
+"db80275c4f94": {
+"id": "db80275c4f94",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198027/bitcoin-binance-coinbase-domanda-spot-prezzi/",
+"d": 1798647000,
+"to": "Bitcoin: i trader di Binance vendono e quelli di Coinbase comprano | la domanda spot sostiene i prezzi",
+"so": "La domanda statunitense continua a sostenere Bitcoin, mentre diminuisce la spinta dei perpetual futures. Glassnode individua i livelli di liquidità più importanti sul grafico di BTC. L'articolo Bitcoin: i trader di Binance vendono e quelli di Coinbase comprano | la domanda spot sostiene i prezzi proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798648349
 },
 "dbd99966b420": {
 "id": "dbd99966b420",
