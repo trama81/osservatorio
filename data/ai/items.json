@@ -6684,6 +6684,16 @@
 "lang": "it",
 "seen": 1798484541
 },
+"2cb47011f739": {
+"id": "2cb47011f739",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VC1rcmpwR2hod0hMVktTbUlXVFQ3ckxxdmxLUHpqSGdSYTItZTFIY09iemMtd1p3NnlIRFVYdDM0TlplcXRZ?oc=5",
+"d": 1798548123,
+"to": "Ok Boomer",
+"so": "",
+"lang": "it",
+"seen": 1798628560
+},
 "2cdcfbd5f187": {
 "id": "2cdcfbd5f187",
 "s": "techcrunch",
@@ -8917,6 +8927,16 @@
 "lang": "en",
 "seen": 1798113738,
 "ac": "societa"
+},
+"3d2199d80106": {
+"id": "3d2199d80106",
+"s": "hackernews",
+"u": "https://www.yanirnulman.com/humane",
+"d": 1798506830,
+"to": "Humane",
+"so": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 342 Comments: 130",
+"lang": "en",
+"seen": 1798628560
 },
 "3d36d8977074": {
 "id": "3d36d8977074",
@@ -18453,6 +18473,17 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"7ef479328dc2": {
+"id": "7ef479328dc2",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRmpUaS1WYVhpXzdWSlVaUjFXc25FM08tT2tUdHI1eW1PU0o3R0ZsUDFSSHNCVTJJeXJtS3lRSkQyQW14ajAtNW9yazJqT2w1alpCQ2RzTVBmZ1dWRlhTMXQyZVEwUQ?oc=5",
+"d": 1798626586,
+"to": "AI money, old-school luxury watches",
+"so": "",
+"lang": "en",
+"seen": 1798628560,
+"ac": "business"
+},
 "7efcbf6f8b1b": {
 "id": "7efcbf6f8b1b",
 "s": "politico",
@@ -21620,6 +21651,22 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "business"
+},
+"965f2e280b62": {
+"id": "965f2e280b62",
+"s": "latentspace",
+"u": "https://latent.space/p/ainews-gemini-4-breach/",
+"d": 1798627207,
+"to": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+"so": "December 29, 2026 — CFP closes tomorrow!",
+"lang": "en",
+"seen": 1798628560,
+"ac": "strumenti",
+"ev": {
+"d": "2026-12-31",
+"t": "Chiusura Call for Papers AI Engineer Europe",
+"k": "scadenza"
+}
 },
 "9667cd1e6fad": {
 "id": "9667cd1e6fad",

@@ -1288,6 +1288,16 @@
 "lang": "it",
 "seen": 1798025548
 },
+"1c0ad6955eb8": {
+"id": "1c0ad6955eb8",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/capodanno-confcooperative-il-cenone-vale-275-miliardi-sul-conto-pesa-il-carovita_ff30f873-3e64-4abc-97f8-b59895f121de.html",
+"d": 1798628417,
+"to": "Capodanno, Confcooperative: 'Il cenone vale 2,75 miliardi, sul conto pesa il carovita'",
+"so": "In cima alla spesa il pesce. Per i viaggi crescono le fughe nell'Italia dei borghi",
+"lang": "it",
+"seen": 1798628560
+},
 "1c75dd6f5c45": {
 "id": "1c75dd6f5c45",
 "s": "quifinanza",
@@ -4947,6 +4957,16 @@
 "seen": 1798605142,
 "ac": "credito"
 },
+"6b3ad1564f01": {
+"id": "6b3ad1564f01",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/lo-spread-tra-btp-e-bund-si-allarga-a-109-punti-base_2d278ce2-90c5-402c-921d-1a4d98e5b187.html",
+"d": 1798628044,
+"to": "Lo spread tra Btp e Bund si allarga a 109 punti base",
+"so": "Il rendimento del decennale italiano sale e si avvicina al 4,39%",
+"lang": "it",
+"seen": 1798628560
+},
 "6b524efa74df": {
 "id": "6b524efa74df",
 "s": "ansa_economia",
@@ -5291,6 +5311,17 @@
 "so": "Brent passa di mano a 92,69 dollari",
 "lang": "it",
 "seen": 1798011140
+},
+"725a5238191e": {
+"id": "725a5238191e",
+"s": "quifinanza",
+"u": "https://quifinanza.it/economia/manovra-2027-famiglia-due-figli-guadagno/1029669/",
+"d": 1798627815,
+"to": "Manovra 2027, quanto guadagna una famiglia con due figli tra bonus, tasse e bollo auto",
+"so": "Tre simulazioni per famiglie con due figli e reddito complessivo di 52.000 euro: dai due genitori dipendenti al nucleo monoreddito, quanto si risparmia",
+"lang": "it",
+"seen": 1798628560,
+"ac": "fisco"
 },
 "725e3d8aa9ed": {
 "id": "725e3d8aa9ed",
@@ -10866,6 +10897,16 @@
 "so": "Tra uragano Harry, tromba d'aria e crollo di un ponte. In aumento vento e mareggiate",
 "lang": "it",
 "seen": 1798621342
+},
+"e4431c86e0cf": {
+"id": "e4431c86e0cf",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/confartigianato-a-capodanno-litalia-stappa-522-vini-dop-e-igp-ed-e-record-in-ue_0dd76421-c5f0-45ff-ae75-a52a3bec31f6.html",
+"d": 1798627300,
+"to": "Confartigianato, a Capodanno l'Italia stappa 522 vini Dop e Igp ed è record in Ue",
+"so": "Cresce la voglia di birra, +34% di imprese in 10 anni",
+"lang": "it",
+"seen": 1798628560
 },
 "e4d3be7ce19a": {
 "id": "e4d3be7ce19a",

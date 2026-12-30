@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 71,
+  "n": 69,
   "ok": true
  },
  "btcmag": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 19,
+  "n": 20,
   "ok": true
  },
  "glassnode": {
