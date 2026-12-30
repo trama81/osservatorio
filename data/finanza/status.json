@@ -2,13 +2,13 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 42,
+  "n": 43,
   "ok": true
  },
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 25,
   "ok": true
  },
  "consob": {
@@ -32,13 +32,13 @@
  "economiapertutti": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 51,
+  "n": 52,
   "ok": true
  },
  "ilpost_economia": {

@@ -40,6 +40,22 @@
 "lang": "it",
 "seen": 1797890539
 },
+"011c0730a6b5": {
+"id": "011c0730a6b5",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-calendario-dei-pagamenti-2027.html",
+"d": 1798657341,
+"to": "Assegno unico e universale: calendario dei pagamenti 2027",
+"so": "",
+"lang": "it",
+"seen": 1798657341,
+"ac": "reddito",
+"ev": {
+"d": "2027-01",
+"t": "Calendario pagamenti assegno unico 2027",
+"k": "rilascio"
+}
+},
 "011e904b4dab": {
 "id": "011e904b4dab",
 "s": "ivass",
@@ -1379,6 +1395,16 @@
 "lang": "it",
 "seen": 1798635767,
 "ac": "fisco"
+},
+"1d7df6e82552": {
+"id": "1d7df6e82552",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NU2FubDJPRHNzemlLcTkwY3BMTGltb2s0WkxNejg5WEZfeENjNjQwWWdXdmpySzJLVVdQejdTemhWZzkzS2d6bXR4aDE2NHZ6ZjV6dkZhLW9CdFlyUzM0WmZMRFpUb1dQbGVGNDlSbTQyMG8?oc=5",
+"d": 1798656079,
+"to": "Conferimento d’azienda neutro, ricavi imponibili solo all’incasso",
+"so": "",
+"lang": "it",
+"seen": 1798657341
 },
 "1d7fa8f2a89d": {
 "id": "1d7fa8f2a89d",
@@ -5095,6 +5121,16 @@
 "seen": 1798457543,
 "ac": "macro"
 },
+"6a3fdb24b153": {
+"id": "6a3fdb24b153",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.portale-della-famiglia-personalizzazione-dei-contenuti.html",
+"d": 1798657341,
+"to": "Portale della Famiglia: personalizzazione dei contenuti",
+"so": "",
+"lang": "it",
+"seen": 1798657341
+},
 "6a804e459b19": {
 "id": "6a804e459b19",
 "s": "economiapertutti",
@@ -5321,6 +5357,16 @@
 "so": "Salvini sfida Meloni sull'Ucraina: stop agli aiuti militari e niente armi nel programma 2027",
 "lang": "it",
 "seen": 1797681748
+},
+"6f9119756610": {
+"id": "6f9119756610",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.cessione-del-quinto-rideterminazione-oneri-2027.html",
+"d": 1798657341,
+"to": "Cessione del quinto: rideterminazione oneri 2027",
+"so": "",
+"lang": "it",
+"seen": 1798657341
 },
 "6f91ca6b1bbd": {
 "id": "6f91ca6b1bbd",
@@ -5605,6 +5651,16 @@
 "so": "Il PUN del 19 Dicembre 2026 è pari a 0,186376 €/kWh, in calo di circa il 7,57% rispetto al giorno precedente, quando si attestava a 0,201635 €/kWh. Nell’ultimo giorno per cui sono disponibili i dati orari, il prezzo è oscillato tra un minimo di 0,163893 €/kWh alle ore 24 e un massimo di 0,209572 €/kWh",
 "lang": "it",
 "seen": 1797681748
+},
+"749bb83d7fc2": {
+"id": "749bb83d7fc2",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/terzo-valico-accordo-tra-fs-e-webuild-ripresa-dei-lavori-dal-4-gennaio_e7aab704-2169-42bd-82e1-daf4b43bbd98.html",
+"d": 1798657099,
+"to": "Terzo valico, accordo tra Fs e Webuild, ripresa dei lavori dal 4 gennaio",
+"so": "Obiettivo concludere scavi gallerie entro 2027, impegno per collaudi dal 2029",
+"lang": "it",
+"seen": 1798657341
 },
 "749db63e1a14": {
 "id": "749db63e1a14",
@@ -6228,6 +6284,16 @@
 "lang": "it",
 "seen": 1798475555,
 "ac": "macro"
+},
+"81157604703c": {
+"id": "81157604703c",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.sisda-dal-1-gennaio-2027-procedure-valide-in-tutta-italia.html",
+"d": 1798657341,
+"to": "SISDA: dal 1° gennaio 2027 procedure valide in tutta Italia",
+"so": "",
+"lang": "it",
+"seen": 1798657341
 },
 "8130d9d1a1f2": {
 "id": "8130d9d1a1f2",
@@ -7302,6 +7368,16 @@
 "lang": "it",
 "seen": 1797865347,
 "ac": "credito"
+},
+"92bfe5ac3d35": {
+"id": "92bfe5ac3d35",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.screening-patologie-oncologiche-e-cardiovascolari-2026-2027-il-bando.html",
+"d": 1798657341,
+"to": "Screening patologie oncologiche e cardiovascolari 2026-2027: il bando",
+"so": "",
+"lang": "it",
+"seen": 1798657341
 },
 "932f7148c51d": {
 "id": "932f7148c51d",
@@ -8470,6 +8546,22 @@
 "so": "",
 "lang": "it",
 "seen": 1798025548
+},
+"ac224e17affa": {
+"id": "ac224e17affa",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensioni-2027-i-nuovi-importi.html",
+"d": 1798657341,
+"to": "Pensioni 2027: i nuovi importi",
+"so": "",
+"lang": "it",
+"seen": 1798657341,
+"ac": "pensioni",
+"ev": {
+"d": "2027-01",
+"t": "Adeguamento importi pensioni 2027",
+"k": "aggiornamento"
+}
 },
 "acb2cb5a117c": {
 "id": "acb2cb5a117c",
@@ -11609,6 +11701,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798126344
+},
+"ed42bfb285a2": {
+"id": "ed42bfb285a2",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-novit-per-i-medici-certificatori.html",
+"d": 1798657341,
+"to": "Riforma della disabilità: novità per i medici certificatori",
+"so": "",
+"lang": "it",
+"seen": 1798657341
 },
 "ed562116af9b": {
 "id": "ed562116af9b",
