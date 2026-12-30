@@ -610,6 +610,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"0ae72ddd64c7": {
+"id": "0ae72ddd64c7",
+"s": "btcmag",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40cVhJRnBMR25XV1l2LTVmMUR6RGpzcFJudGVadFo5MjQxODlsaGJXUnM0bkxlZ1dhZGEyd05WYW8za2U5dE8yYlZ3VTlnU180emw4a3FFSnFxMThqYjFiaktGZUtERGpDeWIyVURKQnZsOG1IdmdxODNrU1g?oc=5",
+"d": 1798479360,
+"to": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+"so": "",
+"lang": "en",
+"seen": 1798632140,
+"ac": "mining"
+},
 "0b1dcc0c961e": {
 "id": "0b1dcc0c961e",
 "s": "optech",
@@ -1898,6 +1909,16 @@
 "so": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.",
 "lang": "en",
 "seen": 1797595023
+},
+"1f9dbd873b93": {
+"id": "1f9dbd873b93",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+"d": 1798630968,
+"to": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+"so": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.",
+"lang": "en",
+"seen": 1798632140
 },
 "1fe7f8635781": {
 "id": "1fe7f8635781",
@@ -10861,6 +10882,17 @@
 "seen": 1797881544,
 "ac": "protocollo"
 },
+"aa74f71966c4": {
+"id": "aa74f71966c4",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798631063,
+"to": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+"so": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+"lang": "en",
+"seen": 1798632140,
+"ac": "protocollo"
+},
 "aa97a1c9dc8b": {
 "id": "aa97a1c9dc8b",
 "s": "cryptoslate",
@@ -14285,6 +14317,16 @@
 "t": "Entrata in vigore tasse sui guadagni non realizzati in Olanda",
 "k": "legge"
 }
+},
+"df34c01e21aa": {
+"id": "df34c01e21aa",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/",
+"d": 1798630263,
+"to": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
+"so": "The exchange said it was tracing assets after a wallet incident, leaving customers without a loss estimate or a reopening date. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798632140
 },
 "df8f062ff04f": {
 "id": "df8f062ff04f",

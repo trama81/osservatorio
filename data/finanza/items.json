@@ -1481,6 +1481,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"207cbc07593c": {
+"id": "207cbc07593c",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-e-piatta-a-meta-giornata-saipem-resta-in-vetta_78fc130f-98c2-444e-b2c0-038db7abafff.html",
+"d": 1798630300,
+"to": "Borsa: Milano è piatta a metà giornata, Saipem resta in vetta",
+"so": "Bene anche Stm e Stellantis, vendite su Leonardo, Tim",
+"lang": "it",
+"seen": 1798632140
+},
 "20d6731b6001": {
 "id": "20d6731b6001",
 "s": "economiapertutti",
@@ -1744,16 +1754,6 @@
 "u": "https://www.bancaditalia.it/pubblicazioni/bilancia-tecnologia/2026-bilancia-tecnologia/index.html?com.dotmarketing.htmlpage.language=102",
 "d": 1797413400,
 "to": "Bilancia dei pagamenti della tecnologia - 2025",
-"so": "",
-"lang": "it",
-"seen": 1797681748
-},
-"2512272e5f00": {
-"id": "2512272e5f00",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.screening-patologie-oncologiche-online-l-avviso-di-accreditamento.html",
-"d": 1796040000,
-"to": "Screening patologie oncologiche: online l’avviso di accreditamento",
 "so": "",
 "lang": "it",
 "seen": 1797681748
@@ -7112,17 +7112,6 @@
 "lang": "it",
 "seen": 1797883345
 },
-"93c2d4f58e6f": {
-"id": "93c2d4f58e6f",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.lavoratori-marittimi-ampliato-l-esonero-contributivo.html",
-"d": 1796040000,
-"to": "Lavoratori marittimi: ampliato l’esonero contributivo",
-"so": "",
-"lang": "it",
-"seen": 1797681748,
-"ac": "reddito"
-},
 "93d87cca21a5": {
 "id": "93d87cca21a5",
 "s": "ansa_economia",
@@ -8332,16 +8321,6 @@
 "so": "Magistrati, bene interventi modernizzazione. Serve norma per armonizzare nomine vertici",
 "lang": "it",
 "seen": 1797845561
-},
-"ae69f40ee3ed": {
-"id": "ae69f40ee3ed",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.alluvioni-2023-esonero-per-imprese-cooperative-agricole-e-consorzi.html",
-"d": 1796040000,
-"to": "Alluvioni 2023: esonero per imprese cooperative agricole e consorzi",
-"so": "",
-"lang": "it",
-"seen": 1797681748
 },
 "ae80128706ee": {
 "id": "ae80128706ee",
@@ -10842,17 +10821,6 @@
 "lang": "it",
 "seen": 1798529543
 },
-"e2c23bc0187b": {
-"id": "e2c23bc0187b",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-a-dicembre-quattordicesima-e-importo-aggiuntivo.html",
-"d": 1796040000,
-"to": "Pensioni: a dicembre quattordicesima e importo aggiuntivo",
-"so": "",
-"lang": "it",
-"seen": 1797681748,
-"ac": "pensioni"
-},
 "e2dd209c5bf0": {
 "id": "e2dd209c5bf0",
 "s": "inps",
@@ -11149,16 +11117,6 @@
 "lang": "it",
 "seen": 1797890539
 },
-"e9f9ef26760b": {
-"id": "e9f9ef26760b",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.sciopero-generale-il-4-dicembre-2026.html",
-"d": 1796040000,
-"to": "Sciopero generale il 4 dicembre 2026",
-"so": "",
-"lang": "it",
-"seen": 1797681748
-},
 "ea07a155a338": {
 "id": "ea07a155a338",
 "s": "bancaditalia",
@@ -11314,16 +11272,6 @@
 "so": "Questioni di economia e finanza N. 1097 - \"È vero che le famiglie statunitensi detengono più attività rischiose di quelle europee?\", di Alfonso Rosolia.",
 "lang": "it",
 "seen": 1797955342
-},
-"ecabf76f001d": {
-"id": "ecabf76f001d",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.indotto-ex-ilva-indicazioni-su-integrazione-al-reddito-e-siisl.html",
-"d": 1796040000,
-"to": "Indotto ex ILVA: indicazioni su integrazione al reddito e SIISL",
-"so": "",
-"lang": "it",
-"seen": 1797681748
 },
 "ecb54e9cf636": {
 "id": "ecb54e9cf636",

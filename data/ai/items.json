@@ -95,6 +95,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"0088956c86de": {
+"id": "0088956c86de",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTQzaGdQd2Eta21kMEhFclo2SEVZREFHWWpmZ0JlZ2lUWUhvbXN1enNjVG53QlBvZDJYTEpWZ0xpY2JkclgtbHB5eWZ2bC1TMDJUMVVlRHVaeTRzLTFZczQ5TEQ2TldZNlowTXVBZ0g0WlpGR0FFN3psQzUxbUhYazhmb0o?oc=5",
+"d": 1798608687,
+"to": "Replacement Part Design for 3D Printing",
+"so": "",
+"lang": "en",
+"seen": 1798632140,
+"ac": "ricerca"
+},
 "00b3e1b238e3": {
 "id": "00b3e1b238e3",
 "s": "hackernews",
@@ -14604,6 +14615,17 @@
 "seen": 1797681748,
 "ac": "scienza"
 },
+"63a22b3cf46b": {
+"id": "63a22b3cf46b",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+"d": 1798631215,
+"to": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+"so": "Microsoft AI CEO Mustafa Suleyman predicts a major ‘loss of control’ incident as advanced agents start operating from laptops by July Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the…",
+"lang": "en",
+"seen": 1798632140,
+"ac": "bio"
+},
 "63cf05c9cb3f": {
 "id": "63cf05c9cb3f",
 "s": "hackernews",
@@ -17546,6 +17568,17 @@
 "lang": "en",
 "seen": 1797808215
 },
+"77c9db749494": {
+"id": "77c9db749494",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGNGMjctZ3d3bEFMbUJJa01vX2VzbmNOSExBWlo2Q1ViQUJ3ZVdpRlhXeHRMRWFkdU55V2NhVHBuQTZXWU1XNUZ2RmRDX1FQM1RzXzlLTk55alZrT1h5Y3pSUFJLeVc3UVZ6VGhoMU0wdGl1VFVaMVUwMTlxTUR3eC1XYVY3dzhoRjBaODliSUoyb1NGSHRNdWZFRWtaNk1uTUgwRXl5ZW1vTGdDME0zU0RzYlBxdWd1Q3dJUmptNDItYlgxcmg5WnBhTFdWdHM3eGI5SVFQcDVhbmJGaXJHelVCUzFTcFl4c3FRYkdxRy0zUENPeG4wYVhzVUJEWWhrNlhocC05ONIBjAJBVV95cUxQaXQzd1NJYWUzeW5FcmRrRWhXMWEwVDFUVWo1UkdURDFDVGwyU2xHcWs4VTJteGRGRXRwWEtZalJXdkY3YnRhUHdDMXBOQk9OM0tXRFp1TEVMdmJvTmU0eFFjRWd1WGtFVWMzaDFFMTRHRmhTcmhnSUE0LVJiUDhyZC1QZGVoMEpibjZfRGRwT2ZtZm5lOFpjMHlsSWVLeU1CSDhXb1ZxeW1aanBDT3BkNHlzN291YXN4d3h3Ty1HV0hCX3VoeXBEbWpRdUZybklrU1drd2YyV0tMTmluQld0ZFVkV19lSWQwMU0xTWF6cnFCclpaRXM4MEZFaWtucjBuZG5MWHE2ZFY0Yk1j?oc=5",
+"d": 1798631400,
+"to": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo",
+"so": "",
+"lang": "it",
+"seen": 1798632140,
+"ac": "robotica"
+},
 "77ed80f7ef22": {
 "id": "77ed80f7ef22",
 "s": "googleai",
@@ -17621,6 +17654,17 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "scienza"
+},
+"782e88b45adc": {
+"id": "782e88b45adc",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+"d": 1798632020,
+"to": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+"so": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do.",
+"lang": "en",
+"seen": 1798632140,
+"ac": "robotica"
 },
 "784bf6b69d39": {
 "id": "784bf6b69d39",
@@ -27058,6 +27102,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798185748
+},
+"ba4bc4068412": {
+"id": "ba4bc4068412",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KbXhTenZWSk15enAxckg0OE92cnAzTVlBcXFOc01SUnJOUVg1Zlk5OGk1WmtiRDVqWlBxUnVEMExTY2tGaHpQbDJJZWhNYVluSnRuRS1pSmRpdGkwY2R6OW9DMGdzamRzd0U3dlRZVUdWNDcwMnFOcg?oc=5",
+"d": 1798565864,
+"to": "Visual Novel & Story Game Design",
+"so": "",
+"lang": "en",
+"seen": 1798632140,
+"ac": "strumenti"
 },
 "ba6c1ebe2a92": {
 "id": "ba6c1ebe2a92",
