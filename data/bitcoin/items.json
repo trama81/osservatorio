@@ -4004,6 +4004,17 @@
 "lang": "it",
 "seen": 1798569141
 },
+"3da0bb7e039c": {
+"id": "3da0bb7e039c",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUjZsN1gtS1N6WnloZ09xRGt1aHBtaU9uRUd2X0FVMWdhM2NKWVFVdUMzdmszZHRaek1sOU9HbVQyNU9fdVJtcFdpN09UaW5tY0p4NEplT0ZZWTdyUWxrQ0ZRWC1USnRaa25SNUs1U3FaTjczbVJxQi1DbXFUUWZyM0daMm1QRy1Iel9YSWY4eVNWcW9zR3N4N2xlOUhpOHhRc1g3cGEwMkVGWko5dWxzQ0pTUmxtT2F2NG0zS0Q5cEI4WjZS?oc=5",
+"d": 1798655625,
+"to": "Bitcoin's Next Act: From ETF Access to Soveriegn and Corporate Reserves",
+"so": "",
+"lang": "en",
+"seen": 1798660941,
+"ac": "etf"
+},
 "3da5a2017817": {
 "id": "3da5a2017817",
 "s": "theblock",
@@ -8812,6 +8823,17 @@
 "so": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
 "lang": "en",
 "seen": 1797595023
+},
+"8613bfc62b8e": {
+"id": "8613bfc62b8e",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198097/bitcoin-previsioni-2027-99000/",
+"d": 1798659420,
+"to": "Bitcoin: massimo fino a 99.000$ nel 2027 secondo CryptoQuant | Fed e sicurezza definiranno il trend",
+"so": "Un anno di recupero per Bitcoin? Secondo CryptoQuant saranno Federal Reserve e rischio quantistico a fare la differenza. L'articolo Bitcoin: massimo fino a 99.000$ nel 2027 secondo CryptoQuant | Fed e sicurezza definiranno il trend proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798660941,
+"ac": "mercato"
 },
 "864b0d8314ac": {
 "id": "864b0d8314ac",

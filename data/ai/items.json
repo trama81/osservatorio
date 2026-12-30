@@ -977,6 +977,17 @@
 "lang": "it",
 "seen": 1798187539
 },
+"067a916093b3": {
+"id": "067a916093b3",
+"s": "hackernews",
+"u": "https://www.jonathanlhuang.com/llms/",
+"d": 1798648709,
+"to": "How LLMs work, an intuitive and visual guide",
+"so": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 349 Comments: 59",
+"lang": "en",
+"seen": 1798660941,
+"ac": "ricerca"
+},
 "0697d913ddab": {
 "id": "0697d913ddab",
 "s": "anthropic",
@@ -22842,6 +22853,16 @@
 "seen": 1798547564,
 "ac": "strumenti"
 },
+"99a49bbf7b20": {
+"id": "99a49bbf7b20",
+"s": "hackernews",
+"u": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+"d": 1798640109,
+"to": "'I'd like to speak to a human.' In California, that will soon be a right",
+"so": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 370 Comments: 199",
+"lang": "en",
+"seen": 1798660941
+},
 "99fbb5d44fe4": {
 "id": "99fbb5d44fe4",
 "s": "hfpapers",
@@ -33570,6 +33591,17 @@
 "lang": "en",
 "seen": 1798477368,
 "ac": "robotica"
+},
+"e05ecd6830d4": {
+"id": "e05ecd6830d4",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+"d": 1798660408,
+"to": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+"so": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
+"lang": "en",
+"seen": 1798660941,
+"ac": "societa"
 },
 "e06b1fae95a5": {
 "id": "e06b1fae95a5",
