@@ -4140,6 +4140,16 @@
 "lang": "it",
 "seen": 1797958950
 },
+"57762742dac5": {
+"id": "57762742dac5",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/nel-2026-la-capitalizzazione-di-piazza-affari-cresce-ancora-a-1.181-miliardi_018b3d66-5df2-4a61-a232-5185b8ac66b8.html",
+"d": 1798632655,
+"to": "Nel 2026 la capitalizzazione di Piazza Affari cresce ancora a 1.181 miliardi",
+"so": "Un valore pari al 51,7% del Pil italiano. Ftse Mib +14,8%",
+"lang": "it",
+"seen": 1798633945
+},
 "57823886f5ea": {
 "id": "57823886f5ea",
 "s": "quifinanza",
@@ -4525,6 +4535,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539,
+"ac": "fisco"
+},
+"60e929405164": {
+"id": "60e929405164",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwZ19rYUppZkxpZkJ2amU5b3haSHhUWHZMVEVGeG5IZ0tkSFZxZHFBN181YWdfT2lFdXBoNGdSRFkyVWVXOGxxZFl4NC11Y2lIVWwyMXpTNzI1eGUzMldVeDBVQllmSFlwTWc2czRfaw?oc=5",
+"d": 1798631822,
+"to": "Niente fisco in Gazzetta",
+"so": "",
+"lang": "it",
+"seen": 1798633945,
 "ac": "fisco"
 },
 "614cfa7c2e8b": {
@@ -7142,6 +7163,16 @@
 "lang": "it",
 "seen": 1797890539
 },
+"9452abb9cb4d": {
+"id": "9452abb9cb4d",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JRDl4d2tRa0NMaFBNTEhTZlBhM3UyV09rMnhkdnpMdWNlY05iVkhmdUNzb1hIbGFIR2xuN25lbUhnRzl5MGExeEVTbDJKcmxwUGZNcTU0OWdlX0dwbzgzR3ZGNzhhb3AzaHN3ZWFlNEdrdw?oc=5",
+"d": 1798627907,
+"to": "Comunicati Stampa",
+"so": "",
+"lang": "it",
+"seen": 1798633945
+},
 "9490e1554c3f": {
 "id": "9490e1554c3f",
 "s": "quifinanza",
@@ -8383,6 +8414,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"afae2357f663": {
+"id": "afae2357f663",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/famiglia-pinault-luca-de-meo-gode-della-nostra-fiducia_312d2497-4d88-449e-a286-5f31eb96bfaa.html",
+"d": 1798632671,
+"to": "Famiglia Pinault, 'Luca de Meo gode della nostra fiducia'",
+"so": "Un portavoce della famiglia all'Afp dopo le polemiche sul ceo di Kering",
+"lang": "it",
+"seen": 1798633945
 },
 "afed3d7fb160": {
 "id": "afed3d7fb160",
@@ -9744,6 +9785,22 @@
 "so": "",
 "lang": "it",
 "seen": 1798448543
+},
+"cbe9925ac73a": {
+"id": "cbe9925ac73a",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazNEakRmSlBHWmpYVUZSZUlwbTdDZXUtLVQ1WXJVbk8xUEI2T0EyYnlzblZaX3pyYzIzQkNEZ2pULVVRTlNIdWQ4bGRQSV90YVZZa1kwU2I4M0tId01jZHZDTGZGbHN3RUxlSkRZZ21JXzFaR3ppM094LVg5ZXNTNVNsY2FmRVRkcHUzMTBEUE1xdmh3cEc2eA?oc=5",
+"d": 1798633559,
+"to": "Cartelle di pagamento, dal 2027 rateizzazioni fino a 8 anni",
+"so": "",
+"lang": "it",
+"seen": 1798633945,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Rateizzazioni cartelle di pagamento fino a 8 anni",
+"k": "legge"
+}
 },
 "cc33d381a4ca": {
 "id": "cc33d381a4ca",

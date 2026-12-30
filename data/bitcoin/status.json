@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 69,
+  "n": 68,
   "ok": true
  },
  "btcmag": {
@@ -42,10 +42,10 @@
   "ok": true
  },
  "coindesk": {
-  "down": 1798632140,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests; HTTPError: HTTP Error 429: Too Many Requests",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 84,
+  "ok": true
  },
  "cointelegraph": {
   "down": null,
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 40,
+  "n": 42,
   "ok": true
  },
  "fidelity": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1798633945,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,

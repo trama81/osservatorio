@@ -12147,6 +12147,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"5128115ea759": {
+"id": "5128115ea759",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51090202",
+"d": 1798476260,
+"to": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+"so": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.",
+"lang": "en",
+"seen": 1798633945
+},
 "5162bbde21d8": {
 "id": "5162bbde21d8",
 "s": "hfpapers",
@@ -25184,6 +25194,16 @@
 "seen": 1798477368,
 "ac": "ricerca"
 },
+"ae13f8f54bb8": {
+"id": "ae13f8f54bb8",
+"s": "hackernews",
+"u": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+"d": 1798541659,
+"to": "Times the US military tried to shoot down the planet Venus",
+"so": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 340 Comments: 75",
+"lang": "en",
+"seen": 1798633945
+},
 "ae264f8aac17": {
 "id": "ae264f8aac17",
 "s": "ansa_tech",
@@ -28245,6 +28265,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "scienza"
+},
+"c170acbcc155": {
+"id": "c170acbcc155",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM0F3bzBMOUlDN2F6U2FYS1dnYXp1c1k2VjBlY1F1WG5vQ1BXaE44bW5VQUtEdlVRdGtlWkhkMDRJazZKNzdEV1E1Mm44MUFWUFVLdG5VYjlMTnpMS3NUVGFER3BMRGtPRWw5MF8wSG95cUxjbkJ0TWMyUTRlTnZ6c1Z5X3p6V3V2TXVjMjJiQVlEOXgwbDU1TzlHVUF2cmRZN3p5OWNxelZVeE5zWkM4eC0wUGJobktGbkV0ZWVEc0hrdXBuNzBZX01sbHRxWG81TzB3R0NJN2Z0UDRnQ1NSMTZB0gHnAUFVX3lxTE41Rk5Jd0MzbUlTMjV5YXJBbjZnQW9VTm45UUxUQTd2RlB1bG00VFByMjlTRTg5N1N1LVYyc0Nwek52Q1NUZ0tQeHZCM2wxREt6bTlNODUwOVFfTU5MakpPZjZiN0tPS3daYWlaUnh2ckRKdDVYcm9vZ1ZkRXZVVEkxSUF0WUZSVTFmMVEzWUwwQjFWdjZxd0dpUV9JT2dmOW9RYmNfRmF4V2xLWE5pT3ZZZE5NckFjYkFfS2V2SFI1N25sTUdDTnNxeGZoQnBSaTRsR0xzM3JrVEhLd3p1VHF6Z083dFJwcw?oc=5",
+"d": 1798632420,
+"to": "Aggravi, nel 2027 Consiglio Valle potenzierà utilizzo IA",
+"so": "",
+"lang": "it",
+"seen": 1798633945,
+"ac": "societa"
 },
 "c17a49148f65": {
 "id": "c17a49148f65",
@@ -32536,6 +32567,16 @@
 "lang": "it",
 "seen": 1798119139
 },
+"df7026811b59": {
+"id": "df7026811b59",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRE01djc5YUlZYlMtdkU0T1RoS3QyQ1A3WWFGTEJHRzBXS2NKV0h4NTJQSUU5T2toSlFUcjZMS1RHeno4cUVVd1FzOTBLLVFENzF3M2NTbldMODRIQmwySmhSam1jbC0wbWxUX3VrbWVCSk9uUF9nWW1RMXIwdjJCbDdYTEFJMlVGTnIyMGtGQWRGQy1VV29ZQkhmQkJOLTZOTVQtemI2Zm9wX2VmMUFKcjQ5Tl9tVFRwVHVF?oc=5",
+"d": 1798628198,
+"to": "UniCredit, Cash Collect su indici USA, Asia e banche: premio dell’1,22% al mese",
+"so": "",
+"lang": "it",
+"seen": 1798633945
+},
 "df8609354b33": {
 "id": "df8609354b33",
 "s": "hackernews",
@@ -33645,6 +33686,16 @@
 "lang": "en",
 "seen": 1798466544,
 "ac": "modelli"
+},
+"e7970d33c14e": {
+"id": "e7970d33c14e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81UEE5c25XZ1lzTjNzVFV4QXg4SFZYTUJ3TExGQk90eHg3RThSMXVYSTBhS0JBNnBwSm82azduaEtQZHVxX3NZNEJSZUh2VzA?oc=5",
+"d": 1798616453,
+"to": "foto del giorno",
+"so": "",
+"lang": "it",
+"seen": 1798633945
 },
 "e7a88b737b96": {
 "id": "e7a88b737b96",
