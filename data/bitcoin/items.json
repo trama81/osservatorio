@@ -1521,6 +1521,16 @@
 "seen": 1797865347,
 "ac": "mercato"
 },
+"1967b9e17429": {
+"id": "1967b9e17429",
+"s": "theblock",
+"u": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+"d": 1798652100,
+"to": "The Trillion-Dollar Haircut",
+"so": "",
+"lang": "en",
+"seen": 1798653744
+},
 "199b89d492cf": {
 "id": "199b89d492cf",
 "s": "cftc",
@@ -1604,6 +1614,17 @@
 "lang": "en",
 "seen": 1798560150,
 "ac": "mercato"
+},
+"1af7f7fa5598": {
+"id": "1af7f7fa5598",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/a-census-for-home-mining/4106",
+"d": 1798653048,
+"to": "A census for home mining",
+"so": "workin on a small protocol for collecting home mining metrics the goal for this is to give some insight into home bitcoin mining adoption, both in total hashrate and software/protocol adoption clients (which can be either individual pool installs, or a single tool scraping up to 3 pools) scrape the pool name, version, total hashrate,…",
+"lang": "en",
+"seen": 1798653744,
+"ac": "mining"
 },
 "1b0a9848ed03": {
 "id": "1b0a9848ed03",
@@ -4908,6 +4929,16 @@
 "lang": "en",
 "seen": 1797861738,
 "ac": "etf"
+},
+"4b3d7c72dae0": {
+"id": "4b3d7c72dae0",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZcnZKUmllUHhvZkZnMWNjUVRGNFlKamxlVi1PSl9HNHktS3dBWm82Z1JOLURJRDFrOEFOa21LNXcyVW1IaWxoS0s4cEo5dTVHR2Fra3U1aFo1Tjd6VlBtYkpVUVM?oc=5",
+"d": 1798648260,
+"to": "Latest Princess Cruises news",
+"so": "",
+"lang": "en",
+"seen": 1798653744
 },
 "4b4996608116": {
 "id": "4b4996608116",
@@ -8976,6 +9007,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"89850f3e96b2": {
+"id": "89850f3e96b2",
+"s": "decrypt",
+"u": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+"d": 1798652792,
+"to": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+"so": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+"lang": "en",
+"seen": 1798653744
 },
 "89a98929f6c8": {
 "id": "89a98929f6c8",
@@ -15457,6 +15498,16 @@
 "lang": "en",
 "seen": 1797625938,
 "ac": "sicurezza"
+},
+"eb4052e39889": {
+"id": "eb4052e39889",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
+"d": 1798653606,
+"to": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
+"so": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798653744
 },
 "eb475e3a3eda": {
 "id": "eb475e3a3eda",
