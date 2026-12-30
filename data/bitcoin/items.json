@@ -3913,6 +3913,16 @@
 "lang": "en",
 "seen": 1797870742
 },
+"3d225b8a238f": {
+"id": "3d225b8a238f",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+"d": 1798645248,
+"to": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+"so": "",
+"lang": "en",
+"seen": 1798646545
+},
 "3d3ec0805bcd": {
 "id": "3d3ec0805bcd",
 "s": "criptovaluta",
@@ -7654,6 +7664,17 @@
 "seen": 1797780746,
 "ac": "adozione"
 },
+"781c2090f871": {
+"id": "781c2090f871",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+"d": 1798646451,
+"to": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
+"so": "On six of seven release days, Bitcoin traded in a wider range in the two hours before publication than in the two hours afterward. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798646545,
+"ac": "macro"
+},
 "7829509fb294": {
 "id": "7829509fb294",
 "s": "thn",
@@ -8719,6 +8740,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"88041659ff8a": {
+"id": "88041659ff8a",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+"d": 1798643938,
+"to": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+"so": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+"lang": "en",
+"seen": 1798646545
 },
 "88156349021b": {
 "id": "88156349021b",
@@ -13592,6 +13623,16 @@
 "lang": "en",
 "seen": 1798486341,
 "ac": "etf"
+},
+"d134f9abde12": {
+"id": "d134f9abde12",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+"d": 1798643246,
+"to": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+"so": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+"lang": "en",
+"seen": 1798646545
 },
 "d15f0c86619b": {
 "id": "d15f0c86619b",

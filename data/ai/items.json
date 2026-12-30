@@ -2144,6 +2144,16 @@
 "lang": "it",
 "seen": 1798471946
 },
+"0ea097af664a": {
+"id": "0ea097af664a",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkRmNWwyWTdBTkF1S2l5aW55cHR4TXZpc1RqcS1BY2h3MGc4OXJLdmNPWnZ5WllGY1BYNkU4WDdZQ3ozYzlVV0k3X0JYaFh2UnFBdmI0MTI2ZWFGS3ZrTUVmT2xhdF9wYWkzYUJkQUdrTno5TmZ1VVZlQklvUDlqcEw4bjA?oc=5",
+"d": 1796284800,
+"to": "Cryptographic agility: part of your PQC migration",
+"so": "",
+"lang": "en",
+"seen": 1798646545
+},
 "0ea4c7ed54a2": {
 "id": "0ea4c7ed54a2",
 "s": "anthropic",
@@ -10911,6 +10921,16 @@
 "lang": "en",
 "seen": 1797625938
 },
+"4815edd4aa43": {
+"id": "4815edd4aa43",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWVBld2lGa2xnQ1pWci11NmFZdFgtanRpNzBpYTJrbU5QZHZmbGVLelVJMFRzQ2R3V2dDb0tCZUhaR3FqazBVSmVIdGZmY0FyV2E1Wl9XaXBQY1J5SDd2RlVPb0haNjF6cXhPYUFjbVF6T0xPMmVNbGxwOVF1SklGajNQbUU5TFFDMzBsZUtrblNnVHJUVXFsVGh0aDhXblU?oc=5",
+"d": 1797408000,
+"to": "Supporting the UK through the migration to post-quantum cryptography",
+"so": "",
+"lang": "en",
+"seen": 1798646545
+},
 "483bd3d7255d": {
 "id": "483bd3d7255d",
 "s": "simonw",
@@ -11119,6 +11139,17 @@
 "lang": "en",
 "seen": 1797769943,
 "ac": "ricerca"
+},
+"495da5c6454a": {
+"id": "495da5c6454a",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+"d": 1798646425,
+"to": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+"so": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerence of hard times is waning In December 2025, the pollsters More in Common asked the British public to make predictions on 14 issues for the year ahead . They (or is that we?) were right about almost everything.",
+"lang": "en",
+"seen": 1798646545,
+"ac": "societa"
 },
 "496874f662ed": {
 "id": "496874f662ed",
@@ -13481,6 +13512,16 @@
 "seen": 1797598845,
 "ac": "modelli"
 },
+"593077df2b01": {
+"id": "593077df2b01",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlBVSXhYUmJMZ0t6NnFxTHFidlNXLUc1eVhrc2Z2RjY3WDlCclh5RmNKMm92bEVDX3FaNHlLbC1wZV9PS0s2WFF2X0hSdWtZZ3hDd2xhLWgzMkMydnhOaEtSRlpoOUs2ZXNvcXFpaWJoYWNHS2hYblVQSTh4b2JzR25qV1pmOUNKZVlGb2YwRnZMdXVoT19VQlFfbHY0czcyb1RzZ2FVeU5ObkxicVVxT3JmUQ?oc=5",
+"d": 1798645440,
+"to": "Greek PM bans ministers from testifying in spyware case",
+"so": "",
+"lang": "en",
+"seen": 1798646545
+},
 "5939f307ddab": {
 "id": "5939f307ddab",
 "s": "anthropic",
@@ -14863,6 +14904,16 @@
 "lang": "en",
 "seen": 1798632140,
 "ac": "bio"
+},
+"63a906fef5aa": {
+"id": "63a906fef5aa",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZ2RzVQdUlIX200TzRUdGxOY2xDT3d5TTZab2FtNkZGdHVRRXdCc3ZKV19kdVd0YWVKX1lFa2VIZ2tGRjVkZUhHNlphVE5YZ2d0c3JtOGdManN0OU9mcnBGUXBOTy1ReGp2c2thRlBWZjVIaG9WQV9qYkJfSjFPVVFOeTlMVzctTjVDQzhJcnFJSTZOVV9aZGZyOXVaQQ?oc=5",
+"d": 1796198400,
+"to": "NCSC advises urgent action on migration to post-quantum cryptography",
+"so": "",
+"lang": "en",
+"seen": 1798646545
 },
 "63cf05c9cb3f": {
 "id": "63cf05c9cb3f",
@@ -30343,6 +30394,17 @@
 "lang": "it",
 "seen": 1798369346
 },
+"cc6093735216": {
+"id": "cc6093735216",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+"d": 1798646426,
+"to": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+"so": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence.",
+"lang": "en",
+"seen": 1798646545,
+"ac": "societa"
+},
 "cc67f7232719": {
 "id": "cc67f7232719",
 "s": "hfpapers",
@@ -32008,6 +32070,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797924744
+},
+"d790ec403df2": {
+"id": "d790ec403df2",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+"d": 1798644420,
+"to": "How to get the AI pop-ups in your Google Docs to go away",
+"so": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+"lang": "en",
+"seen": 1798646545,
+"ac": "prodotti"
 },
 "d796101a6526": {
 "id": "d796101a6526",
