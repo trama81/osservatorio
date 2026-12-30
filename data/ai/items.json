@@ -7891,6 +7891,16 @@
 "seen": 1798561943,
 "ac": "strumenti"
 },
+"368b2de3b524": {
+"id": "368b2de3b524",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WLXRtbU93Zl9wb1k0N0VibDAwWXJPWHRSZTc4d2RSclljaXBLNHFTZ1hiU3FIY09LRFNvY0RFeW96XzFoUGlySHFHUUVWWFlidUNtdGhxcGZWMmsyZTRhaw?oc=5",
+"d": 1796141205,
+"to": "Will Maddox",
+"so": "",
+"lang": "en",
+"seen": 1798608747
+},
 "3690007a0499": {
 "id": "3690007a0499",
 "s": "hfpapers",
@@ -15711,6 +15721,17 @@
 "seen": 1797624143,
 "ac": "strumenti"
 },
+"6dab8ca117ad": {
+"id": "6dab8ca117ad",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53X25DaHZyMkhIaTVLZ3hPX1Z2ZzU3emZ5YkNDWWE0czY5QTBaMExSRkRULXhmTE01WTRzWUZJRzRwbmcyWFZpXzF4NUdLczRBMmotY1QyMDdPUQ?oc=5",
+"d": 1798358400,
+"to": "/call Me",
+"so": "",
+"lang": "en",
+"seen": 1798608747,
+"ac": "prodotti"
+},
 "6dc2232323cd": {
 "id": "6dc2232323cd",
 "s": "anthropic",
@@ -21950,6 +21971,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798039943
+},
+"9bd000e76e81": {
+"id": "9bd000e76e81",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVF94SXBuTk05c254TncwTkszcy1tRm5uSFQzdEItZWVxUVFhVktXOC15ckg0TGE3b0dreVZ4ajJZOUFmNmduenJrbnZlaXQ2dUJOZy1MSFVEX0VHcF9mdE51ckJ4SVlPMnVOLWFZb20yeGZEV0R3RnRLZDlPUDEwbndaRnNUWk1zTXUxZE8zY1dNTTA?oc=5",
+"d": 1798608600,
+"to": "The political cost of rising prices",
+"so": "",
+"lang": "en",
+"seen": 1798608747
 },
 "9be47aa4915d": {
 "id": "9be47aa4915d",

@@ -780,6 +780,16 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"0def7276f830": {
+"id": "0def7276f830",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"d": 1798607925,
+"to": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+"so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+"lang": "en",
+"seen": 1798608747
+},
 "0df7cafacbfd": {
 "id": "0df7cafacbfd",
 "s": "criptovaluta",
@@ -4411,6 +4421,16 @@
 "lang": "en",
 "seen": 1797613342,
 "ac": "sicurezza"
+},
+"472c51c26819": {
+"id": "472c51c26819",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVhqcUJNR1g2RGpwVjJjQ3VTb2U0MzZMS2RwWkxJZkExM1RTcmlSd0FDLWFfdE9LY3FNV3Nla0lIdGczZVRZWGEtc1JOclJxVFNSbU0yYktFS2h6ZHlTOTZIUTA4bF9xaEpjMWwzcmFuTWhBSlRQZUxsbHp1SVhvZkdwRjI1WG94LUJKMXN1WGRiZVZqeTRSVG5rNHFJM2t1blVxYjkwOHhaSl9XWVV4VHZta1U5S1lLeEFYcA?oc=5",
+"d": 1798607077,
+"to": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+"so": "",
+"lang": "en",
+"seen": 1798608747
 },
 "475829c2ec2d": {
 "id": "475829c2ec2d",
