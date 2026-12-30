@@ -3135,6 +3135,16 @@
 "seen": 1797975146,
 "ac": "sicurezza"
 },
+"2ea6a348fa27": {
+"id": "2ea6a348fa27",
+"s": "decrypt",
+"u": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+"d": 1798664212,
+"to": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+"so": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+"lang": "en",
+"seen": 1798664540
+},
 "2ee3530b4aac": {
 "id": "2ee3530b4aac",
 "s": "theblock",
@@ -9583,6 +9593,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"91d339a5ee4e": {
+"id": "91d339a5ee4e",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/waystone-updates/4108",
+"d": 1798663295,
+"to": "Waystone Updates",
+"so": "We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it. We previously proposed a new output type that both avoided relying on standalone secp256k1 while introducing more conservative cryptographic schemes.",
+"lang": "en",
+"seen": 1798664540,
+"ac": "protocollo"
+},
 "91f1b1ab9f72": {
 "id": "91f1b1ab9f72",
 "s": "criptovaluta",
@@ -11602,6 +11623,17 @@
 "so": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.",
 "lang": "en",
 "seen": 1797964344
+},
+"b02103046c98": {
+"id": "b02103046c98",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/azVSUKIJyKJJKtTY@console/",
+"d": 1798657369,
+"to": "Hashed-Bitmap Hybrid Public Keys for Tapscript",
+"so": "Hey devs, I write to propose an alternative hybrid key design for combining signing schemes under tapscript (or tapscript-like) scripts.",
+"lang": "en",
+"seen": 1798664540,
+"ac": "protocollo"
 },
 "b05f539cb8f1": {
 "id": "b05f539cb8f1",

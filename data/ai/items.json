@@ -6856,17 +6856,6 @@
 "seen": 1797841939,
 "ac": "societa"
 },
-"2c22c277e804": {
-"id": "2c22c277e804",
-"s": "mitnews",
-"u": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-"d": 1796072400,
-"to": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-"so": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
-},
 "2c37b716f752": {
 "id": "2c37b716f752",
 "s": "hfpapers",
@@ -7278,6 +7267,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798201939
+},
+"2ee80582a7db": {
+"id": "2ee80582a7db",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KU0ptd25YbVlOcV93YkFUYkY4aEJmanFPOENMeXZzVFEzYlJBbEpzYVZBQVowUVNwTm1JSEN6alBfcVYxMk1fdFJYNGE2QUFESmpIYUpxYXhwWlgxU1E3WDZZZ0JBb2RYLWRPa2tyNU9hZVBTdFNXTUNjZGZSRGc?oc=5",
+"d": 1798663006,
+"to": "Crusoe's hiring spree points to IPO preparations",
+"so": "",
+"lang": "en",
+"seen": 1798664540
 },
 "2eed8e71808d": {
 "id": "2eed8e71808d",
@@ -16913,6 +16912,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"6f4ba9489faf": {
+"id": "6f4ba9489faf",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abTZxN0ZvWXVFcV80dzRwTmZmb1NxVTE2YTVXallmSW5USU11R1I5bGdPc29WcjdFQk1sdWJlbmo1NHZGT180WkJaOTREaXE1am5HUURhNFYwQWVYUnZBRHZ5UHIyd01XclZFWXZQVDlXMEhVb0hCdVB0WWg?oc=5",
+"d": 1798644859,
+"to": "Trump and Putin discuss final steps of fragile holiday truce",
+"so": "",
+"lang": "en",
+"seen": 1798664540
 },
 "6f638fed033b": {
 "id": "6f638fed033b",

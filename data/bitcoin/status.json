@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 74,
+  "n": 73,
   "ok": true
  },
  "btcmag": {
@@ -86,7 +86,7 @@
  "decrypt": {
   "down": null,
   "err": null,
-  "n": 34,
+  "n": 33,
   "ok": true
  },
  "delving": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 40,
+  "n": 38,
   "ok": true
  },
  "fidelity": {
