@@ -4839,6 +4839,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"20a45cdbe61a": {
+"id": "20a45cdbe61a",
+"s": "hackernews",
+"u": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+"d": 1798554890,
+"to": "1700 rave tapes uploaded to the Internet Archive",
+"so": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 387 Comments: 125",
+"lang": "en",
+"seen": 1798601560
+},
 "20a91abe9147": {
 "id": "20a91abe9147",
 "s": "anthropic",
@@ -11734,6 +11744,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"502f9f28b75b": {
+"id": "502f9f28b75b",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40eVV3YnNxX1lSYnl1RkxNQzFLblNqYjI0WjJ6TlFTcmxoZ2JJSnJBekF5U0FwOVlLVHNhS1NlLVNuMzdTdXJLbi1yQ0xPWnRGZndBY21rUl90RkZNbU81UGNZVzY2Sm8?oc=5",
+"d": 1798597374,
+"to": "Events – Page 50",
+"so": "",
+"lang": "en",
+"seen": 1798601560
 },
 "5030f056451f": {
 "id": "5030f056451f",
@@ -22962,6 +22982,16 @@
 "seen": 1798479143,
 "ac": "business"
 },
+"a281e52f8ff2": {
+"id": "a281e52f8ff2",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSzllM0ZKcWZfVktWaUhaMUZCV2hFVXc0T2lpUFAtOGtnYzh1MWtJY1pBb3Z0NV9lMlozWTBRYXRLZzBVOF9QMlJWTHZkWi1BSXplREU0cmprTUdFNk16eGMtNHgtN0tSZ3p2TWsyZnRLT2dXMnlXLU5GdFY0U2ZuTGN2VzlfVHk3elRhMkk5Z3VMUQ?oc=5",
+"d": 1798599600,
+"to": "10 charts that explain Europe’s 2026 — and what comes next",
+"so": "",
+"lang": "en",
+"seen": 1798601560
+},
 "a2887dea399d": {
 "id": "a2887dea399d",
 "s": "ansa_tech",
@@ -31725,6 +31755,16 @@
 "lang": "en",
 "seen": 1798309942
 },
+"e03b4a8eaa31": {
+"id": "e03b4a8eaa31",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YdnJCdGNaRzlSNkJCaktBd2xvZ0VUcnhwVkhxVWhpQkZOVFRrZWVBSXJtd1UxdzlSM0J1dEY3YmdzSWc5bDhHeUNqWGpjcjctUTFIT0ZEVzBULWYybXhmR2R0aWNQZDBZMjgtamVpRWUzek5CUU03ZQ?oc=5",
+"d": 1798599600,
+"to": "POLITICO London Playbook awards 2026",
+"so": "",
+"lang": "en",
+"seen": 1798601560
+},
 "e0460bc33e6d": {
 "id": "e0460bc33e6d",
 "s": "hfpapers",
@@ -34240,6 +34280,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"f26ba77aff5c": {
+"id": "f26ba77aff5c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFJfRjd4TWN3Sjl4LW16Wm9va2xpa1EzaEVzRWduU21qTTVZRFpIV2hNNF9zSEhvSnFvUUtUTDFRY25CY1hvZVBwdXNGZEY2NWZIYTlwaVhGS29ON21hN3VoY0Y5NWxwR1dGQ0VSczJpR0dMenVhRGdGN2lVbDBGeVBWYnFlWHZSLTRVLTZiellBMGp6Qi1iLWhkaw?oc=5",
+"d": 1798569110,
+"to": "Plugins: Encode your team's expertise · Introduction to Claude Cowork",
+"so": "",
+"lang": "en",
+"seen": 1798601560,
+"ac": "strumenti"
+},
 "f281c62544e8": {
 "id": "f281c62544e8",
 "s": "ansa_tech",
@@ -36259,6 +36310,16 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "ricerca"
+},
+"ff5c653486c2": {
+"id": "ff5c653486c2",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkJxTmtqeUo5YldrZVFQUEtFbTJ2MmxSV3k1Wlo1Ujk0MjNnblBqUlhrOEx3TjViRE1iT3g1bkxpSzVUWWJQdFV3TVQyQkpIbXJTbDZXMks5U0gyUnctaS0yeWhGakhHSEtkdlhhMVFySGc2dEl1dHJHN2pnaldsMnRCa3ZKRldHTWJDQkM2Skk4aXZRckg3LXhKZmI?oc=5",
+"d": 1798599600,
+"to": "The blockbuster POLITICO quiz of the year",
+"so": "",
+"lang": "en",
+"seen": 1798601560
 },
 "ff62d7704d19": {
 "id": "ff62d7704d19",

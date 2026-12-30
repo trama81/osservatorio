@@ -53,6 +53,16 @@
 "seen": 1797593707,
 "ac": "policy"
 },
+"00f96adf4335": {
+"id": "00f96adf4335",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+"d": 1798598322,
+"to": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+"so": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.",
+"lang": "en",
+"seen": 1798601560
+},
 "018dffd95b3e": {
 "id": "018dffd95b3e",
 "s": "decrypt",
@@ -14297,6 +14307,17 @@
 "so": "I’ve set out to analyze the SHRINCS-with-fixed-key + ECC-with-HD-keys combination, from the perspective of HD features and PQ safety. Assumptions: The outputs are based on P2MR, with two distinct spending leaves (one for SHRINCS, one for ECC), according to the current “Waystone” proposal [1].",
 "lang": "en",
 "seen": 1797838367,
+"ac": "protocollo"
+},
+"e2a6e4c58d32": {
+"id": "e2a6e4c58d32",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
+"d": 1798600235,
+"to": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+"so": "Aave Tracker showed the Ethereum Core market could take about 60,000 more LINK, shared by new depositors and existing borrowers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798601560,
 "ac": "protocollo"
 },
 "e2f5b0c8406b": {
