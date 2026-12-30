@@ -190,6 +190,17 @@
 "lang": "it",
 "seen": 1798371141
 },
+"011d6b7b313c": {
+"id": "011d6b7b313c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45942",
+"d": 1798520110,
+"to": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+"so": "An LLM-based safety guardrail can recognize risk in its intermediate layers yet make the wrong final decision. We call this late-layer decision instability and distinguish two forms. Later layers may overturn a correct judgment and sustain that reversal through the final layer, or they may amplify an existing error.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "sicurezza"
+},
 "01200c016a63": {
 "id": "01200c016a63",
 "s": "hfpapers",
@@ -1564,6 +1575,17 @@
 "seen": 1797769943,
 "ac": "ricerca"
 },
+"0b1c8d7b9882": {
+"id": "0b1c8d7b9882",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45877",
+"d": 1798516358,
+"to": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+"so": "Multimodal machine learning combines information from different sources to make predictions. In many scientific applications such as PDE solving, the inputs are functions that may differ in both domain dimension and smoothness and jointly determine an output function, this system is formulated as the multi-input multi-operator learning…",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "0b68b6b70e0a": {
 "id": "0b68b6b70e0a",
 "s": "ilpost",
@@ -2531,6 +2553,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798207344
+},
+"117dfdf0a2e4": {
+"id": "117dfdf0a2e4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46279",
+"d": 1798536416,
+"to": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+"so": "Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that LLM agents increase co-starting.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "business"
 },
 "1186b306659f": {
 "id": "1186b306659f",
@@ -4397,6 +4430,17 @@
 "lang": "it",
 "seen": 1797967945
 },
+"1d78c46904b3": {
+"id": "1d78c46904b3",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47041",
+"d": 1798566629,
+"to": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+"so": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "1db3c98e1f37": {
 "id": "1db3c98e1f37",
 "s": "anthropic",
@@ -4449,6 +4493,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798515139
+},
+"1df640a7243f": {
+"id": "1df640a7243f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46864",
+"d": 1798560470,
+"to": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
+"so": "Predicting errors before a language model generates an answer could help determine when to retrieve supporting evidence or defer a response. We introduce Before Words, a probe that estimates the risk of an incorrect answer from a single forward pass over the prompt.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "1dfcfc69a695": {
 "id": "1dfcfc69a695",
@@ -4712,6 +4767,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1fcb9a0b0d17": {
+"id": "1fcb9a0b0d17",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORGd1aEY0b3NIaWs3STEwMmFha2thQnd6Nk5CUG9QaDlyOHFzZHBQS2tlczhtSlJnRXlmTUpYS00yZ1NoeWhUZDFLMzN3MkxsekZpZ041VkR2dW5xWjN1ZkhvejQ5MXdXMElJRkdpLU5ndVJVVGlRd3pLWW52VUhOREdxUk5qaHNjN2dfZ1F1aDFEc0dtRk1EVll1elZWNC1aelEzczZwVWYwR29XZHhxRkkyaFlmX2djTjB4aU40R29BcExCWmRhSGRjWWNhTGdNUnlWNjB5NGUzWktKM2loYUQtR2E3dHh0RExQMmRHU3ROTUNzUGc?oc=5",
+"d": 1798632540,
+"to": "La Pennicanza eccezionalmente su Rai1 il 10 gennaio, in seconda serata",
+"so": "",
+"lang": "it",
+"seen": 1798642940
 },
 "1fced00feecb": {
 "id": "1fced00feecb",
@@ -5547,6 +5612,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"24a5e931ff1b": {
+"id": "24a5e931ff1b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46492",
+"d": 1798546865,
+"to": "When Faster Tokens Slow Down Reasoning: Exact-Decode Early Stopping Beyond Per-Token Approximation",
+"so": "Approximate inference methods such as sparse attention and quantization accelerate single decoding steps, yet often make reasoning models write longer chains until derivations hit token limits and lose accuracy.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "24ac96df4d63": {
 "id": "24ac96df4d63",
 "s": "hfpapers",
@@ -5729,6 +5805,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "policy"
+},
+"25bc33204e07": {
+"id": "25bc33204e07",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WWDhmMTFXR3pqbWNNaGtPeHp5WDZxS3BfLUtPNjJHTDBhRnBidTJmTDRraTNJcFkwcDZWaW9keENtNmVoOXBxdktTYTd0WGl1S1VUNXZZVzR3VGQwV0FJai1uZVlmb1N0YWxRZzU4WlQ5UUFB?oc=5",
+"d": 1797659222,
+"to": "Senior Digital Skills Class",
+"so": "",
+"lang": "en",
+"seen": 1798642940,
+"ac": "societa"
 },
 "25c88f365dd9": {
 "id": "25c88f365dd9",
@@ -6072,6 +6159,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798365741
+},
+"2776825a4fa9": {
+"id": "2776825a4fa9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45743",
+"d": 1798507529,
+"to": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+"so": "Operator learning has experienced a shift toward attention-based architectures. This trend has more recently extended to physics-informed operator learning, where stacked multi-head cross-attention blocks add considerable computational cost relative to the foundational PI-DeepONet. We ask whether this complexity is necessary.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "scienza"
 },
 "278882d176a5": {
 "id": "278882d176a5",
@@ -6537,6 +6635,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"2accba81f39f": {
+"id": "2accba81f39f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47157",
+"d": 1798570089,
+"to": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+"so": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "bio"
+},
 "2af7dc19a5a3": {
 "id": "2af7dc19a5a3",
 "s": "axios",
@@ -6825,6 +6934,17 @@
 "seen": 1798009340,
 "ac": "altro"
 },
+"2d0b93ab73d7": {
+"id": "2d0b93ab73d7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45908",
+"d": 1798518286,
+"to": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+"so": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "2d1679adeeab": {
 "id": "2d1679adeeab",
 "s": "ilpost",
@@ -6983,6 +7103,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797687139
+},
+"2de3272dbff0": {
+"id": "2de3272dbff0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46493",
+"d": 1798546954,
+"to": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
+"so": "Looped language models scale effective depth and latent reasoning by reusing shared Transformer blocks, but sequential per-token recurrence severely bottlenecks autoregressive decoding.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "2de453456e5c": {
 "id": "2de453456e5c",
@@ -7409,6 +7540,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "business"
+},
+"315e79762924": {
+"id": "315e79762924",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46445",
+"d": 1798544946,
+"to": "AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering",
+"so": "Extracting alpha mattes is a common task in anime production and editing. Existing methods typically estimate alpha directly using large networks, overlooking the distinctive structure of anime mattes.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "media"
 },
 "316265e313d8": {
 "id": "316265e313d8",
@@ -8362,6 +8504,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798275738
+},
+"38cac4cc59eb": {
+"id": "38cac4cc59eb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45785",
+"d": 1798510704,
+"to": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+"so": "Local inference depends on quantisation: a standard laptop with 24 GB memory can hold a 27B model at 4-5 bits per weight, but not at full precision. Every quantised model deviates from the original, and in agentic use cases these deviations compound over many steps.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "39069558a760": {
 "id": "39069558a760",
@@ -10049,6 +10202,17 @@
 "k": "rilascio"
 }
 },
+"43f9833fb9f5": {
+"id": "43f9833fb9f5",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45884",
+"d": 1798517112,
+"to": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+"so": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "robotica"
+},
 "440debe42459": {
 "id": "440debe42459",
 "s": "ansa_tech",
@@ -10458,6 +10622,17 @@
 "so": "Urban aerial multi-view stereo (MVS) requires coherent reconstruction of large planar surfaces while preserving fine geometric details in complex regions. However, weakly textured roofs provide limited evidence for pixel-wise matching, while indiscriminate use of planar constraints may oversmooth boundaries and non-planar details.",
 "lang": "en",
 "seen": 1798027342,
+"ac": "ricerca"
+},
+"467a96c429c5": {
+"id": "467a96c429c5",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46850",
+"d": 1798560022,
+"to": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+"so": "Evolutionary search guided by verifiers can discover solutions to complex problems where standard sampling fails, but its benefits are typically transient and confined to inference-time execution on individual instances.",
+"lang": "en",
+"seen": 1798642940,
 "ac": "ricerca"
 },
 "467bbcd8f35e": {
@@ -12716,6 +12891,17 @@
 "lang": "it",
 "seen": 1798394553
 },
+"555b591c118e": {
+"id": "555b591c118e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46216",
+"d": 1798533910,
+"to": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
+"so": "Structured diagrams such as UML sequence diagrams are a key medium for representing process logic in technical and telecom documentation, with diagram retrieval from large corpora a recurring industrial task.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "5568840391b0": {
 "id": "5568840391b0",
 "s": "deepmind",
@@ -13495,6 +13681,17 @@
 "lang": "en",
 "seen": 1797603434,
 "ac": "ricerca"
+},
+"5a4e37391d24": {
+"id": "5a4e37391d24",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47029",
+"d": 1798566353,
+"to": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+"so": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "sicurezza"
 },
 "5a6d7a9600e9": {
 "id": "5a6d7a9600e9",
@@ -15243,6 +15440,17 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"6855fb9dd8bf": {
+"id": "6855fb9dd8bf",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47085",
+"d": 1798567786,
+"to": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+"so": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "6869c3e02f14": {
 "id": "6869c3e02f14",
 "s": "axios",
@@ -15253,6 +15461,17 @@
 "lang": "en",
 "seen": 1797872540,
 "ac": "societa"
+},
+"686bfc5237c4": {
+"id": "686bfc5237c4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46910",
+"d": 1798562318,
+"to": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+"so": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL).",
+"lang": "en",
+"seen": 1798642940,
+"ac": "robotica"
 },
 "688587380c4d": {
 "id": "688587380c4d",
@@ -15673,6 +15892,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"6b06d1b374b6": {
+"id": "6b06d1b374b6",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46056",
+"d": 1798527062,
+"to": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+"so": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "robotica"
+},
 "6b254b74d437": {
 "id": "6b254b74d437",
 "s": "politico",
@@ -15980,6 +16210,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798399950
+},
+"6d1ac3ac1e7f": {
+"id": "6d1ac3ac1e7f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45726",
+"d": 1798506215,
+"to": "Leveraging Large Multimodal Models for Road Safety Assessment: Data Mining and Risk Profiling Using Street-Level Imagery",
+"so": "Proactive road safety management is constrained by reliance on historical crash data, which lacks the granular environmental detail needed for pre-emptive risk assessment.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "scienza"
 },
 "6d20bda6020e": {
 "id": "6d20bda6020e",
@@ -19390,6 +19631,17 @@
 "lang": "it",
 "seen": 1798531354
 },
+"8309207b3dd7": {
+"id": "8309207b3dd7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46077",
+"d": 1798527767,
+"to": "Landsat-LeJEPA: Temporal Generalization for Historical Land Cover Mapping with Contemporary Reference Data",
+"so": "If models trained on contemporary data can be applied to the past, four decades of Landsat imagery could enable mapping of variables lacking historical reference data.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "scienza"
+},
 "830bdf2dc004": {
 "id": "830bdf2dc004",
 "s": "ilpost",
@@ -22317,6 +22569,17 @@
 "lang": "it",
 "seen": 1798306337
 },
+"992a153036cc": {
+"id": "992a153036cc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46507",
+"d": 1798547801,
+"to": "OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing",
+"so": "Aesthetic procedure previews and portrait retouching call for edits, such as narrowing the nose or advancing the chin, that move a facial contour by only a few pixels.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "media"
+},
 "996a2b0ffaad": {
 "id": "996a2b0ffaad",
 "s": "openai",
@@ -23077,6 +23340,17 @@
 "lang": "it",
 "seen": 1797933740,
 "ac": "business"
+},
+"9ecd7ca1fc81": {
+"id": "9ecd7ca1fc81",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46587",
+"d": 1798550900,
+"to": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+"so": "Before a medical visit, a patient asks an AI assistant, \"What could this be, and can it wait?\" Both answers may hinge on a symptom the patient mentions only if asked. Scoring advice alone cannot distinguish better questioning from better use of the same facts. It gives little guidance on which questions to reward.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "bio"
 },
 "9edb39ee42ea": {
 "id": "9edb39ee42ea",
@@ -23946,6 +24220,17 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"a41eeca7acf7": {
+"id": "a41eeca7acf7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46332",
+"d": 1798539244,
+"to": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
+"so": "End-to-end spoken language models have demonstrated significant advances in speech understanding and generation. However, Gulf Arabic dialects remain underrepresented in existing research.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "a41f538b7eca": {
 "id": "a41f538b7eca",
 "s": "epoch",
@@ -24146,6 +24431,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798480942
+},
+"a5e0afe831e7": {
+"id": "a5e0afe831e7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46228",
+"d": 1798534407,
+"to": "Forecast: Today's Query Is Tomorrow's Key",
+"so": "Delta-rule recurrent language models update a fixed-size memory matrix using the residual between a target and the value retrieved at a write key.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "a6001367cfe0": {
 "id": "a6001367cfe0",
@@ -25288,6 +25584,17 @@
 "seen": 1797890539,
 "ac": "policy"
 },
+"ae2ef2370efc": {
+"id": "ae2ef2370efc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45715",
+"d": 1798505443,
+"to": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+"so": "As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "strumenti"
+},
 "ae312d736ad7": {
 "id": "ae312d736ad7",
 "s": "politico",
@@ -26103,6 +26410,17 @@
 "lang": "en",
 "seen": 1797939140,
 "ac": "business"
+},
+"b351b7df7346": {
+"id": "b351b7df7346",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46860",
+"d": 1798560320,
+"to": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
+"so": "Overnight polysomnography (PSG) captures physiological dynamics from micro-events of seconds to sleep architecture spanning hours, yet how much temporal context deep-learning predictions require, and how this varies across different tasks, remains unclear, with consequences for performance and computational cost.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "bio"
 },
 "b35b31c9f2de": {
 "id": "b35b31c9f2de",
@@ -27057,6 +27375,17 @@
 "lang": "en",
 "seen": 1797890539
 },
+"b968572f7789": {
+"id": "b968572f7789",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45723",
+"d": 1798505880,
+"to": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+"so": "Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "sicurezza"
+},
 "b998739adf02": {
 "id": "b998739adf02",
 "s": "openai",
@@ -27978,6 +28307,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"bf1d1a9bcff0": {
+"id": "bf1d1a9bcff0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46195",
+"d": 1798533071,
+"to": "Event-based Optical Flow Using Spatio-temporal Registration",
+"so": "Optical flow forms a fundamental information for various motion related vision problems: e.g. SLAM, visual odometry, and object motion estimation. Event cameras are ideal vision sensors for on-line, dynamic tasks that require optical flow estimation, as they have high temporal resolution, high dynamic range and low latency.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "bf233d7e062a": {
 "id": "bf233d7e062a",
 "s": "ansa_tech",
@@ -28181,6 +28521,17 @@
 "seen": 1798551145,
 "ac": "ricerca"
 },
+"c09a753f1a4c": {
+"id": "c09a753f1a4c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46337",
+"d": 1798539440,
+"to": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
+"so": "Frontier models are naturally suited to serve as sources of supervisory signals, but due to their closed-source nature, researchers are usually unable to effectively obtain these supervisory signals.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "c0a3720a89ed": {
 "id": "c0a3720a89ed",
 "s": "hackernews",
@@ -28243,6 +28594,17 @@
 "lang": "en",
 "seen": 1797967945,
 "ac": "sicurezza"
+},
+"c0f5a6f5d406": {
+"id": "c0f5a6f5d406",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46088",
+"d": 1798528334,
+"to": "StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent",
+"so": "Streaming video agents answer questions about the past from memories accumulated as the stream unfolds. However, an agent can fail to retrieve or use the memory even when the relevant evidence has been retained.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "c0fb28822127": {
 "id": "c0fb28822127",
@@ -28982,6 +29344,17 @@
 "lang": "en",
 "seen": 1798036345
 },
+"c5f3a68177ed": {
+"id": "c5f3a68177ed",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46169",
+"d": 1798531932,
+"to": "The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models",
+"so": "When a camera on a tripod zooms in, a feed-forward 3D model estimates that the camera moved forward. Such models predict camera poses, depth maps and focal lengths from a few images in a single forward pass, but when a pose is wrong, its cause usually remains unknown.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "c60e22c320a4": {
 "id": "c60e22c320a4",
 "s": "guardian",
@@ -29263,6 +29636,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797940961
+},
+"c81e16abcff9": {
+"id": "c81e16abcff9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46987",
+"d": 1798564806,
+"to": "Resilient 3D Object Detection under Beam Sparsity: Structured Scan-Line Supervision and Soft Cross-Modal Gating",
+"so": "LiDAR 3D detectors trained on dense 64-beam scans degrade sharply under reduced vertical beam resolution, range attenuation, and sparse sensors. Uniform random point dropout offers incomplete mitigation because it fails to reproduce periodic vertical scan-line gaps.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "c820671ce05e": {
 "id": "c820671ce05e",
@@ -30068,6 +30452,17 @@
 "seen": 1798537425,
 "ac": "strumenti"
 },
+"ccf575367ec5": {
+"id": "ccf575367ec5",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46468",
+"d": 1798545900,
+"to": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+"so": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "evaluation"
+},
 "cd085accb2b6": {
 "id": "cd085accb2b6",
 "s": "hfpapers",
@@ -30226,6 +30621,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"cdcec913cab2": {
+"id": "cdcec913cab2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46636",
+"d": 1798552822,
+"to": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+"so": "Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "cde39e499cfd": {
 "id": "cde39e499cfd",
@@ -30521,6 +30927,17 @@
 "seen": 1798452144,
 "ac": "societa"
 },
+"d02c365b45e2": {
+"id": "d02c365b45e2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45735",
+"d": 1798506836,
+"to": "Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis",
+"so": "Deep learning for dermatological image analysis now rivals expert accuracy on standard benchmarks. That progress, however, rests on simplifying assumptions that ease benchmarking but diverge from the conditions of clinical practice.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "bio"
+},
 "d0476798b48a": {
 "id": "d0476798b48a",
 "s": "ansa_tech",
@@ -30698,6 +31115,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d14bc525eb2e": {
+"id": "d14bc525eb2e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46020",
+"d": 1798525235,
+"to": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
+"so": "Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "d15a7bcad24d": {
 "id": "d15a7bcad24d",
 "s": "hfpapers",
@@ -30782,6 +31210,17 @@
 "lang": "en",
 "seen": 1798615957,
 "ac": "strumenti"
+},
+"d233eb2db44a": {
+"id": "d233eb2db44a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45750",
+"d": 1798508114,
+"to": "Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models",
+"so": "A closed-form weight edit can change a model's decisions. Does it also improve the outcome? We compute edits from activations by projection or constrained regression. On Qwen3.8-27B, two policies shared one output direction per layer.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "d24972392779": {
 "id": "d24972392779",
@@ -31456,6 +31895,17 @@
 "seen": 1797769943,
 "ac": "bio"
 },
+"d6c8e14105e7": {
+"id": "d6c8e14105e7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47136",
+"d": 1798569323,
+"to": "Grounding Video Understanding in 4D Motion Evidence",
+"so": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "d6cb3125bc48": {
 "id": "d6cb3125bc48",
 "s": "anthropic",
@@ -31718,6 +32168,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"d885f7e08e6f": {
+"id": "d885f7e08e6f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45694",
+"d": 1798502832,
+"to": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+"so": "Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configurations: automation of customer-facing interactions and augmentation of frontline employees. This paper examines both configurations in production operations at a Brazilian mobility and payments platform.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "business"
+},
 "d8877fbd2213": {
 "id": "d8877fbd2213",
 "s": "ansa_tech",
@@ -31801,6 +32262,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"d8d8551ab467": {
+"id": "d8d8551ab467",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47187",
+"d": 1798570777,
+"to": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+"so": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "d8f61509bf75": {
 "id": "d8f61509bf75",
@@ -32649,6 +33121,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "prodotti"
+},
+"df49f6eff129": {
+"id": "df49f6eff129",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45839",
+"d": 1798513909,
+"to": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+"so": "Microscaled 4-bit weight and activation quantization (W4A4) accelerates LLM inference, but maintaining accuracy at such low precision remains challenging. Activation quantization is a major source of this degradation, yet its effects on training dynamics remain underexplored.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "df503fdbfb19": {
 "id": "df503fdbfb19",
@@ -33821,6 +34304,17 @@
 "seen": 1798117341,
 "ac": "ricerca"
 },
+"e7c07b82a544": {
+"id": "e7c07b82a544",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45777",
+"d": 1798510223,
+"to": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+"so": "Real-time dense simultaneous localization and mapping (SLAM) with open-vocabulary 3D instance understanding and interactive editability remains challenging.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "robotica"
+},
 "e7c35f168eeb": {
 "id": "e7c35f168eeb",
 "s": "latentspace",
@@ -34177,6 +34671,17 @@
 "lang": "en",
 "seen": 1797870742,
 "ac": "strumenti"
+},
+"ea6ab1a6619e": {
+"id": "ea6ab1a6619e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46243",
+"d": 1798535036,
+"to": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+"so": "Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote modeling capacity to visual content already available in current observations.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "robotica"
 },
 "ea6e1f970618": {
 "id": "ea6e1f970618",
@@ -35137,6 +35642,17 @@
 "seen": 1798027342,
 "ac": "robotica"
 },
+"f13bb0bc55de": {
+"id": "f13bb0bc55de",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46620",
+"d": 1798552402,
+"to": "Content and context in a computational model of cortical hierarchy",
+"so": "How can cortical areas with a similar internal organisation perform such different computations? We develop a model in which a cortical area consists of minicolumns that describe the same range of patterns in different contexts. Recognition determines both what is present and the context in which it occurs.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "f152510a41c0": {
 "id": "f152510a41c0",
 "s": "latentspace",
@@ -35527,6 +36043,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"f3aa9957e6e8": {
+"id": "f3aa9957e6e8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46951",
+"d": 1798563717,
+"to": "CompWorld: Compositional Action Control for Video World Models",
+"so": "Interactive video world models increasingly serve as controllable simulators for gaming, camera-controlled navigation, and robot manipulation, where generators must support heterogeneous actions such as keyboard commands, mouse motion, camera poses, and robot-arm trajectories.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
 },
 "f3bbc712555a": {
 "id": "f3bbc712555a",
@@ -36149,6 +36676,17 @@
 "seen": 1798497156,
 "ac": "prodotti"
 },
+"f79b89b55974": {
+"id": "f79b89b55974",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46477",
+"d": 1798546307,
+"to": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+"so": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual. The gate is expected to control how strongly memory is injected.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "robotica"
+},
 "f7bfe5350e60": {
 "id": "f7bfe5350e60",
 "s": "hfpapers",
@@ -36544,6 +37082,22 @@
 "lang": "en",
 "seen": 1797598342
 },
+"f9efcf9581ab": {
+"id": "f9efcf9581ab",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46160",
+"d": 1798531516,
+"to": "Keepace.ai 1.5: Better Workout Design by Internalizing Domain Expertise",
+"so": "Keepace.ai 1.5, the second release of our sports-and-health language model, designs a workout better than Keepace.ai 1.0, and the domain expertise behind the design is now held by the model instead of supplied by the prompt.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12-29",
+"t": "Rilascio Keepace.ai 1.5",
+"k": "rilascio"
+}
+},
 "f9f78bf75028": {
 "id": "f9f78bf75028",
 "s": "openai",
@@ -36844,6 +37398,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"fc811ea24df0": {
+"id": "fc811ea24df0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45706",
+"d": 1798504188,
+"to": "Explanation Multiplicity",
+"so": "Post-hoc explanation metrics are a common strategy for explaining the outputs of black-box models. While many works have studied the robustness of model predictions to input perturbations through the lens of predictive multiplicity, the robustness of the explanations behind model predictions to the observed label noise inherent in the…",
+"lang": "en",
+"seen": 1798642940,
+"ac": "ricerca"
+},
 "fc823056baff": {
 "id": "fc823056baff",
 "s": "ansa_tech",
@@ -36988,6 +37553,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797632238
+},
+"fd5fa5cbc8f7": {
+"id": "fd5fa5cbc8f7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45895",
+"d": 1798517544,
+"to": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+"so": "Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns.",
+"lang": "en",
+"seen": 1798642940,
+"ac": "business"
 },
 "fd68f17723ce": {
 "id": "fd68f17723ce",

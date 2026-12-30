@@ -1986,6 +1986,16 @@
 "lang": "it",
 "seen": 1797759141
 },
+"2a0ffaa55b88": {
+"id": "2a0ffaa55b88",
+"s": "mef",
+"u": "http://www.mef.gov.it/focus/TrovaTU-il-motore-di-ricerca-dei-nuovi-Testi-Unici/",
+"d": 1798634760,
+"to": "TrovaTU, il motore di ricerca dei nuovi Testi Unici",
+"so": "",
+"lang": "it",
+"seen": 1798642940
+},
 "2a8f80b5a8a3": {
 "id": "2a8f80b5a8a3",
 "s": "quifinanza",
@@ -6797,6 +6807,16 @@
 "seen": 1798565557,
 "ac": "tutela"
 },
+"8b512db34207": {
+"id": "8b512db34207",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-in-cauto-rialzo-con-wall-street-focus-su-verbali-fed_63ea9794-043f-463d-822c-fadeccafd286.html",
+"d": 1798641971,
+"to": "Borsa: l'Europa in cauto rialzo con Wall Street, focus su verbali Fed",
+"so": "Giù petrolio e gas. Spread a quota 108 punti, in recupero l'euro",
+"lang": "it",
+"seen": 1798642940
+},
 "8ba4a1ac8feb": {
 "id": "8ba4a1ac8feb",
 "s": "ivass",
@@ -7028,6 +7048,17 @@
 "so": "Non impatta su debito o sul calcolo del dividendo",
 "lang": "it",
 "seen": 1797841939
+},
+"8f7f55faa63e": {
+"id": "8f7f55faa63e",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUt2SXhIeFBTU19HM0lPOUdwLWpjOWpteVRtdjBUZ0FseDBIUHlHVVI0eUNzNjBpZlMyczV6VFI2MzA4VlIyX21JWjlFMlZXNnozMzdWS1J3RG5ZeDZSb09jNFFBRW43cDVwR25fRHVXcXVESExLWXdmRWh1eHo5bHc1eGpmZDRGSnpmNUhIZw?oc=5",
+"d": 1798641957,
+"to": "Pensioni estere, il 7% vale anche per i piani SEP-IRA",
+"so": "",
+"lang": "it",
+"seen": 1798642940,
+"ac": "fisco"
 },
 "8f9230395ffd": {
 "id": "8f9230395ffd",
