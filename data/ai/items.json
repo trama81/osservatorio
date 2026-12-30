@@ -1007,16 +1007,6 @@
 "lang": "it",
 "seen": 1798408944
 },
-"07312eba523e": {
-"id": "07312eba523e",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl9FNFZ5d0ZWUm9GR3oyWEVlTTh1X3oxZ0c5VXpzLXpLcE1XcGJwVGdtYjJPQlpsTXRDNmgyUmRKT2tDY29qWVlldzBfVGFqR3ZKUU9idnliakhJUlRldm90eDE2ekNpQVNsalNhMEI2dVhWVW53QVFSTUtIWmIweU12Ny1DaGdiRmNGcg?oc=5",
-"d": 1796025600,
-"to": "Sezione I TITOLO I RISULTATI DIFFERENZIALI DEL BILANCIO DELLO STATO ART. 1. (Risultati differenziali del bilancio dello Stato)",
-"so": "",
-"lang": "it",
-"seen": 1797598342
-},
 "07a115b46136": {
 "id": "07a115b46136",
 "s": "ansa_tech",
@@ -7850,17 +7840,6 @@
 "lang": "it",
 "seen": 1798599742
 },
-"35accc9c9dad": {
-"id": "35accc9c9dad",
-"s": "darioamodei",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lOXJtMW42M1FGMlp5WFNDbGVmTXZDVVBSZC1PZGtqaWJWMmFPQUR5eEh3bVhlb3ZKbFpSN1h1RkRwRUJKVnVXZTNTcnZBcldUQk1vb0dTeGk4bFkxUFdyOWkzUzJPUXFsR3UyV3JB?oc=5",
-"d": 1796025600,
-"to": "We Must Pace the Frontier, Part 2",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "policy"
-},
 "35bbc6829038": {
 "id": "35bbc6829038",
 "s": "anthropic",
@@ -10986,16 +10965,6 @@
 "lang": "en",
 "seen": 1797843738
 },
-"4a2f02e60a68": {
-"id": "4a2f02e60a68",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY28wZXNsd1ltX2N3UjJRQldTUTRCQlB5OGdXdmZmQkNIUEtyMjZhYVM5d2VkMUFySWoyV28yX0N0THRTNU5LcDBUNFNTOEU2al9FWlA3dXFTd2I4UUMzeDBPdl9CVlNXZENkQ0YxSHgyX2FKcWtmTkVmN0lvRUdfazg3V3B6RE45aklDbTM4T091OXM?oc=5",
-"d": 1796025600,
-"to": "L’aliquota massima dell’IRPEF è calata nel tempo",
-"so": "",
-"lang": "it",
-"seen": 1797598342
-},
 "4a40efcd9889": {
 "id": "4a40efcd9889",
 "s": "nature",
@@ -12629,6 +12598,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"55d31a4ea875": {
+"id": "55d31a4ea875",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uSWJZTVBlWHhQZDdYTGJUdHVncGlPTTdWSkxxaTdBUDRjMG9uSlNaNmFnVC00NTBTSUJueEZJeUUxM0EzN2RKYkF4N051aVJCbkxmd01PeXFJZEFYOEE?oc=5",
+"d": 1797507556,
+"to": "EasyGerber",
+"so": "",
+"lang": "en",
+"seen": 1798617743,
+"ac": "modelli"
+},
 "55d7959310e6": {
 "id": "55d7959310e6",
 "s": "hfpapers",
@@ -12777,17 +12757,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797634047
-},
-"56ed04547c65": {
-"id": "56ed04547c65",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/netomi-2026",
-"d": 1796025600,
-"to": "Netomi unlocks the agentic web for the enterprise",
-"so": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
 },
 "56f53c5278bc": {
 "id": "56f53c5278bc",
@@ -22296,6 +22265,17 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
+"9c6a4c7d9403": {
+"id": "9c6a4c7d9403",
+"s": "guardian",
+"u": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+"d": 1798617615,
+"to": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+"so": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February.",
+"lang": "en",
+"seen": 1798617743,
+"ac": "societa"
+},
 "9c6addf3f457": {
 "id": "9c6addf3f457",
 "s": "ansa_tech",
@@ -23702,17 +23682,6 @@
 "seen": 1797816743,
 "ac": "bio"
 },
-"a573ccd8cee7": {
-"id": "a573ccd8cee7",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OEg3UkpfMmlELUFHNFF0Y21uVHQwMEdtNWF6WlB5eVRUR0RicTBzU1lrWjg0d1ptb0FGQXhvOUpnY29SQmxScnpJeTZhYUNwN3VUSlNSX0pCdzlYb2hv?oc=5",
-"d": 1796025600,
-"to": "APEX-Agents v1.1.3 – Benchmark review",
-"so": "",
-"lang": "en",
-"seen": 1797676337,
-"ac": "evaluation"
-},
 "a5afb46d3620": {
 "id": "a5afb46d3620",
 "s": "techcrunch",
@@ -24504,6 +24473,17 @@
 "lang": "it",
 "seen": 1797834740
 },
+"aaf19e001166": {
+"id": "aaf19e001166",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+"d": 1798617616,
+"to": "AI agents could be tasked with running disinformation drives, experts warn",
+"so": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research…",
+"lang": "en",
+"seen": 1798617743,
+"ac": "sicurezza"
+},
 "aaf5d1a5343f": {
 "id": "aaf5d1a5343f",
 "s": "anthropic",
@@ -25215,6 +25195,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797944543
+},
+"b09c1acb308c": {
+"id": "b09c1acb308c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcjRyZVZ2YzRORlloUTZxSHlrTzVhZWdLQXNheHVaTUFQd1pEUGJzZ0RIb3hVVU1meXBDTGEzOUFUOTRWLTZSY0lnSzl4MXpfMnYtMHBzV2xxU09EcTJqT29ERWRzbmFWbGs3MHRSeGxsNk5HX2dad3VfVEFwbjM0emQxaXJzVWRFWkNXd1hiYmVVbmZjcVBTaVN6LXBQTzc0Sk9SYTdTVC1ZLUhfVlBjdmtwU1VkbFV4d2ZtcURmd3JsX3lKWU1TQURVVlUyT25DWlN6ZlBXM1h5ZV9yalhfdHp5b2FIclpvclpaLVVkc2ZnSUFIc3fSAfsBQVVfeXFMUGc2QzdRdW9zQXA0dWhKa0xxR0VRWl9DT3RtcldKTmJPcUxkdFBvQ2MtdzRYb2lyZGpuOVVIZWlxZUc4WjZ2cWw2ekxLQkpJUTZsdk9YaVRpWWVBNnV5bWRhdGtlMGFISWVMRXU2b1gzQzBMN1U5VDEtZHlEcFczcHYwVWhDVjZjSTh6d1llc3c1U19fWGp6M2c0Z2FXTGxFZ1g2dlZRLVF3Vll6V1lBV181TmdRc3FYbzBDaXdvNEVmWWh3eGwzTlh0cUJHWXNCQWUwX0NBeFcyb3BJVTFJcVF2a3BCZjRQQ2dLa3lnQmJ3MmVCTXRBT3RiYlE?oc=5",
+"d": 1798616280,
+"to": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
+"so": "",
+"lang": "it",
+"seen": 1798617743
 },
 "b0a92ac14095": {
 "id": "b0a92ac14095",
@@ -30322,6 +30312,16 @@
 "seen": 1797598845,
 "ac": "modelli"
 },
+"d2fa2fc1111e": {
+"id": "d2fa2fc1111e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9LOUNOcU8zMTBiT2xJM1dqZ1RQMm9MMGtVWkZLS0JIcTN6VTMxUzRBUGZ4Q3B4V1NUVmZMVFBrUWJtRXJf?oc=5",
+"d": 1798537363,
+"to": "Scienza",
+"so": "",
+"lang": "it",
+"seen": 1798617743
+},
 "d304a444887e": {
 "id": "d304a444887e",
 "s": "ansa_tech",
@@ -30331,6 +30331,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798443143
+},
+"d31e9c473cb5": {
+"id": "d31e9c473cb5",
+"s": "guardian",
+"u": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+"d": 1798617616,
+"to": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+"so": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance, Yesterday UK looks like a mundane Facebook account dedicated to posting AI videos of mid-century Britain.",
+"lang": "en",
+"seen": 1798617743,
+"ac": "societa"
 },
 "d32771ca4654": {
 "id": "d32771ca4654",
@@ -31616,6 +31627,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "ricerca"
+},
+"dc237036092a": {
+"id": "dc237036092a",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWpHdFJra0NLbGhGX2NxMld5a0lmV1BZNGcyWHN6ZXVZSVYyVjJhX0ZWandKZ1Q5c0l4bENFeHFZMl9wTEFwdXkzQUYzNXNCckNlMDZQNWE2V0w0Y0RlZDZlaWxyVnI3X2pfY2wycGhQQVRKbVhyaTlydzJxNVZuY281T1c2R2YxY3ZMdHo1WWVTSFhsRDFKSA?oc=5",
+"d": 1798616330,
+"to": "Google ha detto che un hacker ha rubato i codici di due suoi modelli di intelligenza artificiale molto avanzati",
+"so": "",
+"lang": "it",
+"seen": 1798617743,
+"ac": "sicurezza"
 },
 "dc29c70000d5": {
 "id": "dc29c70000d5",
@@ -33605,17 +33627,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798070537
-},
-"eb55b7b89497": {
-"id": "eb55b7b89497",
-"s": "metr",
-"u": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
-"d": 1796025600,
-"to": "Measuring AI Uplift on a Fixed Research Task",
-"so": "Summary We piloted a method for measuring researcher uplift by randomly assigning participants to different AI models while they all work on the same fixed task. In this pilot, participants used either Fable 5 or Opus 4.6 and had eight hours of active human time to optimize the runtime of a fine-tuning script.",
-"lang": "en",
-"seen": 1797605239,
-"ac": "evaluation"
 },
 "eb57984e46fa": {
 "id": "eb57984e46fa",

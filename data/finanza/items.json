@@ -322,6 +322,16 @@
 "seen": 1797681748,
 "ac": ""
 },
+"0700f4aa4cf9": {
+"id": "0700f4aa4cf9",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed_3670f525-b810-474e-8b48-c5f2893753ca.html",
+"d": 1798616390,
+"to": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
+"so": "Listini europei attesi in rialzo, positivi anche i future su Wall Street",
+"lang": "it",
+"seen": 1798617743
+},
 "081302f47c83": {
 "id": "081302f47c83",
 "s": "ilpost_economia",
@@ -1804,6 +1814,16 @@
 "lang": "it",
 "seen": 1798552943,
 "ac": "tutela"
+},
+"27a0b2608076": {
+"id": "27a0b2608076",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/prezzo-oro-in-rialzo-spot-scambiato-a-3.56366-dollari-loncia_344c7dba-8954-4fb3-a552-d18ae49cef55.html",
+"d": 1798616343,
+"to": "Prezzo oro in rialzo, Spot scambiato a 3.563,66 dollari l'oncia",
+"so": "La quotazione sale dello 0,58%",
+"lang": "it",
+"seen": 1798617743
 },
 "27f34d981bb9": {
 "id": "27f34d981bb9",
@@ -3441,6 +3461,16 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"4be656fd6fbe": {
+"id": "4be656fd6fbe",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/lo-spread-tra-btp-e-bund-in-avvio-e-stabile-a-107-punti-base_3b030bbc-d142-4b17-9df9-eb392dd6bfda.html",
+"d": 1798616603,
+"to": "Lo spread tra Btp e Bund in avvio è stabile a 107 punti base",
+"so": "Il rendimento del decennale italiano sale al 4,37%",
+"lang": "it",
+"seen": 1798617743
+},
 "4c187887d27f": {
 "id": "4c187887d27f",
 "s": "quifinanza",
@@ -3544,6 +3574,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798561943
+},
+"4e4e9431595f": {
+"id": "4e4e9431595f",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/petrolio-in-calo-wti-a-7801-dollari-al-barile-117_979af3d4-7e7a-4a6b-abfe-295151a0eef9.html",
+"d": 1798615967,
+"to": "Petrolio in calo, Wti a 78,01 dollari al barile, -1,17%",
+"so": "In ribasso anche il brent a 88,15 dollari",
+"lang": "it",
+"seen": 1798617743
 },
 "4e4f65bf3ea0": {
 "id": "4e4f65bf3ea0",
@@ -4596,6 +4636,22 @@
 "seen": 1797777646,
 "ac": "altro"
 },
+"661a54938523": {
+"id": "661a54938523",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/documenti-scadenza-isee-2027/1029618/",
+"d": 1798617138,
+"to": "Isee 2027, come si calcola e che documenti servono per rinnovare la DSU",
+"so": "Dal 1° gennaio 2027 serve la nuova DSU per rinnovare l'ISEE e continuare a usufruire di bonus e sconti. Ecco quali documenti servono",
+"lang": "it",
+"seen": 1798617743,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Nuova DSU per ISEE 2027",
+"k": "scadenza"
+}
+},
 "662ca8223d82": {
 "id": "662ca8223d82",
 "s": "quifinanza",
@@ -4631,6 +4687,17 @@
 "t": "Scadenze fiscali dal 28 al 31 dicembre 2026",
 "k": "scadenza"
 }
+},
+"66bbd323ce81": {
+"id": "66bbd323ce81",
+"s": "quifinanza",
+"u": "https://quifinanza.it/pensioni/quanto-resta-pensione-pignorata-2027-calcolo-trattenuta/1029636/",
+"d": 1798616845,
+"to": "Pignoramento pensione 2027, la nuova soglia intoccabile: quanto si può trattenere",
+"so": "Pignoramento della pensione 2027: la quota intoccabile sale a 1.127,44 euro. Ecco come si calcola la trattenuta e quanto resta all'assegno.",
+"lang": "it",
+"seen": 1798617743,
+"ac": "credito"
 },
 "670f12dcc938": {
 "id": "670f12dcc938",

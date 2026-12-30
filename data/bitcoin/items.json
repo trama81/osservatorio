@@ -5712,16 +5712,6 @@
 "seen": 1798552943,
 "ac": "etf"
 },
-"59f071f9a9c0": {
-"id": "59f071f9a9c0",
-"s": "galaxy",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHMzS3dYbnNKYUNjcU5yREdQQmpwMk9zSzVldUFzT210U2hNbldNeGg5VVI0QnJfTEJhV2Fyc2Y5elBSTlFMRW9Gcjc3WGtGdERjQ2YxaWUybUdDNElDNHVZWENRZ003bEFxc3gzZGowYU81cEwtbU1vNWxDWUFsdlo5UC01YjRxRnNNWXZ1VmdHUWZyZWhxYVIwaWM?oc=5",
-"d": 1796025600,
-"to": "The State of Crypto Credit: Structure, Risk, and Opportunity",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "5a13fd0c5f62": {
 "id": "5a13fd0c5f62",
 "s": "bitcoindev",
@@ -6287,16 +6277,6 @@
 "so": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.",
 "lang": "en",
 "seen": 1797595023
-},
-"62adfee71c9f": {
-"id": "62adfee71c9f",
-"s": "esma",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTJZY293ckhzSTJRazVZRk0wNTdiUTNNTlVjd3VNamEwX2dNU2JXSE9ETmxnM0JpTEllUnhHTFAyNER3aGFXSk91SUFZekRKb2R5UE5ZZ3BRNWEwZDY2OXk1Q1pXb2VtdENaT3gyeFFyUlJ2UzZtRjZENkRVbG56MUNiUFFjQzFGUDRWakhHM080Y084R0pVUW5mcmV3dVFyWnFmLXA1Z1dLUG5Jb3BMQkxiWXprWGgzWXVtWERCMVdmUDdh?oc=5",
-"d": 1796025600,
-"to": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents -",
-"so": "",
-"lang": "en",
-"seen": 1797593707
 },
 "62b6cca67f6f": {
 "id": "62b6cca67f6f",
@@ -9319,6 +9299,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"950fa7f92efe": {
+"id": "950fa7f92efe",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197927/zcash-sicurezza-quantistica-bitcoin-ethereum-deboli/",
+"d": 1798616220,
+"to": "Zcash sale con la difesa dai computer quantistici | Bitcoin ed Ethereum restano in rosso a dicembre",
+"so": "Bitcoin ed Ethereum tentano il recupero dopo la seduta negativa di ieri, mentre Zcash corre con Hinoki, il nuovo sistema crittografico atteso a gennaio. L'articolo Zcash sale con la difesa dai computer quantistici | Bitcoin ed Ethereum restano in rosso a dicembre proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798617743,
+"ac": "altro"
 },
 "952b7ef425b8": {
 "id": "952b7ef425b8",
