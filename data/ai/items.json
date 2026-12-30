@@ -14375,6 +14375,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"64256d6b33c8": {
+"id": "64256d6b33c8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hdzM2N3RWaEVFM0ZLMnR4azlCV1BURXBvaUN1UlR5bWJaTXluLXFSNGlfaFhPUGxrNFNxMkx3eml1TVJOakM2YUM2aDB5WjNQTVBZV19qRkVCXzJFa2F1azNBQQ?oc=5",
+"d": 1798547892,
+"to": "Stack Internal",
+"so": "",
+"lang": "en",
+"seen": 1798610546,
+"ac": "strumenti"
+},
 "64280f4a3031": {
 "id": "64280f4a3031",
 "s": "ansa_tech",
@@ -17222,6 +17233,17 @@
 "lang": "en",
 "seen": 1798201939,
 "ac": "matematica"
+},
+"780939bc43b5": {
+"id": "780939bc43b5",
+"s": "guardian",
+"u": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+"d": 1798610413,
+"to": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+"so": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.",
+"lang": "en",
+"seen": 1798610546,
+"ac": "societa"
 },
 "780f65a01f51": {
 "id": "780f65a01f51",

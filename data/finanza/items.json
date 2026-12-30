@@ -2518,6 +2518,17 @@
 "k": "scadenza"
 }
 },
+"3a095148e74b": {
+"id": "3a095148e74b",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oc09ucXRPWEFpaGVGSXJ0MEhjX2dSZWp4dXpKdDhiM3Jqbzh1ZkM5QTJKcTl5V2p4N0h6NVZKUWlBQ2V0QWRVTThsUWtveFZfOEtNY3pIY1hJNEJzRG1OZ2Vjd2FERm9mV1ZrY0FRWWxkV013N3g4?oc=5",
+"d": 1798012800,
+"to": "Indice - Homepage",
+"so": "",
+"lang": "it",
+"seen": 1798610546,
+"ac": "fisco"
+},
 "3a77d54ef786": {
 "id": "3a77d54ef786",
 "s": "quifinanza",
@@ -2974,6 +2985,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798126344
+},
+"4287f62a4abc": {
+"id": "4287f62a4abc",
+"s": "bancaditalia",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMUU4eXhUVy1GUWE0OFJaend1d01RQnhlemNYY3JwSmpmSFlUSnByajlZT25lRWhKeERTY3JJQ0ZNc0l2cEhhTktqTVBhOW9wMVBxdHg1dTA2WEhaNTVvODd6c2NZdWttVlQtX3lhTEtCQ0xBV3Fxc3dFbldsdDJZY2dzSUk?oc=5",
+"d": 1798012800,
+"to": "Cambi di riferimento del 23 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798610546
 },
 "42ee74a29040": {
 "id": "42ee74a29040",
@@ -8781,6 +8802,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797746560
+},
+"bf73c002afbc": {
+"id": "bf73c002afbc",
+"s": "consob",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeXk0MVo1czdMOXFYZm9xZ2tMWXBFX0VqV0ZNSWtuRmFWNmtpS2dBRVhXX2NDYU9paGdIVG9KX0dmSWJoSzRIZnhzU0pmWVhKaGUxWXZLQlE4Zjhu?oc=5",
+"d": 1798385512,
+"to": "Rapporti istituzionali - acf - Liferay - Homepage",
+"so": "",
+"lang": "it",
+"seen": 1798610546,
+"ac": "tutela"
 },
 "bfe6d5ee62d7": {
 "id": "bfe6d5ee62d7",
