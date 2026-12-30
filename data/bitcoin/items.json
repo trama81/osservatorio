@@ -1092,6 +1092,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"120cc99062d5": {
+"id": "120cc99062d5",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFFNQ1hLTDY0bG9IS3oxaldGUEFtUzFVMHVIamRnXzktS1ltaUhrUU54bHRpZjU5X0tuYXlNX0lBX0Q4amFMTWdOT19IQmV5Z200WTh4QTRpWjVUT2FZSlRLdXdUT0RsQkhta0RsdUFhUHo5M243WWVFQmVUMUluQjZmZTQ5OUlSRjFKZHM1TQ?oc=5",
+"d": 1798559556,
+"to": "OBOL Ransomware (.OBOL; _OBOL_README.txt)",
+"so": "",
+"lang": "en",
+"seen": 1798651961
+},
 "123bc7c8fb1e": {
 "id": "123bc7c8fb1e",
 "s": "delving",
@@ -3548,6 +3558,16 @@
 "so": "Researchers got 51% of attempted questions right on choices they rated most important, and the chart interval reaches the guessing baseline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797795140
+},
+"35c1ceedef97": {
+"id": "35c1ceedef97",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hZFhXNWdmeU5faTNZQU5mTDNncXFGSHpHOXdjYk9vV0luRjEzUFdINTYtbzNJZFZ4SmdzRU8xMVRVOTVycDFEX3ppbWJaa1ZKT0drblAzMA?oc=5",
+"d": 1798644360,
+"to": "Latest AzCopy news",
+"so": "",
+"lang": "en",
+"seen": 1798651961
 },
 "3616250b6df3": {
 "id": "3616250b6df3",
@@ -7532,6 +7552,16 @@
 "so": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
 "lang": "en",
 "seen": 1797694351
+},
+"75c996e904a5": {
+"id": "75c996e904a5",
+"s": "decrypt",
+"u": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+"d": 1798650062,
+"to": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+"so": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+"lang": "en",
+"seen": 1798651961
 },
 "761015ced627": {
 "id": "761015ced627",
@@ -12082,17 +12112,6 @@
 "lang": "en",
 "seen": 1798576343
 },
-"b846de9a956a": {
-"id": "b846de9a956a",
-"s": "hashrateindex",
-"u": "https://hashrateindex.com/blog/hashprice-at-all-time-lows-so-far/",
-"d": 1796058951,
-"to": "Hashprice At All Time Lows, So Far",
-"so": "How Can Miners Utilize the Hashrate Forward Curve?",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mining"
-},
 "b8474f9afaad": {
 "id": "b8474f9afaad",
 "s": "bleeping",
@@ -12430,6 +12449,16 @@
 "so": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.",
 "lang": "en",
 "seen": 1797595023
+},
+"bcd91e2254a2": {
+"id": "bcd91e2254a2",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+"d": 1798651338,
+"to": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+"so": "",
+"lang": "en",
+"seen": 1798651961
 },
 "bcf9ba930858": {
 "id": "bcf9ba930858",
@@ -12871,6 +12900,16 @@
 "so": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798572744
+},
+"c42b2fec8517": {
+"id": "c42b2fec8517",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197971/kraken-vip/",
+"d": 1798650420,
+"to": "Kraken VIP: cos’è, come funziona, pro, contro e opinioni 2027",
+"so": "Cos'è, come funziona e quali requisiti sono richiesti per accedere all'ambito programma di Kraken VIP. L'articolo Kraken VIP: cos’è, come funziona, pro, contro e opinioni 2027 proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798651961
 },
 "c43bd3153356": {
 "id": "c43bd3153356",
