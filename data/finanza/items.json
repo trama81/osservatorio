@@ -5604,6 +5604,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"7a8fac2ea5f3": {
+"id": "7a8fac2ea5f3",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-in-avvio-a-01-bene-saipem-e-stellantis_57c6d167-0273-46a1-bd03-eb2e9b7137fd.html",
+"d": 1798618341,
+"to": "Borsa: Milano in avvio a +0,1%, bene Saipem e Stellantis",
+"so": "Ftse Mib a 51.633 punti. Debole Technoprobe in linea con il settore",
+"lang": "it",
+"seen": 1798619541
+},
 "7aa69a7133ad": {
 "id": "7aa69a7133ad",
 "s": "ansa_economia",
@@ -8448,6 +8458,16 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "altro"
+},
+"b46f6ec94a8c": {
+"id": "b46f6ec94a8c",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-apre-positiva-francoforte-018_148d3b3c-c6c2-484b-9e9a-71acb5cfb940.html",
+"d": 1798618691,
+"to": "Borsa: l'Europa apre positiva, Francoforte +0,18%",
+"so": "Parigi +0,12%, Madrid +0,05%, Londra +0,36%",
+"lang": "it",
+"seen": 1798619541
 },
 "b4da2d8ec555": {
 "id": "b4da2d8ec555",

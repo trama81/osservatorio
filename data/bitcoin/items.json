@@ -4513,6 +4513,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"488180969009": {
+"id": "488180969009",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+"d": 1798617479,
+"to": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+"so": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
+"lang": "en",
+"seen": 1798619541
+},
 "4883028981e3": {
 "id": "4883028981e3",
 "s": "cryptoslate",
@@ -11046,6 +11056,16 @@
 "seen": 1797994937,
 "ac": "protocollo"
 },
+"b0a24a20300e": {
+"id": "b0a24a20300e",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197962/hedera-addio-google-ibm-council/",
+"d": 1798618620,
+"to": "Hedera Council: addio a Google, IBM e altri quattro membri prestigiosi",
+"so": "Nessuna conseguenza operativa prevista per il network, ma pesa la perdita di prestigio. L'articolo Hedera Council: addio a Google, IBM e altri quattro membri prestigiosi proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798619541
+},
 "b0b896e68bc2": {
 "id": "b0b896e68bc2",
 "s": "btcmag",
@@ -13376,6 +13396,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798537425
+},
+"d356768792e7": {
+"id": "d356768792e7",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1k0NUZMUVlhMEo4QkFyRHg3N3hFbFVpTjdXa3hmSkFxMXMtbEd0N1lORkU3NFY5emZJeE83YldkaHV6YkljbFQ2bGRhVDBuY09tV1N2NzV5czNvQnQ5dzFLOERUQkNSbWhIMktsaXNSRWNHQ0xORlVhcnd3Ni0xZldjczY0RENPV2V2SjFrS3h1VlNfTmQ2QmFsMERta2RWRlJJajVsXzdvcmk1bzdzVTM5WFXSAboBQVVfeXFMTVZNSkhEWkU5VU51dU53QmU1dFE1X1VsQ1ZaWTJ5QWFPRDMxTlRaSk15TFV1NHRjbGpQVm9iM1A4ZmgtSm5fRVhJT1Vjd3ZvWm9oVU0yV1hkYzVhcTZJaGJyT3RXTXVrOVlrbm5BYVg3bV9EV0k0SVlVdjJpa05qWFZ5RE9OSDZqUnRBdDNZZ1FMa1k3MjVEYWZyNnlSX1hFdC1uVkpyZnd3RTlHd3lMdnlhcUxPMTZxNHZR?oc=5",
+"d": 1798618451,
+"to": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+"so": "",
+"lang": "en",
+"seen": 1798619541
 },
 "d360ecb40c57": {
 "id": "d360ecb40c57",
