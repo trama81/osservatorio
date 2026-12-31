@@ -5764,6 +5764,16 @@
 "k": "lancio"
 }
 },
+"250f6ed88829": {
+"id": "250f6ed88829",
+"s": "hackernews",
+"u": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+"d": 1798648722,
+"to": "Vegetables are now half as nutritious than 60 years ago",
+"so": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 310 Comments: 142",
+"lang": "en",
+"seen": 1798698744
+},
 "250fe17bbcbb": {
 "id": "250fe17bbcbb",
 "s": "openai",
@@ -9877,6 +9887,17 @@
 "seen": 1798288338,
 "ac": "robotica"
 },
+"409913170bfb": {
+"id": "409913170bfb",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fc0d2TDFDYm9fQU9tMkw1TllhQXI3SGszUGFTNGhTSTlWZ3BlUjgwRkFpNDl4bDdaeWxVRFhPMzhWZjdITVhyQXlvWUpsLTVyajA4eW9BeDNmMkdOTlpaZDhtcFlxQjJ6eVpvR2tjVzRHalpmeWc?oc=5",
+"d": 1798630726,
+"to": "Tattoo Studio CRM by MakeBox",
+"so": "",
+"lang": "en",
+"seen": 1798698744,
+"ac": "prodotti"
+},
 "40bcf391c440": {
 "id": "40bcf391c440",
 "s": "hfblog",
@@ -12835,6 +12856,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"534ba564795c": {
+"id": "534ba564795c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXUmVkUFB0VTVqMlgzVTJkMnl1VW9xNFBTcVRBcEJGaFBiQjNRNmtyY3gzZlJraEtvZ2lMSnlhc0VxNS1IYThpWmVvUnlsdFhBT3MzQjdtdjF5dkxMWm9J?oc=5",
+"d": 1798565573,
+"to": "Matter Mail",
+"so": "",
+"lang": "en",
+"seen": 1798698744,
+"ac": "prodotti"
+},
 "535832d7115b": {
 "id": "535832d7115b",
 "s": "arstechnica",
@@ -15573,6 +15605,17 @@
 "lang": "en",
 "seen": 1798551145,
 "ac": "media"
+},
+"671360041004": {
+"id": "671360041004",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwVVNCMHp2cUIxLWpESVR6c2hUNVhGd255MTBscjVZWWw1bTVrQ1FXZmdweFVlSnVtN1lXdWNsS2o5SjdQaFRvNXFGM1Z6VDNETWVUQktmZmdFRGtVSGpOcmFSWkM?oc=5",
+"d": 1798587137,
+"to": "AITEH WordPress",
+"so": "",
+"lang": "en",
+"seen": 1798698744,
+"ac": "prodotti"
 },
 "6724cd09768c": {
 "id": "6724cd09768c",
@@ -19082,6 +19125,17 @@
 "lang": "en",
 "seen": 1798302743,
 "ac": "societa"
+},
+"7d28605fde19": {
+"id": "7d28605fde19",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMXMycjNRb2NvWHRiaFlRSXh1YmpnOEdoX2Q1c2VhVEg4X2Y3eUtMYmRGMWVhaTRHa3Nia2tERHlfcU5raDF1ZjZCa1VWbXpGdnhsOU1na2xGQkVKRUtpMGYyUDlLaW1OT2MtYW5CTG1uazZLMjNsdjFPcDJfaF9tWTFLWHdrUjE4dk1GY0h3ZmtFYUd6Z3hpb2I0YUVFdDZFWGZGeUpFTlNFY1dGcHlFRmczWFFOTUNhRUg5T250Z25YUGV3UDlSWWNaYy14R3R3TjZORkFwZW9sb0tST1gwZ3Rn0gHnAUFVX3lxTE9sZ2tHdnIxQTdZMDVfYVVxVkl0dnFZV2JfT0h5elJCQzJxTzVrdE9KWWF2Wnc4czJTMzhxMktzR19ObnRLUktROWlYd1pJbElzYmE4R3VkeERvZHVRNU9PYnM3Qnh4WUpzTm5zUUlmSjA0Y0JCeTR0RTJ4NjJlaHRsWHdVaFlYcUdtSV9la2VkT1BKeFFBbEhBbDUyYXRoWkl0OFV1YmcybXdQWEU0WTU1Q3JGY21aYTNTZ2tlbF9yUm53LV94Q0hGUl9rVmxMWnI1YXd4M3p3cExvZmhtNkpmQnZlb3pCdw?oc=5",
+"d": 1798697999,
+"to": "L'allarme da Anthropic: 'Abbiamo impedito un attacco hacker'",
+"so": "",
+"lang": "it",
+"seen": 1798698744,
+"ac": "sicurezza"
 },
 "7d2b639980d5": {
 "id": "7d2b639980d5",

@@ -8876,6 +8876,17 @@
 "lang": "it",
 "seen": 1797681748
 },
+"b2867ad7b968": {
+"id": "b2867ad7b968",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/",
+"d": 1798649358,
+"to": "Una legge di bilancio pensata soprattutto per le elezioni",
+"so": "Il governo ha puntato su piccoli bonus e misure che scadono già nel 2027, poi rinnovarle sarà un problema di chi arriva dopo",
+"lang": "it",
+"seen": 1798698744,
+"ac": "fisco"
+},
 "b29a43865356": {
 "id": "b29a43865356",
 "s": "quifinanza",
@@ -12255,6 +12266,16 @@
 "t": "Bonus musica, richieste",
 "k": "scadenza"
 }
+},
+"f71934c5ce30": {
+"id": "f71934c5ce30",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/30/acquisizione-testbusters-scuola-zincani-esame-avvocatura-magistratura/",
+"d": 1798640681,
+"to": "Testbusters, società di corsi per la facoltà di Medicina, ha comprato la Scuola Zincani, che prepara agli esami da avvocato",
+"so": "",
+"lang": "it",
+"seen": 1798698744
 },
 "f7217c119581": {
 "id": "f7217c119581",
