@@ -1668,6 +1668,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1ac00fd23408": {
+"id": "1ac00fd23408",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+"d": 1798706915,
+"to": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+"so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+"lang": "en",
+"seen": 1798707742
+},
 "1adc5b05bed7": {
 "id": "1adc5b05bed7",
 "s": "delving",
@@ -3301,6 +3311,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797719537
+},
+"2fe5166f0179": {
+"id": "2fe5166f0179",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798706309,
+"to": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+"so": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+"lang": "en",
+"seen": 1798707742,
+"ac": "etf"
 },
 "2ff9ea857b85": {
 "id": "2ff9ea857b85",
@@ -12014,6 +12035,16 @@
 "seen": 1797766399,
 "ac": "etf"
 },
+"b0f0f1532c1e": {
+"id": "b0f0f1532c1e",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+"d": 1798706059,
+"to": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+"so": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.",
+"lang": "en",
+"seen": 1798707742
+},
 "b110841618ec": {
 "id": "b110841618ec",
 "s": "glassnode",
@@ -15422,6 +15453,16 @@
 "lang": "en",
 "seen": 1797609745,
 "ac": "policy"
+},
+"e18599940cbb": {
+"id": "e18599940cbb",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+"d": 1798707091,
+"to": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+"so": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.",
+"lang": "en",
+"seen": 1798707742
 },
 "e18cacc7e1d8": {
 "id": "e18cacc7e1d8",

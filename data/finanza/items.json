@@ -3640,6 +3640,17 @@
 "lang": "it",
 "seen": 1798561943
 },
+"4b67d056218a": {
+"id": "4b67d056218a",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/finanziamenti-raccolta/2026-finanziamenti-raccolta/statistiche_STAFINRA_20261231.pdf",
+"d": 1798707600,
+"to": "Banche e istituzioni finanziarie: finanziamenti e raccolta per settori e territori - III trimestre 2026 [pdf, 1.7  MB]",
+"so": "",
+"lang": "it",
+"seen": 1798707742,
+"ac": "credito"
+},
 "4b87c1942aee": {
 "id": "4b87c1942aee",
 "s": "mef",
@@ -11094,6 +11105,17 @@
 "so": "Londra chiusa per festività, Future Usa in rosso, balzo del dollaro",
 "lang": "it",
 "seen": 1798450340
+},
+"da8547f3731a": {
+"id": "da8547f3731a",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/condizioni-rischiosita/2026-condizioni-rischiosita/statistiche_STACORIS_20261231.pdf",
+"d": 1798707600,
+"to": "Banche e istituzioni finanziarie: condizioni e rischiosità del credito per settori e territori - III trimestre 2026 [pdf, 1.4  MB]",
+"so": "",
+"lang": "it",
+"seen": 1798707742,
+"ac": "credito"
 },
 "db3022a3417e": {
 "id": "db3022a3417e",
