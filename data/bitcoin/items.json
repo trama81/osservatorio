@@ -7627,6 +7627,22 @@
 "k": "lancio"
 }
 },
+"6ed58f8808d2": {
+"id": "6ed58f8808d2",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+"d": 1798750203,
+"to": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+"so": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798750936,
+"ac": "policy",
+"ev": {
+"d": "2026-12-31",
+"t": "Scadenza aggiunta costi acquisto Bitcoin per IRS su Coinbase",
+"k": "scadenza"
+}
+},
 "6f07278d24b7": {
 "id": "6f07278d24b7",
 "s": "coindesk",
@@ -13605,16 +13621,6 @@
 "seen": 1797593707,
 "ac": "etf"
 },
-"c13e3cc7aeff": {
-"id": "c13e3cc7aeff",
-"s": "sec",
-"u": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-"d": 1796158852,
-"to": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-"so": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
-"lang": "en",
-"seen": 1797593707
-},
 "c15fe1092381": {
 "id": "c15fe1092381",
 "s": "btcmag",
@@ -13720,6 +13726,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798025548
+},
+"c2d4e40098bf": {
+"id": "c2d4e40098bf",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUS1LU1NEejVfVHlxb3F4cVJLU25fSFNtUjc5Z0VkQkRMM195RnQ0dG0ya3A0bUQyUk43TS1nRnFXODVNQXVRLUlOU1VtVUtpRF9XclMyeTZtTzA1WU53T2dJTEpWMHYxcjZ1Y2RGaEtxbDRPbHlVUEtJeTBrZzVyMW5RZllVRXNDMVctaEs4cURoRUtGTGY2TC1TZUtYVHV2cGk0MHVqdDMtQXl4dVI5aHBNSG5TY2c?oc=5",
+"d": 1798728330,
+"to": "Zoho confirms data breach after hackers compromise employee accounts",
+"so": "",
+"lang": "en",
+"seen": 1798750936
 },
 "c2fb9328f77b": {
 "id": "c2fb9328f77b",
@@ -14871,6 +14887,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797863540
+},
+"d2347204cb8b": {
+"id": "d2347204cb8b",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1dXd0NWTERnVTQ5TmR5RXB1d0hLUDZDZzRxTjNsMkJhYWVXSFJpZmdEUTZHN1VSVmtFVldmWUF0ODZpUDFwOHdFcnVfbUFhNk5aano4MmllS2s2Vzl3XzhCYVdpM3UxRHV4MFk4WVFOczJZM2pkZjMzNERiVDM0OUJwbG5aMTlLRWN1empOLThFNW5TaEc5bUNNeTJ1T011dndMSnhaWi1KNEhvRVhCTVZmVDNyZkU?oc=5",
+"d": 1798750614,
+"to": "Virginia declares state of emergency over escalating AI cyberattacks",
+"so": "",
+"lang": "en",
+"seen": 1798750936
 },
 "d2654c8d8bcc": {
 "id": "d2654c8d8bcc",
