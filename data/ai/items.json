@@ -1404,16 +1404,6 @@
 "seen": 1798300945,
 "ac": "societa"
 },
-"094354633d47": {
-"id": "094354633d47",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXl0Y0JHRHYwbmFmSFhNcjZUYVoycEVBQVFRS3dsaHJWcnF6aG1oU1FsS1lrNmROSW5mSFdRdUZEUWJRX3BYbVdCQjlXSVpWRll0clI2eHRpLXUtdGJZQWxJT2FTSjRLeXkyTzVERTQ4V2puRm1aTTNRWUg1UVVydGowNkVFTXhrVTVqTmt4NTZtMDZZ?oc=5",
-"d": 1796153723,
-"to": "Use 2-step verification (2SV) to protect your online accounts",
-"so": "",
-"lang": "en",
-"seen": 1797638541
-},
 "094646436443": {
 "id": "094646436443",
 "s": "epoch",
@@ -5073,6 +5063,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798642940
+},
+"1fcd2a2d761f": {
+"id": "1fcd2a2d761f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQX01zNV9WOFZ6YWNaREVXYTZJbzJsc0dFVU9nbXVMZjdkbG1PblV5VzhZZHFlSExYQmZ0VFk1eHRtbXRfNVBqZGo2NWhnRi1qSnlrV3BJR1IySjNoOGcyWHpuOHdScmlGR1pGS2RTTEhDSUdvQUFSSnVpT293RHVJYW9vYkhUTERrTUVqMXBocGxkQ2tFaGhNV21HcGtsRXdoblhfRWJNMV9rSTJYR0l3RjFMR2dXc2JzUTBzbGFPU25TbE1yUVdkc291a1V4SU5xMDVpX05oeVVKYkxpajdHNTh6NFFnNmt4SE1Vb2YyNEx2Q3BoSUtOR21qV3ZVZ09pSDhaYXlwNNIBjAJBVV95cUxQZU1VRUIzak10dlVRU3RTcTB0aW13NWNSUGJfQ3FaN2w2RjhCXy1LV3NXS0FsLVBzZDF2V2pPRU43OW1jVW5GWXRJTHZ4S2YwYVhrRktMOFVZYWNlY1c0VWVrREM1eFVXNlhxOVBIU056blhIUmZUQmwyN085Vmt4b1YzeGo0b3p2MU41TW9hZkdULUtjOHZTcjhpdzdobXR5MVJJOFhEeW42YUp2a0xQMUNZZ25OaVhHVE5waVl4aHp5eXY5WU5qT3JBOGQwY1I3Zkd0OVpQMWI2MlpKVGFpakpsLVlVX1I2ZEFxN0RNWXFHak1yYzQ3UTdOZ1o0dmJSVG1PczJsX2QzSnQ0?oc=5",
+"d": 1798637700,
+"to": "Poste Italiane, quasi 350mila passaporti richiesti negli uffici postali",
+"so": "",
+"lang": "it",
+"seen": 1798747339
 },
 "1fced00feecb": {
 "id": "1fced00feecb",
@@ -8972,6 +8972,16 @@
 "lang": "en",
 "seen": 1798117341,
 "ac": "bio"
+},
+"38526aa3eecb": {
+"id": "38526aa3eecb",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JUEl2ZVhoSjM2ckJlci1MYUpzajVFME10WXEycEZua2ktaVRleEdyTmZwWlZBRUgwMkFvZjRqR0lyakhrNDAwMVlKY0hQRFROWGpCdWRaX0RKc2VOa1k1TVBqZUt1R0JseGxUSlNoQi0xRnY1V0w0?oc=5",
+"d": 1798746682,
+"to": "Com’è stato il discorso di fine anno di Mattarella",
+"so": "",
+"lang": "it",
+"seen": 1798747339
 },
 "386941ffc830": {
 "id": "386941ffc830",
@@ -17956,6 +17966,16 @@
 "lang": "en",
 "seen": 1798664540
 },
+"6f4d8b7914f6": {
+"id": "6f4d8b7914f6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcGd3TEZiUVc1VUNHZXYtTVptOWRPQzI4Q18wS0hHLVd6RVhOXzNKUVpFVXduQWpTRGxJMVJSSzFlRV9oSnBsWkpxck9aQVYzczhPSG50b0UxQnd5OElJTjgzaVAzelM4XzZEbXFUQURHRnhTcmdRb2V2aDlJSEhmNVM1NTNYajMtT3l1OE9takE4cmd5V3B3cHR2X2JKS0REQml4ODMzOWp0NFFCbWJvTXBrbDlEZGNaLVNzZGRucklQS25vTDdlOEFvYW0wS1RQX3JSbmxpNlU0NHBKTXJUNWpNcVhnOW9mbzd0YWVRbXhXdVpncmdiS1ZzMDV0bWtnVkhtddIBigJBVV95cUxNMThqR3ZXYkNWTzk1cmR3U1huUGQ4WjZsbE9wNHBqMGd3MWI4YVlwTmp3WXhjb2dqQkxPaXF0bm8xcUh5WTVwN2RwQUhhUGZhTFVKaXlJS05qcjZxa0dYZ3lmd3M0aW40OHhOcC16LUxKWVc5cmVqUHpJWVl2SkwzYkcyT05OaWY1N1lvX1czMWZyWWJLUmhNNVNObkp1LTY2MGpVMkVjOU0ySGZocXRnU1dESU5WZUFRQjlaQUZuWE5oUm10SWRtdVJuZWVydHpNOTZXX2RJZzl4MGpNdnhwa1N2U01VMzlJWHF5a0JpTGFDaXBTQTBPUE9GMWpkMi0wRFN0b24tZHBMQQ?oc=5",
+"d": 1798545540,
+"to": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
+"so": "",
+"lang": "it",
+"seen": 1798747339
+},
 "6f638fed033b": {
 "id": "6f638fed033b",
 "s": "ansa_tech",
@@ -22760,6 +22780,17 @@
 "lang": "en",
 "seen": 1798101141,
 "ac": "strumenti"
+},
+"9038c958fd44": {
+"id": "9038c958fd44",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1dkstSHNyc1k4cmYyUy1oelVHXzVHTDFydmlFaGF0UHNEYV9VQkNpM3Q2UDRmSTV6Y2tsOC1qQ2RnMXNEOTBpVFVLenVaUEdxZVJKNVd2M1Jpd0FPdW5HbWk3SkxOSkNJZ1pmWG9PVGR1U3dkR3o0UnpRMHltLTg?oc=5",
+"d": 1798608808,
+"to": "Competitor Analysis & Market Research",
+"so": "",
+"lang": "en",
+"seen": 1798747339,
+"ac": "business"
 },
 "903f6fba45c5": {
 "id": "903f6fba45c5",
@@ -31228,6 +31259,16 @@
 "lang": "en",
 "seen": 1798376544,
 "ac": "modelli"
+},
+"c3f793b64444": {
+"id": "c3f793b64444",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQODloT1Z3X0hpZGdqMUhqc2drRW9qVW5zalp3ZWdPeGQ4U1o5RWRIWFJHRkJ1QmVZUHUxUHpEa2haZ2tQai1vSXh3ZzEtQTFtZDBJNWFjY2xKU2RmX2kxRU54QlNGOHplMG9QaFdkNThHb0tPSTVFT25VOXJfUFhIX2k0M2tjNmQ5VWIyTkFqUU9FdFdHMGRjLTE2ckFSTkRjMm93MC1TbUh1NVQweWxobEN5dUNiLWppUERJcWlDZmlkaTZEX05fanZlU245M0xuazU2QXIzel9RWFdMUmtsWk82SzNUbmZHMXFhbVhXYk1ia1lqSmIwVHAyTzRiekc1UTU2eHpiUWdTUmVJX2FPeVFB?oc=5",
+"d": 1798649760,
+"to": ">ANSA-FOCUS/ Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante",
+"so": "",
+"lang": "it",
+"seen": 1798747339
 },
 "c3fbe9994d18": {
 "id": "c3fbe9994d18",
