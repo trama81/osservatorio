@@ -5959,6 +5959,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"2518f0074543": {
+"id": "2518f0074543",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYVJla25KQlBmZUZSMW5xazRxZjliUUFPc2pUc1owTFNhYW1PSV9iZElvQnFwaWJVWVlmRnlMR0M5VTM5YzVnOHB2MmhBME1mODkzQ0ZDbkplbGRFdHFMRmw2SEVvOGF5WDBEem92N0VkOHRDUDZlZlUySXNYcGZPY2VoMlpvU19fenozVmFNanp4WGhsVnlOLWtBVXFNdTdaZXlKNDlYeXhJSkxJbUxOazlQVXBobUNPLTIwclFVMjhRbnAyUjA0dlktdFFIbGN3QW1wZXJEVllLbFJmQkJoWEpuamgtNkFCV2daNUtYTnZFYUVtUjFuUGl0RkXSAYICQVVfeXFMT2NiUkd4R0Y4cUE5VklaNlNsUDk0eFRTN3VSall6aUlzYjc0WmRQYUV3MFNRWnllcW5XYllNb1AxZEprN2lLUlpIcGxHTXotZmRxRG02NENkbzNpNmd1TFZFUVZ1TkdXMzVfTlBuTk5XZE9VcjNKdWxVN2JkZEI1a28yamdhcHZEdENnLW15SEd1SHFmMVhqbmtNREx6VHlSTE9Td29JVnlIOHdpZlFOczUwSFl3eEJpejNCbzlnOGlpR25yc0kteWNtNDhDY3ZwZ3JkZ25VZjQwVWlPajZlcXIyZWdCYkIydmp6MHpobTl2Ty1JVVNXZDFray0zRWxjdHR3?oc=5",
+"d": 1798483860,
+"to": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate",
+"so": "",
+"lang": "it",
+"seen": 1798729342
+},
 "2521eacaea28": {
 "id": "2521eacaea28",
 "s": "hfblog",
@@ -9512,6 +9522,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"3c74e9b609c6": {
+"id": "3c74e9b609c6",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5",
+"d": 1798728639,
+"to": "Copper prices jump after Trump tariff announcement",
+"so": "",
+"lang": "en",
+"seen": 1798729342
 },
 "3c8ccb2cc6b4": {
 "id": "3c8ccb2cc6b4",
@@ -26950,6 +26970,16 @@
 "lang": "it",
 "seen": 1798479143
 },
+"ad43642e1a80": {
+"id": "ad43642e1a80",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHpEVFM0VEZiTHdCVVNYU0c0Q3FuamsxQl9vSjJpM3BRV1FxNlFfN2hkbTNUbUhFZXBOTlJVcjhLUEtSc1ZndmV6VzBVdUw0NURRaWhPSGdZa2JmSTYxWFR4LWlkZ25XQ2hyU1NkLUlQOC1Dd1ItdU1ncHBINHNvcWZ3VzdBWm9MTFVCZGM0RFJPb05GMjZ5SkE3QUxlQnBiNDV6ajFHbGRxdGFQTzhnbFJQemlUemc0X3lLZVk1bWh1M1BDY1VfWW5fRWllZE5yWGxibXVQR1RfUdIB3wFBVV95cUxPUTZUOWVjZDRnU0RzNlkwNm4wVVhJX3R1TFNWSWlTT2djUU1ScWZNM1BPVFlidWkzbVJtM1ZkNDBlT1AzOHpQb1BJV0hPdEU5VS1vLTdYNDNBdm4zdEJOVmE0dHU0ajhBWWFaaXBTbFdtR2JWaWsyZnU3MmVrOWpZMHFDbjNwczNNeW1pTUJMMTF3b0o2VlZDZXZDLWQ3ZXJoMkFHenNPdk83dFpMX29yVXBlUW1XZHdVbU1yeW1lRTEzNDUxOFd4azQ2TXRxSXFKOHhJYWVhNHA3Znc5Z2pJ?oc=5",
+"d": 1798495020,
+"to": "In centinaia a Torino in piazza per Cuba",
+"so": "",
+"lang": "it",
+"seen": 1798729342
+},
 "ad4d5ba26bd9": {
 "id": "ad4d5ba26bd9",
 "s": "ansa_tech",
@@ -27805,6 +27835,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "altro"
+},
+"b261d60ae7cd": {
+"id": "b261d60ae7cd",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51130763",
+"d": 1798711884,
+"to": "Tell HN: Happy New Year",
+"so": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 330 Comments: 127",
+"lang": "en",
+"seen": 1798729342
 },
 "b26dd95c8a71": {
 "id": "b26dd95c8a71",
@@ -30767,6 +30807,16 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "ricerca"
+},
+"c467adef7a29": {
+"id": "c467adef7a29",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdWM5dVViQTdJVkRfcXhmRWgxcXoxNno2LTRVdi1LbzZ6NGtBbDF3djhNTXBUdVZlay1SQWdQNjZtRWJHdXM4Y3lBZHJqbkpqUXVub0hqTXJLQ1lKbDRmZzgyZjI3blZxaXZja2Z6eklRMXl3cWFXaUdfUUxkdU5kNUp0d3Blc1F5OVBzMFRQQmlpZ3ltR0ZHei1xbnE2QUgxUUVRV1lzQ2wzZklrQ0RaTnJCX1JLclpsU1NuNFBjOFJ5U21CWS1RYjE5SDVYZjhIZDBseWJZN1o2TWd3UTRmRENfWHJ4Y3g5cXJfUjlodU1WRXNQVERmQXMtSlI?oc=5",
+"d": 1798490400,
+"to": "++ Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale ++",
+"so": "",
+"lang": "it",
+"seen": 1798729342
 },
 "c46c92682176": {
 "id": "c46c92682176",

@@ -3803,6 +3803,16 @@
 "lang": "en",
 "seen": 1798122741
 },
+"371ec27f967a": {
+"id": "371ec27f967a",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+"d": 1798728342,
+"to": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+"so": "Csaba Kiraly reported the biggest drop at 25 Mbps down and 10 Mbps up, with less consistent savings on faster links. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798729342
+},
 "3723009f50ce": {
 "id": "3723009f50ce",
 "s": "esma",
@@ -4007,6 +4017,17 @@
 "so": "XRP/XAH and XRP/EVR led the fee rankings, but a 93.79% drop in EVR against XRP changed what providers could withdraw. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798306337
+},
+"3a38eae751c7": {
+"id": "3a38eae751c7",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago/4153",
+"d": 1798728461,
+"to": "Should BTC still use/trust SHA-256 since NSA don't LIKE it 11 years ago？",
+"so": "I just read some discussion about SHA-256 about “ Cryptographic Algorithm Transitions | CSRC ” and found sources below: A Few Thoughts on Cryptographic Engineering – 22 Oct 15 A riddle wrapped in a curve If you’re looking for a nice dose of crypto conspiracy theorizing and want to read a paper by some very knowledgeable cryptographers, I…",
+"lang": "en",
+"seen": 1798729342,
+"ac": "sicurezza"
 },
 "3a62a6cb1541": {
 "id": "3a62a6cb1541",
@@ -4215,6 +4236,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798489963
+},
+"3e6923257777": {
+"id": "3e6923257777",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+"d": 1798728885,
+"to": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+"so": "",
+"lang": "en",
+"seen": 1798729342
 },
 "3e8b9ceb2c45": {
 "id": "3e8b9ceb2c45",
@@ -7868,6 +7899,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"743c7ceae26b": {
+"id": "743c7ceae26b",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198181/bitcoin-top-20-crypto-analisi-fine-anno/",
+"d": 1798729020,
+"to": "Bitcoin e quasi tutta la Top 20 crypto in calo nel quarto trimestre del 2026: l’ultima analisi dell’anno",
+"so": "Tra le crypto Hyperliquid e Zcash chiudono l'anno in rialzo, come Venice e JUST. A dicembre pesa sul mercato l'allarme sulla crittografia. L'articolo Bitcoin e quasi tutta la Top 20 crypto in calo nel quarto trimestre del 2026: l’ultima analisi dell’anno proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798729342
+},
 "748d1e087694": {
 "id": "748d1e087694",
 "s": "cryptoslate",
@@ -10003,6 +10044,16 @@
 "so": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites.",
 "lang": "en",
 "seen": 1798680739
+},
+"92906f4d09cf": {
+"id": "92906f4d09cf",
+"s": "theblock",
+"u": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+"d": 1798727872,
+"to": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+"so": "",
+"lang": "en",
+"seen": 1798729342
 },
 "92a4ba846725": {
 "id": "92a4ba846725",
