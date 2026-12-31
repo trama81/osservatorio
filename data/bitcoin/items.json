@@ -1716,6 +1716,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1bc433309e82": {
+"id": "1bc433309e82",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVliZGp6ODRRMWJaUmNRbUx2Tmd2UFFsSXpPbXBjbWtuV0pjNzRVbnVYT2JSd3RiSVhIQ1lFQ0FaTGd4YlZ3UjhqNm80QmNZWENyRWZRU3VMakFheExBU2N3b1JYZmlDc0VHbnFDeUdQVzlUUDRuRlFUVlJEOVJ1bF9ETHJ0X29VUzRWRDUxRVVNZHVzMXJiMWlR?oc=5",
+"d": 1798667143,
+"to": "New ESXi Rust Ransomware (.3ez02ig) - BlackBasta.a - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1798680739
+},
 "1bcf49cbeee6": {
 "id": "1bcf49cbeee6",
 "s": "criptovaluta",
@@ -5691,6 +5701,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797778967
+},
+"5484afad8a60": {
+"id": "5484afad8a60",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+"d": 1798680631,
+"to": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+"so": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798680739
 },
 "548f4935b2ab": {
 "id": "548f4935b2ab",
@@ -9742,6 +9762,16 @@
 "lang": "en",
 "seen": 1797845561,
 "ac": "mercato"
+},
+"928245ecb2eb": {
+"id": "928245ecb2eb",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+"d": 1798679653,
+"to": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+"so": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites.",
+"lang": "en",
+"seen": 1798680739
 },
 "92a4ba846725": {
 "id": "92a4ba846725",
