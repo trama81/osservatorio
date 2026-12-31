@@ -13812,6 +13812,16 @@
 "seen": 1798561943,
 "ac": "etf"
 },
+"c925fe82a2ab": {
+"id": "c925fe82a2ab",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+"d": 1798718041,
+"to": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+"so": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.",
+"lang": "en",
+"seen": 1798720357
+},
 "c95cbf15df9a": {
 "id": "c95cbf15df9a",
 "s": "theblock",

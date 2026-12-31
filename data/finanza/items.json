@@ -2743,6 +2743,16 @@
 "lang": "it",
 "seen": 1797681748
 },
+"39cba0b33c7e": {
+"id": "39cba0b33c7e",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dal-1-gennaio-sulle-reti-rai-la-campagna-siisl-connessi-al-lavoro.html",
+"d": 1798718400,
+"to": "Dal 1° gennaio sulle reti RAI la campagna “SIISL, connessi al lavoro”",
+"so": "",
+"lang": "it",
+"seen": 1798720357
+},
 "39ed60deecc2": {
 "id": "39ed60deecc2",
 "s": "ansa_economia",
@@ -10907,6 +10917,17 @@
 "lang": "it",
 "seen": 1798025548
 },
+"d2ad4f62c84e": {
+"id": "d2ad4f62c84e",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+"d": 1798718400,
+"to": "Caregiver familiari: da lunedì 4 gennaio al via le domande",
+"so": "",
+"lang": "it",
+"seen": 1798720357,
+"ac": "reddito"
+},
 "d2f2be521a09": {
 "id": "d2f2be521a09",
 "s": "inps",
@@ -12552,6 +12573,17 @@
 "seen": 1798020142,
 "ac": "altro"
 },
+"f54097d61b97": {
+"id": "f54097d61b97",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+"d": 1798720079,
+"to": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
+"so": "'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare",
+"lang": "it",
+"seen": 1798720357,
+"ac": "reddito"
+},
 "f5592c03a715": {
 "id": "f5592c03a715",
 "s": "mef",
@@ -12757,6 +12789,17 @@
 "lang": "it",
 "seen": 1798624951,
 "ac": "tutela"
+},
+"f8db6cfd9444": {
+"id": "f8db6cfd9444",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-per-i-giovani-il-vademecum-digitale-2026.html",
+"d": 1798718400,
+"to": "INPS per i Giovani: il vademecum digitale 2026",
+"so": "",
+"lang": "it",
+"seen": 1798720357,
+"ac": "reddito"
 },
 "f8f3c1d1e39d": {
 "id": "f8f3c1d1e39d",
