@@ -905,6 +905,17 @@
 "seen": 1798174954,
 "ac": "societa"
 },
+"05927577cfcb": {
+"id": "05927577cfcb",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0dXLXJSelBBVkg2UEdUS2Z4dXBFZ29VdjMxWVFFb3pWb08zd1hOekxhaTJSbHhHdFRDRTlIeG1iNDlpMmJlZ3p6cDRUVkRrcHpLTHhrcWVjdTI5SEZnaEdiMVgwX2JlSHRoLVBZMFBUX292c2dYTldPeWR1MkdRN0I1WXExLVk?oc=5",
+"d": 1798695281,
+"to": "Conversion Tracking Skills by PaidSync.ai",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
+},
 "0592f8672b98": {
 "id": "0592f8672b98",
 "s": "hfpapers",
@@ -3590,6 +3601,17 @@
 "lang": "en",
 "seen": 1798486341
 },
+"1751cb91a899": {
+"id": "1751cb91a899",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sZ242eW1jbVFJUjMxelBucHFtYjhDZmprbUNQM1RwU0lVa2NUWUhXSXgzcmtibmNaMDJxaWVadHRnam9LNlZydndIcHZzbGk5VzRVSmdDTVc4NTdKZXJnMy1pQ2lRdUZYdmp3c3VRbw?oc=5",
+"d": 1798723086,
+"to": "Search Ads by Markifact",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
+},
 "175f3a2452a1": {
 "id": "175f3a2452a1",
 "s": "ansa_tech",
@@ -3751,6 +3773,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "bio"
+},
+"183776293346": {
+"id": "183776293346",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QcGotOENBbWE4OU9qTHhralRYWFM4cUJZc2xxcU5wTmRLTERBRkZlOWs5cE83LXBNckZaNFpsSkVzWUVBLWhocHhSeE1GTENfRDFsbExsY3dUU2pnWFRF?oc=5",
+"d": 1798723087,
+"to": "Finish Line",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "altro"
 },
 "18386538e752": {
 "id": "18386538e752",
@@ -3972,6 +4005,17 @@
 "lang": "en",
 "seen": 1798021967,
 "ac": "sicurezza"
+},
+"19b834ed3f40": {
+"id": "19b834ed3f40",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lcmNHYkRsZlg0LVRxbWViMkNYcjBnVXFoNVFqREJHSlBPV2ZCeWlobVlNS1VKLUUxV3E4Qi1ZSUJsd1gzYmlLUXRpTlZoalVIb1VfbFhVbi1KT01YWFppYndPWC1xS1J1OXhWRktIb2d6NnE4ZUZ6N1dYV3NqMlk?oc=5",
+"d": 1798673906,
+"to": "Email Marketing Toolkit by Sequenzy",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
 },
 "19cfa6fc8449": {
 "id": "19cfa6fc8449",
@@ -6061,6 +6105,17 @@
 "seen": 1798477368,
 "ac": "ricerca"
 },
+"25f6a5942fc5": {
+"id": "25f6a5942fc5",
+"s": "hackernews",
+"u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+"d": 1798708593,
+"to": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+"so": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 298 Comments: 294",
+"lang": "en",
+"seen": 1798725738,
+"ac": "sicurezza"
+},
 "26005cd2c688": {
 "id": "26005cd2c688",
 "s": "hfblog",
@@ -8042,6 +8097,17 @@
 "lang": "it",
 "seen": 1797808215
 },
+"32802e674bff": {
+"id": "32802e674bff",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZzZpX24wVjZrU0EyT28xdXNEZ3dNZlpvWEI4elVIb0F1WmFqdGJHWFcyRFg4cXBzcVBMc2NPUl9oeGpEb0JNNFdRSkxxRmhFR0wtdi1kR1psU3c?oc=5",
+"d": 1798358400,
+"to": "Remotion",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
+},
 "32840cc4b5ae": {
 "id": "32840cc4b5ae",
 "s": "nature",
@@ -9759,6 +9825,17 @@
 "so": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case.",
 "lang": "en",
 "seen": 1798722144,
+"ac": "strumenti"
+},
+"3ecfa9beeaba": {
+"id": "3ecfa9beeaba",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVaXNCSndZY29VcGtKR09wSWV0U1pwYWlGSWtyMDctS3IxSUNCbUJiUm0td2diU2hDUzJ0OE5wdUNZeHg4TkdSR20yUzY5ZWN5SGJGZm1mNHMtMjdQM0Q5MmViMU9kLWtUR1pYMkRTc1k?oc=5",
+"d": 1798185600,
+"to": "SigRank | SignalAF Analyst",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
 "ac": "strumenti"
 },
 "3ed953e6fd2d": {
@@ -12333,6 +12410,17 @@
 "seen": 1798376544,
 "ac": "sicurezza"
 },
+"4dd11292380b": {
+"id": "4dd11292380b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ERW9aRlNjR3RIUmpKaGNBbXdQSUNjUlhHR210RG5uZnA0ODJuQUF4S2VDVzc0d3dERzVNY3pZeWlpTVJDRDRwZWQ0TzY3NTVKYVZOYnoxNVl6VVdNdTAzRDRsMVJCWWhvdlg1OHAzZw?oc=5",
+"d": 1798723087,
+"to": "Social Ads by Markifact",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
+},
 "4dd9438ca941": {
 "id": "4dd9438ca941",
 "s": "hackernews",
@@ -14514,6 +14602,17 @@
 "seen": 1798722144,
 "ac": "ricerca"
 },
+"5bb831b60836": {
+"id": "5bb831b60836",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xQTV3Y2lMdTAxSXJtMVg4bE42Mjl0c3I4WThMdVBiVDViOXRQdjdOczdVZFdobEJ2dURGakFSUnFOc3RiVkRaQ3B6bTFYUTNTelZrckZUXzZlWV9L?oc=5",
+"d": 1798677700,
+"to": "Stelllink - Files & Links",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
+},
 "5bc965fbf3e5": {
 "id": "5bc965fbf3e5",
 "s": "hackernews",
@@ -15837,6 +15936,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"64eb7f12f3d0": {
+"id": "64eb7f12f3d0",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRHFVcDRhdDM2TVN3TG5hZFJOV3Z6Wng4ay1ENkRRNDlpMlBOLXVmYWQwenNvV1dOSk9DV2prVldNcEJmYzlkRXBITUMzZHJFZjNOSkNjTElfRUk1Z3VmdkRSYUhfOXBxeHAwbFMyLTBmR0JsRnFEUW9USGhjdHFxVk1R?oc=5",
+"d": 1798673486,
+"to": "YouTube Ads Optimizer - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
 },
 "64ebc72ed8fe": {
 "id": "64ebc72ed8fe",
@@ -20781,6 +20891,17 @@
 "lang": "it",
 "seen": 1798513340
 },
+"8443ffb0d458": {
+"id": "8443ffb0d458",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+"d": 1798725653,
+"to": "Black Box: The Chatbots | Life Raft | Episode 4",
+"so": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice.",
+"lang": "en",
+"seen": 1798725738,
+"ac": "societa"
+},
 "844739e41d08": {
 "id": "844739e41d08",
 "s": "anthropic",
@@ -21261,6 +21382,17 @@
 "lang": "en",
 "seen": 1798304542,
 "ac": "societa"
+},
+"887519fcee05": {
+"id": "887519fcee05",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdGR2NnloNlBfNnFOQ2FrUEozRE9adTM5M2JRRUZsNFhFdEhMaEowMm1XVnFya1MxNGFuN29hUDhNNkxfYjlpM0NINzdBWjJVRVpQM2YyMFVVTlBFN0pwTS1zeC1GeVk?oc=5",
+"d": 1798185600,
+"to": "Attribution Brain",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
 },
 "887a3674d354": {
 "id": "887a3674d354",
@@ -24593,6 +24725,17 @@
 "lang": "en",
 "seen": 1798295556
 },
+"9ef4f0161e72": {
+"id": "9ef4f0161e72",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBERnVOZzVxR0QzczVma0pFbGhXU3VldmFZc3Q4ZUE3RXpTWnBiYlBNVlZXaWxrY01Hdk5uOVNPQzhSUklUZEk3ckhGY0hENXg4VnRpLW5UZE4tRXZwZG1HbHNBVTNPZ1drRy1YNzVpS0dERTlueTNRVg?oc=5",
+"d": 1798673600,
+"to": "Contributing to Drupal with AI",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
+},
 "9f01d89704de": {
 "id": "9f01d89704de",
 "s": "anthropic",
@@ -24781,6 +24924,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798146141
+},
+"a073491537a7": {
+"id": "a073491537a7",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvTnNFXy1SaWJZT0YzS3hDUHhYVzAyUE5CTjhVeHUzLXpJSjFjcUZ4MzJ5OG9RS0FzcmVHNW5qeEk2OVNpV1htR3pRcHNLZUEyWHhHczVtdDBZdVZTUGVOYXJZanRKQQ?oc=5",
+"d": 1798673601,
+"to": "Presentr Connect",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
 },
 "a076540a1a28": {
 "id": "a076540a1a28",
@@ -26139,6 +26293,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"a8a3bdbbe6ab": {
+"id": "a8a3bdbbe6ab",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WUzIzRHE3bHdKd045bTZGUFMweGxfTzhnc1ZfREZ6cXV6TnVTTkNjWjNaT24wcVNfQXRuS243TUp3blhmSHpaZDRTSnhoR0FDRVQ2dmZFM3RWdUE?oc=5",
+"d": 1798676657,
+"to": "Notetrix - Notes & Team Tasks",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
 },
 "a8f74311d289": {
 "id": "a8f74311d289",
@@ -33871,6 +34036,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d94ec160f1c9": {
+"id": "d94ec160f1c9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMEF4TXdvTG9McU91SHVIRGN4MExkREMzeXo5M3g1bjRzQUpiUThmNXVvWkJsazZLaGV3Q05iMWczYVprMnh3UkxlMmZfXy1YVjJMUXFaS2xtZi15MjVnR3RlbmtUQnMtVHIyaGYxOU1ybUFsR1FwVi01NnZzM0VJd0FLUi1LbFZ1MGRITkNRY1Jwc1hxVzE0dDlLV1pxSjVWUkRsNVVpM183LWV3VVF3dEN0U1lYZl9JV2dQeGJIdU5PVjlpcE5QMUQ5bmlSbWpsQWM4LWtxMWNBV2xsMldwOGpicV9Zd9IB6wFBVV95cUxObDVRaW1vUEJQTEt5cngwaWY3RTMyTFRwTmRqUVVLcUZXaHVYZ1RuRE9ZT2tKaFZPUzlLOWxVc2lnX3ByT2R6TFFNb2MzWVBQVTUtTjRNM0VNZHEtUkZ1OUxPRU51TExvVmJDZzlkakNUTk5oRlhxWFJEQWpPdmZldTVWM3RFZ3R0MFZJRThLaElBbVE3QTBKazRLV3VQN1lnZFRKN0x5T2xUTTdPTl9STEYwNnM2d1BFY0I2UF9DRkd4TnRJMjFmelV5NDliNFlfMzNoZnYyYnJEUUhtV1lCUUp0SEozWmlBZjlj?oc=5",
+"d": 1798723800,
+"to": "LG Onspire, l'AI rivoluziona l'auto del futuro",
+"so": "",
+"lang": "it",
+"seen": 1798725738,
+"ac": "robotica"
+},
 "d9564597a0cb": {
 "id": "d9564597a0cb",
 "s": "simonw",
@@ -36117,6 +36293,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797928358
+},
+"e950d1f7ebeb": {
+"id": "e950d1f7ebeb",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TN2RJM2dzVkpJUDNBQllzRXpDd1drRXNNajNrMWtxZHZPS2Y3M1UyUFZwRTFrWnVBbHpQUTVSYTkxaDVIOUdNUGNoYktSVWFjdlhMclRRRndfQQ?oc=5",
+"d": 1798674345,
+"to": "Meshive",
+"so": "",
+"lang": "en",
+"seen": 1798725738,
+"ac": "strumenti"
 },
 "e960ad6ff2a0": {
 "id": "e960ad6ff2a0",
