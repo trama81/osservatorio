@@ -8407,6 +8407,16 @@
 "lang": "en",
 "seen": 1798187539
 },
+"3359edddece3": {
+"id": "3359edddece3",
+"s": "hackernews",
+"u": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+"d": 1798719339,
+"to": "Performance Prompts",
+"so": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 287 Comments: 50",
+"lang": "en",
+"seen": 1798759940
+},
 "3362af64c316": {
 "id": "3362af64c316",
 "s": "mitnews",
@@ -14091,17 +14101,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
-},
-"5633b5e86b83": {
-"id": "5633b5e86b83",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-"d": 1796166837,
-"to": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "modelli"
 },
 "563f17fa31d8": {
 "id": "563f17fa31d8",
