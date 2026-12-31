@@ -8717,16 +8717,6 @@
 "seen": 1798561943,
 "ac": "strumenti"
 },
-"368b2de3b524": {
-"id": "368b2de3b524",
-"s": "axios",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WLXRtbU93Zl9wb1k0N0VibDAwWXJPWHRSZTc4d2RSclljaXBLNHFTZ1hiU3FIY09LRFNvY0RFeW96XzFoUGlySHFHUUVWWFlidUNtdGhxcGZWMmsyZTRhaw?oc=5",
-"d": 1796141205,
-"to": "Will Maddox",
-"so": "",
-"lang": "en",
-"seen": 1798608747
-},
 "3690007a0499": {
 "id": "3690007a0499",
 "s": "hfpapers",
@@ -8909,6 +8899,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797854540
+},
+"382516d285df": {
+"id": "382516d285df",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1URVNQekctRF9WZG9kZmgweFNITF9kVHpQbDRrNXZ3Yy16dTJXZ2hTVWNLaGotVmV6YU95RmxmblExeHhOSng1WU5PMlpGUFRxVDFqOXhJTlZ5YUFKdXpEck1KMm01eGtja2R1WU4wcTBsS3c?oc=5",
+"d": 1798609131,
+"to": "Collabera",
+"so": "",
+"lang": "en",
+"seen": 1798734759,
+"ac": "business"
 },
 "3837fef1b15b": {
 "id": "3837fef1b15b",
@@ -13983,17 +13984,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798327941
-},
-"574d73863e27": {
-"id": "574d73863e27",
-"s": "openai",
-"u": "https://openai.com/index/openai-aws-reinvent-2026",
-"d": 1796142600,
-"to": "OpenAI and AWS expand partnership at re:Invent",
-"so": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
 },
 "577016bb8d74": {
 "id": "577016bb8d74",
@@ -22583,6 +22573,17 @@
 "lang": "en",
 "seen": 1798414339,
 "ac": "strumenti"
+},
+"906af0ccad1a": {
+"id": "906af0ccad1a",
+"s": "mitnews",
+"u": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+"d": 1798732800,
+"to": "AI-powered approach could unlock more powerful magnets for fusion energy",
+"so": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+"lang": "en",
+"seen": 1798734759,
+"ac": "scienza"
 },
 "906c92a074b8": {
 "id": "906c92a074b8",
