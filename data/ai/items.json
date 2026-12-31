@@ -8639,6 +8639,17 @@
 "seen": 1798642940,
 "ac": "ricerca"
 },
+"38f50e5c2ece": {
+"id": "38f50e5c2ece",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWlQyWWZHSkJna0JZbGJ4ekdiRWJIZGZTNkdVa1JpN2JqOFR1SndjaWV0VllvR3VJalJESWNJUC1vYmc3T29sa0ljQmxaelJSV0ExNEc1MXdtZ1JoTi0zSnBR?oc=5",
+"d": 1798587200,
+"to": "Growth Method",
+"so": "",
+"lang": "en",
+"seen": 1798700544,
+"ac": "strumenti"
+},
 "38fd1b18e825": {
 "id": "38fd1b18e825",
 "s": "github",
@@ -10884,6 +10895,17 @@
 "lang": "en",
 "seen": 1797942744,
 "ac": "ricerca"
+},
+"46d141437724": {
+"id": "46d141437724",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nalB6WFhZWTNUdzh6QnhmVUVyZHQzc1N3UExYUlFXZ3BFYnRxUnpnUDJEUmZBa1JPWmRLUFZySmM1QzMzOGlFS2pYM3J3VDA0d241cG85QWVCTGdv?oc=5",
+"d": 1798630660,
+"to": "viaSocket",
+"so": "",
+"lang": "en",
+"seen": 1798700544,
+"ac": "strumenti"
 },
 "46d8ea03506e": {
 "id": "46d8ea03506e",
@@ -15313,6 +15335,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"647c5affe759": {
+"id": "647c5affe759",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNek01RGd4eGM5czVfcGJTUnJXV2xwZUR5SUVzbDNMY3JhTnUtRERIaGI5eDc0WFdCal9hdmJvRHdjZk1ISTBxTUowRWJyYXduazY4RDF4OU11R2QwM0pvREZJenFtdVdQb25PUXhTaTd2TlQ2V1plREdHWjl3V2VOZw?oc=5",
+"d": 1798700400,
+"to": "Now for the real awards",
+"so": "",
+"lang": "en",
+"seen": 1798700544
 },
 "648894f3f433": {
 "id": "648894f3f433",
@@ -25809,6 +25841,17 @@
 "seen": 1798376544,
 "ac": "bio"
 },
+"ab760ef70c75": {
+"id": "ab760ef70c75",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0txZUV5NzM3TGs3dS1CV0VzM1NUUTNaZVc1WmdkMWlLaHJULVM4c2tvek9KMHl3eVl5c3NQd3JzZENkXzRiS01nUTM3a0F1QmRtT3NrSlF1eDNqcndBdDhWQlQ3V3ZSa1k4WFczNXQ4TGdaTDQ1TEw5dE5NNGpzXzQwandodWc?oc=5",
+"d": 1798630729,
+"to": "Instagram DMs & Customer Support by Chatway",
+"so": "",
+"lang": "en",
+"seen": 1798700544,
+"ac": "strumenti"
+},
 "ab7ab9ecf4c4": {
 "id": "ab7ab9ecf4c4",
 "s": "axios",
@@ -30889,6 +30932,17 @@
 "seen": 1798396343,
 "ac": "business"
 },
+"cbb13dcdb247": {
+"id": "cbb13dcdb247",
+"s": "latentspace",
+"u": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+"d": 1798698829,
+"to": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+"so": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+"lang": "en",
+"seen": 1798700544,
+"ac": "modelli"
+},
 "cbe74290c92f": {
 "id": "cbe74290c92f",
 "s": "ilpost",
@@ -33926,6 +33980,17 @@
 "so": "Article URL: https://namios.dev/Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 214 Comments: 109",
 "lang": "en",
 "seen": 1798309942
+},
+"e0305a1e8321": {
+"id": "e0305a1e8321",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GTnF3X1l1NFhyb2Ewa05XeG5LSWdIVk85Qlk4OG9ad1pubmdJNTNVXzE5Q0tiWUJwUFltOGQ2YUh5V1FqdDA2VDJINTFvRDdhMUo4aVZEbWg2NzV3LTVxbA?oc=5",
+"d": 1798589688,
+"to": "AITEH Social",
+"so": "",
+"lang": "en",
+"seen": 1798700544,
+"ac": "strumenti"
 },
 "e03b4a8eaa31": {
 "id": "e03b4a8eaa31",
