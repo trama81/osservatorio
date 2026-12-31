@@ -17281,6 +17281,17 @@
 "seen": 1798117341,
 "ac": "ricerca"
 },
+"71753babb978": {
+"id": "71753babb978",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGNPa0M1S2pUU2xVTmJOU2FETlFzX2Y1NjFzZUFRc0djeHlSMTB0dVVJNzhrSGhxUERpS0ZJM0Zkb2ptWXE2emlubTF4eS1FcFE1aEJwMHpROVNBMVlxdnVpSEpwTW1zNEFlYTlzeDUyaENBclI5MmpINVJDbnRLanptWmotYjdPM2pTY3dBSFpvV1VEOWZLTF9fVldxeHdpTXlkQnNtRlUyMFBGSWJzLUVvcVFFYURMQl8xTDVweHBPLVltaWNDXzJiNWNhdjlUZkw1V29uS3VLNjlYQS00ZGl0Zk1TRmZWZGFBU2VfZXJqcFNpQ3hv0gH8AUFVX3lxTE1mWGVFdTl1QXpBZ1MybU9DVVlzelQ4WEhldkF0THh3UGxLRUgwSEQtSlB0amhMWE9BR3B3ZEpBT0N3OHYzQ2x6M1JYd240ZTdRQm0tdmxnY0I0UGlvMlo3Sy1WMjk4NWpoVjhVOHhiQVZKRWdfUWVybWRJVl9FbHdKV2pncFYtaUpMa2V1cTZVdzJDTkU4dTRmRnlXM3VSa082VUdxajZQY2RHemxJZ0VCcExpUExSOVRoU2FjVmRNQ3hYX0FRZFVpMTVmUnFEMDhMeUtmSWJqWlZNVXFLQUFjRFl6R3hWdVlNQkVYcl94MVZSN2l0R3BYQ2pqWA?oc=5",
+"d": 1798677600,
+"to": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
+"so": "",
+"lang": "it",
+"seen": 1798678943,
+"ac": "sicurezza"
+},
 "7182e293116c": {
 "id": "7182e293116c",
 "s": "anthropic",
@@ -37826,6 +37837,16 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "ricerca"
+},
+"fbb3bad57950": {
+"id": "fbb3bad57950",
+"s": "hackernews",
+"u": "https://chuck.is/usb-c/",
+"d": 1798651288,
+"to": "Down the USB-C rabbit hole",
+"so": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 292 Comments: 177",
+"lang": "en",
+"seen": 1798678943
 },
 "fbbebefa15fa": {
 "id": "fbbebefa15fa",
