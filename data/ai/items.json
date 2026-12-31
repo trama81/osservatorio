@@ -4142,16 +4142,6 @@
 "seen": 1798630349,
 "ac": "prodotti"
 },
-"1b3a5f93f9b0": {
-"id": "1b3a5f93f9b0",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhOXNncmxqVDA0aGdZczhGclh2RTNGcV9PQVhXVVNiRGhENk1mNVNPcTFWNXhLODlwZlZMV2tSMkVNQVlzemlzS3M2OFRBU1U3TjJ3OG83X29DS3gxaWwzOHNKZ2FrOUpaOVpIa29NeXJDTy05bVE?oc=5",
-"d": 1796112000,
-"to": "OpenAI Stargate UAE",
-"so": "",
-"lang": "en",
-"seen": 1797605239
-},
 "1b4802f3a4f4": {
 "id": "1b4802f3a4f4",
 "s": "anthropic",
@@ -6236,16 +6226,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
-},
-"274320aedb36": {
-"id": "274320aedb36",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2lHMjJYc3k4YzBYTm9McFBDU2dUVTMtTC1pOTAwOUJ2RXAxWUVQVFc5b25qMm5SbTg4dnRXdWRySF9WMnM2VTEzaE1SaDdVMEVrR19vTU16eWh0YUMtS01NWlY1X2FQOWZSZzI4YzByWWMtX2xEU25mR0NUdF9WdE80T2t6cU5EQzJTSUhZZ2hsWUtpUWFXX3lNOURveWVYamVzelFxTUkyaXJIZUo3SGRscVB3QQ?oc=5",
-"d": 1796112000,
-"to": "NCSC statement on recent post-quantum cryptography research",
-"so": "",
-"lang": "en",
-"seen": 1797850961
 },
 "27448f7f45e7": {
 "id": "27448f7f45e7",
@@ -10225,16 +10205,6 @@
 "seen": 1797971543,
 "ac": "strumenti"
 },
-"4285ac0b5a2b": {
-"id": "4285ac0b5a2b",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQl9tM1lMMDRJNVhZVnVsNTlJQUsyc1MwdWlyd2d2cUJCMWVPcUFPcjQ5Z3VDNzl5RDBoZFdxNGNuN282UU9xZHFHVGY0aGdoY0NjZzdUNW8yRzVzUF9YV2tMYXlGcC04ME9ESlVENGxsM0FxcHFUSGFDNE5rWVlJdzJCVzduM0dfQmxEZzdaUE9ySi1YUnJqUVJjRnhlMk1vVFVYWW51SUJ3YWZIel9nNHNzWXd0YlpPVHhz?oc=5",
-"d": 1796112000,
-"to": "Quanto sono cresciuti gli occupati per classe di età sotto il governo Meloni",
-"so": "",
-"lang": "it",
-"seen": 1797598342
-},
 "429e2e5a106d": {
 "id": "429e2e5a106d",
 "s": "anthropic",
@@ -13136,16 +13106,6 @@
 "lang": "en",
 "seen": 1798435945
 },
-"5467ae0628be": {
-"id": "5467ae0628be",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84RjNOVjRxczZ1Y29Mb2J1ZngzMU1QR1M1Y0puamZmLUFUeEM3Y2RBZEJBN0VBTWtqNy1NNTdtMkduSHFmS201STJIcDVRRWdScHNYMmNCUW4xNmVFMlVYUVYtdGk1amRQNmdOYngxWi1JRkk?oc=5",
-"d": 1796112000,
-"to": "Google Fort Wayne | AI data centers",
-"so": "",
-"lang": "en",
-"seen": 1797605239
-},
 "54706946f51d": {
 "id": "54706946f51d",
 "s": "latentspace",
@@ -13325,17 +13285,6 @@
 "so": "",
 "lang": "en",
 "seen": 1798542145
-},
-"55b8eb0cd739": {
-"id": "55b8eb0cd739",
-"s": "metr",
-"u": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
-"d": 1796112000,
-"to": "Takeaways from practicing incident investigation",
-"so": "1. Summary METR has recently started investigating incidents at frontier AI companies. To practice conducting these investigations in a low-stakes setting, we at the model behavior team 1 decided to investigate some of our own runs in which we observed unusual agent behavior.",
-"lang": "en",
-"seen": 1797605239,
-"ac": "sicurezza"
 },
 "55cee8d1110b": {
 "id": "55cee8d1110b",
@@ -13644,16 +13593,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798047143
-},
-"580a30acc89d": {
-"id": "580a30acc89d",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxeVc5bEVGeEdKUzNhdGdXX0dnSzZwUloxSnp6TUFfN1c5M2xGZUkteXcwc0RBMlhUTXlVLWRpQi1vRW9ld1IwZFFhczJSM0F5VFVMcUpmcnlTVFNhOXJSc0FtM0Jjc0p1M2JMXzBR?oc=5",
-"d": 1796112000,
-"to": "Italia Viva ha preso di mira Tajani",
-"so": "",
-"lang": "it",
-"seen": 1797598342
 },
 "580a542c9335": {
 "id": "580a542c9335",
@@ -14339,6 +14278,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798381941
+},
+"5c60026ed889": {
+"id": "5c60026ed889",
+"s": "ncsc",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEtfeWRXV0tlOWlVY1J5WXI3WTQ4RHctTzB5ckRMc0FiMndSOVJkay1Lc3JnT2lvNlY0WEQ0WnR2bER5UGh0RVpFY284SldvT3k1cUZoODNwaTFrcy1henRGemtRa3Bna3d2ZXp1T1ZQd0FTSVpJTGV5Z3RBd29haA?oc=5",
+"d": 1796198400,
+"to": "Cyber Essentials Compatible Managed Service scheme",
+"so": "",
+"lang": "en",
+"seen": 1798704142
 },
 "5c70d284ece9": {
 "id": "5c70d284ece9",
@@ -18028,17 +17977,6 @@
 "lang": "it",
 "seen": 1798284740
 },
-"7541aeeb3414": {
-"id": "7541aeeb3414",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEpHa25WV1gwVFZHSDF5RzdKZ1RockhNQWNVcWNyeHN6YWE0SHFvdTI4cDJhWmd1RTVMWmVRbUExR3ZGckFlcHdRVHNBdWkyV1Nyd2hVanE3OE9MU0pqSmhCZXZTU2RxekR6S3ZBQlhkOXRRandPRjYzVTVvcFJSUkljU0tKcjdXbzUxNnpZY1FqSkUyQnFPS1liUjA2UFRucTRyZFF6dFQ4aUt6SzYtX1VrZEh4a1dXTHRhdFFaNUtvemNsbDBKc0ZR?oc=5",
-"d": 1796112000,
-"to": "A major step change in AI's offensive cyber capability demands a response",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "75540bd1e378": {
 "id": "75540bd1e378",
 "s": "politico",
@@ -20370,6 +20308,17 @@
 "lang": "it",
 "seen": 1798513340
 },
+"844739e41d08": {
+"id": "844739e41d08",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SdXlmby1VdjY2Wjd6WXBhTUVEYU5fZUdIbFQxZXdCMW5xaHhoR1Jsc2VuVzdEUklVeTNtR3pUUEVnVFJvNS11R09VdHROeFhySVpQRHJlRWVDVzhJSVFaUlN1d25pWWtSdExoMA?oc=5",
+"d": 1798676896,
+"to": "HTML/CSS to Image API",
+"so": "",
+"lang": "en",
+"seen": 1798704142,
+"ac": "strumenti"
+},
 "847e0e2c4546": {
 "id": "847e0e2c4546",
 "s": "ansa_tech",
@@ -21177,6 +21126,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798272143
+},
+"8b886e2aa99b": {
+"id": "8b886e2aa99b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ldHA1WjRnNnJYblJod3RPbThTX3dfa2kybVBkbkRsQ2Ewb2QySUJNdlJWc0JQS3JHTzBxazlZRnhPREZobjFaZWxxR0otUG5NajY2NHRpNnlaYkgySTFWNXRNOGdPTDQ?oc=5",
+"d": 1798683955,
+"to": "Drupal Code Query",
+"so": "",
+"lang": "en",
+"seen": 1798704142,
+"ac": "strumenti"
 },
 "8bc2317b485c": {
 "id": "8bc2317b485c",
@@ -22427,6 +22387,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798153338
+},
+"942c77f7c5d2": {
+"id": "942c77f7c5d2",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZnpoaEctd242QnVmQ21kYzBxcGQ5Q09VWUkzSm00MGZFWGhhbzN5WDNKWl9ydVZvS0JxczhocEZYblNPU1lzVnBCeHA0b1Awb0FlVnJOeTZzRDBsRjY1WE14eTlkRS1fUFNQZ3lWTXFUckJEWHpFc1VtSDMzMHpoSWJzRzk3WDItbHJkeVZyY0VwbjBRa1JPLWgya3pSdFV2SzhEbTNOdVFuNmtHTXRNQ0xwenNTcXMzWGplelV4SUdadTliM0hFSF9XZmFTTHZhYUtacHZlRdIB3AFBVV95cUxPeW1VR0dRRDlQX1hiV2xNTnlOV2NfblhjbE1DbUJxYUZmWlFpMEVLUXlGWjF1ai1LT2h2Rk5tRTJMY2xueU1PTnVQbjNWYlUtb1F4SjI1aDFnTk5QamsyT3lYWHFjN0I0YWFFVVhRYm55SFdmQ3AtNXB6TW1vS09XX3piVE5mNEQzdm5qdHRaM0Z2TkM5ZW9QWE9PR2FfcG9wSHhoUVdZNmt1WVNUX0M3d0lYY3RJVGl4X1pXSXFaTWhLa0VPbXhMdklDVXA0by1wVk1lM2tLcmpOSDJT?oc=5",
+"d": 1798537680,
+"to": "Spari in periferia a Roma, un morto e un ferito",
+"so": "",
+"lang": "it",
+"seen": 1798704142
 },
 "943833fde9bf": {
 "id": "943833fde9bf",
@@ -27916,17 +27886,6 @@
 "lang": "it",
 "seen": 1798358541
 },
-"b7c867aafcbf": {
-"id": "b7c867aafcbf",
-"s": "aisi",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2M4VkZieDcxTVVJc1JBTERlR0lHVDl1bllGeVN1ejhFNEM1NzFLREtfam9lTWQ3TlNnQ1h1SThPUndRUjhxY0pEV1Z6Zy1XMDAtdER3eWZNb1BweFJCRFB3Yy02Z19EanZKTGhEeE9KTEFjYkNSWE1laEk2aGUyQWs2V2VQNlYwZzBFUDZ5Wml3c213Z0k1OU90emZSQ1R6RGY4QzI4XzlnVDZ1?oc=5",
-"d": 1796112000,
-"to": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "b7dcaefff90c": {
 "id": "b7dcaefff90c",
 "s": "ansa_tech",
@@ -28170,16 +28129,6 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "policy"
-},
-"b955d09be7c3": {
-"id": "b955d09be7c3",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0xTNnNsNUdrWUZ1OUVjNnlieWVibC01N3VERzdRYlFjMFVHWmxUNnhsdmRSOGJJT3N3Z2Q3aUFNSUNCclBpeWtGd3NrLTFkMHBjMDczMXR4b1ZrS0NCOFVJN1BwWndTUzdLVm5mNDF6b0gxcnZNZ2h5bFJYYW5MMXhDM2h1QWlFRzdKTmtvUTk?oc=5",
-"d": 1796112000,
-"to": "Protect your data",
-"so": "",
-"lang": "en",
-"seen": 1797598342
 },
 "b956f0276bef": {
 "id": "b956f0276bef",
@@ -29600,16 +29549,6 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "ricerca"
-},
-"c196fa7c0717": {
-"id": "c196fa7c0717",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBUXJzMFplTWN3bnp6Y1JLbHBXUkQyM3dXLUVRdGRlSG1veXdXM1BhMG9meE5UYjBHLVE0Qm9fT3pNek9NV3NMOEp2SkRCd2tMZnR5dGpOY09rS2JnN0JSbG44WllCcjlGOVpwRFc3UQ?oc=5",
-"d": 1796112000,
-"to": "Google Red Oak | AI data centers",
-"so": "",
-"lang": "en",
-"seen": 1797605239
 },
 "c1a5ccc965f8": {
 "id": "c1a5ccc965f8",
@@ -35398,16 +35337,6 @@
 "seen": 1798542145,
 "ac": "strumenti"
 },
-"e8ed04a059d8": {
-"id": "e8ed04a059d8",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlFwcFViemtienRoTXE0em5rSDZCU3Rzc1B5Z2ttd0cwb3lITGVJcWo4UnBEUlBDMS0xVmR0MGdhSm9qZS1lWTFyZXFwZ0E0cVhYdWkwbk1md1hoMHZaYWJmS1dqNU1NQ1RZeS1hRlNZWnhkd0dnaXJGWlhuc3l2RFNfTVdTOVh2bW15R1F4VnZSbUhXdHc?oc=5",
-"d": 1796112000,
-"to": "Top tips for staying secure online | Protect your accounts",
-"so": "",
-"lang": "en",
-"seen": 1797598342
-},
 "e8feab080203": {
 "id": "e8feab080203",
 "s": "pagellapolitica",
@@ -35582,16 +35511,6 @@
 "d": 1797529422,
 "to": "1Password autofill leaked name, email and partial card numbers",
 "so": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 494 Comments: 244",
-"lang": "en",
-"seen": 1797598342
-},
-"ea1f862815ea": {
-"id": "ea1f862815ea",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QckxybWU2YnZiM1QtcEhKcnZrYzdzSHp4NURzMEowQW1pU25ZWHhlLW1yQTczc3hST1lUd19jNjg4b3NyeHY3UGtoOW9OZXBySWxGVjBESnpjYmsxcjYzXzJtLXlYU0d5OHltZWpXTHlzeUprQWw2Vg?oc=5",
-"d": 1796112000,
-"to": "Top tips for staying secure online",
-"so": "",
 "lang": "en",
 "seen": 1797598342
 },
@@ -38110,6 +38029,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"f9bc6ffe2e79": {
+"id": "f9bc6ffe2e79",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb09iTXBoRmpsaC1oMnNzYVE1c3FzN1RhTHhNY25XVk9fSDJ0dFh2LU1uR0dYel9vOXlHcW9mOXV6ZEY3bjR1Qm1SYnJxSWpyUEsxY2YzWXBLb2FLdnpRSWxERDNhUno1N2VfTDRUeVFQczFGa2lBenhkSlhWbl9JX0U2emt2aU05czBuQ0RNNHhnVHlwM3VxSVFDNjRBX3AwMVFSeVBJTHpvTmNad1ZtMnlvQmZFSHBpVVJCZnpvVHZrdjRkbGVMSXJmRUQwZHQ2Sm5Oemg3YVVPenhXeFFXOE9fYTluUFc2MEZFT05XZzdTQ1A4Y0JaNVBDNNIBgAJBVV95cUxPZlE3SFBnS3NvRVZMSmNIaHlid1BDbFNKZ0VGeWFOR25xcFRac0huU2FSVDFsUlZDeTI1UThYNW5IMlozSk1vMzNKREhiWVZVM0owMWViM2todkV6LXpuQlFJd0JrZVM0TzNORm14WEhHMTJIdmszdFNIdk9WVnZnTDE2V3FMcW4wZUNBWGZlNzhSRDhBdHVKMDdqTHMxLTJ1SzhHdGliNEs3MWJJVU41R3VOMkxyYVRzY2hMbGlodnVuTE5tdW5hYktjVzNQNHlSRjJVVUpVNTFwOVpjbnMyc2FGZ2ZBSkdZeW5VMHVtNXM3VWw2VlpheHE2VjRQYVBM?oc=5",
+"d": 1798533960,
+"to": "Tajani, preoccupazioni Usa su Cuba trovino risposta nel rispetto del diritto",
+"so": "",
+"lang": "it",
+"seen": 1798704142
+},
 "f9efcf9581ab": {
 "id": "f9efcf9581ab",
 "s": "hfpapers",
@@ -38353,16 +38282,6 @@
 "so": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 292 Comments: 177",
 "lang": "en",
 "seen": 1798678943
-},
-"fbbebefa15fa": {
-"id": "fbbebefa15fa",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkFoZFFuWGZqR3B3dlZhdzVZM3JKR19NTXFxMVpMZmVPVG9WV3ViLTN0N29vX1lIY0E5MGtBOFV6YmpuQkc3V3hpd3JlNTA4Y2RRMEZ4RUNJT2lRWk1mZGpjTFppRkYtN2I2Ylo3MW44QU1qZmc1dk5EWTNwN3Y4cW96dkVnOTM2MVRIblFRZm5sUGNU?oc=5",
-"d": 1796112000,
-"to": "Protect your devices",
-"so": "",
-"lang": "en",
-"seen": 1798673542
 },
 "fbec472a9ebf": {
 "id": "fbec472a9ebf",

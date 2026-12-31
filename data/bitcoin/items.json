@@ -4590,6 +4590,16 @@
 "lang": "en",
 "seen": 1798471946
 },
+"454bf684085b": {
+"id": "454bf684085b",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198145/crypto-com-incidente-sicurezza/",
+"d": 1798702620,
+"to": "Crypto.com: incidente di sicurezza presso un fornitore | A rischio i dati degli utenti",
+"so": "L'exchange rassicura i clienti: fondi al sicuro. Compromessi, potenzialmente, dati su certe transazioni. L'articolo Crypto.com: incidente di sicurezza presso un fornitore | A rischio i dati degli utenti proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798704142
+},
 "4558f10b197b": {
 "id": "4558f10b197b",
 "s": "galaxy",
@@ -6204,16 +6214,6 @@
 "lang": "en",
 "seen": 1798671752
 },
-"5b81129cd3d7": {
-"id": "5b81129cd3d7",
-"s": "esma",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWh0VFNZVUdvcDFnd1ZlMGJIVVRMQU43YXpIdkNYOTMwWVd0OHRIQVZ4aVRWNGNGTWtVeTdKaXl3YnM0SWpjOXJvQlJuR3d3a2xlRmlrSktTcW9KM3VidFg1RWZwZWZiTzNKT3B3M2Z0MFJxQnNMNk1EX1U4a0tqWFNiaE1qRnR2NVFBSDlSbUp1blhJYmV0ckdxa2phVW1wU3BKLUd0dXgxLTVzaVM2U2hn?oc=5",
-"d": 1796112000,
-"to": "ESMA and national authorities to examine the use of AI in investment services -",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "5bc348a1e293": {
 "id": "5bc348a1e293",
 "s": "bleeping",
@@ -6917,6 +6917,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797973372
+},
+"668baf567c9f": {
+"id": "668baf567c9f",
+"s": "theblock",
+"u": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+"d": 1798702979,
+"to": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+"so": "",
+"lang": "en",
+"seen": 1798704142
 },
 "668edc28c1ef": {
 "id": "668edc28c1ef",
@@ -9595,16 +9605,6 @@
 "t": "Sberbank lancia il trading di criptovalute",
 "k": "lancio"
 }
-},
-"8d27ba1d96da": {
-"id": "8d27ba1d96da",
-"s": "consob",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTG9JX3lDQTU4NURuU01yaWYzNko2OVkwYk5yNzdETkhqUmlERlZJM3diR0k1alBmd3dQMEh2aGkzenlHaXBHRFBGUi13cjFWZ0xWc0pBV3BIeTVtWXFvRG1qZnlGZFNvWHNSZG9lZVBCZkkxTkZlZWxEeVhPbzRBUkl3cmV0YV9MVFd4U2M4bU5WSUU?oc=5",
-"d": 1796112000,
-"to": "Notiziario settimanale - anno XXXII - N° 45 - 1 dicembre 2026",
-"so": "",
-"lang": "it",
-"seen": 1798471946
 },
 "8da1b47bf15d": {
 "id": "8da1b47bf15d",
@@ -16408,16 +16408,6 @@
 "lang": "en",
 "seen": 1797595112,
 "ac": "protocollo"
-},
-"efd4bcacd967": {
-"id": "efd4bcacd967",
-"s": "bancaditalia",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHNPbzVFZWlNNmxvaThxTXoyTkdrd0hoajU2WkRlNEdwam9LVjAxV1RBYVVRbW5ZVmlVaFpHSFBTYl9iNE5pT19VMlpEbjZueU5ZQkY4c3VTV0pfQlFMOXlxSmgtQ1E4SGxMSzJOb0R4TnEtYTFBOXpwUUxqaHNPOE9ORGktc3EzOXdmM09TZWxVQjZrOTgyLXltb0FnM3JwVDVOeEZPX0RUdzZXYXc?oc=5",
-"d": 1796112000,
-"to": "Competenze, pensiero critico e tutela della privacy nella finanza digitale",
-"so": "",
-"lang": "it",
-"seen": 1798450340
 },
 "effa00be0d35": {
 "id": "effa00be0d35",

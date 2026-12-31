@@ -5975,6 +5975,16 @@
 "seen": 1797681748,
 "ac": "macro"
 },
+"7971b0138053": {
+"id": "7971b0138053",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-prezzo-del-rame-corre-8-dopo-nuove-tariffe-usa-e-crollo-produzione_4bcb77cc-7b96-4ed6-a233-00f1e89c39ec.html",
+"d": 1798703663,
+"to": "Il prezzo del rame corre (+8%) dopo nuove tariffe Usa e crollo produzione in Cile",
+"so": "Negli Stati Uniti aumenti anche a due cifre",
+"lang": "it",
+"seen": 1798704142
+},
 "797839f80e48": {
 "id": "797839f80e48",
 "s": "ivass",
@@ -6004,6 +6014,16 @@
 "so": "Tra gli emendamenti anche carta Venezia ed estensione fondo Valore ad adottati e affidi",
 "lang": "it",
 "seen": 1797681748
+},
+"7ab2805567e0": {
+"id": "7ab2805567e0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-lasia-tiene-dopo-i-verbali-fed-bene-i-listini-cinesi_895e2805-cd01-4d1d-b58a-5cbd63e13eda.html",
+"d": 1798702364,
+"to": "Borsa: l'Asia tiene dopo i verbali Fed, bene i listini cinesi",
+"so": "In Europa future incerti, chiuse per tutta la giornata Milano e Francoforte",
+"lang": "it",
+"seen": 1798704142
 },
 "7ad3545b5dbd": {
 "id": "7ad3545b5dbd",
@@ -6061,6 +6081,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"7be5749c8ec2": {
+"id": "7be5749c8ec2",
+"s": "ilpost_economia",
+"u": "https://www.ilpost.it/2026/12/31/stati-uniti-divieto-importazione-auto-cina/",
+"d": 1798700744,
+"to": "Gli Stati Uniti hanno chiuso il loro mercato alle auto cinesi",
+"so": "Con una legge che vieta di importarle, venderle o produrle almeno fino al 2042, e che rischia di riaccendere la guerra commerciale",
+"lang": "it",
+"seen": 1798704142
 },
 "7c3160164f76": {
 "id": "7c3160164f76",
@@ -11640,6 +11670,16 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"ea572f52679b": {
+"id": "ea572f52679b",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/-petrolio-in-forte-rialzo-4-_6d8e6cbb-17ea-4499-a37a-2fb53ca677d8.html",
+"d": 1798702379,
+"to": "++ Petrolio in forte rialzo, +4% ++",
+"so": "Wti a 79,88 dollari al barile, Brent a 87,97",
+"lang": "it",
+"seen": 1798704142
+},
 "ea938ae107c7": {
 "id": "ea938ae107c7",
 "s": "mef",
@@ -12653,6 +12693,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798065173
+},
+"fc7bc3ecda70": {
+"id": "fc7bc3ecda70",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-gas-parte-in-rialzo-27-a-656-euro-al-megawattora_0468d750-d57b-4e74-b954-0d9ecdbc344d.html",
+"d": 1798702456,
+"to": "Il gas parte in rialzo (+2,7%) a 65,6 euro al Megawattora",
+"so": "Sul mercato di Amsterdam di riferimento per l'Europa",
+"lang": "it",
+"seen": 1798704142
 },
 "fd22f7bea6ce": {
 "id": "fd22f7bea6ce",
