@@ -2516,6 +2516,17 @@
 "lang": "it",
 "seen": 1797681748
 },
+"35e1ea65eed3": {
+"id": "35e1ea65eed3",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/fisco-rimborsi-2026-dati/1029790/",
+"d": 1798710948,
+"to": "Rimborsi Fisco da record nel 2026, restituiti 27 miliardi a famiglie e imprese",
+"so": "L'Agenzia delle Entrate registra un aumento del 2,7% dei rimborsi fiscali rispetto al 2025. Oltre 4 miliardi di Irpef restituiti ai cittadini",
+"lang": "it",
+"seen": 1798711338,
+"ac": "fisco"
+},
 "36045ee26e20": {
 "id": "36045ee26e20",
 "s": "mef",
@@ -5945,6 +5956,16 @@
 "t": "Entrata in vigore della manovra di bilancio",
 "k": "legge"
 }
+},
+"774fcd1ac579": {
+"id": "774fcd1ac579",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_b46b2fd2-0e20-499e-91f7-fc1d17124e3d.html",
+"d": 1798710831,
+"to": "Saldi al via il 2 gennaio, giro d'affari di 6 miliardi",
+"so": "La Lombardia vale da sola oltre un quinto del mercato nazionale",
+"lang": "it",
+"seen": 1798711338
 },
 "77f0c5b3a905": {
 "id": "77f0c5b3a905",
@@ -10170,6 +10191,17 @@
 "seen": 1797683539,
 "ac": "altro"
 },
+"c91de5e64f68": {
+"id": "c91de5e64f68",
+"s": "ivass",
+"u": "https://www.ivass.it/pubblicazioni-e-statistiche/statistiche/bollettino-statistico/2026/n-6-2026/index.html?com.dotmarketing.htmlpage.language=1",
+"d": 1798710240,
+"to": "Bollettino Statistico Anno XIII - n. 6 - dicembre 2026",
+"so": "Il mercato assicurativo vita italiano",
+"lang": "it",
+"seen": 1798711338,
+"ac": "assicurazioni"
+},
 "c936821a4551": {
 "id": "c936821a4551",
 "s": "ansa_economia",
@@ -12930,6 +12962,16 @@
 "so": "Presidente Fondazione Forum Italiano dell'Export su nuove norme agricole su denominazioni",
 "lang": "it",
 "seen": 1797764560
+},
+"fe53af26faa4": {
+"id": "fe53af26faa4",
+"s": "quifinanza",
+"u": "https://quifinanza.it/politica/elezioni/elezioni-politiche-23-maggio-2027/1029778/",
+"d": 1798710422,
+"to": "Elezioni politiche 2027, spunta l’ipotesi del voto il 23 maggio",
+"so": "Il Governo Meloni potrebbe andare al voto anticipato nel 2027, ma nella maggioranza emerge uno strappo. Ecco la possibile data",
+"lang": "it",
+"seen": 1798711338
 },
 "fe676ac844cf": {
 "id": "fe676ac844cf",

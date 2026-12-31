@@ -1841,17 +1841,6 @@
 "seen": 1798322540,
 "ac": "strumenti"
 },
-"0c87a819f543": {
-"id": "0c87a819f543",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-"d": 1796119252,
-"to": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "robotica"
-},
 "0c951683b437": {
 "id": "0c951683b437",
 "s": "anthropic",
@@ -3473,17 +3462,6 @@
 "lang": "it",
 "seen": 1798196544
 },
-"16dab2deb50e": {
-"id": "16dab2deb50e",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-"d": 1796119231,
-"to": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
-},
 "16dd644addda": {
 "id": "16dd644addda",
 "s": "zvi",
@@ -4568,17 +4546,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797697954
-},
-"1dbc30a1f356": {
-"id": "1dbc30a1f356",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-"d": 1796119208,
-"to": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "robotica"
 },
 "1dbe473a8056": {
 "id": "1dbe473a8056",
@@ -13950,6 +13917,16 @@
 "lang": "en",
 "seen": 1797706945,
 "ac": "ricerca"
+},
+"59bc65466535": {
+"id": "59bc65466535",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObFBBZzdrUVBLSzZ0M2k3bUhoeUhXUHdHLWo3S1JIQVF2bjR4MW9aNWtrbmFYQ0hBWjdESHpnNWlyRzdVM2NMV055VGlOZ1ZraEx2Mi10ZDd5SDdXUVFfdk1LS0F6WWhQMXVXVjk5bnhSUFY0THZnd0E0aHRHT3pUX3V4Z1F2ZkFqN01BR0hTaFJiYWZQVnh0bnN4X2gzYzFFeTlxeUpjUDFybWxJS0wyVXJZbkJ6Ulg1MElibnNqcHZ5VFltZjZKZ3VrQV9WWkItOGtkRmVSNks4QUlMZnRaOEZCNUtYU0xNYzhaVkRraEJEQdIB9wFBVV95cUxOaUVDV0NCT0hySkVLemRSa2k2alpLYlByempRazdLcW1vWG9UTTJtWkY3MURsVmJSa0E1NjVpdkxJQ3ZwXzVyS0tXNWtZWkpQWWJ1bEdadW9oVUdyODU5OXp2MzJhVjVtNzhNTGwtaW9zNUxUbUtNd3IxSkFiTHhhelM4V1A5UVZURlJuUmZkTFdFekpuTWhES3B6emxpdVZTaThBeUxwcWF2a2dRUG85UW1qQWx5cVRuN0FpTmlUWk85WVVyaWtFUkl6dTdNbGNiLS1ZSVE0Q05BcVVUTi13cThadTh6aUtOeE8yT0toTHNOOTBLaVhz?oc=5",
+"d": 1798468980,
+"to": "Ministro cubano, nessun colloquio con Washington prima o dopo il raid",
+"so": "",
+"lang": "it",
+"seen": 1798711338
 },
 "59c403834aa6": {
 "id": "59c403834aa6",
@@ -23395,6 +23372,16 @@
 "seen": 1798201939,
 "ac": "strumenti"
 },
+"9b1c132314b8": {
+"id": "9b1c132314b8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZS1PZTNwT1MzYUpsTENQS0FVU2t6bV9GWFdkNG5sOFE4OXpmSFE4anlnSjl2QWJzVGNnRVV2OGRzNXJvNk9rRHVrc2xzV19IWUpHT0I4YW9rN01ldi1JZXJmVHExVHJtanY4VW9FZTYwdGtya1FpWUUtb2JoY1k3NEw2b1hLWTRYRmxfblE0VHJOcDJVb1IxWWZ6ZGJzUEZVSlVYWDV3UVVBa01yTTZycGR3VVhLOXZBOG9uSEd6S2dvUERydXhaaTJLa0JNd1RON2hJXzlPQjlvanNDdFZCN3paVGktODJhNWhsMkFnVGpTY2hrOXRHeGhnTl8wUVhBVDVONDZ3?oc=5",
+"d": 1798463280,
+"to": "Istat, Italia al decimo posto in Ue per costo del lavoro e retribuzione lorda +Rpt+",
+"so": "",
+"lang": "it",
+"seen": 1798711338
+},
 "9b36c446e927": {
 "id": "9b36c446e927",
 "s": "ansa_tech",
@@ -27099,17 +27086,6 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "modelli"
-},
-"b2d05ee9dd69": {
-"id": "b2d05ee9dd69",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-"d": 1796119247,
-"to": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
 },
 "b30eb3cd1ad4": {
 "id": "b30eb3cd1ad4",
@@ -38880,17 +38856,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
-},
-"ff35a7aa8d8a": {
-"id": "ff35a7aa8d8a",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-"d": 1796119226,
-"to": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "bio"
 },
 "ff3c4a5fccbe": {
 "id": "ff3c4a5fccbe",
