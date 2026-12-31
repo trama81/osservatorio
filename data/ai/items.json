@@ -23016,6 +23016,16 @@
 "lang": "en",
 "seen": 1797861738
 },
+"90f724a692a3": {
+"id": "90f724a692a3",
+"s": "hackernews",
+"u": "https://river.ai/river-1-base",
+"d": 1798742142,
+"to": "River-1-Base: 2.66T-parameter open-weight model",
+"so": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 318 Comments: 67",
+"lang": "en",
+"seen": 1798756346
+},
 "91035c03164f": {
 "id": "91035c03164f",
 "s": "latentspace",
@@ -23058,17 +23068,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797605239
-},
-"911b0a352e69": {
-"id": "911b0a352e69",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-"d": 1796163179,
-"to": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
 },
 "912ebcd4f167": {
 "id": "912ebcd4f167",
@@ -26420,17 +26419,6 @@
 "so": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 215 Comments: 175",
 "lang": "en",
 "seen": 1798423341
-},
-"a61e7c3cf3ea": {
-"id": "a61e7c3cf3ea",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-"d": 1796163830,
-"to": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
 },
 "a6231a97974c": {
 "id": "a6231a97974c",
@@ -30624,6 +30612,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"bf63ea3e0bc6": {
+"id": "bf63ea3e0bc6",
+"s": "hackernews",
+"u": "https://spacexsi.com/news/grok-5",
+"d": 1798749819,
+"to": "Grok 5",
+"so": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 325 Comments: 252",
+"lang": "en",
+"seen": 1798756346,
+"ac": "modelli"
 },
 "bf6d309d265a": {
 "id": "bf6d309d265a",
