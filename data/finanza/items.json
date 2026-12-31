@@ -4167,6 +4167,16 @@
 "seen": 1797782546,
 "ac": "altro"
 },
+"547bcbede466": {
+"id": "547bcbede466",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-leuropa-apre-incerta-londra-01_393bff1d-abe4-4017-a151-20e4f1b0a433.html",
+"d": 1798704777,
+"to": "Borsa: l'Europa apre incerta, Londra +0,1%",
+"so": "Deboli Parigi, Amsterdam e Madrid. Chiuse Milano, Francoforte e i mercati dei bond",
+"lang": "it",
+"seen": 1798705942
+},
 "54df10374779": {
 "id": "54df10374779",
 "s": "ansa_economia",
@@ -8049,6 +8059,16 @@
 "seen": 1798446744,
 "ac": "fisco"
 },
+"a0ad00866067": {
+"id": "a0ad00866067",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/codacons-esenzione-bollo-auto-2027/1029773/",
+"d": 1798704761,
+"to": "Addio bollo auto dal 1° gennaio 2027, ma è caos nelle Regioni: chi rischia di pagare",
+"so": "Dal 1° gennaio 2027 scatta l'esenzione del bollo auto fino a 80 kW, ma tra Regioni e App IO regna il caos. Ecco cosa fare per non pagare",
+"lang": "it",
+"seen": 1798705942
+},
 "a0bef079b571": {
 "id": "a0bef079b571",
 "s": "bancaditalia",
@@ -10075,6 +10095,22 @@
 "so": "Tra Samsung e Biogen, e Genentech e Novartis, finalizzata alla ripartizione dei mercati",
 "lang": "it",
 "seen": 1798018344
+},
+"c943e8f0a8b8": {
+"id": "c943e8f0a8b8",
+"s": "fiscooggi",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUZkVi0wTGI0eW1pQy1SdlpZN0RNNmZ6d0lIVXVnelZYaV80Y0NrbVFoOF9Pa1ptcUM3WGxLQ0JuSjJfN0NISXNOTXFTT1FwWHVQRGtpZkxTM3JscGRQNnpTd3JGaXhOVGRZX3R3UkpSZTNmYU9NVUFHM0V2VDl2cG5RVVdaenRPM0dfNGVfU3czQQ?oc=5",
+"d": 1798705369,
+"to": "Legge di bilancio 2027, un quadro delle misure fiscali",
+"so": "",
+"lang": "it",
+"seen": 1798705942,
+"ac": "fisco",
+"ev": {
+"d": "2027-01",
+"t": "Entrata in vigore della Legge di bilancio 2027",
+"k": "legge"
+}
 },
 "c95bbf7bce2e": {
 "id": "c95bbf7bce2e",
