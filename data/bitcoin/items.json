@@ -1872,6 +1872,16 @@
 "lang": "en",
 "seen": 1797595023
 },
+"1c2006d5bd7c": {
+"id": "1c2006d5bd7c",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObmdDdFpuTTV3bFRTY2pTamROZWRlTHhPVW9kQ1ZqQllEaklPdXh0eTNiTUNPWkljdWhXZHpJX21BbEJiMVRMS1NueE51VFJfbWN2YjlNa0Z3S0sxeXBBQXB6ZDFHdWp6c29IVmkwcFU3Tm83NkNoTUQ3eEo4TGpCR0tNa2xoaWdvbUxFZnJqVUQ0dnc?oc=5",
+"d": 1796838089,
+"to": "Financial education across the EU: Examples of good practices -",
+"so": "",
+"lang": "en",
+"seen": 1798745538
+},
 "1c27980967d9": {
 "id": "1c27980967d9",
 "s": "glassnode",
@@ -15625,6 +15635,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"de5d511e8b41": {
+"id": "de5d511e8b41",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/efficient-post-quantum-block-compression-algorithms/4161",
+"d": 1798744934,
+"to": "Efficient post-quantum block compression algorithms",
+"so": "Our team here at Strahn has been working lately on efficient CPU algorithms to compress chain blocks at producer level (via only AVX2, on old Zen 1/2 architecture) so that it may be possible to reduce network load on Zcash and other chains. We recently worked on an algorithm we believe would be beneficial to Bitcoin.",
+"lang": "en",
+"seen": 1798745538,
+"ac": "protocollo"
+},
 "de70a859b723": {
 "id": "de70a859b723",
 "s": "bleeping",
@@ -16244,6 +16265,16 @@
 "lang": "en",
 "seen": 1798043544,
 "ac": "policy"
+},
+"e7b0ade7fd58": {
+"id": "e7b0ade7fd58",
+"s": "theblock",
+"u": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+"d": 1798745462,
+"to": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+"so": "",
+"lang": "en",
+"seen": 1798745538
 },
 "e7b2cb3f1d54": {
 "id": "e7b2cb3f1d54",

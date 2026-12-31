@@ -14681,6 +14681,22 @@
 "seen": 1797964344,
 "ac": "modelli"
 },
+"5ad9c8e16bd3": {
+"id": "5ad9c8e16bd3",
+"s": "hfblog",
+"u": "https://huggingface.co/blog/agentic-resource-discovery",
+"d": 1798588800,
+"to": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"so": "",
+"lang": "en",
+"seen": 1798745538,
+"ac": "strumenti",
+"ev": {
+"d": "2026-12-30",
+"t": "Rilascio Agentic Resource Discovery 1.0 e Banyan",
+"k": "rilascio"
+}
+},
 "5afbd5626cca": {
 "id": "5afbd5626cca",
 "s": "politico",
@@ -18170,6 +18186,16 @@
 "lang": "en",
 "seen": 1797890539,
 "ac": "sicurezza"
+},
+"70fa73820dbf": {
+"id": "70fa73820dbf",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZ284ZEhpM0FYRmpqMmdsVmx3MGlkLVpfMWlkZ3p0ODZMWjFocUpKRExhaUpKNlZsWjlVVDhvMW84MFQ5aXQ1STUtTDJldTl0T0NOYUVVRGtBUDd3azdSbDg1UUtMcy1sQWRxbUh4Q0Z6QmowN3NJeE9aM0ZYakdtQlBTMDE2RDVFM29PWTB4bW1NUWFLLXJvOWxKM1JqMzNjcjA0Q0ZDNlVvUm5LNnkxdFItU1BVSERVcmJoS1FIRzBmUFkzODg0QVZreGNpZS1JU1dPUVJBX1oxeW9FTTRUQmZlWk44a3JzUENjZl9GRWx6elhHMklhV21Db0V1Q0RtWWowUGVR0gGLAkFVX3lxTFBuVWdfM1ZDQjROMjN0aUZOSFc5ZTJwY0ZNaFZSOXY5SGtEUWxnLXV4SFVqVjdLVk5faDM3SEFqN3hWQUVVN1hBSnVxX3ZPbjdpREU5am9MbTVPckZZUG92eVVYVVRJMnNmTjJBY2pSci12blNpUy1SME1TVUZtYWhBS0oxVHVRaWRYZ2hPRW8tV25JMTNQR2FRUVlCSVd4MTVrLXNIcEMzcm5ZSjR3R2J5c1Vib1h2blRGX1lnZzJMY29WcFhpaHdWV05LcGtlZmdHRU41ajJpOUdiaU10emhoM25tWnBuVC1HdUJSRzRseFBncTZ1VWFtYXh0NW9OT0xESWlEcFhVN010Yw?oc=5",
+"d": 1798724291,
+"to": "Snap patteggia con gli Usa per la dipendenza da social nei minori",
+"so": "",
+"lang": "it",
+"seen": 1798745538
 },
 "7110e2e5b741": {
 "id": "7110e2e5b741",
@@ -24596,6 +24622,16 @@
 "lang": "it",
 "seen": 1798047143
 },
+"9c4a883dbaf5": {
+"id": "9c4a883dbaf5",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdUxwbnMxNlBtSzVUMkF5MmhobnJ4ejN5ZzkwREd6TXJlZFl3V0RLd3p2U0FpWmx2VXdmNW5uaDhlUUFvUk1neTZiNHNyRnhMYmtNREtkVUJFQzZDMVN6c2VuaDNMbjJjcFJNYlVnX1A3QWhpLU94TFFINVNkMjdGNkVxR2hNb2ZHT09JM0RMSThCRlNNQWdaYU1lem9aTW90NktDV2pNOW9MLThvYWlYTnpzYXJ1Tk42Q3lNd3RIdTA2Ym5mOGxOdFRNd2VRcEtIbHZwcGpJNnFwT2VaSWx5SUhsMkhQNDVUUTl5eWg4ZVRfWUlwb2xOcjNWVWpJREY0eGpjRmNXa2J5S0I3Z2V3TnQzWnYtd9IBmwJBVV95cUxObE9VTXVKVEQ4NFZiWDZUbmc5VUxhcGtjamRTa190ZFdPZVp1cUp6ZzRSTHdHajFDcTBfejJhMGpOTFpUMUhmVDBRSE5pSVdlY0ZCa29xSzlMZTljVjlReG5PdEJzYkxXRUwwc2lucUcxSW1XQ0dUTTNDQloxM3Y1SXZXQVdpeXVTNU9veVlkaENKYy1FcEIyNE9mM2d0eDAwckFleUpLbGdERWJoQjJ2dXZUb1g4M3lLT0lLWms2WXpHd0dyUW93bTJCVjVqclJ5RF9sOG1lbjB0X2pZaHVFVHBvdnJtY3RkbVNDTXFPYjd0WWhOV1JzT2lWMk1QTFFSTExIQ0EyNnQzUDF2bnZ4VkU1RXdnUkhjZS04?oc=5",
+"d": 1798713360,
+"to": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone",
+"so": "",
+"lang": "it",
+"seen": 1798745538
+},
 "9c5cdfc8076a": {
 "id": "9c5cdfc8076a",
 "s": "hfpapers",
@@ -25144,6 +25180,16 @@
 "lang": "en",
 "seen": 1797876146
 },
+"9f900a9a519e": {
+"id": "9f900a9a519e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeW02WW5kc2dkWThNX05vNS1iUGtQOVctRElPSEl4OXB3TFctQ3pwV29lTW1zbTFCZUJYQkxyaEpVWlJGeDJScGw0M0pPNDNRZlo2MnNHd1AwUEpNa1p2V3pRRzhjX2d0QWRrWExMekVOY21ra2ZLNmx1Q3dpV1ZkY1ZOSHV2NldJcGllWDgtandYcXNqeTl0Q3Q3LU9tWDRhMUVtSm12dndiTXIwVE51cVFGVWNJaXpBRUluVElrYU1tXzRrZURKWE02cXFJS3Z1cXBmRUpBNXJCaE9SUGpUb2MxOVZsSm5fNXNMdFVib1p2S0t4NkxOZjJGNTBSdEhCSG5uOFRVcWo4XzFfMEF1UV90RTZ0a05UMVZYa084d9IBpAJBVV95cUxNbWpYUXRhMjg0QkpScF8zS2lWX2tlU2lvelJwcU1TZVJBbVlmLUlTRW1vY05YdFllSEdSZTFiSHNEQmR1OFN3ZmJHT1lIRlVOSkRPYTNKc0tsa3B0NGdMUml5U0VCZU92X0dMLVpKUmlrR29QcjBzQnVfdkJGNUtBb0NwT2pvVWluUmlGRURpRm1nMXkxb1FsMy0tSHJuYXRvUUlHRi1xM3hoV3lfS2xrUVA2c190Rk4wUWxDR09uYWdNaWVPY1k4d1FjcU5XR1l0SHBwVUUzY0FmSm9aaGItMy1WRWVrNXJKaF9ja016ZFpIUDNpT0NwTGllYVRHZ3JjcFJ0Q3F5YlozdU53Tjc5S3lhb3VBYlI0X25ySWtRcWs2MmtB?oc=5",
+"d": 1798713180,
+"to": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
+"so": "",
+"lang": "it",
+"seen": 1798745538
+},
 "9f9d778ef7d6": {
 "id": "9f9d778ef7d6",
 "s": "epoch",
@@ -25524,6 +25570,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"a1e8725328a2": {
+"id": "a1e8725328a2",
+"s": "techcrunch",
+"u": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+"d": 1798745278,
+"to": "AI is coming up with math that even experts find strange",
+"so": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+"lang": "en",
+"seen": 1798745538,
+"ac": "matematica"
 },
 "a1f08d3e5406": {
 "id": "a1f08d3e5406",
@@ -36852,6 +36909,16 @@
 "lang": "en",
 "seen": 1797960739,
 "ac": "policy"
+},
+"e9123203131f": {
+"id": "e9123203131f",
+"s": "hackernews",
+"u": "https://awfulaitools.com/blog",
+"d": 1798737725,
+"to": "Most frontier labs are tracking you, and you cannot stop them",
+"so": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 309 Comments: 134",
+"lang": "en",
+"seen": 1798745538
 },
 "e91824f6249a": {
 "id": "e91824f6249a",

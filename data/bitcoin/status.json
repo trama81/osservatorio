@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 54,
+  "n": 52,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 29,
+  "n": 28,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 89,
+  "n": 88,
   "ok": true
  },
  "cointelegraph": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 38,
+  "n": 37,
   "ok": true
  },
  "fidelity": {
