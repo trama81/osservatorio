@@ -7525,6 +7525,16 @@
 "seen": 1797593707,
 "ac": "mining"
 },
+"7173c9b1e6bf": {
+"id": "7173c9b1e6bf",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+"d": 1798677058,
+"to": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+"so": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril’s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798677163
+},
 "719e087891e2": {
 "id": "719e087891e2",
 "s": "decrypt",
