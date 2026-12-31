@@ -3773,6 +3773,16 @@
 "lang": "it",
 "seen": 1798738340
 },
+"1808b015ce3e": {
+"id": "1808b015ce3e",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51131916",
+"d": 1798720299,
+"to": "4chan has now banned real pornography site-wide",
+"so": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\").",
+"lang": "en",
+"seen": 1798740143
+},
 "181c9b516078": {
 "id": "181c9b516078",
 "s": "ansa_tech",
@@ -6891,6 +6901,16 @@
 "seen": 1798542145,
 "ac": "strumenti"
 },
+"2a2475decd6e": {
+"id": "2a2475decd6e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdHdVWE1UbU9DMl9lUmR6VExwcnF2M2RoS2cyMVl5cXlCSkZqcnJhWUV4NWVFRkRubmlCbHVFaEJYazZXYnQtS2hZWFp2b2FrcEtYcFVuUFN2TmZBLVNZMmJmQmxYazRkWDV3a0xYWWRTQm41WUdWa2pRc0Rod241R2VZOUxhNlBBdHBVQTBqdGdWWWhzMnFVZE5NdTZMUGpFbmZIMzlNVnQ1ZlVzY2d3UzJDQ3JzbWFQdmxuNnRIRlhfekFJTGpQTThmRU8yazVZeFhZQzZDN0lNRnBXRldNb3BIcFU2QzB1Tm1Vcjd2a9IB9AFBVV95cUxPQWF3NkZ2Rzd1cll3SGZXbjVZOHFXTEpfYm9oUzg1ZFVLaUdadVdqbHF2bWRGV0ktbkFhcmRtR3Y4TWpPN19meklGVV9qeEJtUV9SX2ZhQ2NaWTliTVpWbkgwc08xLW14LVRCaEliLW9feFA3SzJDN2JxRHJvalRETWhLRDNBeENHcHhEaHZIT2NzblN5ZmhtNm1mQjFnZmh4YWpjMHdQRENKOHZVMXJaNk1Bb2RSQnF0UDBOUW9ZeWRtYm5mVEdtU3MyX3B5Nmk2NjVaaE9rbUVDNFJjQVNEeEE5Z2dDRkk0TDRXVURzbl9BSVUt?oc=5",
+"d": 1798481520,
+"to": "Nel bilancio oltre un milione per trasporti, Baldelli 'risorse certe per innovare'",
+"so": "",
+"lang": "it",
+"seen": 1798740143
+},
 "2a55ce63017a": {
 "id": "2a55ce63017a",
 "s": "hfpapers",
@@ -7566,17 +7586,6 @@
 "so": "",
 "lang": "it",
 "seen": 1797861738
-},
-"2e82fccf90ea": {
-"id": "2e82fccf90ea",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-"d": 1796148022,
-"to": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
 },
 "2e999f73886f": {
 "id": "2e999f73886f",
@@ -9037,6 +9046,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"390e8a7e6904": {
+"id": "390e8a7e6904",
+"s": "hackernews",
+"u": "https://declauding.org/",
+"d": 1798690923,
+"to": "Request Your Claude Data",
+"so": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 280 Comments: 43",
+"lang": "en",
+"seen": 1798740143,
+"ac": "strumenti"
 },
 "3916b0eb82f0": {
 "id": "3916b0eb82f0",
@@ -11834,6 +11854,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"4969546946bb": {
+"id": "4969546946bb",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb1E5MjhJRXN1ZlJNdzVXLVR0ZENpaGtBbVNIRUZ2M3RFa2drZFBEenBFTXVhUTl2dDZMSXZGa3FhYmcwcTdJWkNGcElmM3BNSHk5MWhZa013V21KU0txTDVhUjNUMHNaS1I0Y2s1OEk3bTB3UzNlZzB6VjFSdjhsZzNVeEdMQmR6WnBzcTNlUjBIcXZDT3VSTVNTeGZLVGZTa0tpaGd1ME5QcWRFSDV6d3BEbVVCSnBMdExZSkhXWk1rNkZIQkRnUEoyOUQwc3hUV0s5ZnN4R0J0LUVidTJVbjlfdXpocm5L0gHuAUFVX3lxTE94V0RPdXVjaEFqem9SdGxLcDFBcm9maGdycGxwUmdGcy1SSmh4dnZUM1M4Q25NekVjMmxpc2ZsMkplUUw5SmIwVnR3S185eE1QeERHY0k5YjlhNmt6T0xmQUFnLS1xNzVqdnRnYzlVdmNiVjdwQXVVLWJKX0I3bElpVExLWDlqOS1ReE9JUjNuWFdSR2d4ajZPVXU1UVI2Z25NVWpVLS00ZTRiS0V6UkpvdnhIYkJhcEJLVnJPdm1HZThBcGpab1AxZlNLTGxYa2tVeGJ6NUNIYjJxQ1VLNXhUMzJpYllGVWZ0ZzRfM1E?oc=5",
+"d": 1798484280,
+"to": "Canafoglia (FdI), 'nessun aumento delle tasse e indebitamento ridotto'",
+"so": "",
+"lang": "it",
+"seen": 1798740143
+},
 "496a83bcebae": {
 "id": "496a83bcebae",
 "s": "axios",
@@ -13123,6 +13153,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798525941
+},
+"51079cd718c6": {
+"id": "51079cd718c6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcE9uYW5kVWFJVUxxTVRfaXBEX24wampsUlk1S2Mwd2UzXzEwVDQyVzd3U19Oa29nbGt0S0hXNmNibkNtcS1aWGRzaEZHR1hGMnhENUdjMjQwUjJJQ0xxTDU1TjJhUHhFTTNBU3cyaW0zS1I2UnFHZmhBampvcndTWXp0RXlReUFuNDZ0THNUbTlkSTU2Qkc5ZXVjMWlLYzhMVVdNVmVvV0VNZVJ1SzFhWGVTeXdSRm9NMUphMTJqOUhFMmZQY1Y4QXlJQlRURnNIa3QwT2hKOEhPNE5mWTRuZUM1VjB5Q2oxVGg0TW85ZXZRb3BZc2Nr0gH8AUFVX3lxTE85Uk9ZVVlONTBlZWgtNldoeHJfXzZ4MDdYUEk5RS13TjFMM0JrV0NYSjItc2VTTHVpcWtKeG42VFd5eXNra25kcnhMbUxsUnZ3ZVMwZC10bklRU3QyeW4tUGFkNGVZRkNyaUhXR2V4ZXpId1NXZU9HOTdQTGFBRm1RMW5KMnlsT3JBdDAwWURtUkVfWlluWW14dFlBcHYyR1c0UEN4MkJndEV5SmZhRkNqY0RXdTlqNi1LTU1ZZzBSaDItVzZVUWtkVnNJSHVGZzlxaDIyWEhHbnpOcGlhNV9SVlF1VnJJUjFtd1JoZVM1TGthSFIzdXJOTE1oaw?oc=5",
+"d": 1798485900,
+"to": "Oltre mille persone in piazza a Padova per il presidio di solidarietà a Cuba",
+"so": "",
+"lang": "it",
+"seen": 1798740143
 },
 "511114c9483f": {
 "id": "511114c9483f",
@@ -17282,6 +17322,16 @@
 "lang": "en",
 "seen": 1798477368,
 "ac": "bio"
+},
+"6ce9e63de16d": {
+"id": "6ce9e63de16d",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdGdwX29rUGh1bzNNX2xqREpoV2kySTkxTDJfQ1pBNmdCRG80c2RiVG90d2RHVVI4Sm1aMmVKVXNGUzFIaTM4MVJmS1p1MnN2QmtoQjBWMlhIOE5Rem42ZHlCVHUycGxqWW1JQlAxc0RObXFKWlpRMGdGWGlWeDBEbDRPc0RKS3ItY2hVZ3ItMVVZNVdvSFRjM3hBaUlkaWhVNkg1R3ZNNXFKZlNPMzRZRHMySlk0M3FxcmM3cXJlQ2xOMW85TlhSbGZWYkw0cXBKMWtUSDhXQWFiN1RfeFFmNW9ZZFBfRFNYcmNWNVJFMEJlbS03LUHSAfsBQVVfeXFMT2RxT21ROTJaaVN6WTBzLVZkeHpFdGtjNW5KX0thSVVqMUtuZjdxZVBadWU1ZVZNWGNiS0liM0ZvN0djUjhjLUZ6YlhNNGJEcU5TVThjZHRiN0lrOVdxaEIxX21abjliTk5mcXR0TXhHOFdOWFRHUUVuTndJb1NMWGk1TWx5VHBKM1NEWTdvQ1hxUFZSWlRocU5VLUNNS2g4OE1tMEI2OVN3RXVGdE1yOFJteFUyQlhpWnlyNHlWVnl0T3NwbkpWRmNIaGdIU1d2dDVISVAtNzQ2eEVkX1BIc1ZiU0ZEb1AxUVRBNmRIYjJURkJzQUkwemVWcms?oc=5",
+"d": 1798482240,
+"to": "Esperto, 'l'attacco a Cuba è una crudele e vigliacca provocazione'",
+"so": "",
+"lang": "it",
+"seen": 1798740143
 },
 "6cf66d6a4ae6": {
 "id": "6cf66d6a4ae6",
@@ -27151,6 +27201,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798479143
+},
+"ad3d71380f04": {
+"id": "ad3d71380f04",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LVGtPbjRadHQyU2VjamRUdDZsZlJqSjRFYUlFdWJ3VVYyRjlUN19aME5oczBNcTd5MEVOZ1JVR2Fma3RVVWtOczFCOEs0dHdPLUw2YlNFY2RVVzZuejgwRmFYV3Vscm5ES3FHYnRLTTdPS0Y4WEE?oc=5",
+"d": 1798625466,
+"to": "The 2026 IPO market was top-heavy",
+"so": "",
+"lang": "en",
+"seen": 1798740143
 },
 "ad43642e1a80": {
 "id": "ad43642e1a80",
@@ -37224,6 +37284,16 @@
 "lang": "it",
 "seen": 1798385542
 },
+"ec78ef63b66b": {
+"id": "ec78ef63b66b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU9vbWdaREM1dVlnWGVaOTA3clY5bXFJVjhMUTRpa0JNNy1QMkdaN3BZR0RzYzgxNXpVeFJpWE5GbmNjclFpMVFpRXdhelJZM3FOaUR6cllaejM3UDIyNWdDRTFrSGlSUFJEOFZ2TjF4VG5xQnpocGtZNXRzR24ybmQ1TWExenVBaUVQcU5RNzdJV2toclVsOGlLRE5xRHRrMGwtblVyNVVqT2VISzY1bGx6UkpSVlVwSWc3TVk4VEF4MVU5SWxlWWxoRTlXNS1NdHpRaWVUWlgxZVdOZmo5dG92dVM3MjRQajV3bXJCdzVyWHBt0gH6AUFVX3lxTFBuSngwcWRLTlAzM0VNNmNkLU5zV012MDNueVQ4QnlMU1B0U3FaT1FwZjg0NkZVTGZCS2FjdXdhZVl3b2c5NFRDclRPQnYyYkRtcW9tWXgxWk9rOUFNbm1oZmxDZ25ib3FZS0p5Mi1GcDIta3kyWmxpM2N6bzlFeExJQWloOF9ENnFkZGloZ1pITGo0dUJmUm1KYUhseUxlcmF4XzJrRHJueTVyR2ZqdlhlY0l6V2J1dXdpZjFEd2Q0VENPZzQzOGRjNVd0MkNJZmRqNFU5UWpWZmRUNG1lRV9kTGc5TFh0WXN5VkxqS3QwX1ZFLTBzR2huYUE?oc=5",
+"d": 1798485360,
+"to": "Sindaco Bari a maggioranza, 'entro il 2027 priorità Pug e diritto all'abitare'",
+"so": "",
+"lang": "it",
+"seen": 1798740143
+},
 "ec90e6ef6fe4": {
 "id": "ec90e6ef6fe4",
 "s": "ansa_tech",
@@ -38958,6 +39028,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798212744
+},
+"f7ecdf41907c": {
+"id": "f7ecdf41907c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLUplZ01LZnBmenctUmdZcWNZQmFvc1ZwUDBTa0trc1FOWUFacmZLaHJjM2pEZnBpVGpTSzdubFhBZVVFRFB2ZW1TT0VKZHY4ZmFwNGs5eDBjaW5mM1R6YkxWU21FTE9wYzl1Y2Rjd0dyYmprWjBORzFiNTBXdDlOVmhzZk9pVEtVeC0zaG9GeFBid0dMQ0FHa2pCeHR6N0NVNEpxd0lLMy11cEh0ejdsclZfUFY4enhqSldMR245NFVDTy1pWi11d3lLY2xaWVpwUEJGT3hMRElhSG1uOUUwa1VKZ2J1UGlkZ1hpZ3lCNjRnR1h1R1HSAfsBQVVfeXFMUHhuUzJkU3RIb2dDQWU3VmZoeHMwWV8xbmZVc1J1S0tnSHlUdDlReVM4SjdnX092MTl6WE1Oek9pMmlMMXNaQlAwWXhkQm00S0pjNFVSbHp0Z0pPc2I0VnRhVl9UX21KTXZiOVZ2aXNpc0EzWGJSMlpLWk5vT1lsSTZiMzB0blhubHJFUjVIcU1acHBNZGZCdjlINGpuZmp2UVhEelVXdEtUeFJ1Ym5jUGY2S1RkbGFwYlROTmw4Zmt6dlFxWVZJbXdIQ1ZqV01wcmxhbFc5ai03VEkxbE9sUTFzcW5PNjVIQjNDc1B5QXZXaFJKWFJVQURqc3c?oc=5",
+"d": 1798486560,
+"to": "Hit parade, Sfera Ebbasta risale in classifica e scalza Mengoni",
+"so": "",
+"lang": "it",
+"seen": 1798740143
 },
 "f7fa9eaf2037": {
 "id": "f7fa9eaf2037",

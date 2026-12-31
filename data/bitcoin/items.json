@@ -6620,6 +6620,17 @@
 "lang": "it",
 "seen": 1798126344
 },
+"5e5e60ae2d1d": {
+"id": "5e5e60ae2d1d",
+"s": "decrypt",
+"u": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+"d": 1798740063,
+"to": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+"so": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+"lang": "en",
+"seen": 1798740143,
+"ac": "etf"
+},
 "5e6ef252d797": {
 "id": "5e6ef252d797",
 "s": "esma",
@@ -10157,6 +10168,17 @@
 "lang": "it",
 "seen": 1797616039,
 "ac": "adozione"
+},
+"920c271b2533": {
+"id": "920c271b2533",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
+"d": 1798739107,
+"to": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
+"so": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798740143,
+"ac": "mercato"
 },
 "927628a7632d": {
 "id": "927628a7632d",
@@ -17998,6 +18020,16 @@
 "t": "Lancio token INK",
 "k": "lancio"
 }
+},
+"ffe05d4cdcdb": {
+"id": "ffe05d4cdcdb",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+"d": 1798738862,
+"to": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+"so": "",
+"lang": "en",
+"seen": 1798740143
 },
 "ffe2df49ffec": {
 "id": "ffe2df49ffec",
