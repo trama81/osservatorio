@@ -435,6 +435,17 @@
 "lang": "en",
 "seen": 1797593707
 },
+"077146c3d773": {
+"id": "077146c3d773",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
+"d": 1798721119,
+"to": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
+"so": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798722144,
+"ac": "mercato"
+},
 "07973afc9eff": {
 "id": "07973afc9eff",
 "s": "bleeping",
@@ -9054,6 +9065,17 @@
 "so": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
 "lang": "en",
 "seen": 1798122741
+},
+"85294bb4322a": {
+"id": "85294bb4322a",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/single-target-weakpoints-and-patterns-to-avoid/4149",
+"d": 1798721813,
+"to": "Single-target weakpoints and patterns to avoid",
+"so": "This doesn’t really belong in the protocol or implementation section, but I’ll put it here for the sake of it. The best publically known attacks come from the Zhang and Klitz research. The latter was where we get the claim of L[1/2, 2], in particular. Cue a long discussion/argument of exactly what the real cost in bits is.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "protocollo"
 },
 "853589a563b4": {
 "id": "853589a563b4",

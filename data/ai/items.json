@@ -1031,6 +1031,17 @@
 "seen": 1798660941,
 "ac": "ricerca"
 },
+"068ee80ffb50": {
+"id": "068ee80ffb50",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48549",
+"d": 1798641577,
+"to": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+"so": "During language model fine-tuning, the errors made when predicting the effect of one training step can help predict the next. However, an important question remains unresolved. Do these errors contain information about how the model is learning, or do they partly reflect how learning is measured?",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "0697d913ddab": {
 "id": "0697d913ddab",
 "s": "anthropic",
@@ -2051,6 +2062,28 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"0d6fd8427f74": {
+"id": "0d6fd8427f74",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48664",
+"d": 1798644803,
+"to": "Boundary-Conditioned Learning of Muscle Capacity Dynamics from Sparse MVC Measurements and sEMG:A Pontryagin Boundary-Value Network for Predicting Post-Activity Maximal Voluntary Contraction",
+"so": "Maximal voluntary contraction (MVC) is a direct reference for muscle force capacity, but it is usually measured only before and after a fatiguing activity. Continuous surface electromyography (sEMG) and force signals provide information during the activity, yet neither is a calibrated measure of remaining capacity.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "bio"
+},
+"0d72d2e4f63f": {
+"id": "0d72d2e4f63f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48324",
+"d": 1798632560,
+"to": "Learning from Failures: Verified Edit Distillation for Diffusion Language Models",
+"so": "Post-training of diffusion language models usually trains the model to reconstruct a complete correct response. Learning from a correction of the model's own failed output is harder, because the correction usually differs from the failure in length.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "0d805816815f": {
 "id": "0d805816815f",
 "s": "anthropic",
@@ -2679,6 +2712,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"119718561dc1": {
+"id": "119718561dc1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47995",
+"d": 1798619440,
+"to": "Beyond Global Noise Matching: Regional Noise Magnitude in Low-Dose CT Robustness Assessment of Lung Nodule Detection",
+"so": "Assessing lung nodule detector robustness under simulated exposure reduction in computed tomography (CT) requires noise models reproducing the image properties relevant to detection.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "bio"
 },
 "11985691523c": {
 "id": "11985691523c",
@@ -4002,6 +4046,16 @@
 "lang": "it",
 "seen": 1798372940
 },
+"1a43ecf0180e": {
+"id": "1a43ecf0180e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTHA1ZUZlRGRfNjQ2WGM1RE1adzdRRjhtM3RCemVfd3NHdk45YlljZDB2NG9FYkpYQkROQUVETkVaeHpXTGV0NFpiaGNoVVpoanY0Vm1JczMtNDNTclRVQUVUYXhjdVp0MERhWTM5aGpYQUhWLThLNDFmSXc2NVhteVo0WFBnYVRyVEVSeDRsVXgwOVY4YzVSNXBtWGNfd3RNR1NVMHU5VHo3dUxxalQ0Y2M1eUVXTmduVkg3TDQwb2VGSDFHM2tsWGd0a0Z4S0tJNzBtUm91TUlyd2F2Ym1Oc0MwOEFiRzM4WFlWNzhiVTV2aDBwTjRxLdIB_gFBVV95cUxObUlMRFUtRlFQaWRJQU10LUpOa05BSjBGa2g5dlV3Njh1SkpqUkptYUEzQVFWRjY4U0oyZFU5QTFmUElDdVF4MU9YNnhIVEtvOUdkV09PWGNlVGN0anJxdExuZzNuQ2VobDN4TFQ1c1RsWk1oMnptYzdwMEVhbHp6Tm9Tc2ZDSXY4dmpDN3M3cFZfcDVaXzRwT0hkR1JRdmN0Y3ZjWEdOSjlFLVN2TVhzVmdFRmJ5S2p2SkVmZU9oYnZ5dE1uYklzSl9wNTZDRTUzUjA5OXlYb0x0cXVGT29jZ0s1cWNnOUx5NFVWWVlPVGJMd003a0pLWnRmdXhIUQ?oc=5",
+"d": 1798471680,
+"to": "Stubb sente Putin, 'ha riconosciuto violazione missile per malfunzionamento'",
+"so": "",
+"lang": "it",
+"seen": 1798722144
+},
 "1a5be9077a24": {
 "id": "1a5be9077a24",
 "s": "hackernews",
@@ -4044,6 +4098,17 @@
 "seen": 1798117341,
 "ac": "sicurezza"
 },
+"1a9da19a58a1": {
+"id": "1a9da19a58a1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49068",
+"d": 1798655871,
+"to": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+"so": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "1aaf3cbed4e5": {
 "id": "1aaf3cbed4e5",
 "s": "hackernews",
@@ -4075,6 +4140,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "ricerca"
+},
+"1acc75adda35": {
+"id": "1acc75adda35",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48671",
+"d": 1798644899,
+"to": "Beyond Face Replacement: Advancing Virtual Humans for Facial De-Identification",
+"so": "In an era where digital imagery is ubiquitously captured, shared, and analyzed, safeguarding personal privacy has become an increasingly critical concern. Face de-identification methods aim to preserve facial features which are useful for computer vision tasks, while also protecting individual privacy of people present in the image.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "sicurezza"
 },
 "1b0d3f6ab7d7": {
 "id": "1b0d3f6ab7d7",
@@ -5137,6 +5213,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"20a96d17f411": {
+"id": "20a96d17f411",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48995",
+"d": 1798653527,
+"to": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+"so": "Cerium, the most abundant rare earth, is mined in surplus. We ask which compositions of cerium with cobalt, iron, and copper carry a net magnetic moment, and in which crystal structures. A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "scienza"
+},
 "20b029ab0369": {
 "id": "20b029ab0369",
 "s": "hfpapers",
@@ -5748,6 +5835,17 @@
 "lang": "en",
 "seen": 1798288338,
 "ac": "sicurezza"
+},
+"24d92641c66e": {
+"id": "24d92641c66e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47972",
+"d": 1798618006,
+"to": "Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation",
+"so": "Unified multimodal models can diagnose errors in their own generations, providing image-level feedback for text-to-image post-training. However, existing methods typically use this feedback as sparse rewards to optimize the model, making it difficult to assign credit to individual generation states across timesteps.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "media"
 },
 "24e4764046ea": {
 "id": "24e4764046ea",
@@ -6930,6 +7028,17 @@
 "seen": 1797603434,
 "ac": "ricerca"
 },
+"2bdc65038e3f": {
+"id": "2bdc65038e3f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49000",
+"d": 1798653601,
+"to": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
+"so": "We consider time-harmonic scattering of a guided mode at a two-dimensional junction connecting two semi-infinite waveguides with Dirichlet walls.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "scienza"
+},
 "2bf936a1b868": {
 "id": "2bf936a1b868",
 "s": "ansa_tech",
@@ -7781,6 +7890,17 @@
 "lang": "it",
 "seen": 1798275738
 },
+"319129c427b0": {
+"id": "319129c427b0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48739",
+"d": 1798646879,
+"to": "COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy",
+"so": "Object-centric world models decompose scenes into entities, but each entity is typically represented by a single unstructured embedding. We study whether policy learning also benefits from a second decomposition, in which each entity is represented by named attributes such as position and appearance.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "31a44a41805e": {
 "id": "31a44a41805e",
 "s": "nature",
@@ -7829,6 +7949,17 @@
 "seen": 1798021967,
 "ac": "business"
 },
+"32010d782f68": {
+"id": "32010d782f68",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47900",
+"d": 1798614914,
+"to": "HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting",
+"so": "3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, which are common in daily life and industry.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "scienza"
+},
 "3207d1c5133d": {
 "id": "3207d1c5133d",
 "s": "ansa_tech",
@@ -7838,6 +7969,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798471946
+},
+"320d8879d048": {
+"id": "320d8879d048",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48449",
+"d": 1798637717,
+"to": "Language Models Remember What They Are Trained to Hide",
+"so": "Can two language models give identical answers across multiple query forms after an edit yet still retain different information about their earlier training? We train paired models from identical weights on opposite randomized assignments of synthetic facts, then impose an externally trained refusal or replacement policy.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "sicurezza"
 },
 "3222956589fe": {
 "id": "3222956589fe",
@@ -8079,6 +8221,17 @@
 "so": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 500 Comments: 174",
 "lang": "en",
 "seen": 1797598342
+},
+"33e1492761c1": {
+"id": "33e1492761c1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48884",
+"d": 1798650525,
+"to": "Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Retinal OCT",
+"so": "Retinal optical coherence tomography (OCT) classifiers frequently face incomplete spatial observations. Missing regions should neither be treated as low measured tissue intensity nor equated with acquired clinical evidence once statistically imputed.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "bio"
 },
 "33e277dfbecc": {
 "id": "33e277dfbecc",
@@ -9587,6 +9740,17 @@
 "seen": 1798007540,
 "ac": "bio"
 },
+"3e8b3ef4112b": {
+"id": "3e8b3ef4112b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48915",
+"d": 1798651550,
+"to": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+"so": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "strumenti"
+},
 "3ed953e6fd2d": {
 "id": "3ed953e6fd2d",
 "s": "ansa_tech",
@@ -9732,6 +9896,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798668164
+},
+"3f77c1bce09e": {
+"id": "3f77c1bce09e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48837",
+"d": 1798649277,
+"to": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
+"so": "We demonstrate that randomly initialized encoders can outperform self-supervised pretrained models across five data domains, spanning vision, language, tabular data, time series, and event sequences.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
 },
 "3f781e4232ce": {
 "id": "3f781e4232ce",
@@ -10350,6 +10525,17 @@
 "so": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt.",
 "lang": "en",
 "seen": 1797854540,
+"ac": "ricerca"
+},
+"43766d6e3abf": {
+"id": "43766d6e3abf",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47882",
+"d": 1798613835,
+"to": "NEBULA: A Spherical Representation for Panoramic Depth Estimation",
+"so": "We present NEBULA, a points-to-points (P2P) monocular depth estimator for panoramas that represents and processes the scene as a point cloud on the unit sphere rather than as a distorted 2D image.",
+"lang": "en",
+"seen": 1798722144,
 "ac": "ricerca"
 },
 "4376ae6d0564": {
@@ -11165,6 +11351,17 @@
 "lang": "it",
 "seen": 1798216365
 },
+"47ee9f77a39f": {
+"id": "47ee9f77a39f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47759",
+"d": 1798606973,
+"to": "SQLAct: SQL as the Action Space for Web Agents",
+"so": "LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "strumenti"
+},
 "47f44914596d": {
 "id": "47f44914596d",
 "s": "hfpapers",
@@ -11521,6 +11718,17 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"49ad7ec8771f": {
+"id": "49ad7ec8771f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48496",
+"d": 1798639546,
+"to": "An AI Emulator of State-of-the-Art Climate Models with Increased Agilities",
+"so": "Climate projections from Earth system models remain computationally expensive, limiting exploration of emission scenarios and mechanistic understanding. Here we develop an AI-based climate emulator that replicates core capabilities of Coupled Model Intercomparison Project 6 (CMIP6) models through a predict-constrain framework.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "scienza"
 },
 "49b03bc83f07": {
 "id": "49b03bc83f07",
@@ -12382,6 +12590,17 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"4f5ebdd5d367": {
+"id": "4f5ebdd5d367",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48316",
+"d": 1798632178,
+"to": "Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees",
+"so": "Take K trees and all their nodes. One can fit the values of all nodes together, by a single ridge regression, or fit each tree on its own and average the K predictions. The trees, the nodes, the weights and the data are the same. Only the fit differs. Averaging shrinks, so a fair comparison must let the average be rescaled.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "4f657563be4c": {
 "id": "4f657563be4c",
 "s": "hfpapers",
@@ -12402,6 +12621,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797856360
+},
+"4f829b91d36e": {
+"id": "4f829b91d36e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49102",
+"d": 1798656420,
+"to": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+"so": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
 },
 "4f9090b57bd9": {
 "id": "4f9090b57bd9",
@@ -12851,6 +13081,22 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"526b6c07b69c": {
+"id": "526b6c07b69c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48250",
+"d": 1798629442,
+"to": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+"so": "This work proposes a hybrid approach that combines Physics and Artificial Intelligence (AI) for cloud cover nowcasting. It addresses the limitations of traditional deep learning methods in producing realistic and physically consistent results that can generalise to unseen data.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "scienza",
+"ev": {
+"d": "2026-12-30",
+"t": "Rilascio di HyPhAICC v1.0",
+"k": "rilascio"
+}
 },
 "527315cee87c": {
 "id": "527315cee87c",
@@ -14237,6 +14483,17 @@
 "lang": "en",
 "seen": 1797958950
 },
+"5b995572cd3c": {
+"id": "5b995572cd3c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49050",
+"d": 1798655447,
+"to": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+"so": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "5bc965fbf3e5": {
 "id": "5bc965fbf3e5",
 "s": "hackernews",
@@ -14538,6 +14795,17 @@
 "seen": 1797962544,
 "ac": "prodotti"
 },
+"5d9ce83ea67b": {
+"id": "5d9ce83ea67b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47508",
+"d": 1798590064,
+"to": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+"so": "Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it incurs no more violations than the trusted initial agent, or founder.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "sicurezza"
+},
 "5dc8e1ccd47b": {
 "id": "5dc8e1ccd47b",
 "s": "ilpost",
@@ -14660,6 +14928,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"5f37d0686b4b": {
+"id": "5f37d0686b4b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48025",
+"d": 1798620651,
+"to": "Toward Efficient LLM Agents for Emulator-Based Network Experiment Automation",
+"so": "Agent-driven scientific experimentation is emerging across domains such as chemistry, biology, and materials, yet each tool class imposes its own execution discipline.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "strumenti"
 },
 "5f3d43427512": {
 "id": "5f3d43427512",
@@ -15497,6 +15776,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"64bb05f68889": {
+"id": "64bb05f68889",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47852",
+"d": 1798611783,
+"to": "Attention Harness: An Intrinsic Dashboard for Monitoring Visual Reasoning",
+"so": "Reliable visual reasoning requires a model to keep its evolving reasoning aligned with image evidence. Yet, as generation proceeds, text can dominate the context, causing visual attention to weaken or concentrate on regions irrelevant to the current inference.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "64c64f6e043c": {
 "id": "64c64f6e043c",
 "s": "deepmind",
@@ -15622,6 +15912,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798450340
+},
+"65c6228602f0": {
+"id": "65c6228602f0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47819",
+"d": 1798610079,
+"to": "DS-Edit: Attribute Disentanglement and Semantic Steering for Image Editing",
+"so": "Text-guided image editing often requires changing one attribute of an object while preserving others at the same location. A diffusion model can respond strongly to a prompt change in its intermediate features even when the requested edit is absent from the output.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "media"
 },
 "65ea9e7af9a6": {
 "id": "65ea9e7af9a6",
@@ -16462,6 +16763,17 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "societa"
+},
+"6b2f102d62f8": {
+"id": "6b2f102d62f8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48168",
+"d": 1798626153,
+"to": "Flow Map Credit Assignment for Diffusion Reinforcement Learning",
+"so": "Online reinforcement learning aligns diffusion and flow models to terminal rewards, but accurate step-level credit assignment remains noisy and costly. We argue that step-level credit assignment should exploit the generative model's own trajectory structure, rather than relying on expensive trajectory groups.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
 },
 "6b34fad82637": {
 "id": "6b34fad82637",
@@ -18080,6 +18392,17 @@
 "lang": "it",
 "seen": 1798455753
 },
+"759c2427d9a7": {
+"id": "759c2427d9a7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49090",
+"d": 1798656230,
+"to": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+"so": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "75ae72d324aa": {
 "id": "75ae72d324aa",
 "s": "epoch",
@@ -18197,6 +18520,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798360342
+},
+"761ccefb6ff0": {
+"id": "761ccefb6ff0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47800",
+"d": 1798608862,
+"to": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+"so": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "evaluation"
 },
 "7634c330980f": {
 "id": "7634c330980f",
@@ -18643,6 +18977,22 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "societa"
+},
+"78b82e95b88a": {
+"id": "78b82e95b88a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47992",
+"d": 1798619223,
+"to": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+"so": "Misreading content or mismatching evidence in financial documents---where numbers and clauses carry strict business meanings---can distort analytical conclusions. Effective processing must therefore faithfully preserve the original content and structure while grounding downstream judgments and calculations in traceable source evidence.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "prodotti",
+"ev": {
+"d": "2026-12-30",
+"t": "Rilascio di FinixDoc 2.0",
+"k": "rilascio"
+}
 },
 "78bd4dbc0af9": {
 "id": "78bd4dbc0af9",
@@ -20339,6 +20689,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"83c7821ec284": {
+"id": "83c7821ec284",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48423",
+"d": 1798636572,
+"to": "Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution",
+"so": "Reinforcement learning with verifiable rewards (RLVR) improves reasoning in large language models, yielding strong gains on mathematics and code.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "83dab9f91e87": {
 "id": "83dab9f91e87",
 "s": "ansa_tech",
@@ -20742,6 +21103,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798120941
+},
+"86dd156690cc": {
+"id": "86dd156690cc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47510",
+"d": 1798590359,
+"to": "Foresighter: Thinking Beyond the Next Token",
+"so": "Reusing a language model's layers lets us scale test-time compute without increasing its parameter count. Looped Transformers spend this extra computation revisiting the current position, often retaining a separate key-value (KV) history for each pass.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
 },
 "86e8e9428a8c": {
 "id": "86e8e9428a8c",
@@ -21372,6 +21744,17 @@
 "seen": 1798551145,
 "ac": "bio"
 },
+"8cad9dc42a27": {
+"id": "8cad9dc42a27",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47935",
+"d": 1798616426,
+"to": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+"so": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "robotica"
+},
 "8ccf0022c03d": {
 "id": "8ccf0022c03d",
 "s": "ansa_tech",
@@ -21927,6 +22310,17 @@
 "lang": "en",
 "seen": 1798414339,
 "ac": "strumenti"
+},
+"906c92a074b8": {
+"id": "906c92a074b8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48435",
+"d": 1798636949,
+"to": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
+"so": "Game theory underpins many high-stakes applications---security, defense, resource allocation, auctions, and negotiation---yet practical deployment is blocked by a fundamental tension: models faithful enough to capture reality are typically intractable, while models simple enough to solve discard the information that actually matters.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "business"
 },
 "907b4e601d26": {
 "id": "907b4e601d26",
@@ -23032,6 +23426,22 @@
 "so": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 434 Comments: 203",
 "lang": "en",
 "seen": 1797604340
+},
+"974082f9a520": {
+"id": "974082f9a520",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48609",
+"d": 1798643442,
+"to": "LoopEdit: Towards Training-free Looped Image Editing",
+"so": "We present LoopEdit, a training-free image editing framework built on a pixel-space looped diffusion transformer. LoopEdit replaces external spatial constraints and output-level corrections with inversion-free residual control inside the recurrent denoiser.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "strumenti",
+"ev": {
+"d": "2026-12-30",
+"t": "Presentazione di LoopEdit",
+"k": "rilascio"
+}
 },
 "97413dff08d5": {
 "id": "97413dff08d5",
@@ -25340,6 +25750,16 @@
 "lang": "it",
 "seen": 1798068749
 },
+"a6f96c9f371c": {
+"id": "a6f96c9f371c",
+"s": "hackernews",
+"u": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+"d": 1798697135,
+"to": "WhatsApp's metadata collection undermines end-to-end encryption",
+"so": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 306 Comments: 105",
+"lang": "en",
+"seen": 1798722144
+},
 "a706db354c95": {
 "id": "a706db354c95",
 "s": "hfpapers",
@@ -27045,6 +27465,17 @@
 "lang": "it",
 "seen": 1798450340
 },
+"b1741f21d1a5": {
+"id": "b1741f21d1a5",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48457",
+"d": 1798638011,
+"to": "Robust Judges for Detecting Hallucinations and Biases in Multi-modal Educational Exams",
+"so": "Assessment providers increasingly use multi-modal large language models (VLMs) both to generate image-based test items and to evaluate them before human review (MLLM-as-a-Judge). This poses risks: a judge that misses defects may expose students to invalid items or stereotype threat, whereas one that over-flags wastes reviewers' time.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "sicurezza"
+},
 "b1adc2a6cdc0": {
 "id": "b1adc2a6cdc0",
 "s": "ansa_tech",
@@ -27495,6 +27926,22 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b4b07f931ece": {
+"id": "b4b07f931ece",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48847",
+"d": 1798649533,
+"to": "What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests",
+"so": "We present DreamDraw v40, an open text-to-vector generator that produces layered, editable colour SVG illustrations natively: a 420M-parameter transformer generates an unordered set of path tokens by rectified flow, with no raster model, tracing or templates at generation time.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "modelli",
+"ev": {
+"d": "2026-12-30",
+"t": "Rilascio di DreamDraw v40",
+"k": "rilascio"
+}
 },
 "b4b182293e2b": {
 "id": "b4b182293e2b",
@@ -28273,6 +28720,17 @@
 "lang": "en",
 "seen": 1798642940,
 "ac": "sicurezza"
+},
+"b99298139085": {
+"id": "b99298139085",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47729",
+"d": 1798604701,
+"to": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
+"so": "While substantial work targets unreliable geometry in 3D Gaussian Splatting (3DGS), lighting is rarely used as geometric supervision. This paper proposes supervision from shadows, based on a simple fact: where there is no shadow, nothing stands between the surface and the light.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
 },
 "b998739adf02": {
 "id": "b998739adf02",
@@ -29844,6 +30302,17 @@
 "lang": "it",
 "seen": 1797854540
 },
+"c2831a610d4f": {
+"id": "c2831a610d4f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49123",
+"d": 1798656750,
+"to": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+"so": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "c2afff8f6362": {
 "id": "c2afff8f6362",
 "s": "ansa_tech",
@@ -30765,6 +31234,17 @@
 "lang": "en",
 "seen": 1797808215
 },
+"c901e3f12c06": {
+"id": "c901e3f12c06",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48891",
+"d": 1798650749,
+"to": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
+"so": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nash equilibrium (Wei et al., 2021) and asymptotic convergence without uniqueness (Orabona, 2026). Resolving the conjecture of Wei et al.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
+},
 "c92014c401fe": {
 "id": "c92014c401fe",
 "s": "anthropic",
@@ -31359,6 +31839,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798048941
+},
+"ccbfc14a6e64": {
+"id": "ccbfc14a6e64",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47509",
+"d": 1798590284,
+"to": "ScheduleBench: Evaluating LLM-Generated Real-Time Schedulers",
+"so": "We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify schedulability proofs, but none checks the schedulability decisions in a scheduler that an LLM writes.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "evaluation"
 },
 "ccc5f899536c": {
 "id": "ccc5f899536c",
@@ -32973,6 +33464,17 @@
 "lang": "it",
 "seen": 1798475555
 },
+"d778e2380a60": {
+"id": "d778e2380a60",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47745",
+"d": 1798605769,
+"to": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+"so": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "robotica"
+},
 "d787e085e786": {
 "id": "d787e085e786",
 "s": "politico",
@@ -33896,6 +34398,17 @@
 "so": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector.",
 "lang": "en",
 "seen": 1798201939,
+"ac": "ricerca"
+},
+"dd75b50311c9": {
+"id": "dd75b50311c9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48433",
+"d": 1798636885,
+"to": "Can LLM agents collaborate rationally under a budget?",
+"so": "With limited resources, collaborating agents must decide what to share and how to use what they learn while balancing communication costs against task success. We study these decisions in self-play mazes where two LLM agents share a budget for moves and messages.",
+"lang": "en",
+"seen": 1798722144,
 "ac": "ricerca"
 },
 "dd9570f25bbc": {
@@ -34842,6 +35355,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"e4b627f92bb4": {
+"id": "e4b627f92bb4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48142",
+"d": 1798624990,
+"to": "A Systematic Study into Weight-Space Programming",
+"so": "How far can LLMs go in reading and writing neural network weights? We systematically study weight-space programming with GPT-6.2 Astra across multiple architectures and tasks, varying its access to computational tools, training examples, and evaluation feedback.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "ricerca"
 },
 "e4b7c8b654f6": {
 "id": "e4b7c8b654f6",
@@ -36502,6 +37026,17 @@
 "seen": 1798639344,
 "ac": "business"
 },
+"ef4cfbbf81b7": {
+"id": "ef4cfbbf81b7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48781",
+"d": 1798647904,
+"to": "What machine learning learns about topological phases: gauge structure and principles of explainability",
+"so": "Explanations of machine-learned classifiers are increasingly used to say what a model has learned about a physical system, but there is rarely a ground truth to check them against. We study a case where there is one.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "scienza"
+},
 "ef676d38f15d": {
 "id": "ef676d38f15d",
 "s": "axios",
@@ -37253,6 +37788,17 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"f41f191bcaa4": {
+"id": "f41f191bcaa4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48463",
+"d": 1798638233,
+"to": "Which Answers Must Be Kept Exactly?",
+"so": "Can a decision rule need an exact answer even when it can report arbitrarily many decimal places? A dense set of centers preserves the infimum of the covering radius.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "matematica"
+},
 "f44bd06c1ab1": {
 "id": "f44bd06c1ab1",
 "s": "ansa_tech",
@@ -37398,6 +37944,17 @@
 "so": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 314 Comments: 81",
 "lang": "en",
 "seen": 1797663741
+},
+"f52eb6c39d34": {
+"id": "f52eb6c39d34",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48416",
+"d": 1798636438,
+"to": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+"so": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder…",
+"lang": "en",
+"seen": 1798722144,
+"ac": "sicurezza"
 },
 "f539cb31020a": {
 "id": "f539cb31020a",
@@ -38447,6 +39004,17 @@
 "lang": "en",
 "seen": 1798678943
 },
+"fbd9a46fc5b9": {
+"id": "fbd9a46fc5b9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48452",
+"d": 1798637767,
+"to": "Gamifying Language-Mediated Abstraction: Three Years of Word Ladders in the Wild",
+"so": "Gamification promises to make linguistic data collection engaging, scalable and open to populations beyond university students. In the ERC project ABSTRACTION, we used it to collect data on language-mediated abstraction, i.e., on how speakers move from a word to more general and more specific ones.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "societa"
+},
 "fbec472a9ebf": {
 "id": "fbec472a9ebf",
 "s": "ansa_tech",
@@ -38971,6 +39539,17 @@
 "lang": "it",
 "seen": 1798318944
 },
+"fee82d9a55bc": {
+"id": "fee82d9a55bc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48156",
+"d": 1798625443,
+"to": "DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory",
+"so": "Closed-loop simulation requires timely visual feedback for planned maneuvers, whereas a recorded driving log can only provide a specific viewpoint. Therefore, we study log-conditioned driving video generation as a rendering component.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "media"
+},
 "fef13349e093": {
 "id": "fef13349e093",
 "s": "ansa_tech",
@@ -39077,6 +39656,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"ff6e0c88fd1f": {
+"id": "ff6e0c88fd1f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47907",
+"d": 1798615211,
+"to": "SoulStage: Interactive AI Companions in a Simulated Society",
+"so": "Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments. To simulate human social interaction more closely, we examine how participants influence one another at different time scales.",
+"lang": "en",
+"seen": 1798722144,
+"ac": "societa"
 },
 "ff7027e9247b": {
 "id": "ff7027e9247b",
