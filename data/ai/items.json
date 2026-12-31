@@ -11824,6 +11824,16 @@
 "seen": 1797598342,
 "ac": "evaluation"
 },
+"496a83bcebae": {
+"id": "496a83bcebae",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmRUdzJZTTI4QnpLc3lhRUtTQS1VQ05vS1JlSVlYSmhuUVBDdkVJQktNbm5lV3I1RWNPOEpHejEwbHdqdENnMkxlb1BUQmpPOUM4a1U5aVR3UmRMbTFaMkhMU3dmbTQyeUk1M3laRjJTWWtqM010OEVFRmRfMU52TDNtdHdhcWRRNHN3ZHRYVl9XLTlRem1KdDNNcjRnelFq?oc=5",
+"d": 1798731411,
+"to": "Palisades reactor moves closer to restart but misses latest deadline",
+"so": "",
+"lang": "en",
+"seen": 1798736546
+},
 "496dd7e42247": {
 "id": "496dd7e42247",
 "s": "guardian",
@@ -12640,6 +12650,17 @@
 "lang": "en",
 "seen": 1798702367,
 "ac": "strumenti"
+},
+"4ec137916908": {
+"id": "4ec137916908",
+"s": "hackernews",
+"u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+"d": 1798729285,
+"to": "ChatGPT Desktop uploads local code with training and analytics off",
+"so": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 418 Comments: 163",
+"lang": "en",
+"seen": 1798736546,
+"ac": "sicurezza"
 },
 "4ecccf0e222b": {
 "id": "4ecccf0e222b",
@@ -13730,17 +13751,6 @@
 "lang": "en",
 "seen": 1798642940,
 "ac": "ricerca"
-},
-"5568840391b0": {
-"id": "5568840391b0",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-"d": 1796144506,
-"to": "CellGemma: Predicting cell responses to help accelerate cancer research",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "bio"
 },
 "5580c81fc0a2": {
 "id": "5580c81fc0a2",
@@ -15977,17 +15987,6 @@
 "seen": 1798722144,
 "ac": "ricerca"
 },
-"64c64f6e043c": {
-"id": "64c64f6e043c",
-"s": "deepmind",
-"u": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-"d": 1796144309,
-"to": "Accurate scientific data curation and citation verification with Google Antigravity",
-"so": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
-},
 "64c88f451835": {
 "id": "64c88f451835",
 "s": "anthropic",
@@ -17037,6 +17036,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798453943
+},
+"6b9cc361e42c": {
+"id": "6b9cc361e42c",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTGtuTmI5LWpTVmtpQ1hZTnl3eTR0SGtQQmw4bVdidVZScTZMbHNQLXdGaTNyX1p5clZOQ0FrLVRtcUltRlpWT0NfQUlqZjdXLVJCUk5hdjlfV2RkSk9xRmcxY3ZIZFFGcnd6NVZCRlRNY1FpeC1VYkN3VXpCTmo4NGtnS2Mtb3B4SW5tV052aG5WeWNWMG1qYVo0VDdmSTdwN3B1WVo2ZG9DbVVXbWx1cWFrbGl1V2hMRkMyOGg1X1NvVnRBd0MyNXRVM1NjbWZ2R1JoZEJTZTBQazdKRUdYQ0h3ZWMtWjVZa2p1a0F2cnFnLXpGREFrb1NHZ9IBgAJBVV95cUxQVE1jYmtVQzlwVGQ4VG9ybmw5UGZHUXpNU3dDSExIYm9oMmhzNWlweDdOMUp2MGU3VkhwZTNjN0FGSE5fRjZTNmIwdUxqWUxQVjJUNXFsTW9wZ2stNzQ0UlRXSnlNamhFNHlXX1l6ZnlLT2dGQTZoRnhhTGVzUmZEa21WWVd4WDVIaHNvM01WMjgtaXFMaHR3cTU2dFlmOUcyckxPeGlhbzFNa3d5U2FIME9TNGU0cDcxeWhSRzBLVFhIb1VfZUtvd2xxZGctVWg0cUw0WEhBdVFRaXgyTl9uakpQWV9ndXh4WTZ2cHNLY1NOQnBBYXA5cDlXZUVJZnR3?oc=5",
+"d": 1798478700,
+"to": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
+"so": "",
+"lang": "it",
+"seen": 1798736546
 },
 "6bb918d6a035": {
 "id": "6bb918d6a035",
@@ -25907,6 +25916,16 @@
 "seen": 1797816743,
 "ac": "bio"
 },
+"a58f58e99df0": {
+"id": "a58f58e99df0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVXlXYjJzbXFnRkZ4V0VULXBhOTkwaFpmTTFrdjBNbXh0ckZkSWVseHFCM0NLMWZQRUdUbE1OS1lJd2VWcnBGZWt3bWJzMk94bFBIUGlxenRqeFoyYWFjRUg5OUtOMWlFNnVYQWowcHRwSmUwTktveUx5ak5tXzdGS0ZRb01lZE5VZnlieE5Uem1yLW9fTFNveTQyc0d1RlUyUXNWMTR3Mm50T0ZSSW1tV2VVQ0dDVUprcUxja1RvSmlMLUZCQXprbVUycWxWbkF5bmRYSWg4OTFtbHFsckpFSUxhT0FjdjEtYmRia09MX1VYdFZDa0xr0gH8AUFVX3lxTE4zY1lFMjlkTmkwZ1hDbV9jZDdYRW1vcUUxVFpKYnliMTkwRzd1NXVTOEVjbWw5d09GSEN5WmZEVHZMNlItSHhDQjh6cllZdEFZX3lDWGk0cnBpN3hIQ3lRODY0TmNDdm5qY1kwSnQyS2lmdnpUQ3RnMU1IRXloWTM2S1V5Vmp4SlFUdFhaZmlpTmZ4d2R2amIwZVR2U2tXUHgzNzF3alFndS05VG9iNWNtcmxLLVVRRTQ5ZElZZkpZZEtlV1QzdXY4LWtaT2VUY29KOXhLVUR2SGlJVjlTLWVDWC0yRjdJSTZkMUxxbkk4MktNWG5YLUtkSVRUaw?oc=5",
+"d": 1798487340,
+"to": "In centinaia a Torino in piazza per Cuba, 'governo italiano condanni attacco'",
+"so": "",
+"lang": "it",
+"seen": 1798736546
+},
 "a5a6fbc983a9": {
 "id": "a5a6fbc983a9",
 "s": "ansa_tech",
@@ -27969,6 +27988,16 @@
 "lang": "en",
 "seen": 1798309942,
 "ac": "strumenti"
+},
+"b279a70acdb0": {
+"id": "b279a70acdb0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXUtU2pxejhLRTI4Z21WMmhud3ZYdUVLRUxtYTNXSXV4X2hRTzBmM0VOWlVab2ZTOU84cjB1VG1jU0pxbS1oSmR0TDNWaGVJdnItQTZnby1DMzU2bXZwVDhadmQ4TFVtSjdwWEt1ZVVKNTBLNjNzaENhTkVIY0lDM3FGSXJtOVRMbWttTjUzUEZFSGhfWXFrMzF6enhVeGpVb2V1QWpENXJWa2lueHRZWjhFRWNPb3VDSktiNWdSa3F3Z3VlSFM4TFdkZVJISmpMRVV2YWpiVFdhbGRwb0ZuZ3paVmLSAeoBQVVfeXFMTXZLR3pNLVNQRGk0Yl9ONHJoc2g5QmhocHBHRndwNDRtYmc2dklURl9mSG9rTEZDTkhMaFluMW1pWnRpd0daZEF4S3ZoMnp6QUtjRkJDNmNQZjRtaVdCWGxhdWlMWUFqWjVwdDJxMUpyRERQMVJKTVhra3Y4LVBWZ19KWEdHLVgzdG91NnlBVHhxaDE1WHhKYXlsdlBERTk5b1JEUFBwWDVlS2VtM0Jub1N1eGRvTEwxZ0dTVUpyeUk1TFh4NTdfUGY4b0Z2NUxOc2pfMGdHM3NaeXEzb1Z1aGZkcFpOZzUtNXBR?oc=5",
+"d": 1798478280,
+"to": "Cuba, Biancani 'inaccettabile la politica delle minacce di Trump'",
+"so": "",
+"lang": "it",
+"seen": 1798736546
 },
 "b28878f79ac9": {
 "id": "b28878f79ac9",
@@ -30126,6 +30155,16 @@
 "lang": "en",
 "seen": 1798477368,
 "ac": "bio"
+},
+"bfebb203c00a": {
+"id": "bfebb203c00a",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX1M4NndzdTY1UlpkTWZSLTlhNk1mcDFpSFo0bW9NMldWbUVMaGRYUm95WEtod2pxVFZHa21Ca1owUzVFV0ZPZ1RwRnk1amFQZ2dZZ3Nqdk90c2VGNDNPS3c3NHNiYWRZcmgzMlpYcFFMRWRBMzE1OXRqN21ybW1RZ3poX2VVRWZHd296a1ZZelJpUnp2RGNLWGN0bGxteU80cXNYNkxGUURiVy14TklYeGpyTjMyUURWSVhMcEVOQVJUWGFRRE9vOGhfM0t4TGZWWjJZQWh0LTlVS0FaQlBGU3JuZmdRRzDSAewBQVVfeXFMTURpOF96WXNfY2JLQ2dQcGtjbk8wZmR6UVMyRnI3cGFYeTIzbUhkMzlHXzNMeXN2MXJUbHhqVXRzZm4ta1JYLU5PaFlFM0pXWlVMOW40dE9KZlpxbDBPRE1ST0YwMGgtUWo4SWthYnZuUl9WaVJVNjBNWkJ4Zy1JOXU4aHFyUEFiREhyWHBQSTRBTHVQc0tpOFpUYXp3Qko0WktwNXZST0JhWHJ2TUJUMkV2S1ZnaFVucVc2SGQ5RHAzYUM0clliSldnRm5lUkhfVHZuQVZBWUdDeWx5U3BBdnNxSnNFQjd0eVo0MDc?oc=5",
+"d": 1798484220,
+"to": "Al presidio per Cuba a Firenze contestata la delegazione del Pd",
+"so": "",
+"lang": "it",
+"seen": 1798736546
 },
 "bff02f9eb3ab": {
 "id": "bff02f9eb3ab",
@@ -38272,6 +38311,16 @@
 "lang": "en",
 "seen": 1798722144,
 "ac": "matematica"
+},
+"f420fb07f5ae": {
+"id": "f420fb07f5ae",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONXIxNl9qMXY3cGp3enZEX0hGUzI0ZEc2MEYxOVZYZExFcXVKTVpQRDkzTG02cnpKeEpWQjZ0OXdHckw0RUxtVVd6WjdLM0hQaTFCSS1jVW8yOTBzM2FTeURjSDl5UGZiVGlvbnNNTUtPc0F0dExyb0I4eEJVQ2d5LTdnYlZ0RjhOZXF3QWE4M3VzS0F5Zy1QLTk4MDh5bDF6MVR0NUFKd3k3eThCQzdrUkVtUXp4TUk5SkRMXzE0VGh3emc0OVpLTjIwUE13U2ZNX1dOdnllc9IB3AFBVV95cUxQS2xhZEQyMVM5ZlVsb1kySnJSVHdOSm0xRmxvam9HUHVDOWhjbW9acGhNR2VoeTB3V2ZLN1JJYlJDRld5TG1lYThJdE5tWEVsUlBNaXFUc19Sb1lZNXlWMUhuR1JQN2h3VDRMU2hIb3BhSC13RU9vMExHZ1hXQlpySUFlNTh6a25tQm5fYnVsNjRkUjZmNlJseldqY0RoaFh6Zkl6UnVKZEl5aW5tcEtoakhaSWF1M1V4RDV2b0ZCc2lhVzl1VlVuZnhtazEzb2VKMkp3bERpanFSZUR0?oc=5",
+"d": 1798477560,
+"to": "Sci: Marco Odermatt vince la libera a Bormio",
+"so": "",
+"lang": "it",
+"seen": 1798736546
 },
 "f44bd06c1ab1": {
 "id": "f44bd06c1ab1",

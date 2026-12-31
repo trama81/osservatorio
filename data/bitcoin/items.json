@@ -8749,6 +8749,17 @@
 "lang": "en",
 "seen": 1798374746
 },
+"7f67050da9b6": {
+"id": "7f67050da9b6",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
+"d": 1798735502,
+"to": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+"so": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling on Coinbase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798736546,
+"ac": "mercato"
+},
 "7f7150bcb93d": {
 "id": "7f7150bcb93d",
 "s": "cryptoslate",
@@ -9803,17 +9814,6 @@
 "lang": "it",
 "seen": 1798394553
 },
-"8be48a838c80": {
-"id": "8be48a838c80",
-"s": "glassnode",
-"u": "https://research.glassnode.com/the-week-onchain-week-48-2026/",
-"d": 1796142953,
-"to": "Fear at the Floor",
-"so": "Bitcoin is testing the $54K-$59K band, which it fell through twice in 2021 and which has held every sell-off since 2024. The selling has run long, fear is high and options price no extra movement. We lean bullish while the band holds; a weekly close below $54K could open a multi-year downtrend.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mercato"
-},
 "8bea4fa32753": {
 "id": "8bea4fa32753",
 "s": "btcmag",
@@ -10293,6 +10293,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"943b686be570": {
+"id": "943b686be570",
+"s": "galaxy",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3JiMnBLOWNIVFZIWUkwcldrWnNhbXFwMmRtQjluR1Z4VkJ2N2V2VFJsYWlYdDJlM3BPclNpT2F6X05NQk9JVnI4bzlud2gtendmb3NnejUtVy1xUHVRUTctQkcxVHc0VHhQbTYwYUhiOUt2UktRV1BfOGNxbG55aVVxMlFOQmZmeGdMY0FYcnBjbWUzb2hTMWJaS3hlUFlGc3RmLVB4NmVxWVRCSVBMaFpIR1pUNDVp?oc=5",
+"d": 1796889600,
+"to": "The State of Crypto Leverage – Q3 2026: A Reflexive Bounce, or the Start of Something Bigger?",
+"so": "",
+"lang": "en",
+"seen": 1798736546
 },
 "944737fac335": {
 "id": "944737fac335",
@@ -17007,6 +17017,16 @@
 "lang": "en",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"f3eec80745b1": {
+"id": "f3eec80745b1",
+"s": "theblock",
+"u": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+"d": 1798736400,
+"to": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+"so": "",
+"lang": "en",
+"seen": 1798736546
 },
 "f3fb16039e3c": {
 "id": "f3fb16039e3c",
