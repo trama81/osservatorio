@@ -641,16 +641,6 @@
 "seen": 1798632140,
 "ac": "mining"
 },
-"0b1dcc0c961e": {
-"id": "0b1dcc0c961e",
-"s": "optech",
-"u": "https://bitcoinops.org/en/podcast/2026/12/01/",
-"d": 1796083200,
-"to": "Bitcoin Optech Newsletter #433 Recap Podcast",
-"so": "Mark “Murch” Erhardt, Gustavo Flores Echaiz, and Mike Schmidt are joined by Nishant Bansal to discuss Newsletter 433 . The Bitcoin Optech Podcast and transcription content is licensed Creative Commons CC BY-SA 2.0 Download audio News ● Disclosure of a medium-severity vulnerability in Bitcoin Core ( 16:58 16:58 ) ● Disclosure of a DoS…",
-"lang": "en",
-"seen": 1797593707
-},
 "0b2fabe8ed89": {
 "id": "0b2fabe8ed89",
 "s": "cointelegraph",
