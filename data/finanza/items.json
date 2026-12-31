@@ -180,6 +180,16 @@
 "lang": "it",
 "seen": 1797841939
 },
+"03db10a1edb1": {
+"id": "03db10a1edb1",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/pubblicazioni/bilancia-pagamenti/2026-bilancia-pagamenti/statistiche_BDP_20261231.pdf",
+"d": 1798709400,
+"to": "Bilancia dei pagamenti e posizione patrimoniale sull'estero - Ottobre 2026 [pdf, 1.1  MB]",
+"so": "aggiornato al 31 dicembre",
+"lang": "it",
+"seen": 1798709541
+},
 "04076a921e4e": {
 "id": "04076a921e4e",
 "s": "economiapertutti",
@@ -1095,6 +1105,16 @@
 "lang": "it",
 "seen": 1798506142,
 "ac": "tutela"
+},
+"16846018f89b": {
+"id": "16846018f89b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/food-economy/capodanno-2026-i-migliori-spumanti-da-comprare-al-supermercato-373-milioni-di-bottiglie-pronte/1029555/",
+"d": 1798708754,
+"to": "Capodanno 2026, i migliori spumanti da comprare al supermercato: 373 milioni di bottiglie pronte",
+"so": "Spumante italiano in crescita nel 2026: il test sui metodi classici da supermercato rivela quali bottiglie convincono per qualità.",
+"lang": "it",
+"seen": 1798709541
 },
 "168a43d1908f": {
 "id": "168a43d1908f",
@@ -2977,6 +2997,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798241563
+},
+"3f70ad632fc2": {
+"id": "3f70ad632fc2",
+"s": "ivass",
+"u": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs861.pdf",
+"d": 1798704360,
+"to": "Bollettino Statistico - Il mercato assicurativo vita italiano [pdf, 283.7 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798709541,
+"ac": "assicurazioni"
 },
 "3f87181fe1c7": {
 "id": "3f87181fe1c7",
@@ -4970,6 +5001,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797777646
+},
+"666a8fff2380": {
+"id": "666a8fff2380",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/food-economy/caro-vita-spesa-natale-italiani-2026/1029566/",
+"d": 1798708862,
+"to": "Natale del caro vita, meno uscite al ristorante: pranzo in casa per il 96% degli italiani",
+"so": "Il budget per il Natale spinge sempre più famiglie a festeggiare in casa, mentre rallenta la ristorazione tradizionale e cresce l'agriturismo.",
+"lang": "it",
+"seen": 1798709541
 },
 "6690b44002e1": {
 "id": "6690b44002e1",
@@ -7673,6 +7714,22 @@
 "lang": "it",
 "seen": 1797964344
 },
+"97f6f78be194": {
+"id": "97f6f78be194",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/incentivi-assunzioni-2027-giovani-donne-zes/1029409/",
+"d": 1798707617,
+"to": "Bonus assunzioni 2027, sgravi fino a 19.200 euro per chi assume donne",
+"so": "Nel 2027 le imprese possono ottenere fino a 800 euro al mese di sgravi. Requisiti e durata dei bonus per giovani, donne e Zes",
+"lang": "it",
+"seen": 1798709541,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Entrata in vigore Bonus assunzioni 2027",
+"k": "legge"
+}
+},
 "98321468a215": {
 "id": "98321468a215",
 "s": "quifinanza",
@@ -8301,6 +8358,22 @@
 "so": "",
 "lang": "it",
 "seen": 1798655541
+},
+"a41aa4276a0b": {
+"id": "a41aa4276a0b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/attualita/banche-cse-stop-conti-online-31-dicembre-4-gennaio/1029782/",
+"d": 1798708369,
+"to": "Banche, stop a servizi home banking e app per 5 milioni di clienti fino al 4 gennaio",
+"so": "Il Consorzio Servizi Bancari sospende temporaneamente i canali digitali dopo l'attacco hacker di Natale",
+"lang": "it",
+"seen": 1798709541,
+"ac": "banche",
+"ev": {
+"d": "2027-01-04",
+"t": "Ripristino servizi home banking e app",
+"k": "scadenza"
+}
 },
 "a430f4c3ac97": {
 "id": "a430f4c3ac97",
@@ -11321,6 +11394,16 @@
 "lang": "it",
 "seen": 1798016541,
 "ac": "tutela"
+},
+"e131deed5d96": {
+"id": "e131deed5d96",
+"s": "mef",
+"u": "http://www.mef.gov.it/bandi/bandi-di-gara/2026/Gara-a-procedura-aperta-ai-sensi-del-D.Lgs.-36-2023-e-s.m.i.-suddivisa-in-12-Lotti-per-laffidamento-di-un-Accordo-Quadro-per-servizi-di-connettivita-servizi-voce-full-ip-servizi-di-sicurezza-e-servizi-professionali-nellambito-del-Sistema-Pubblico-di-/",
+"d": 1798706566,
+"to": "Gara a procedura aperta ai sensi del D.Lgs. 36/2023 e s.m.i., suddivisa in 12 Lotti, per l’affidamento di un Accordo Quadro per servizi di connettività, servizi voce full ip, servizi di sicurezza e servizi professionali nell’ambito del Sistema Pubblico di Connettività (SPC) per le Pubbliche Amministrazioni – ID 3041 [CIG: Lotto 1 BE8442D882; Lotto 2 BE8442E955; Lotto 3 BE8442FA28; Lotto 4 BE84430AFB; Lotto 5 BE84431BCE; Lotto 6 BE84432CA1; Lotto 7 BE84433D74; Lotto 8 BE84434E47; Lotto 9 BE84435F1A; Lotto 10 BE84436FED; Lotto 11 BE844370C5; Lotto 12 BE84438198]",
+"so": "",
+"lang": "it",
+"seen": 1798709541
 },
 "e187b66562e1": {
 "id": "e187b66562e1",
