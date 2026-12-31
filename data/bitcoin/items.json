@@ -1178,6 +1178,16 @@
 "seen": 1798534940,
 "ac": "etf"
 },
+"1336861edbb1": {
+"id": "1336861edbb1",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+"d": 1798692647,
+"to": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+"so": "Under an Ethereum proposal, a game could keep making purchases if the wallet still honors its session key. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798693357
+},
 "134ca0f25c53": {
 "id": "134ca0f25c53",
 "s": "consob",
@@ -13892,6 +13902,17 @@
 "t": "Scadenza opzioni Bitcoin da 9,5 miliardi",
 "k": "scadenza"
 }
+},
+"cc3158a5ce8b": {
+"id": "cc3158a5ce8b",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
+"d": 1798691940,
+"to": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+"so": "",
+"lang": "en",
+"seen": 1798693357,
+"ac": "mercato"
 },
 "cc4ae38858a9": {
 "id": "cc4ae38858a9",

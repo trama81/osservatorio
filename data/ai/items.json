@@ -1145,6 +1145,17 @@
 "seen": 1798288338,
 "ac": "strumenti"
 },
+"07f34b85bdd7": {
+"id": "07f34b85bdd7",
+"s": "guardian",
+"u": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+"d": 1798693244,
+"to": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+"so": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame.",
+"lang": "en",
+"seen": 1798693357,
+"ac": "societa"
+},
 "07faf234f154": {
 "id": "07faf234f154",
 "s": "epoch",
@@ -17548,6 +17559,17 @@
 "seen": 1797598342,
 "ac": "sicurezza"
 },
+"739f916cd9f5": {
+"id": "739f916cd9f5",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10YWhFRTF5WTlIZ2stWEdWVFlmV3gwdGN2N2lscnNzRk5vOTFiU2J5ZTA2cS1UQ3J0QTE1Rm1JbEMxTk0yUjlKR2VpVkNCeklaRlhkN3YtZ3VKUQ?oc=5",
+"d": 1798185600,
+"to": "Stackin",
+"so": "",
+"lang": "en",
+"seen": 1798693357,
+"ac": "strumenti"
+},
 "73af09354de8": {
 "id": "73af09354de8",
 "s": "axios",
@@ -26782,6 +26804,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"b30eb3cd1ad4": {
+"id": "b30eb3cd1ad4",
+"s": "guardian",
+"u": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+"d": 1798693241,
+"to": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+"so": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and journalist Michael Pollan.",
+"lang": "en",
+"seen": 1798693357,
+"ac": "societa"
 },
 "b312e68e8a3c": {
 "id": "b312e68e8a3c",
