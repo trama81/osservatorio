@@ -1724,6 +1724,16 @@
 "lang": "it",
 "seen": 1798367543
 },
+"0c281c74326e": {
+"id": "0c281c74326e",
+"s": "hackernews",
+"u": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+"d": 1798653153,
+"to": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+"so": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 296 Comments: 243",
+"lang": "en",
+"seen": 1798695144
+},
 "0c408eb57745": {
 "id": "0c408eb57745",
 "s": "hackernews",
@@ -4609,6 +4619,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"1e40bf718385": {
+"id": "1e40bf718385",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXd4NHlrQ3l4b0NXbTFBT3hUWkloTFY3VGQyN1JXazV2WDdqYVE4aVBVbHV1M3pvSXpQemh4dDJ0TGZqNnBBa1h5bUMySDBSdjVjZEFucFY2TFpRRnc0TXotRzlLa21QOXM5Z2tSMGZMWHg0d3RjQm5jTU9HZ2YyN2FOUnRVV3NhQVFlWHRGVnNhendBY2NZMUNvaw?oc=5",
+"d": 1798695000,
+"to": "The race for one of Brussels’ biggest jobs",
+"so": "",
+"lang": "en",
+"seen": 1798695144
 },
 "1e5e730bff15": {
 "id": "1e5e730bff15",
@@ -7557,6 +7577,17 @@
 "lang": "en",
 "seen": 1798007540,
 "ac": "strumenti"
+},
+"30b54bd9c8ee": {
+"id": "30b54bd9c8ee",
+"s": "hackernews",
+"u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+"d": 1798679672,
+"to": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+"so": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 302 Comments: 81",
+"lang": "en",
+"seen": 1798695144,
+"ac": "sicurezza"
 },
 "30b80ff6b772": {
 "id": "30b80ff6b772",

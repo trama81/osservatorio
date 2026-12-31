@@ -3584,6 +3584,17 @@
 "lang": "en",
 "seen": 1797628642
 },
+"33e7bbd22851": {
+"id": "33e7bbd22851",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798693747,
+"to": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+"so": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+"lang": "en",
+"seen": 1798695144,
+"ac": "protocollo"
+},
 "33edfc915b45": {
 "id": "33edfc915b45",
 "s": "cryptoslate",
