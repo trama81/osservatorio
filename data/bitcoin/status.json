@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 66,
+  "n": 64,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 85,
+  "n": 83,
   "ok": true
  },
  "cointelegraph": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 19,
+  "n": 20,
   "ok": true
  },
  "glassnode": {
