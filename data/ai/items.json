@@ -7590,6 +7590,17 @@
 "seen": 1798117341,
 "ac": "bio"
 },
+"30ad3e9051d1": {
+"id": "30ad3e9051d1",
+"s": "hackernews",
+"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+"d": 1798707046,
+"to": "Claude Sift Beacon Evidence",
+"so": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 402 Comments: 155",
+"lang": "en",
+"seen": 1798718542,
+"ac": "strumenti"
+},
 "30ad5ba73d85": {
 "id": "30ad5ba73d85",
 "s": "hackernews",
@@ -10485,6 +10496,17 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "societa"
+},
+"4443a102516a": {
+"id": "4443a102516a",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+"d": 1798718449,
+"to": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+"so": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
+"lang": "en",
+"seen": 1798718542,
+"ac": "policy"
 },
 "444f2a8ba4e1": {
 "id": "444f2a8ba4e1",
@@ -14390,6 +14412,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797951739
+},
+"5cfc569d352c": {
+"id": "5cfc569d352c",
+"s": "guardian",
+"u": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+"d": 1798718450,
+"to": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+"so": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them.",
+"lang": "en",
+"seen": 1798718542,
+"ac": "societa"
 },
 "5d061e73f52a": {
 "id": "5d061e73f52a",
@@ -18347,6 +18380,16 @@
 "lang": "en",
 "seen": 1798630349,
 "ac": "prodotti"
+},
+"7766564c1e28": {
+"id": "7766564c1e28",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObndFX3J2R2xzMklJeER6ZFVWN3pxOURnT2d0Ui1TX21Qci1ieDRWcS13bE8zOVdtN2d2a1ROeEVodktjM0h2bk9jdXl1cE1jOW1kMlR3Mzg1YVlDSDBrVmNCZXdtdzViQ3lBRmtiRURvaENxczJRc2RZX1dXRFdDV0p3bHJibDAxVW1nUnN2V2dYalczbUQxRklwSG5HTU1JOVBEOGJfaTlreWU4RkxhREN1aDVIWlVsYzZHZU1rdG13TVdhak9mcmVXeV92TlNxQVF5aGZtcUp2b2MwZVd0ekw2bmlvVGlGVkJaYlpSYUpNSmRtUEtJMXZSYXJZQXPSAYQCQVVfeXFMUEJKckJxRXp1SXpicm9yUjFvVWU1TDEzeTZvenNEcnBaMjdkeEstbUJrRXlYLWFxbHVINFdISFhGUHplS1Vvd1JWSExjaXgtMUVaZnJsVzdnQUhXNWVxNzJmS0JlV1R2UnJUYTJTMVhFNGtVaXhINmttWUJhZTZNNWV6cGpPemZVem5Ec3BLYWw2bzBoMlRBNUFyRHJLUlRKSmJXT3kyZTBqVFh1aHJzYVBIdHRDbVdWSDhmakphM1FrMHdGUFYzQXdsSTlBYWJaYTRDYWFNak4ycnV4WEw1VEpjVVFyNlBidDE0U09WVVlaSGMxS19vYUZURV9oOFJycmR1NkU?oc=5",
+"d": 1798468320,
+"to": "P. Chigi, per Cuba si rispetti il diritto internazionale, evitare l'escalation",
+"so": "",
+"lang": "it",
+"seen": 1798718542
 },
 "778728347730": {
 "id": "778728347730",
@@ -27149,6 +27192,16 @@
 "lang": "en",
 "seen": 1798693357,
 "ac": "societa"
+},
+"b30ec75b1bb1": {
+"id": "b30ec75b1bb1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVzB2eUEzMGxfemZrZHUwcnQ3UmRNWGlmZVp1NTNXN3JyVTBGUndYdXJ0bTlJRXRQNkxtYWswcV9qc1pVam9tUmYtUmdOQldQZ1JEZWtGTDgycmpVZFFXWFpEbDJLM0ZuT2t0V2lLTHZsTGp1ajVmX1d6ZTlDbG1fRkVsWi1PYVcyYWQ3YjJmMEhBa29QSzFrTVJpX1dtbHhUSnM4YUtyamFEQUd3TzFaVnpqWHlTX1hpZFZZdi1BaUZTTUN6M3VpY3phRlJ1U21Lb1VxMS1YTHdTNVg5djhUd1ppZmUzdzNuajRDcjVzcktwZ2fSAfgBQVVfeXFMUERFWVdkczV0UUdNTXBXZ1pqMVhOXy1LT1ZlWDBvdGtDeWZEa1Z2ZVRqRWdjOHgxbzlhYzFfVXZGMmVWazdYYXRIbGNvbzVFb054czVndEJlZ2s4dkRvT3ZOVTlneDlBSnlZVWJPTVZEOU85ZEpmaXRLSjkzeHYxdVhXWDFWUGFOMldhUUczSWdNZ3ozaUE5S3l5dXVETWhNc2o4bXZPb2IxV09lQnBiMmp6dUpZRTlhNnY2WFp2aGJHZXpkZlNiUGtLUWVCMUJFQTVvVTU0LUJpV0lyT29UdjA4QzVUaFNCR2g1VFZDSVhudzA5RnlKamQ?oc=5",
+"d": 1798484220,
+"to": "DIRETTA | Manovra: in corso la discussione generale in Aula al Senato",
+"so": "",
+"lang": "it",
+"seen": 1798718542
 },
 "b312e68e8a3c": {
 "id": "b312e68e8a3c",

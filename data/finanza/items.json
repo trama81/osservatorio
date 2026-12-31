@@ -2083,6 +2083,16 @@
 "lang": "it",
 "seen": 1798642940
 },
+"2a89e29edd4f": {
+"id": "2a89e29edd4f",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.portale-delle-prestazioni-occasionali-nuova-sezione-da-gennaio-2027.html",
+"d": 1798718400,
+"to": "Portale delle prestazioni occasionali: nuova sezione da gennaio 2027",
+"so": "",
+"lang": "it",
+"seen": 1798718542
+},
 "2a8f80b5a8a3": {
 "id": "2a8f80b5a8a3",
 "s": "quifinanza",
@@ -6058,6 +6068,17 @@
 "seen": 1798389145,
 "ac": "tutela"
 },
+"78ccd2eb7cb0": {
+"id": "78ccd2eb7cb0",
+"s": "inps",
+"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dsu-per-il-calcolo-dell-isee-aggiornato-il-modello.html",
+"d": 1798718400,
+"to": "DSU per il calcolo dell’ISEE: aggiornato il modello",
+"so": "",
+"lang": "it",
+"seen": 1798718542,
+"ac": "fisco"
+},
 "78d0037d56f0": {
 "id": "78d0037d56f0",
 "s": "ansa_economia",
@@ -7278,6 +7299,16 @@
 "so": "Quotazione scende dello 0,80%",
 "lang": "it",
 "seen": 1798097547
+},
+"8d2cfafd1c49": {
+"id": "8d2cfafd1c49",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-debole-nellultima-ora-di-scambi-parigi-06_d6bb1011-fb4a-49b5-b819-bed88add67b0.html",
+"d": 1798717404,
+"to": "Borsa: Europa debole nell'ultima ora di scambi, Parigi -0,6%",
+"so": "Seduta a ranghi ridotti, aperte anche Londra, Madrid e Amsterdam",
+"lang": "it",
+"seen": 1798718542
 },
 "8d69fcf4ab32": {
 "id": "8d69fcf4ab32",
@@ -11351,6 +11382,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"dc5d59305ac0": {
+"id": "dc5d59305ac0",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/bankitalia-celebra-i-25-anni-delleuro-installazione-su-palazzo-koch_8070d2e7-519b-42c6-a342-92da4e8c4645.html",
+"d": 1798717767,
+"to": "Bankitalia celebra i 25 anni dell'euro, installazione su Palazzo Koch",
+"so": "Altre iniziative celebrative in programma per tutto il 2027",
+"lang": "it",
+"seen": 1798718542
 },
 "dc8356813b5f": {
 "id": "dc8356813b5f",
