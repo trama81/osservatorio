@@ -8,13 +8,13 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 23,
+  "n": 22,
   "ok": true
  },
  "consob": {
   "down": null,
   "err": null,
-  "n": 12,
+  "n": 11,
   "ok": true
  },
  "covip": {
@@ -32,13 +32,13 @@
  "economiapertutti": {
   "down": null,
   "err": null,
-  "n": 24,
+  "n": 23,
   "ok": true
  },
  "fiscooggi": {
   "down": null,
   "err": null,
-  "n": 51,
+  "n": 52,
   "ok": true
  },
  "ilpost_economia": {

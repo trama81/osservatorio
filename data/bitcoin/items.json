@@ -1,4 +1,15 @@
 {
+"002dce6d896c": {
+"id": "002dce6d896c",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/CAPwu14JPQD3dsdoRtH7KaAEDveXiRONVcj02G-s=ECE0x-OUEQ@mail.gmail.com/",
+"d": 1798674977,
+"to": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+"so": "Hello I am reaching out to introduce SHRINCS-ZK, an open-source post-quantum upgrade proposal for the Bitcoin protocol, and to share our technical repository for your review and feedback.",
+"lang": "en",
+"seen": 1798684341,
+"ac": "protocollo"
+},
 "0034e657b116": {
 "id": "0034e657b116",
 "s": "cryptoslate",
@@ -8066,6 +8077,17 @@
 "seen": 1797593960,
 "ac": "adozione"
 },
+"7913773fd60c": {
+"id": "7913773fd60c",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/018c3337-398a-40d6-8ccc-4f86a7461372n@googlegroups.com/",
+"d": 1798674913,
+"to": "[BIP draft] CHECKSIGMUX, a framework for multi signature scheme scripts",
+"so": "Hi everyone, My co-authors and I would like to share a first draft of a BIP for CHECKSIG Multiplexer (CHECKSIGMUX), a proposed soft fork that lets Bitcoin scripts support multiple digital signature schemes. A few ideas are included: * A new Tapscript leaf version (0xc2).",
+"lang": "en",
+"seen": 1798684341,
+"ac": "protocollo"
+},
 "791ca838b084": {
 "id": "791ca838b084",
 "s": "coindesk",
@@ -10671,6 +10693,16 @@
 "lang": "en",
 "seen": 1798570941
 },
+"9ea5b6d74b7d": {
+"id": "9ea5b6d74b7d",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbjVYcllvb2xlanY2bWhMa1lyNUxpa19xNUhScVRrT3JMRi1oaGtzaG0taFg1ZDBSa25iSjZZaWphWjkyUFE4Wk5FVFNqME1HSDcxUi1RQW1tS3k5ZkgwQ3A3a0hJMzdqT01DN05GN0Zyc1dhSDFwb3lueGNuNFlseXAzWEJLaVJKT3lqLUY3NG4xZFprcGhpVUpQNm4zY2pUaHhPUVFvUmowT0gzODdlcGdoc2htRjA?oc=5",
+"d": 1797643291,
+"to": "Consultation Paper on CSDR Guidelines on CSD participants default rules and procedures -",
+"so": "",
+"lang": "en",
+"seen": 1798684341
+},
 "9f11bb59349a": {
 "id": "9f11bb59349a",
 "s": "btcmag",
@@ -11488,6 +11520,17 @@
 "so": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1797593707
+},
+"aa540effe4a2": {
+"id": "aa540effe4a2",
+"s": "bitcoindev",
+"u": "https://mailing-list.bitcoindevs.xyz/bitcoindev/c8b83577-c6e4-449b-aa9c-049d2f795592n@googlegroups.com/",
+"d": 1798674966,
+"to": "[BIP Proposal] Waystone: P2MR with secp521r1 and SHRINCs signatures",
+"so": "Hi Greg, waystone team, I'm mildly disappointed to see that standalone secp256k1 is being proposed. We should not be redeploying secp256k1 as a response to conjectured vulnerability of secp256k1.",
+"lang": "en",
+"seen": 1798684341,
+"ac": "protocollo"
 },
 "aa581eef09c3": {
 "id": "aa581eef09c3",
@@ -13914,6 +13957,17 @@
 "lang": "it",
 "seen": 1797593707
 },
+"cd3b2e6c9bc4": {
+"id": "cd3b2e6c9bc4",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798683245,
+"to": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+"so": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+"lang": "en",
+"seen": 1798684341,
+"ac": "mercato"
+},
 "cd8f1bc29ab5": {
 "id": "cd8f1bc29ab5",
 "s": "coindesk",
@@ -14476,6 +14530,16 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "sicurezza"
+},
+"d5dcffe004b1": {
+"id": "d5dcffe004b1",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+"d": 1798683470,
+"to": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+"so": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.",
+"lang": "en",
+"seen": 1798684341
 },
 "d5eed9736cce": {
 "id": "d5eed9736cce",
@@ -16580,6 +16644,16 @@
 "so": "At the latest disclosed sale price, a hypothetical year of gross staking rewards would be worth about 42% of the planned $2.5 million principal payment. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798021967
+},
+"f4e48ab6d466": {
+"id": "f4e48ab6d466",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+"d": 1798679924,
+"to": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+"so": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.",
+"lang": "en",
+"seen": 1798684341
 },
 "f50d4d8d8fa0": {
 "id": "f50d4d8d8fa0",
