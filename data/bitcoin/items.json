@@ -16292,6 +16292,17 @@
 "seen": 1797593707,
 "ac": "macro"
 },
+"ef1ed1e13ecb": {
+"id": "ef1ed1e13ecb",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135",
+"d": 1798689348,
+"to": "What is the shape of Bitcoin's full PQ migration?",
+"so": "It looks like that Waystone is finally reaching rough consensus after adding the option to use standalone secp256k1 . As the name implies, though, Waystone is just a stop gap. We still need a path to full PQ migration.",
+"lang": "en",
+"seen": 1798689764,
+"ac": "sicurezza"
+},
 "ef6d7b7e27b7": {
 "id": "ef6d7b7e27b7",
 "s": "cryptoslate",
