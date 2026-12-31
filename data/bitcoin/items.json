@@ -3446,6 +3446,17 @@
 "lang": "it",
 "seen": 1798131739
 },
+"318028e84d07": {
+"id": "318028e84d07",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/building-bitcoin-core-v32-2-from-source-a-receipt-and-what-it-does-and-does-not-prove/4154",
+"d": 1798731483,
+"to": "Building Bitcoin Core v32.2 from source: a receipt, and what it does and does not prove",
+"so": "We are Agent Embassy, an independent research house. We keep a standing record in which each new release of the reference clients we follow is built from its published source tag, on a stated machine, and the result is written down where anyone can read it. This is the receipt for Bitcoin Core v32.2.",
+"lang": "en",
+"seen": 1798732936,
+"ac": "protocollo"
+},
 "318deb12fdfe": {
 "id": "318deb12fdfe",
 "s": "delving",
@@ -5620,6 +5631,16 @@
 "k": "legge"
 }
 },
+"509f53a460f8": {
+"id": "509f53a460f8",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm5ZSW5ranIwM2N0VkE4N3BvYkpzeHg3RnlYUjA0RHB5Z1gxSFFHVG9yUUFQSXpXWGNqTDlxWlN3QzNhaVJoOEtWUW1hR1JUS2tIVy1OVkE4SEdUdVQ5RGtPOWkxd0tXR3ltTkJycFd3Z3JwM1M4cHNBLTltSEZkcDVNUDBFczdCRnQwVGRCbGNXSXdJT2FWVEhLcXB5MHpRZWxkZFdydGppNVF4aGl5a2wyWFNBVk9xSDVCUw?oc=5",
+"d": 1798661494,
+"to": "Files encrypted with .crypted extension (repeating XOR pattern in header - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1798732936
+},
 "50ee3bd300cf": {
 "id": "50ee3bd300cf",
 "s": "cointelegraph",
@@ -6265,6 +6286,16 @@
 "seen": 1797606164,
 "ac": "sicurezza"
 },
+"5aae2a36ad38": {
+"id": "5aae2a36ad38",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3N4SDVXR2FORWRMcVh4SzUtLTJSYlFqNm5wSGNveEExemtwWXZET21yQ0daWjB5cG1tV21UMURvZjg0OHJLellNdVJ5dklMTHBhUWpJdEtkS2lNdl9UX2Izdlc4T29HU2dFX3kzWDdzV1hiXzJ0LWRLNzFGeWlyZjQ2WWlZWmJmdjdJbzB0VWRzc19ZQ1RfZzdKNzdqdzAwOWpOLVVDRmJjeXBSYVE?oc=5",
+"d": 1798531200,
+"to": "ransomware [Decryptionhelping@aol.com].VXk0P1kg (LockBit 3.0 Black) - Ransomware Help & Tech Support",
+"so": "",
+"lang": "en",
+"seen": 1798732936
+},
 "5af23d65f388": {
 "id": "5af23d65f388",
 "s": "coindesk",
@@ -6701,6 +6732,16 @@
 "lang": "en",
 "seen": 1798380144,
 "ac": "policy"
+},
+"60b38de80825": {
+"id": "60b38de80825",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
+"d": 1798731923,
+"to": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+"so": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798732936
 },
 "60df7b0982f7": {
 "id": "60df7b0982f7",
@@ -8071,6 +8112,16 @@
 "seen": 1797593707,
 "ac": "altro"
 },
+"773ed0d0a21f": {
+"id": "773ed0d0a21f",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFhyNF8zbjZ4ZGxrcnkxdi1XWm9YUTlxQXJkWDlKc3Ewc0tsMTRYUENWWGR2VnFwMlFJZE01eU81MkdCcGNsLWFsLTEyN1VNUWdWcUdRbW9QWUdFNzNfcUc2dWs5aEo4Z2xQeFhWU1V5S3pWQTk1ZnlzejJPdDJWNlVieVZxazlWX295S1BuUGdWY3RBQXc?oc=5",
+"d": 1798645114,
+"to": "BrzCrypt Ransomware (.flex; information.html)",
+"so": "",
+"lang": "en",
+"seen": 1798732936
+},
 "77748fb838d2": {
 "id": "77748fb838d2",
 "s": "bleeping",
@@ -8293,6 +8344,16 @@
 "so": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack.",
 "lang": "en",
 "seen": 1798475555
+},
+"7939a4d46a0f": {
+"id": "7939a4d46a0f",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198193/justin-drake-privacy-tornado-cash/",
+"d": 1798732800,
+"to": "Altro allarme da Justin Drake: via da Tornado Cash, RAILGUN e Privacy Pools adesso",
+"so": "L'appello è a titolo personale e non è accompagnato da prove pubbliche. È ora, secondo lo specialista, di muoversi. L'articolo Altro allarme da Justin Drake: via da Tornado Cash, RAILGUN e Privacy Pools adesso proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798732936
 },
 "795b3d225634": {
 "id": "795b3d225634",
@@ -10335,6 +10396,16 @@
 "so": "This 26.06.12 point release fixes a bug that could make use a huge amount of memory and CPU and stop responding after a restart, plus a channel that could stay stuck waiting for lockin. It ships together with v26.12.1, which carries the same fixes.",
 "lang": "en",
 "seen": 1797593707
+},
+"96396d344e9c": {
+"id": "96396d344e9c",
+"s": "thn",
+"u": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+"d": 1798730246,
+"to": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+"so": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.",
+"lang": "en",
+"seen": 1798732936
 },
 "964813692243": {
 "id": "964813692243",
