@@ -116,6 +116,17 @@
 "lang": "en",
 "seen": 1798459341
 },
+"00cf6eb7aaa6": {
+"id": "00cf6eb7aaa6",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZFNqQncwQnh6dG5SWDFWeUJYa05yTVZSRVp5LUxBMkdrU1l4eDlBZUVsRE5DNHlUYXoxS3V4Tm5oSU5WM0x1U1lvZm85MWZnLTY5RkhDNkIweFl1RUxvYVE4cVlWOWtoQkE?oc=5",
+"d": 1796735524,
+"to": "Adspirer Social Ads",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "00d2492f8a0a": {
 "id": "00d2492f8a0a",
 "s": "axios",
@@ -440,6 +451,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798448543
+},
+"028cdd4a6e1e": {
+"id": "028cdd4a6e1e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NVFLUEJ3WnAzcHphSnBiN0lLdG5WQ1Y4QUVqRE05OExkckgzQUtQV0o1VGtJSFBLQlFYeW1kNEhNb0pJdXBXVm13MHdqQkItVmtFTFZzZGZYYXpPWkE?oc=5",
+"d": 1798652164,
+"to": "PCB Design",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "0298bddb7642": {
 "id": "0298bddb7642",
@@ -955,6 +977,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798365741
+},
+"065ea7e3623c": {
+"id": "065ea7e3623c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44bDdZMnRxV3JLRURKbmIzZkRsNy1RaUg1cndTLUJLV1JWeFpoVk9mSUp4OGM1Z1JEYlA4NGh2cDdMYVI4X19nUG93ODRkeHJVOXdlWmpPaUFLSHZaWEI5Tw?oc=5",
+"d": 1798652182,
+"to": "Common Paper",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "0671524662ba": {
 "id": "0671524662ba",
@@ -3080,6 +3113,17 @@
 "lang": "it",
 "seen": 1798468368
 },
+"145ea5767c60": {
+"id": "145ea5767c60",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hd1NqNlp0dGJlZ1RkZDBMcW9sYlMyRGhXUTNiLTJlckYtWG90N2VuVUdpVlRldnB4RHd0VnJDU3BESDFZalA2RFA1WWtaUzd5TGhydVl3NGFEa01PV010VDFKMm9YSU0?oc=5",
+"d": 1798626106,
+"to": "Video Game Studio",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "14858272fb20": {
 "id": "14858272fb20",
 "s": "hfpapers",
@@ -3833,6 +3877,17 @@
 "lang": "it",
 "seen": 1797843738,
 "ac": "business"
+},
+"193ab3dee376": {
+"id": "193ab3dee376",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xOWY0cGJ6VnloejhNVWluWXNQU2RERUpIYlJudTFpZG5pWkpUQUhKMWVuR0hzRjhhV0k3TkRlMThCTDcwdFJvckptdDhidWVHTno2XzJseXFHU09rWFFUaGd0NlYxWFk?oc=5",
+"d": 1798691475,
+"to": "Godot Game Design",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "197efc3dafff": {
 "id": "197efc3dafff",
@@ -6466,6 +6521,17 @@
 "seen": 1798376544,
 "ac": "scienza"
 },
+"28adad3a87df": {
+"id": "28adad3a87df",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pdEVJQ2NEaWc1SFhSM3ZIWXZuNVB3MFI0UUVqUjRWWTZheGJVSWRKU0I3RHRUZWxDZUFVR3g5Rktxa1dDTVN2VENxcGE5VmlGNlFrbFVTN1JKLTZxUEhoX0UwQU40aU0?oc=5",
+"d": 1798641261,
+"to": "Board Game Design",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "28b49de8427b": {
 "id": "28b49de8427b",
 "s": "epoch",
@@ -8265,6 +8331,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797746560
+},
+"35be1469a772": {
+"id": "35be1469a772",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3NEWGNZVW9zeC1SVVpwVjFFeG9RWDVSUm1mc19UUXFvLVlicm9uekI1TUtCblNpM3FFdXU0NFlmVnYwTG1GbEdWaktfUFpTYW1CN0ZNTFd3bmtYRlV0X0pxMS13cnFOdEVsOGkxU1FOYzVfWG5vWDEtUk5ULXlQek1IelQ?oc=5",
+"d": 1798134452,
+"to": "Clarity Insights Skills - Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "3600883b564a": {
 "id": "3600883b564a",
@@ -12144,6 +12221,17 @@
 "lang": "it",
 "seen": 1798257741
 },
+"4ebc85478553": {
+"id": "4ebc85478553",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3YnhxalhtemVQM0Z3bl8yQjFmRjVJbk5rS2RuWlhKblZ1WFh4UDJtSWJKYkJERjJIakpJUG55VUxqejlRdFRNbnNBLWpJbjJxMG44SG96aXd5NUllUnFSdDVMUHRFcVp4?oc=5",
+"d": 1798654160,
+"to": "CAD Drawing Design",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "4ecccf0e222b": {
 "id": "4ecccf0e222b",
 "s": "ansa_tech",
@@ -14834,6 +14922,17 @@
 "lang": "en",
 "seen": 1798074143
 },
+"61b0b17a27c9": {
+"id": "61b0b17a27c9",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDY2VPLUZEOC0tNF9RQzFrUzljOGdNbkhhVUJUakpDVS1UdjVoYm5ncHVfNHZ0eEc4YUd3bVJ2V3pHcXhsLWh5OWhJeEd0ZU03VzRiaWlTcTB1T0Z2SlZ5UHh4OVQyMFp0NlNvcDFXRQ?oc=5",
+"d": 1798656127,
+"to": "Color Palette Generator",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "61cb9fc41178": {
 "id": "61cb9fc41178",
 "s": "anthropic",
@@ -15826,6 +15925,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797800540
+},
+"683e218c8e27": {
+"id": "683e218c8e27",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMnZxTURJb3ZVcGEzZE0zZ3NuWG5jQlFseGVKN2VnRlliY1gtS0sxVVc1WHgzTl9MWmJ0aGsyWm9ydlppWnFGdUVqcGJsZ2trWS12QXBVbGN6M3lwT3N0MWJfUTRoRTlSekE?oc=5",
+"d": 1798567775,
+"to": "Browser Game Design",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "6847e4379238": {
 "id": "6847e4379238",
@@ -20528,6 +20638,17 @@
 "seen": 1798477368,
 "ac": "sicurezza"
 },
+"868b5fe5f75b": {
+"id": "868b5fe5f75b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iMHRoWFI1WGM0MkZ6ejBPRE5zaEZZNnBMTV91ZHhxNHZrd2htUU1wb1ZkSFdMaGZmNXMzRGpBY3dEdi1helQ3QkdmV2VVMHlSVV81WUtwRUkxSEpDRzBpNWVyWQ?oc=5",
+"d": 1798608988,
+"to": "3D Home Design",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "869e6acd58c4": {
 "id": "869e6acd58c4",
 "s": "openai",
@@ -21329,6 +21450,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798023746
+},
+"8e29b354691e": {
+"id": "8e29b354691e",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nOXlVcExURDY4WDdKWkRxcDh3T3Q1MXNXV1I3OTY5R2FlekhXRUlLZF9tRy1Bb0pHd2VsZVJkaVBVbEp5NWk2dlgxMFphTWZYMUxSd3ZkdGhjRURYcXMwaFlTRXVITW44eVRfMUFDRnQ?oc=5",
+"d": 1796623942,
+"to": "Customer Support, Helpdesk, Chatbot & AI Chat by Chatway",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "8e2d97eef704": {
 "id": "8e2d97eef704",
@@ -22736,6 +22868,17 @@
 "seen": 1798615957,
 "ac": "prodotti"
 },
+"96f84d4fa163": {
+"id": "96f84d4fa163",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53RjlidFFyU01RVE8xdG9ybXNvckRHel9XMUVfVVVxQlA1Ul9FUXZXbk1hVTVBTS1LWFFacGJwR0tGUW9wb3p2RG02X2trRDVkT3ZBbTN2dXA?oc=5",
+"d": 1796624005,
+"to": "Email Marketing & Pop Ups - Poptin",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "96f8db4f7252": {
 "id": "96f8db4f7252",
 "s": "ansa_tech",
@@ -22943,6 +23086,17 @@
 "so": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 313 Comments: 111",
 "lang": "en",
 "seen": 1798556540
+},
+"98174f387af4": {
+"id": "98174f387af4",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wNjhZQm1lNFNsN1JnRUJpdzBfYmt3QlE1dmw2akh6dWRNdUJ0WXJyS2sxWC1vTlZkcUVaRnN5eUdlZ3Fpb2xLcDVrZC1FT2FWeUJ0R2Q5bU45cGZuSGFNbjVRYnVPX0tZS1BwVmgyOA?oc=5",
+"d": 1796113658,
+"to": "AWS Startup Advisor",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "9817edb03f26": {
 "id": "9817edb03f26",
@@ -23156,6 +23310,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "bio"
+},
+"9a011450592b": {
+"id": "9a011450592b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmFxYWlNekpJbkxvZ2N5cEswRkxTRnBJS3lJampSMDE2MFZ2RXhJUkVDUU9za1lTMS1VN2xwN2xzdnNCX0FNRTZtQWxZVHdldFR6VjdvYnM1VUUtQ0tsb2hsLWlWdE9QYjhUMlF1LTd0bmRrWlRfbGdZSVFyOVZ1d3hNXzE?oc=5",
+"d": 1797787795,
+"to": "Google Analytics Skills – Automations.app",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "9a36ab52c484": {
 "id": "9a36ab52c484",
@@ -25162,6 +25327,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"a754c2fa4d6b": {
+"id": "a754c2fa4d6b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Oemdrb2RWNzNpX2JqNE44ZW1xY09nNTdIRm1PcHEtVzg4UkJ0QUZRX1IwSURpVFRyYkJaSE1NaW94RXFYNHJyRGNWbFFJcmYwUW5GSC1KRVJnb1VSM2pWRXVB?oc=5",
+"d": 1798665220,
+"to": "3D Game Maker",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
+},
 "a7604803c872": {
 "id": "a7604803c872",
 "s": "politico",
@@ -25645,6 +25821,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "scienza"
+},
+"aa34dafd21cd": {
+"id": "aa34dafd21cd",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SYlNBdVNheVlqZldTTktYTW9sMmdDOUc2Y01IT0l4cllQcmhCTXYwc2V3SWNQNFBOekdfNHZkQjV1ZnNBQ0dhaVlmc1FTR0RlWDNNYzFQY2JlQQ?oc=5",
+"d": 1798653073,
+"to": "DS-Mate",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "aa3687126482": {
 "id": "aa3687126482",
@@ -27815,6 +28002,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"b8569b9d97a1": {
+"id": "b8569b9d97a1",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kdDY2a1JsYkxfUzV0UXdDcnQyTTdKVjZXYVFvUnVSU0Y4ZjZkYm9tMzRrLTBjOVI0XzQ2cW8xN0NZTWlfeGRaLUNiUlo5Vko4eVk4bjRZcGdzWXdQbUh1TC1kLS1jMVRn?oc=5",
+"d": 1798652195,
+"to": "PanOS MCP by Apius",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "b86ac58909af": {
 "id": "b86ac58909af",
@@ -36388,6 +36586,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"f0aaffb88c1b": {
+"id": "f0aaffb88c1b",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6Zjl4aTlWSWEzYWQwb1I1TTdaeE0wcnM3d2tzVmQwN2p4cl9DV2k0SFZvSXVORmFrY2NNbzhzOFVRYlJocklTUmxCUFFMZ3pwUm1KSW1pN3g?oc=5",
+"d": 1796782859,
+"to": "Fysigo",
+"so": "",
+"lang": "en",
+"seen": 1798702367,
+"ac": "strumenti"
 },
 "f0c571586263": {
 "id": "f0c571586263",

@@ -6295,6 +6295,16 @@
 "lang": "it",
 "seen": 1797777646
 },
+"80583045dc81": {
+"id": "80583045dc81",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prezzo-delloro-in-rialzo-spot-scambiato-a-3.57216-dollari_0316fd3d-05a5-4803-a2e2-cb3ebbf0d258.html",
+"d": 1798701103,
+"to": "Prezzo dell'oro in rialzo, Spot scambiato a 3.572,16 dollari",
+"so": "Quotazione sale dell'1,33%",
+"lang": "it",
+"seen": 1798702367
+},
 "80f0a883111c": {
 "id": "80f0a883111c",
 "s": "fiscooggi",
@@ -8312,6 +8322,16 @@
 "lang": "it",
 "seen": 1798540346,
 "ac": "fisco"
+},
+"a5ffb924fb50": {
+"id": "a5ffb924fb50",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2026/12/31/euro-in-lieve-calo-scambiato-a-1.0588-dollari_0f9f8416-33a2-4bce-9b5e-39bb223b7cb2.html",
+"d": 1798700903,
+"to": "Euro in lieve calo, scambiato a 1.0588 dollari",
+"so": "Moneta unica passa di mano a 172.0300 yen",
+"lang": "it",
+"seen": 1798702367
 },
 "a62305ad8b92": {
 "id": "a62305ad8b92",
@@ -11844,6 +11864,22 @@
 "so": "",
 "lang": "it",
 "seen": 1797681748
+},
+"ee4a55b03ecb": {
+"id": "ee4a55b03ecb",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/rateizzazione-debiti-fisco-2027/1029763/",
+"d": 1798700875,
+"to": "Fisco, dal 1° gennaio 2027 rate debiti fino a 96 mesi senza documenti: come funziona",
+"so": "Dal 1° gennaio 2027 l'Agenzia delle Entrate-Riscossione permette di rateizzare i debiti in 96 mesi senza documenti. Ecco come fare domanda",
+"lang": "it",
+"seen": 1798702367,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Rateizzazione debiti fino a 96 mesi",
+"k": "legge"
+}
 },
 "ee5bb44c4228": {
 "id": "ee5bb44c4228",

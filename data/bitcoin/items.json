@@ -2776,16 +2776,6 @@
 "seen": 1797603434,
 "ac": "etf"
 },
-"27af8a1332f5": {
-"id": "27af8a1332f5",
-"s": "esma",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLVBfR1N4VXpXV29pOUw3ZzlXTHprU3VhdUlDdVQtcE9FQ2NHQ2lCRkdKamVIVHBMN0huQ3otT1VfN19vS1FDNmpSN0xWTjlsaWM3UG93TlNyV2JmM2pvNUc2SkF6MFlTZWxnSE90ZTcta25xX3duaThWbTBjUDEzRGNHR1BPVlAxVnZSLXVfUl9SdkR1dTdxMWtEcmRuSzByc3d3OFdRbjdQYWZLNkI2ZnFtYXRXa3hjT09QTnFrYWlmMkk?oc=5",
-"d": 1796109063,
-"to": "ESMA News -",
-"so": "",
-"lang": "en",
-"seen": 1797593707
-},
 "27c5df226890": {
 "id": "27c5df226890",
 "s": "bitcoindev",
@@ -6999,6 +6989,16 @@
 "lang": "it",
 "seen": 1797888743
 },
+"67f8dc8e1d3f": {
+"id": "67f8dc8e1d3f",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+"d": 1798701027,
+"to": "Aave expands a lending market where its 20 largest suppliers all carry debt",
+"so": "LlamaRisk found all 20 largest suppliers carried debt, with a median health factor equivalent to $102 in adjusted collateral per $100 owed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798702367
+},
 "68528779bab4": {
 "id": "68528779bab4",
 "s": "criptovaluta",
@@ -10466,6 +10466,17 @@
 "lang": "en",
 "seen": 1798525941,
 "ac": "protocollo"
+},
+"9aa6fd57ce64": {
+"id": "9aa6fd57ce64",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
+"d": 1798701242,
+"to": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+"so": "It’s great to see Waystone and Hashstone finally converged! Perhaps it’s the right time to discuss how to potentially address the issue of exposed coins. Instead of completely freeze or non-freeze, I want to propose a two-stage, rate-limited mechanism for quantum-vulnerable UTXOs: First spend: Completely unrestricted.",
+"lang": "en",
+"seen": 1798702367,
+"ac": "sicurezza"
 },
 "9ab1aa5ff97e": {
 "id": "9ab1aa5ff97e",
@@ -15525,6 +15536,16 @@
 "lang": "en",
 "seen": 1798601560,
 "ac": "protocollo"
+},
+"e2f51319fcaa": {
+"id": "e2f51319fcaa",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSTluWlpfejEybW1Yb0d6T3J6NkJEcmw3WmZEeVkyR2h0VnFhVWkwUjVQUDF5dG9tZmNwVmVHdUY1VXA5RXNTYzA4RXR5d1JEOGJHbjQydmtZZXNyOGlQNWVIb19NN0JWM0pJdHNOeWVTZ2wxd1lWYWRDTTJmdUtadHpXcWpkMm1zQTkxWHNNanZnT1FhMHU2Ukd4V2dQQms0ZDIzVGVaR1czLWIxcVFlck5ndnhIVmV5UU90WTVOLTBVRjN3bzZTRnl3VjVsT3ZRTng3b2VLb0pYWlRqRFA4Sw?oc=5",
+"d": 1798702155,
+"to": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+"so": "",
+"lang": "en",
+"seen": 1798702367
 },
 "e2f5b0c8406b": {
 "id": "e2f5b0c8406b",

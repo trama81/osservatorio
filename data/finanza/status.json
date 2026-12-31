@@ -2,19 +2,19 @@
  "ansa_economia": {
   "down": null,
   "err": null,
-  "n": 45,
+  "n": 46,
   "ok": true
  },
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "consob": {
   "down": null,
   "err": null,
-  "n": 11,
+  "n": 10,
   "ok": true
  },
  "covip": {
