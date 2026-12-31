@@ -14187,6 +14187,17 @@
 "lang": "en",
 "seen": 1797616039
 },
+"5ca622893e3c": {
+"id": "5ca622893e3c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0ySlAyV1VNNkFJbFM0eldyejBUazBjUUNDcVBObXJNdnVBSGhwTnpMZVZxRS15T2VLVlRSYTZFa25GbGptSzVRa09oNA?oc=5",
+"d": 1798683569,
+"to": "Settings - Claude Academy",
+"so": "",
+"lang": "en",
+"seen": 1798686140,
+"ac": "strumenti"
+},
 "5cc8f3864939": {
 "id": "5cc8f3864939",
 "s": "pagellapolitica",
@@ -26320,6 +26331,17 @@
 "lang": "it",
 "seen": 1798596137
 },
+"b04ee19ffebe": {
+"id": "b04ee19ffebe",
+"s": "guardian",
+"u": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
+"d": 1798686038,
+"to": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+"so": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice.",
+"lang": "en",
+"seen": 1798686140,
+"ac": "societa"
+},
 "b054e45f33ed": {
 "id": "b054e45f33ed",
 "s": "politico",
@@ -26899,6 +26921,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b3d738b4e099": {
+"id": "b3d738b4e099",
+"s": "hackernews",
+"u": "https://csrc.nist.gov/projects/crypto-transitions",
+"d": 1798670852,
+"to": "NIST – Cryptographic Algorithm Transitions",
+"so": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 315 Comments: 150",
+"lang": "en",
+"seen": 1798686140
 },
 "b3f891b7a46d": {
 "id": "b3f891b7a46d",
@@ -29979,6 +30011,16 @@
 "lang": "it",
 "seen": 1797843738,
 "ac": "business"
+},
+"c7411908e664": {
+"id": "c7411908e664",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMVBwTHd3OUZreTV6ZWZFQTY5NXZDcTlQSDJKRGpPVWdjVWhXaHBXazdhZEpUNlNiaVEzOHpnWkJVNWll?oc=5",
+"d": 1798504376,
+"to": "Podcast",
+"so": "",
+"lang": "it",
+"seen": 1798686140
 },
 "c741df0a8686": {
 "id": "c741df0a8686",
