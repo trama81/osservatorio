@@ -5727,6 +5727,16 @@
 "seen": 1797624143,
 "ac": "ricerca"
 },
+"2336b3b1ba12": {
+"id": "2336b3b1ba12",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcW9NREdIbFgyTXZfNnRzVVYySEt0alR4aGxfQlhBS1g5cG1pXzFDYldETXRfbklESV8tbU9uOVlYc0g2amVCNFYyWDFaRjRRamtJUDI1NlBfcWFDV1E1azNhbWN3SWk2RHUwVXJzZzcxQk5zaERoQkY0SFd0U0EwZEFLQU5vNi1hMDN3ejJaX2oyUE5XSV9Hdk9SN19PUDBsUWtvMDUtc1A3SWwtSThvTkE1RnFVWHdEYkE2NlI4ZlZHY2FqM1plTFFWVXd4TVJ0OXlhN00yenI0Y1NCT0tqOFdrMWRwSFEtM0Rrb3loaDV6eUVBQTM4WjNhY9IBgAJBVV95cUxOVVdpTFBPUjRnTzQyOTFPZVpQZl9IX2RUcHVrQXRXOEtoem1VcV9CRnI5Q1F3YXlpRVVVbXd3eEFyaWJKc1N3cm1JR29YSWRES1J1THlwOWZlR3lmVUc1blVYOW5WbVZWa2hLZGVLWnBJbTZoR3pLQ2lYYTMyZmNaZmlCeVFia1hhakxUNTNoZ2tHSG4wbThsV0hBR3MxVmJEUGJ2c0twUm5VYXdIT3FRMW1xMEQ5c0V5VmxaNjZ3YkR6ZzFsSkNtVXpneEc4RFZKUkYtV1EtUVdNNExEV1JxQkVrZWZ0OWxzcE1BczBJV1hITUlwWVhQbWxsRXpZNzdp?oc=5",
+"d": 1798639980,
+"to": "Fipe, a Capodanno saranno stappate 1,4 milioni di bottiglie nei ristoranti",
+"so": "",
+"lang": "it",
+"seen": 1798767137
+},
 "233850cc1e66": {
 "id": "233850cc1e66",
 "s": "ansa_tech",
@@ -15657,6 +15667,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798187539
+},
+"61919b8b3a90": {
+"id": "61919b8b3a90",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0ZOREc3QXBudUxDbWhreXpPY3ZkNWpDWHdKeDJOWF90YU5UdlFvOWZidWViek14WlZidEtyMncwS2NXLV9lbDVYWmgxak12Vm9QUkhHV2FISEJJeGE2N0cxVnZHVjNyTkZWWHBLYzQ2d19HWHd1elN6anp2bEZVdDhPYUwwNzQ?oc=5",
+"d": 1798454664,
+"to": "In questo laboratorio si capisce se il tonno è davvero tonno",
+"so": "",
+"lang": "it",
+"seen": 1798767137
 },
 "61a9eafa0d27": {
 "id": "61a9eafa0d27",
@@ -26748,17 +26768,6 @@
 "lang": "en",
 "seen": 1797598342
 },
-"a7ba952ed867": {
-"id": "a7ba952ed867",
-"s": "openai",
-"u": "https://openai.com/index/expanding-our-salesforce-partnership",
-"d": 1796173500,
-"to": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-"so": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
-},
 "a7c1cb515d2b": {
 "id": "a7c1cb515d2b",
 "s": "ansa_tech",
@@ -30692,17 +30701,6 @@
 "seen": 1798756346,
 "ac": "modelli"
 },
-"bf6d309d265a": {
-"id": "bf6d309d265a",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-"d": 1796174340,
-"to": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "robotica"
-},
 "bf891ca9f94f": {
 "id": "bf891ca9f94f",
 "s": "nature",
@@ -32674,6 +32672,16 @@
 "lang": "en",
 "seen": 1798630349,
 "ac": "prodotti"
+},
+"cb37c1761a04": {
+"id": "cb37c1761a04",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ejlqbTUxaG5kWDRiR0lyVFVUQzF6cWFuTUwwRW5RaTl0aVNWdldITDQzT09mQlhuUGlpM1RGREhxZFhxLXhQMmswNV8yUWZsOWpXbmxtMHhfSEJibnN1ZzU5bw?oc=5",
+"d": 1798750735,
+"to": "Il voto per abrogare un codice schiavista vecchio di secoli, in Francia",
+"so": "",
+"lang": "it",
+"seen": 1798767137
 },
 "cb4eff3957dd": {
 "id": "cb4eff3957dd",
