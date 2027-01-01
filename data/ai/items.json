@@ -1073,6 +1073,16 @@
 "lang": "it",
 "seen": 1798365741
 },
+"06337f770b40": {
+"id": "06337f770b40",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObXJEWG1HRzhELW91ZWV0cHJsV0F2TXdRMFowSFFWSGhYU2E4c0E5QzlFakJkY01EWnF6bGxFZmh2c0pPaFdYZS1pZW9JbDdnd29yVlZKYjBNUHJkdzN4UFRteERDQ0tHeW10dU1CTEFzREEyYUN4Sm5aQ01aZ3hJZXhVd1REdVQyU01ta2VDTWJ3U3VHMmNTeVktOUNBbmVoZEtZUjRUc0xqY3RyMXY2Y0FRV1QzbGthTlFaMWQxSVpaUFRvN3hNWGh2bTVEY3VhWFl4cmN2NEREZElieFFBcjBUaFpwR2ZXT1hV0gHwAUFVX3lxTE9VVDVvWFRPTHFQdG1IWFNoSFV6bUd4RkNMdWJRZ2RpZFByaFh6S2Q4QUJGVExrbzdoWFctRU1aZVB1cUNKek43UkV1clR0a0EtdjJCMVZ3eW40VVFfZ1lCSEl3UEgtcHl3X3Mtd0o3MkRSemZtNGVuQXhHOFYyNXVEaVhyU1RSSThwM2xEQWZPMGhUNGNNWkMzdXlVaWh3d2twajhmV0wyMlJ5UEt6MnZveG4xazRTeTQyMDM0eDZfQ2RVcUJLakpSTWZpNGY3eXU0ODZQMWs1OTV2MVJhT1hENmpKam54Z2JyR2pLZ1pldg?oc=5",
+"d": 1798616520,
+"to": "Lo spread tra Btp e Bund in avvio è stabile a 107 punti base",
+"so": "",
+"lang": "it",
+"seen": 1798808534
+},
 "065ea7e3623c": {
 "id": "065ea7e3623c",
 "s": "anthropic",
@@ -2761,7 +2771,8 @@
 "to": "Reconciling Comparability and Locality: Towards Accountable Fine-Grained Image Quality Comparison",
 "so": "Recent advancements in Large Multimodal Models (LMMs)-based Image Quality Assessment (IQA) have shown promising results in benchmarking image restoration models by providing visual quality description.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "evaluation"
 },
 "112281aa07ed": {
 "id": "112281aa07ed",
@@ -3614,7 +3625,8 @@
 "to": "SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy",
 "so": "Accurate identification and localization of individual blastomeres and robotic micromanipulation end-effectors are essential for robotic cleavage-stage embryo biopsy in preimplantation genetic testing (PGT). However, dense blastomere overlap, indistinct boundaries, and redundant instance predictions challenge reliable visual perception.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "robotica"
 },
 "161319e6b534": {
 "id": "161319e6b534",
@@ -4436,7 +4448,8 @@
 "to": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
 "so": "Causality-enforced evolutional networks (CEENs) improve physics-informed learning of time-dependent partial differential equations (PDEs) by enforcing temporal causality through sequential minimization of local losses constructed from classical temporal discretizations.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "scienza"
 },
 "1a5be9077a24": {
 "id": "1a5be9077a24",
@@ -6773,7 +6786,8 @@
 "to": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
 "so": "Backpropagation makes language model adaptation far costlier than inference in memory and data. Yet many tasks admit self-distillation, where two forward passes of a frozen model yield hidden-state supervision. We propose Tikhonov adapters, lightweight layer-wise residual branches solved in closed form from forward passes alone.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "26ffa5fc38c9": {
 "id": "26ffa5fc38c9",
@@ -13059,7 +13073,8 @@
 "to": "The Preview Gate: Holding Previews of AI-Generated Images Until They Are Approved",
 "so": "Image generators often show previews while an image is still being made. A check that looks only at the finished image comes too late for a preview that was already shown. We ask which preview an application may show while approval decisions are still arriving. The answer depends on what an approval covers.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "media"
 },
 "4ce0629640d8": {
 "id": "4ce0629640d8",
@@ -17627,6 +17642,16 @@
 "lang": "it",
 "seen": 1798207344
 },
+"69e799100619": {
+"id": "69e799100619",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWlhuUElQVUJsQ2IwSTRYZFJCQ0Q2TXZNQTY0a2VLZmxMV20tMGU1bUpCYjd1dm5lTXRhRWF1MFNJOTU5S0tHbXJuMlBoZ3pRVGotMmlPYTExcU5jOXVVVmhDYVFOVW9kalM0dWxZZmNDZVZYVzlQLXBGa1dzOWRoWERPN0xJNXUydEh0V1cyYlhjalMyLU9PR2RhWnVid1drV19Helo5QmQ1UU1NVDhsTlg1Q2ZRTkVBRzNiazJFemFtUFMwQnY4WVVxZ2ltM2I3RWxweUJ3UlllaHJBdTc2V3FXNTkzbW840gHuAUFVX3lxTFA3ZjZqcHBFZEIxS0RWTERSazVWNUphb1pMLTFxYVFVd0NzOFllU1NNQTJibXpEaU10T2MwMWNrYnZvYWtiMnBQZU1Gamlta0Fka3ZjdDJvM2padV9oa05qVV9wYmxiU2ZFN2d2bHR4STUtUkhVRzFoRjZJYW9OWE5BSU9yVGJGS19KQjBoNWFKT1JvTzl0OW40c0ViNnRCN0dhVnV1TU43RHd3R1Awc0xCa3kyak0zaTF2RTNPbWpWNDlGLVRhSzhDQ2EwcDlHR0E1YXRUaUJNeTZPTklpMFRJYWo5ZE1EN3BaV3haR0E?oc=5",
+"d": 1798614720,
+"to": "Il prezzo del gas viaggia in calo a 63 euro al megawattora",
+"so": "",
+"lang": "it",
+"seen": 1798808534
+},
 "69e8023902a6": {
 "id": "69e8023902a6",
 "s": "ansa_tech",
@@ -18989,7 +19014,8 @@
 "to": "Evaluation of Cooking Utensil Reasoning in Large Language Models",
 "so": "Large language models (LLMs) are increasingly being applied to cooking robots; however, cooking recipes contain information that is necessary for cooking but not stated explicitly, such as the utensils to be used and the intermediate states of ingredients produced in preceding steps.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "robotica"
 },
 "709e4d9194d0": {
 "id": "709e4d9194d0",
@@ -19021,7 +19047,8 @@
 "to": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
 "so": "Before a small language model learns a job, does it help to teach it the job's skills first? We test this on one real job: reading the summary of a clinical trial and deciding whether, compared with treatment B, treatment A made a result go up, go down, or make no clear difference.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "bio"
 },
 "70c0234392ed": {
 "id": "70c0234392ed",
@@ -19988,7 +20015,8 @@
 "to": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
 "so": "In real-world recommendation systems, link prediction often takes the form of retrieval: identifying relevant items or entities from massive candidate populations.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "76e90f24b025": {
 "id": "76e90f24b025",
@@ -20481,6 +20509,16 @@
 "lang": "en",
 "seen": 1797624143,
 "ac": "ricerca"
+},
+"79c051a76acb": {
+"id": "79c051a76acb",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGUxbVlIUTNYaDFFam96em1uSWtDbGQyOUVnaXdBNVRfT1pFNGhPcnJPSHQ5T3pyWDZsMG1jMG5Zd1hraVJXbUVwNG52cHBwQ0ttcmpjVkg1dGdPZUVodjBaZlB4cEplUi10ZS1VRy13V0ZwM250aC1qSHl1dFNNYnprb2xQUkZTb3ljZ3ZhUDVEWWRRMnN1TV9pMF9zb0JuNmpMMEEwQ1NfUWw0YmxSTnl0VTFXdVQ3T3U1TTJSMnV0NDJnZUtrU0EweTRGNWZwSUwwemIwS0UxMjhrcGtFTdIB5gFBVV95cUxOU3BGbE95LUdFM3prTVNZNFgzV1lxa1R1Qm9oTlpCRGhHc2IwWFV0M1NlOHd6TE1PYjgwb01hRlZKLUxrVS1rRGhnN0l1VC1Nb1pYZUUySWlTcXZpYVotVVNzSkZUeGlXbnlCM1VmX2MwcDZuQWpWU1UtRnpiY3JYZEZmUWhIUXc4SUlmY3RGZFh4bVREWThxVm9aTzZockQ0anNWbW1ZV0kyRkNRdE1abGNRSG5ZTGYwWW85VDIzUVVFX2pBVEwzU3NQMV9Pbnd1OVpiXzA3S1BSeXhRNFpDVXlmR1ZmQQ?oc=5",
+"d": 1798627980,
+"to": "Lo spread tra Btp e Bund si allarga a 109 punti base",
+"so": "",
+"lang": "it",
+"seen": 1798808534
 },
 "79c0fcc5e1a0": {
 "id": "79c0fcc5e1a0",
@@ -21691,7 +21729,8 @@
 "to": "The Geometry of Tail Coverage in Multi-Step Forecasting",
 "so": "A prediction region can meet its overall coverage target yet miss every trajectory with a large forecast error. On Argoverse, only 0.56% of test trajectories cross the large-error boundary, but our shared-shape baseline (TAG-Fixed) allocates over 99.99% of its prediction volume beyond that boundary.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "8116b653a2e2": {
 "id": "8116b653a2e2",
@@ -24859,7 +24898,8 @@
 "to": "Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation",
 "so": "Cross-image visual place recognition (VPR) models let the images of a test batch attend to each other. On benchmarks with order-paired query and database lists, the released evaluation code sorts both lists by file name, so corresponding query and database batches hold the same places.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "robotica"
 },
 "95cddb909450": {
 "id": "95cddb909450",
@@ -27756,6 +27796,16 @@
 "lang": "it",
 "seen": 1797843738
 },
+"a7537c57625d": {
+"id": "a7537c57625d",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1bUs5VDRmY3VfT1dTZVJ0U2VacElwWVByV2pycnUyQTdyNFpiVThXMmc1OFV3ekRfVVVyNS1qOS1Zb09adnAyMzNyY3Jnemh0WUZMSFVCUEhyRkVjRkFBTWpSVHhzOUZPSTZIODRiQTAxeFBiZnJEZWViOA?oc=5",
+"d": 1798301399,
+"to": "Com’è che a Natale in alcune valli del Nord c’erano oltre 20 gradi",
+"so": "",
+"lang": "it",
+"seen": 1798808534
+},
 "a754c2fa4d6b": {
 "id": "a754c2fa4d6b",
 "s": "anthropic",
@@ -30597,7 +30647,8 @@
 "to": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
 "so": "A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "b79f84f19de8": {
 "id": "b79f84f19de8",
@@ -32383,6 +32434,17 @@
 "lang": "en",
 "seen": 1798374746
 },
+"c13305ce3358": {
+"id": "c13305ce3358",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6cUhMYks0bFUwLS1penVDX2pCdjlnSjdObUtEYWItd19UYW5MbmdUeFFyWGhGQi1RdjhSem1DN3pDa1JOYlhFRmR6aDJNMDM2T1JkQ2g4aWgxNTFRMVdNUzlHS1pRMTlZam1nUA?oc=5",
+"d": 1798770358,
+"to": "Pixel Art Game Design",
+"so": "",
+"lang": "en",
+"seen": 1798808534,
+"ac": "altro"
+},
 "c142888b2247": {
 "id": "c142888b2247",
 "s": "hfpapers",
@@ -32825,7 +32887,8 @@
 "to": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
 "so": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "c3cba2bb18c6": {
 "id": "c3cba2bb18c6",
@@ -36930,7 +36993,8 @@
 "to": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
 "so": "Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work.",
 "lang": "en",
-"seen": 1798806732
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "dbb2285f26a4": {
 "id": "dbb2285f26a4",
@@ -38016,6 +38080,16 @@
 "lang": "en",
 "seen": 1798477368,
 "ac": "ricerca"
+},
+"e3761de6a9dc": {
+"id": "e3761de6a9dc",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWkJwaWNabTJqMl9nU0Nid1FuNk5mbGQzamVXMDdXUmNwb3JPZWhlQktJSXhuOHV0Ykh4LTJZUmU2Y0liczJkOTFVUnNSc1ViM2FIMzJEMWNCX2d5TVBieVJzMDR0c3hoV2VPdDJfWEJzQ09TN19XM01vU0hZeFVObWVBdWEzUWllUGg4RTFNamlpMmhyUElidkhqZ2tpTFd1ZFV2LTY5eEpadEI1R1U2bXJyZmUtM2IyRDhabmwyc1U4bDJOSmpsLUE2dUdTaDFtTm9aRzZ30gHbAUFVX3lxTE1kaFdmX2FyUnBoMWtJanFaZUxic290dHhQT3ZkWEFWSGx0Z0ZaSTM2RWdsVEYzRE5XdFhIRnVfZmhDbGcxR193enREZ2RiQXBZVExERnZUd3VsWHhkekRkMUFiT1g3UUFNSU9QanZTcGRhTy1yRXFpdWpXRjJ1MlNVUTFZdXE3SHlFS0daNjEweHh2cE95QUZqRzJoc1hkVmlCdDVQcmllSzgyZTMwb2JLdlNBNU5FY05ucEVSVUw1NGV6dEhSUHVLZkNyVm5CeFlXYW9VaVIxdVRPRQ?oc=5",
+"d": 1798614660,
+"to": "Euro in lieve calo, scambiato a 1,0622 dollari",
+"so": "",
+"lang": "it",
+"seen": 1798808534
 },
 "e3821cf18bd0": {
 "id": "e3821cf18bd0",
@@ -41498,6 +41572,16 @@
 "lang": "en",
 "seen": 1798376544,
 "ac": "scienza"
+},
+"f82b1dae6166": {
+"id": "f82b1dae6166",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZjc3ZDh5bGlTZ3ZqTU9rbnNUeWVRQkVIS0pMbkhaeF8taVlxek9hRDRsN25xWlZGa0c0M1kwSWpyMTFQd3BOZ0d2M291eUFHb1NNWWZUcng1VThvRXA5eUdBa1o2b0lJdGw1dHNwTnZkUjIzSmV3bEpLVDVHUEdqOTlpRWpVMVJGVDhRR2hkTzVET0QzdFNkbHNnOEFxenZ1UE9QaVlPcFlMZ0JrS2t6U3FheGMtc1BYcV9jQ3JubXBxMVNkRkhfNWZ6SE5QS3p0MUh5OXlRaTlUblMwWEdrM1puaWtJUE4yRVhZ0gHwAUFVX3lxTE1QWFN0RWZRY1JhMTEtRlpOSS1uOS1ySVVSOFJmZXYxVVJTU2pSSlAxWXAzQUtRVGROVE41N3lzeUdtZndISkk4V1BjVWozY190dEdKdkQ4c09JX1hZUjVVUUNOTldPN1pNb05kM0JWU3NTRGJRNEtVUG9XVDZHeGc5dU10SHNvaEpZU0xCendHaXdXb01mUnh1YmZqbTJkZC1NcFhYejZTNlM5cGZuVWtuOTg0LUJ3b2E3QVVvNm9JZEpYS0tvUG9JNER0WVE3UTROU1p3ZlhWN0ZoVk5DSWY3OFM1dk54YXdJTUpxbjBIZA?oc=5",
+"d": 1798616280,
+"to": "Prezzo oro in rialzo, Spot scambiato a 3.563,66 dollari l'oncia",
+"so": "",
+"lang": "it",
+"seen": 1798808534
 },
 "f8405211a140": {
 "id": "f8405211a140",
