@@ -6203,17 +6203,6 @@
 "lang": "it",
 "seen": 1797780746
 },
-"257bab04e1f6": {
-"id": "257bab04e1f6",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/godaddy",
-"d": 1796169600,
-"to": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-"so": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "25955f319181": {
 "id": "25955f319181",
 "s": "techcrunch",
@@ -9768,6 +9757,17 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
+"3c8da843a2a4": {
+"id": "3c8da843a2a4",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+"d": 1798760016,
+"to": "Grok 5 and River-1-Base",
+"so": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .",
+"lang": "en",
+"seen": 1798761739,
+"ac": "modelli"
+},
 "3c93c85dd4f9": {
 "id": "3c93c85dd4f9",
 "s": "hackernews",
@@ -11581,17 +11581,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798200139
-},
-"472e764eb88a": {
-"id": "472e764eb88a",
-"s": "openai",
-"u": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-"d": 1796169600,
-"to": "Bringing dots to more people in ChatGPT",
-"so": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "prodotti"
 },
 "475c4963bde3": {
 "id": "475c4963bde3",
@@ -18388,6 +18377,16 @@
 "seen": 1798327941,
 "ac": "strumenti"
 },
+"71444987cc87": {
+"id": "71444987cc87",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14VS1YWHR6VGFIdGZWQk9icE95aGtGQmNteGthWV9xMnBJdU1OZXpjRVIyZWhnMUxSS2lQaXFGWnpjaERVV1ZBcWoxbGw0MGRDNHFDcENNZXQ2dklweXRhMTRyaw?oc=5",
+"d": 1798751777,
+"to": "I cotechini e lenticchie degli altri",
+"so": "",
+"lang": "it",
+"seen": 1798761739
+},
 "7158a8f79e3c": {
 "id": "7158a8f79e3c",
 "s": "ilpost",
@@ -20456,6 +20455,16 @@
 "lang": "en",
 "seen": 1797854540,
 "ac": "scienza"
+},
+"7e12399281ec": {
+"id": "7e12399281ec",
+"s": "simonw",
+"u": "https://simonwillison.net/2026/Dec/31/unkernel/",
+"d": 1798760859,
+"to": "unkernel",
+"so": "",
+"lang": "en",
+"seen": 1798761739
 },
 "7e3f5d0df2c3": {
 "id": "7e3f5d0df2c3",
@@ -29007,6 +29016,16 @@
 "lang": "it",
 "seen": 1798090343
 },
+"b571b750fc9e": {
+"id": "b571b750fc9e",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JdFFpVE0xaDVlY3M2ZFdXZURka291NHN1all0WmprSmtCQmRpSDNSM0xnNEhnSXNPSC01eWRUd2gwTDFmM2hHeDdma3gtemJvTnJKdGRITjh0R1lmYVZwaU5jTQ?oc=5",
+"d": 1798751050,
+"to": "L’ICE vuole dotarsi di guanti che danno la scossa",
+"so": "",
+"lang": "it",
+"seen": 1798761739
+},
 "b5810b2b9af6": {
 "id": "b5810b2b9af6",
 "s": "axios",
@@ -30016,6 +30035,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"bb755035b9a1": {
+"id": "bb755035b9a1",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPOXhORVg2ZDVUSElwdTZ4Yjd2aDc3UEozRDJxTzkwUkZlNVlFTjZPU1VaSDFyY3h4Zk1uZTJNa01yWEJreGs5TEdGY0czN1R4eUtkWnR1Um5QaHZuWHkxUTRxbHUzVDdfUEw2cl9UTUU3RW5uY3k1bA?oc=5",
+"d": 1798719200,
+"to": "Un meme molto macabro che racconta l’umore dei russi",
+"so": "",
+"lang": "it",
+"seen": 1798761739
 },
 "bb7cf6f444d2": {
 "id": "bb7cf6f444d2",
@@ -34110,17 +34139,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
-},
-"d477ee79a8a9": {
-"id": "d477ee79a8a9",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/voice-code-bench",
-"d": 1796169600,
-"to": "Voice Code Bench joins the Open ASR Leaderboard",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "evaluation"
 },
 "d4ae5c66ed97": {
 "id": "d4ae5c66ed97",
@@ -40011,17 +40029,6 @@
 "t": "Rilascio Keepace.ai 1.5",
 "k": "rilascio"
 }
-},
-"f9f78bf75028": {
-"id": "f9f78bf75028",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/momentic",
-"d": 1796169600,
-"to": "Momentic builds software tests that adapt as products change",
-"so": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "strumenti"
 },
 "fa502ca499fe": {
 "id": "fa502ca499fe",

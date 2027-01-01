@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 61,
+  "n": 62,
   "ok": true
  },
  "btcmag": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 37,
+  "n": 38,
   "ok": true
  },
  "fidelity": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 22,
   "ok": true
  },
  "glassnode": {
