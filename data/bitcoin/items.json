@@ -9593,17 +9593,6 @@
 "lang": "en",
 "seen": 1797861738
 },
-"85a3846f07f3": {
-"id": "85a3846f07f3",
-"s": "hashrateindex",
-"u": "https://hashrateindex.com/blog/intelligent-mining-volume-ii-part-2-the-grid-is-the-second-stage/",
-"d": 1796238043,
-"to": "Intelligent Mining, Volume II — Part 2: The Grid Is the Second Stage",
-"so": "In this blog post, we cover how an ERCOT price is built, who gets paid for congestion, and how one interval sets a month’s credit.",
-"lang": "en",
-"seen": 1797593707,
-"ac": "mining"
-},
 "85ca12ef2ec7": {
 "id": "85ca12ef2ec7",
 "s": "btcmag",
