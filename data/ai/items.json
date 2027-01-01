@@ -5336,6 +5336,17 @@
 "lang": "en",
 "seen": 1798695144
 },
+"1e5da05ac11c": {
+"id": "1e5da05ac11c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYXl2ZTFNUm9QNXlRQmdyUjUwZjFmTF8xZkFnbUZQZ2JNc3g4OW9jNmF3N1RuMHF5YTRpdUoxV0ltcjlkU2Q5VTBGQzZhOUJENWZhQXpjSnpTa0dh?oc=5",
+"d": 1798824810,
+"to": "SocialAPI",
+"so": "",
+"lang": "en",
+"seen": 1798839137,
+"ac": "strumenti"
+},
 "1e5e730bff15": {
 "id": "1e5e730bff15",
 "s": "ansa_tech",
@@ -11626,6 +11637,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798819336
+},
+"4223bf798570": {
+"id": "4223bf798570",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXZjUjFSXzNnU05yVnh2ZlpjYXR6N1NOeXh5UlJDcFRwMnFxNjhDeDE2YTBNdXZXQkk4T3gyaFdVTEdrS2VOV1g1SVJTY2wwcDJ1X28wLWYtUlhVMlR5YlJFbWZrdTZMaDNTTlpJc1ZnRGM5VjlLaUE3WUxQWkhDYzJrZWoxTk5heHk0?oc=5",
+"d": 1798753334,
+"to": "Quando c’è poco tempo per pensare, Magnus Carlsen è ancora il più forte",
+"so": "",
+"lang": "it",
+"seen": 1798839137
 },
 "423486596f48": {
 "id": "423486596f48",
@@ -41972,6 +41993,16 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "media"
+},
+"eed0eb524ab8": {
+"id": "eed0eb524ab8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxORllPZXBpeU1pNnVxR2V3el84NU9iRzhzdzVBYmJ5NGhjYmc1ZWlneUJBM2ZURVR2eEZOalpVaURhbGk2VE1xQVdBZmpWS1l6Q25UR05UdmJuUzVTUERONENNMHFMaUJRckJBaldoSDVNbzZDNnJGY2dBaFdXSjFyT3dXeE5udnFMOEl5MEQzT2pRNWQ5VHhiTzJXekl1U2JXS1puSlVieGQwY0tHT29lUzhRanBUTHppUnA0LWg1SU9USGF4cExRYkNCTE1LbW43N3dwYzVCanoyQ21MemJBdE44MG1QQUY2ck9TY2g0bEVpMHJhZldPSXcyX0sxMlZGakhKN1dmejZCMk5QOWNTWFN4Rzl1ZWhwMFcwTXBValXSAaYCQVVfeXFMUEhJdjZDRldvMWVPb05mTDlxRE5RRG8yeDh4TGpWVkhIZFlqZG1IQnRFRFN5YjFaTnp2b3RHM1ktMVdXblVidzM5NzM3R29VTEhhZjF6U2RsV0hrejFpdGN3RElzbnRhZDJHcnRncmtmSkkwcy1Va1I3bUtHdV80dzU1UFJJZUh2cFVHNFBzZTcyRzRNNk9DYVNmTVR4dHU5dTZnZDJVcUVLX2wzMWZqYV9EM1ZxMWlQdENDRlJ2bEtKZFVYVklJMmR5cGY1Ykx5YjBOWEVra01kaUJyNnNQM21DelpNaFhuVnU4OHZmbWVTd1B5ZHg4U0FQVFJYdDI5Y3BnME00MHhQU3h1c0hEWmxqZW1ZYS1RclVSS1NtRGNyelZFczF3?oc=5",
+"d": 1798813200,
+"to": "La Regione Puglia completa l'acquisto di 112 nuovi autobus a metano ed elettrici",
+"so": "",
+"lang": "it",
+"seen": 1798839137
 },
 "eeec5d9c8556": {
 "id": "eeec5d9c8556",
