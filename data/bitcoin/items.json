@@ -2179,6 +2179,16 @@
 "lang": "en",
 "seen": 1798374746
 },
+"1fe943936f8a": {
+"id": "1fe943936f8a",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+"d": 1798835432,
+"to": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+"so": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798835534
+},
 "20223e194435": {
 "id": "20223e194435",
 "s": "coindesk",
@@ -11824,6 +11834,16 @@
 "lang": "en",
 "seen": 1797667361
 },
+"a35d395bb38c": {
+"id": "a35d395bb38c",
+"s": "theblock",
+"u": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+"d": 1798833842,
+"to": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+"so": "",
+"lang": "en",
+"seen": 1798835534
+},
 "a3824d5a749c": {
 "id": "a3824d5a749c",
 "s": "coindesk",
@@ -18057,6 +18077,17 @@
 "lang": "en",
 "seen": 1797593960,
 "ac": "sicurezza"
+},
+"f796ed553e36": {
+"id": "f796ed553e36",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198362/pokemon-battono-oro-bitcoin-azioni/",
+"d": 1798834620,
+"to": "Le carte Pokémon battono Bitcoin, oro e azioni: i numeri degli ultimi tre anni non lasciano dubbi",
+"so": "Chi ha investito in carte da collezione potrebbe aver fatto meglio dei grandi fondi di Wall Street. L'articolo Le carte Pokémon battono Bitcoin, oro e azioni: i numeri degli ultimi tre anni non lasciano dubbi proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798835534,
+"ac": "mercato"
 },
 "f7a1407be044": {
 "id": "f7a1407be044",

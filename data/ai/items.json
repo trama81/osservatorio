@@ -3835,16 +3835,6 @@
 "seen": 1797843738,
 "ac": "media"
 },
-"1648bc87b2cc": {
-"id": "1648bc87b2cc",
-"s": "zvi",
-"u": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
-"d": 1796242688,
-"to": "On Dario’s Second Pacing the Frontier Essay",
-"so": "What does it mean to pace the frontier? What concrete steps must be taken?",
-"lang": "en",
-"seen": 1797603434
-},
 "1651f3127d97": {
 "id": "1651f3127d97",
 "s": "simonw",
@@ -6803,6 +6793,16 @@
 "lang": "it",
 "seen": 1798275738
 },
+"25d8492220a8": {
+"id": "25d8492220a8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQSHJRY3B5SmFtWldmQTAzWTZKYnFfcXR1aTFrV2xkdDZ4NjVoOVZOM09wMXFyb0tXMUY1YzZPM0tUTWNxT1V0dkJSODNqQW1uaXFtVW16TmtmZTZXNURmelVMQkxsSEZmdUVlWnZYXzdsd3V2aGFhTktENHprbDV1THlka011X083ZHhva2NHLXlGN2RZZkR2MHM5SC1PdmNVSmFMSlprcW0wSjdtSm1ESHhpZ0w3aGcxUHd5Ni1YQ2M0RGltVGhQR0FWcEMta1UxaUdRSHBWODZwd1diQktiRVM1U19IMnRYLWhZTThtNHlTSmhwaC1VVVZsWnJjYzJuMnpDMGpSMENYVndONk41NmhxWV_SAZoCQVVfeXFMTkMyLXJNdTM0bnFFbkJBTExBZmMtUjA4cVhnLVZVRzB2TjlKcUx5Q1RRa0FOanRCY2hJclJuX1ppNU5BUldUeFU1eVJNa2p1Y0RJQjlGYlcxNU5PM0o0N015dFJyYmdpZTdVZ00wOE9RVC03cXZfRUppYTdpbVlWUVdTdHhDY3BIME5Bcmw5YVNvZWZuZDRWeEZfNHh0aEhqNGRDMlFLODQydUkxQW9uQ3AwT19icWVIVEQxMHdRZGlOak9qUTdZcmdyZkJTUlVYU0pFMDh0LXZRSTMwM1BjTE1abXBRXzdaRlltNDUzUFZyeWdweTJKZHdMMmN2NXo2UXdsSU5XdjM0MVhDbGdJOHJocV9GNXJPNmJn?oc=5",
+"d": 1798737120,
+"to": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe",
+"so": "",
+"lang": "it",
+"seen": 1798835534
+},
 "25e09fbc8ca2": {
 "id": "25e09fbc8ca2",
 "s": "hfpapers",
@@ -7286,6 +7286,17 @@
 "lang": "en",
 "seen": 1797676337,
 "ac": "business"
+},
+"280abce03464": {
+"id": "280abce03464",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jd19kUUJiOWZ4RzNlUER1MDhNdDZ5YWJYcmZGNS1xUktFM1NhZDV4cFNGSjVfY0lQRkhuYzhKU0hJWmdEMmZ4NVlJaTI3eVNfN3lHcDNGTm9WZC1Ceklwd3ctaFJTRERyQ25fX3FaM0dfQnNOYVl3ellBZFA?oc=5",
+"d": 1797593239,
+"to": "Bing Webmaster Tools by Markifact",
+"so": "",
+"lang": "en",
+"seen": 1798835534,
+"ac": "strumenti"
 },
 "281dec1e4626": {
 "id": "281dec1e4626",
@@ -12066,6 +12077,16 @@
 "so": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 321 Comments: 180",
 "lang": "en",
 "seen": 1797804146
+},
+"446ed57e228b": {
+"id": "446ed57e228b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPanozQjJtZm92V2xxaUxQanppeGprcC1LZFVoQkN5S3FGN2Q0TWhiSGdYQ3c0ZUtkUjlCRTE4Q3IzWHFHTUtzZWZZbGRhaTdRT0JCb0RRb25jWWNEZGZqRWh5X0ZyZ3ItZVJQaDhGUFozdUR0U1JJYWVpRDU0b1ZHb2p0V2p6c01lZG5oV2NobkJyTEltMXFQcWd4a3k4bFZmX1AwX2d1X2ZITUt6YjM4cld2bTNwODhHd0hDNjZPQWxhYnJkZnE4ZjNKRXhadThodG9XZG14NENuaC02U05UckhMYmhnSFXSAewBQVVfeXFMT3RPOTN6M2F5S21fZlFkNHI0SVN3MG1MOENMelZ2b01DdWdhWFVPdEYwQ25fV3dwWDNNcjFLZ1puSnQyNFBJMlBraUxJQ3V6RGc5TGZFRFZSNWxvWXpoRHNFMkdJRlprYl9HdmVkR2hQbEJqVTFLNUhtd2xhXzZVOFNRUDlxQWVIaHBiX2xfMDlZRnUtcGZrUHFxdWh6R3VXdXpFMHVxMEVBV2JXR2RkRWF0bUhaMkt2bjhEQkhPUUZ4SDhfa2NCbVd3LXVoR3JOLXFzUWI4WVdSNXFKVDZtSWluOUFJNkRVWFFVQVU?oc=5",
+"d": 1798623600,
+"to": "Caos bollo auto, Regioni in ordine sparso sull'esenzione",
+"so": "",
+"lang": "it",
+"seen": 1798835534
 },
 "4474ad40f155": {
 "id": "4474ad40f155",
@@ -19512,6 +19533,16 @@
 "lang": "en",
 "seen": 1797841939,
 "ac": "business"
+},
+"6ee35aae7bc6": {
+"id": "6ee35aae7bc6",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMGNyVHB0T0gzY0pxWTJndlFTNnVGMUprbWhNQ01mR3FOVGdMRkV5ektMVnhiWFRCV0ktV3I5RGstUWExR1ltLVlscnJtclQzUy1VNnBILTc4aks4djBnS0tTaUJYcEZlSTlEM3huTktlejd2U1o5eFVEcVBkSzFzajlha1BPWDBGWkpHOFpyNjZuY1cyNlJ4ejk0Ym1KSjc2WG5Sa0R0UkR3MWtBVGJMc1A5ZVpVZXdIWXhVVkVodHN1OUNZVEcwWnc3T2RfRVNJc1h2YXdEWllkY0E0ZFVqeWJ5dnFyNUl3NXItd1h0MW83d9IB9wFBVV95cUxOWXJoM1ltR3p5WjdBUG1BR21kdDg0TXgwejlsT0ZZZEF4NXFfR0Y1Y0hJaGVJZlU1TGdaaFZSdGdEc2JwMHhScW51TzNhZ2VpTnJTeGZnNGVMcThkUUVBMlJiRlVUanNOekpYa2RMaXE4bk00UWh4bE14OVRuNC1wVmVtT2hqTzgwRWJxZjBic2xpek13bzdBd2drR0VNOFQ4NUNsLTBJU3BEYUg0WjVpUzE5YWo1RTNIMmkxVGxnWC0wY3hoWU4yU2NxVy1kR3BuN3lkNFU0cV9Xcy03cUF5SEVqTTc4M21iVFpNa210djhScTdORG80?oc=5",
+"d": 1798805880,
+"to": "Addio a Louie Pérez, fondatore dei Los Lobos di La Bamba",
+"so": "",
+"lang": "it",
+"seen": 1798835534
 },
 "6ef56e4d176b": {
 "id": "6ef56e4d176b",
@@ -28643,6 +28674,16 @@
 "seen": 1797676337,
 "ac": "ricerca"
 },
+"a429be77f91f": {
+"id": "a429be77f91f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQX1RfYUxadDNndEYyNzQ5QVlEc1hJaDM1WDVfNGc4LURtNmxQc1A3R2ZKQTZCSlFGTkN2LXppMzdlOFlQWnhydzY3X0lzbFZMSFcwMHBFa3A0M08zZ0ZNa3J5SFNRLWRFNFREOGpmY0hwSGRhbXJYaUVMelFNR2k4SU5ObkZwUEpSblNaNFdpWTdUWE1GNmVmbUYyMTNUbGt1TkFLa0JhcUdkY2NpN21LZHFCdnQtX0pLbU9lUDRqdmp6MmpHeGN1ZU4wOUFEQ0lKajlWRlpzNk0weHVuVXIwQ3dHVmpzaHl6RlNPcNIB8gFBVV95cUxQT1lYZUFfRW5aa3NSQWVQbTlmdDZwMDB0YVF6UzREYU5sbVFzeURUY3pqLVdvWHEwT2tXVTZwWTVwLVJCR3BSQnlmakNrdF8xYVUxTkNXcno3d3B1bDhnLXZEeXUwWnBQbjBTdE5vT3cwQlpoTjdJUmJ0dVNta0FRbTRfb1RRQnBnelY3cFBxYTcwV1ZLYklEeTNqcWVWR2wtVkhMN1BtYjMyOHBUSEtXajJpTDBLNGFWSkY1MHJ4dWpfV19iX2FjMldEdW5LeVRRMVZpX3Z6eVk4cTIzX0NXY2V0T0p4eEh5cGc1N2xKU2dKUQ?oc=5",
+"d": 1798696800,
+"to": "Sym TTLBT, quando lo scooter si veste da granturismo",
+"so": "",
+"lang": "it",
+"seen": 1798835534
+},
 "a43ac95337ba": {
 "id": "a43ac95337ba",
 "s": "hfpapers",
@@ -33260,6 +33301,16 @@
 "lang": "en",
 "seen": 1797598342
 },
+"bda32790d614": {
+"id": "bda32790d614",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUFhTdkstMlRTeFRfZ1luc09fdGozbWkyb3hPV1B1T3dPcy1PTE51b2RhVGpyOTJ4bGNmenZPZ1NaS0NoRVRUQTh6N0FCaXdnb25aZ1BkakxXcjVMdS15U09WcUdYMVdzY292UDVhZ1dfNDdjUF9xOVFhbVRJVmZLUEt3MjV6RmE1Y2MtTU5NSS1GUWF0bjlnQmZfeHQtTnRna0syTFJFM2pkcnJXT1p0N2lIVDAweGU1b0VXczRDX0JqenNYbzlVSUx0UDV3R1Vsc00xcU9oSVlZRmd2ckwzb1VrSlNzSDdPaDJIUk5icGRJUWkzRGNfNdIB_gFBVV95cUxPUHN2LU9OT1ZiUG5aeWdpSGdSanMwNTZBT1hQTHlQaUhuR3p3MklBSWlCb08zTHZzakZnRE1mb3N0T29nMTQtRnozaUxpRTA0ZXFJSW9jdkZtMEZ0WjI1cWFYanJYYlprNnRDOTg4X2FiNWxPcmZiT3h3Tms4TmFKZnJlZll1NmNnT2NUZ095ZUYwNU1ZZWhwa3IxMlFfdm9RTmE1c3JQNXZuUkNRdjhBeDNQWC1NOFRJTDRXNFdLTm1fV0xQRjc5ZFktT0pEcERiVngxQU1kNjlidWtuU2U2SXB2T2xiYUw4cmYxZ3dsenc1d2c2T2tBelpodnlQZw?oc=5",
+"d": 1798641180,
+"to": "P.Chigi, quadro aggravato degli attacchi cyber, 101 solo nella settimana di Natale",
+"so": "",
+"lang": "it",
+"seen": 1798835534
+},
 "bdad0e04c341": {
 "id": "bdad0e04c341",
 "s": "anthropic",
@@ -35598,6 +35649,16 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"ca47c2bfd3a1": {
+"id": "ca47c2bfd3a1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRDRzd2ozY2NUbXZZNGZjZDh0c2ZfbHoxeHJBYkE0N0dwUWhKY1Y5dGNrRng4b1lTSm00dUIwc3Z4ODBYeEFHMFFKRktSc05VdmJ6YmtObkdDMHdfSHZHclRnSVZKWHpwdFBDeUplX3lqcGFERE5wQ3dtRnZ6WE9oQ2s3MHJILTVySUFPb3JBQmhZYmlLVHFNZG51a2lZTF9mUkN6UzRKSWRHd2N3NWltT0VMM2RvN2IteE9rblRCSWNrT1hPSGJUMWMyRU12c2ZTUHExNXJkQnR0VmRWLXA5Y01CMHBWVGY4aVM0a0V4aUFlT1cwdnE5S25iZzlVczNaaUxjMmFZckt0QkJTaTB2M1hEMNIBmAJBVV95cUxOUkJKRWFuRXU5aFI3NDJTQi1yLW9BU0FleFBEUU0tZ2pSRFpXZ0VrMi1UaXBJTm5zYlQ0ejJqZmpKdk5zR05KcHE3RWJpVjFxbXMzbnBMY2RmdWdBVHZpOFlteE52RGhnY1l1dkhBNTNiZlNDcGd0ZTNlWkR4T2dHMzJhNktySGJRSmJwWW50dzFPTURGVDRvN200WG1YdXZYSUxNS1pnUWFuZXZCeE9XY1JZYzE2RTNrTXR4NmZUZjhlanYyMXpJUl9vUDVGOUVqem9zcTJQR213aWloT2JfTW9CUUlHbWt0aXIwUGl3QVJ1dmp1TWp6TkpPcHFxYkMybzhMZGpiM0htb3Rub1BfUktiOVdLdFhv?oc=5",
+"d": 1798636560,
+"to": "Manovra: Società dell'obesità, 'deluse aspettative su rimborsabilità farmaci'",
+"so": "",
+"lang": "it",
+"seen": 1798835534
+},
 "ca51326d986c": {
 "id": "ca51326d986c",
 "s": "hackernews",
@@ -36378,6 +36439,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797854540
+},
+"ce6ab9c6d773": {
+"id": "ce6ab9c6d773",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYVktcW9RTkVCcm5IT0t5anNhNEhYTWpEd2p4TzgxbHJSY3RFYUx2N0JjbDB3Wm41WE1ySVVyc2I4a2VHMjhUNGVBbXdiSDhRWFpkdWRVcHdLTjdPeDNyQ0lMM012RERoNFBkbGxhYXlsVklDZGxXUmZTUGx5ZUI3cG9HY1J4Z0VOaENjaXcxRng3dFpfaWx3VHMyMWgzOUZ6dnVHc2NJUlQ3NGJMM2RBUHlkWG91b1Y3VkZzN21PcmN1Wnc0UGUxTWtBYmQwUFIyNEtUWTNjM0VtQnUwc0twZEhVMzJXUl8xZ1pSb0xZRHREYlJmUXUxVjVkUUXSAYICQVVfeXFMUFNkM015VFdlQ0E1Wnl3RWlBS2J0YllBY0l1SnBLaV9YSFFDaHhqTTBTSE1nZ09leXJhZ3NBVlBZYlBDRWtwanFTQnpLMEc1cUR4VGFsN054dWF2aFU3RzJGOXZXOHZKdlZjbkpWcExwazl5ci1MQkVtZ3NleEppcmNzVC1ER2NZVUtuQzBURXQ5d3Z4OTk3THFpYmRKY082emw4ME00NUpEY09xdHdKbWktMENmZTRnSXd2dmEwMTl3VnJCZjRwb2lxOWtKZ2IzLUhiZTh3NGpYNm9NUTdRdFpBWkU3RlJrZWpPWGNISm1PWUUtNXhMdi1pMVFoRzdEWTl3?oc=5",
+"d": 1798614148,
+"to": "Dall'Antartide all'Atlantico, l'acqua usa una scorciatoia segreta",
+"so": "",
+"lang": "it",
+"seen": 1798835534
 },
 "ce8d5ab72627": {
 "id": "ce8d5ab72627",
@@ -38037,6 +38108,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798342340
+},
+"d832d43100c9": {
+"id": "d832d43100c9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNWhhalBiZzNWOVMzWDVIeDhHVk1Oc1JVdmNuVERYa0JYRnJaUTU0UXJDMFpoX29CQ1FqOVQtV2lMaUxfN0lucjg2UEZTNWlkRmdHWG1WcTFIM1BDUGVmSFk3WWhQVDEzdVRjMFhpVEVOSmZDTWpUOFpTQ0FEb1BObV94SVU1bDhwSDFLMHZvSGRjcExxeFhOZ0lua1FEMmFKX0Z5b2wxTXozVThna0J5X0xydXhsc2lxTFo1bGNMamV5eFNzYUxaZ3ZIRWdoUUg1MGU3MnYyTTlDNEhWM1V4Y3VMSdIB6AFBVV95cUxNT2xvWEJxSnBwYThXbXVaNjBTQUl0R25UVHVWaWFiSXUtYkt3ZHY4V0p0TmpmM2s0SzctdnZnRGhpVkw2TDFzLUloQlNNYVNIVjc4T3NpbUZPMW5YeXBJVmhaWDJ5T2J1WGU5MnRDbDVITjcwcFFGTFl4ekdoeU53bkJQZ2tPQ3g5R1l1dkE0ZG5xcDZmbXltVTA2RjAtSHRXcG9RMWhRdVNBWTZqQ0dsNmcxbVF5bk5HS0ozYUN5XzBCOXp0TEFoUV8tWjVPbEFybzZwbGwwYTR2LVV0QmRxZWw0MHExN3dM?oc=5",
+"d": 1798718580,
+"to": "Ford, nuove nomine ai vertici di Ford Cina",
+"so": "",
+"lang": "it",
+"seen": 1798835534
 },
 "d83e0098e139": {
 "id": "d83e0098e139",
@@ -43872,6 +43953,16 @@
 "k": "rilascio"
 }
 },
+"fa0a51af8317": {
+"id": "fa0a51af8317",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTnZlbDlOWkpqV0lrWXlmdUx1MFExOS1TeF9xWkpPTjJYWnp5cTV6SHMzbkFfbmpvTWpCNUxaUHJmcGZmNmU5WXRYUGNZbmRTLXp6UUJIcGNlTVRkYlAyVTJ2bzdadkdyU2stVVBNem1rb095d3U1R05VemxtZHVGWV96b2tXMTczUnRYcjdidUYxQm0wVFBrQ3A1cmxhWm4wc3UxQjRhREpGTjVvMEI3YWg3WUJOLWR5X3p4ZVI1bk4ySjh3U1FSZzNFTEJ3aUlNMDFOX2VmdVRvMHFGZGxLMkhPMWhqX3BjX2E1Y1FQLXLSAfYBQVVfeXFMTzJtcFI1dDZBd3Nmc2djdHAyOTkyWUEwZGlGWnJMYV9xYlV3X3BoWFlzLXNPQzNPMnVUd2xjdGR3MVV2Z2FYMERrR1c2eG1uV3dEbHlZWWd2c0pmcFVaWTZac3pfZlZqWFgtNW5kZjd0SXBKZ0szeTZ5eVFqenVURy02SW03TDU2ZmJKanhnZnFmVFlabVowNjVTZXFVUktzWFN6NllXdUJPMHFmU0xOZ3FlaG9Ec0dYMjBuMEd5YUM0ZEcyTkVJelVPcENEOGY3ZmFSNUo0S2xGUmtKZ1dBWjFYYTkzTDZzNzBnWlM0alVjT3NYcVVn?oc=5",
+"d": 1798716240,
+"to": "L'86% delle runner tra 18 e 24 anni è stata molestata, una su sei ha smesso per paura",
+"so": "",
+"lang": "it",
+"seen": 1798835534
+},
 "fa2af3cdbc19": {
 "id": "fa2af3cdbc19",
 "s": "ilpost",
@@ -43891,6 +43982,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798772541
+},
+"fa45452369bd": {
+"id": "fa45452369bd",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPanpnTTlucDA1eW9Fd1k1N0t6U3JWOFRsa2I0UUViUm5WRkQ1S2RLZW81MnRNc0JCY3F3V1NFRVgzaFhmVWQxWDlOREtqa2lyc3kzUWtNRXA0c3JubXVoU2Z1b3p4RjA4Tm9RNEZ3d1VXZGJnNmloOXV5T2oxSDNOd3hpWk16aHlTSHZwN3BnbXRPUzRTNll4bWFsaUlHZEppYjBaR2c0TTloVEdLVjFtRDZUUk8yWU91aUhfVkw1enkwZ04yb2JqVHhHRU5STEZXWmdObmhDQ1AyOUdxVnfSAeMBQVVfeXFMT1c0bEZZWDFVUmxZYlpfZEZGaUlMUnoxbVB5TDRNbS1MV2YwbU1uOGpwQzZkZTdzWW9RQnNXOXlfRFpPd2xPYmZHczZVd3JIYlp1RXRPMW1tVm94MzJ6VlljeklJbUtXSThYRU9Bcjlsdkg0SWZzanlUNHEyQWFCM0ZyUWxkZE1aclozMTF6R3luUkgzakFDR3dwWGwtRnlHaFJjRHd2WW1Zd1d0b0lJQlVfLVJfYUE2eUhBeGgxWWFEbjZtU2llTG9MeEh2eWQ2cWVsRGo5T08wbzVRMHg3eWg5ZjA?oc=5",
+"d": 1798631820,
+"to": "Le mostre di Capodanno, da Miró all'Arte Povera",
+"so": "",
+"lang": "it",
+"seen": 1798835534
 },
 "fa502ca499fe": {
 "id": "fa502ca499fe",
