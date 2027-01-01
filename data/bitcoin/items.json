@@ -4268,6 +4268,16 @@
 "seen": 1797697954,
 "ac": "macro"
 },
+"3b78dbe22f80": {
+"id": "3b78dbe22f80",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798823619,
+"to": "Where crypto’s biggest predictions went wrong in 2026",
+"so": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+"lang": "en",
+"seen": 1798824736
+},
 "3b8443727911": {
 "id": "3b8443727911",
 "s": "criptovaluta",
@@ -8243,6 +8253,22 @@
 "so": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
 "lang": "en",
 "seen": 1797694351
+},
+"756041099eaa": {
+"id": "756041099eaa",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+"d": 1798824603,
+"to": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+"so": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798824736,
+"ac": "mercato",
+"ev": {
+"d": "2027-01-15",
+"t": "Movimento opzioni Bitcoin",
+"k": "scadenza"
+}
 },
 "75c996e904a5": {
 "id": "75c996e904a5",
@@ -14659,6 +14685,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797802357
+},
+"ca6d9ef3892d": {
+"id": "ca6d9ef3892d",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187",
+"d": 1798823471,
+"to": "How can Bitcoin add new signatures without splitting the chain? SHRINCS and P-521 verification, proved in C and in Rust",
+"so": "Hello, and happy new year to all! The day Bitcoin accepts a new signature, every node will have to give the same answer, on every byte. A single difference, and the chain splits in two. On 30 December, five US agencies asked to move faster away from elliptic curves over prime fields, other than P-384 and P-521 .",
+"lang": "en",
+"seen": 1798824736,
+"ac": "protocollo"
 },
 "ca7960a403e8": {
 "id": "ca7960a403e8",
