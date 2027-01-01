@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 94,
+  "n": 95,
   "ok": true
  },
  "arstechnica": {
@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 55,
+  "n": 53,
   "ok": true
  },
  "filippo": {
