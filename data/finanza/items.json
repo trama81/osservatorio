@@ -3399,6 +3399,17 @@
 "lang": "it",
 "seen": 1798025548
 },
+"4481b0ebc910": {
+"id": "4481b0ebc910",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/scadenze-fiscali-pausa-fine-anno-fisco/1029572/",
+"d": 1798786815,
+"to": "Scadenze fiscali, il Fisco va in vacanza: quanto dura la pausa di fine anno",
+"so": "Adempimenti e comunicazioni si fermano tra Natale e inizio gennaio, ma non è una proroga totale. Ecco cosa si blocca e cosa no.",
+"lang": "it",
+"seen": 1798786957,
+"ac": "fisco"
+},
 "44a578ea122b": {
 "id": "44a578ea122b",
 "s": "consob",
@@ -5141,6 +5152,22 @@
 "k": "scadenza"
 }
 },
+"66baa7205a1a": {
+"id": "66baa7205a1a",
+"s": "mef",
+"u": "http://www.mef.gov.it/focus/carta_acquisti/eventi/2027/Dal-1-gennaio-2027-in-vigore-gli-aggiornamenti-ISTAT-per-gli-importi-di-reddito-e-lindicatore-ISEE/",
+"d": 1798786800,
+"to": "Dal 1° gennaio 2027 in vigore gli aggiornamenti ISTAT per gli importi di reddito e l’indicatore ISEE",
+"so": "",
+"lang": "it",
+"seen": 1798786957,
+"ac": "fisco",
+"ev": {
+"d": "2027-01-01",
+"t": "Entrata in vigore aggiornamenti ISTAT per reddito e ISEE",
+"k": "legge"
+}
+},
 "66bbd323ce81": {
 "id": "66bbd323ce81",
 "s": "quifinanza",
@@ -6468,6 +6495,16 @@
 "lang": "it",
 "seen": 1797841939,
 "ac": "altro"
+},
+"7f24362d7cf9": {
+"id": "7f24362d7cf9",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/trova-lavoro/egnazia-ospitalita-assume-alberghi-come-candidarsi/1029601/",
+"d": 1798786815,
+"to": "Egnazia Ospitalità Italiana assume negli alberghi in tutta Italia: come candidarsi",
+"so": "Egnazia Ospitalità Italiana lancia il Talent Tour 2027: posizioni aperte tra hotel, spa e ristorazione con alloggio, mensa gratis e benefit.",
+"lang": "it",
+"seen": 1798786957
 },
 "7f3b6c43c570": {
 "id": "7f3b6c43c570",
@@ -7866,6 +7903,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797683539
+},
+"96896d05a53b": {
+"id": "96896d05a53b",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/travel-economy/ponti-2027/1029534/",
+"d": 1798786815,
+"to": "Ponti 2027, quanti sono e come sfruttarli al meglio per viaggiare",
+"so": "Nel 2027 non tutte le feste saranno favorevoli, ma pianificando in anticipo è possibile ottenere lunghi ponti con pochi giorni di ferie.",
+"lang": "it",
+"seen": 1798786957
 },
 "977115044638": {
 "id": "977115044638",
@@ -11940,6 +11987,16 @@
 "so": "Forte aumento dei listini per prodotti alimentari",
 "lang": "it",
 "seen": 1798111939
+},
+"e5d86c659a56": {
+"id": "e5d86c659a56",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lifestyle/travel-economy/voli-low-cost-2027/1029547/",
+"d": 1798786815,
+"to": "Voli low cost, 20 milioni di posti in saldo per il 2027: tariffe da 39,99 euro fino al 4 gennaio",
+"so": "Parte la vendita speciale Ryanair per il 2027: consigli per prenotare, costi extra da valutare e novità europee sui diritti aerei.",
+"lang": "it",
+"seen": 1798786957
 },
 "e6000e4f4fc5": {
 "id": "e6000e4f4fc5",
