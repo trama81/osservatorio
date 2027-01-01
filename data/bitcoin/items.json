@@ -4037,6 +4037,16 @@
 "lang": "it",
 "seen": 1798468368
 },
+"3920e0e76580": {
+"id": "3920e0e76580",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/197876/investire-crypto-altcoin-2027-fondamentali-ricavi/",
+"d": 1798809420,
+"to": "Investire sulle crypto altcoin nel 2027: fondamentali e ricavi saranno sempre più importanti",
+"so": "Le altseason in cui salivano quasi tutte le altcoin del mercato crypto sembrano un ricordo. Per il 2027 la sfida è selezionare i progetti capaci di generare valore. L'articolo Investire sulle crypto altcoin nel 2027: fondamentali e ricavi saranno sempre più importanti proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798810364
+},
 "392393d348f4": {
 "id": "392393d348f4",
 "s": "coindesk",
@@ -7187,6 +7197,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798459341
+},
+"662efb357559": {
+"id": "662efb357559",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZ1ZocXBGemMtQXZmaTNoSHdUdFRkZV84a2R4cEtua2tsQUpGWG51YWFNX0ZaaGhIaVhnMTNfclRLT1Y2TktJWW1JTm9GYXZZcUk1M2w5RVo5WGh1VThQWVBaSjBCMWM?oc=5",
+"d": 1798801425,
+"to": "null price today, SMR to USD live price, marketcap and chart",
+"so": "",
+"lang": "en",
+"seen": 1798810364
 },
 "66611bd9136c": {
 "id": "66611bd9136c",
@@ -14779,6 +14799,17 @@
 "seen": 1798572744,
 "ac": "mining"
 },
+"ce4c488bd416": {
+"id": "ce4c488bd416",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181",
+"d": 1798809839,
+"to": "Freeze pre-2011 untouched coins before quantum does it for us",
+"so": "Been thinking about the quantum problem, specifically Satoshi’s coins. Upgrading to quantum-safe addresses works fine for people who are still here. We can move our coins. Satoshi can’t, or won’t. Same goes for all the other early coins that got lost along the way.",
+"lang": "en",
+"seen": 1798810364,
+"ac": "sicurezza"
+},
 "ce634bfb465f": {
 "id": "ce634bfb465f",
 "s": "criptovaluta",
@@ -15808,6 +15839,17 @@
 "lang": "en",
 "seen": 1797687139,
 "ac": "mercato"
+},
+"dc6cdc7df6e1": {
+"id": "dc6cdc7df6e1",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+"d": 1798810226,
+"to": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+"so": "The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798810364,
+"ac": "protocollo"
 },
 "dc804eb1f524": {
 "id": "dc804eb1f524",
@@ -17189,6 +17231,22 @@
 "lang": "en",
 "seen": 1798689764,
 "ac": "sicurezza"
+},
+"ef5222f3d8f7": {
+"id": "ef5222f3d8f7",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/bitcoin-optech-workshop-wallet-support-for-a-cryptography-upgrade/4179",
+"d": 1798808484,
+"to": "Bitcoin Optech Workshop: Wallet Support for a Cryptography Upgrade",
+"so": "Bitcoin Optech will hold a workshop for wallet developers in Nashville on January 26-27 2027. The workshop is for developers working on wallets, hardware signing devices, custody solutions, and the libraries wallets build on.",
+"lang": "en",
+"seen": 1798810364,
+"ac": "protocollo",
+"ev": {
+"d": "2027-01-26",
+"t": "Workshop Bitcoin Optech su aggiornamento crittografico",
+"k": "conferenza"
+}
 },
 "ef6d7b7e27b7": {
 "id": "ef6d7b7e27b7",
