@@ -7525,6 +7525,17 @@
 "lang": "en",
 "seen": 1798671752
 },
+"6b54956fc7e7": {
+"id": "6b54956fc7e7",
+"s": "corenews",
+"u": "https://bitcoincore.org/en/2026/12/29/release-32.2/",
+"d": 1798520400,
+"to": "Bitcoin Core 32.2 released",
+"so": "Bitcoin Core version 32.2 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
+"lang": "en",
+"seen": 1798842735,
+"ac": "protocollo"
+},
 "6b7010fbbde8": {
 "id": "6b7010fbbde8",
 "s": "consob",
@@ -13506,6 +13517,17 @@
 "lang": "en",
 "seen": 1798279338
 },
+"b95d1a7aa093": {
+"id": "b95d1a7aa093",
+"s": "corenews",
+"u": "https://bitcoincore.org/en/2026/12/29/release-30.6/",
+"d": 1798520400,
+"to": "Bitcoin Core 30.6 released",
+"so": "Bitcoin Core version 30.6 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
+"lang": "en",
+"seen": 1798842735,
+"ac": "protocollo"
+},
 "b988450ae807": {
 "id": "b988450ae807",
 "s": "bleeping",
@@ -17138,6 +17160,17 @@
 "lang": "it",
 "seen": 1797593707,
 "ac": "mercato"
+},
+"eb96204c5fa5": {
+"id": "eb96204c5fa5",
+"s": "corenews",
+"u": "https://bitcoincore.org/en/2026/12/29/release-31.4/",
+"d": 1798520400,
+"to": "Bitcoin Core 31.4 released",
+"so": "Bitcoin Core version 31.4 is now available for download . See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the bitcoin IRC chatroom ( IRC , web ) and we’ll do our best to help you.",
+"lang": "en",
+"seen": 1798842735,
+"ac": "protocollo"
 },
 "ebb5be877a62": {
 "id": "ebb5be877a62",
