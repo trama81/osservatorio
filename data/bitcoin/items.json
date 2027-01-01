@@ -74,6 +74,17 @@
 "lang": "en",
 "seen": 1798601560
 },
+"011dc5bb53e5": {
+"id": "011dc5bb53e5",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+"d": 1798821028,
+"to": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+"so": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual dividend payments from its expenses at the current rate. The company ended the week of Dec.",
+"lang": "en",
+"seen": 1798821148,
+"ac": "etf"
+},
 "018dffd95b3e": {
 "id": "018dffd95b3e",
 "s": "decrypt",
@@ -672,6 +683,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797780746
+},
+"0a3050d1d652": {
+"id": "0a3050d1d652",
+"s": "decrypt",
+"u": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+"d": 1798819264,
+"to": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+"so": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+"lang": "en",
+"seen": 1798821148,
+"ac": "sicurezza"
 },
 "0a455d000dbe": {
 "id": "0a455d000dbe",
@@ -13575,6 +13597,16 @@
 "lang": "en",
 "seen": 1797845561
 },
+"bbdf0237dbe8": {
+"id": "bbdf0237dbe8",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlVNN1RfVER2eURHQkZxcFhrNFhDVk56bjIzSnV2dGd5VXppR2xoeTdoeWFJVkljRkVidks1M1lEQVpMM2ZnWnlWWTNOMW9YcUpxRXFqZmduWUE2TW55TXJ1bzlPaXJuOXZleTh4S2FDdXNBYVdWWVU4bEQyelBuLWNpRHJ6RjcycXVHR3hjUlBOYVl1eVN2VmttVk5GNXYtcDN4b0I4ZGNybDQ4eDlWdmljaFNqc0pBb3dMU052S1VDQkxjclR1TGxn?oc=5",
+"d": 1798819996,
+"to": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+"so": "",
+"lang": "en",
+"seen": 1798821148
+},
 "bbe964c39347": {
 "id": "bbe964c39347",
 "s": "cryptoslate",
@@ -18001,6 +18033,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798131739
+},
+"f80fcbd4171a": {
+"id": "f80fcbd4171a",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798820053,
+"to": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+"so": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+"lang": "en",
+"seen": 1798821148,
+"ac": "mining"
 },
 "f8181c25baeb": {
 "id": "f8181c25baeb",

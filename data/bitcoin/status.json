@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 3,
+  "n": 4,
   "ok": true
  },
  "bdk_rel": {
@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 71,
+  "n": 69,
   "ok": true
  },
  "btcmag": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 85,
+  "n": 86,
   "ok": true
  },
  "cointelegraph": {
@@ -56,7 +56,7 @@
  "consob": {
   "down": null,
   "err": null,
-  "n": 9,
+  "n": 8,
   "ok": true
  },
  "core_rel": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 38,
+  "n": 37,
   "ok": true
  },
  "fidelity": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 22,
+  "n": 23,
   "ok": true
  },
  "glassnode": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1798821148,
+  "err": "TimeoutError: The read operation timed out",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,
@@ -182,7 +182,7 @@
  "unchained": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 2,
   "ok": true
  }
 }
