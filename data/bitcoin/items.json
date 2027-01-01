@@ -499,6 +499,16 @@
 "lang": "en",
 "seen": 1797593707
 },
+"0897eed15c39": {
+"id": "0897eed15c39",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+"d": 1798799564,
+"to": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+"so": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.",
+"lang": "en",
+"seen": 1798801334
+},
 "08bfcd3b60b5": {
 "id": "08bfcd3b60b5",
 "s": "theblock",
@@ -18142,6 +18152,16 @@
 "lang": "en",
 "seen": 1797960739,
 "ac": "sicurezza"
+},
+"fcc1b43a90d4": {
+"id": "fcc1b43a90d4",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa1J6b1ZpMUpaMjVMT0lpdWlEYjNJdkctaG9MTmlXTjRsN2Yyd0VLekMtTm4weDRwMnZlU2xHaDlZRkVvV0NKdDV3NE5WVlFyY0FGZTF3ZDBZRUxsWlJES2RUdnpxby1iVHd4R1d2a0pVcDhHc29feU9ESkh2cXlTSVNjQUpOSmQwM1ZZcDdxd2NyNWh1ZGYwOGtLTTJsRzJySlVLSmk5V0J4WjNDdkNIbg?oc=5",
+"d": 1798800097,
+"to": "Sykka Launches Virtual Card for Direct Stablecoin Spending",
+"so": "",
+"lang": "en",
+"seen": 1798801334
 },
 "fcc1be096c03": {
 "id": "fcc1be096c03",
