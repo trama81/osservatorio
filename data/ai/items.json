@@ -8587,6 +8587,17 @@
 "lang": "it",
 "seen": 1798144342
 },
+"32cc0a7aa8e2": {
+"id": "32cc0a7aa8e2",
+"s": "hackernews",
+"u": "https://github.com/openai/codex/issues/71902",
+"d": 1798788070,
+"to": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+"so": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 398 Comments: 90",
+"lang": "en",
+"seen": 1798803136,
+"ac": "sicurezza"
+},
 "32d085039316": {
 "id": "32d085039316",
 "s": "guardian",
@@ -15738,6 +15749,17 @@
 "seen": 1797948150,
 "ac": "policy"
 },
+"5eaf4929caa6": {
+"id": "5eaf4929caa6",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWGl0bzRZeUpfUHBaaWVpdjB2dmNxczU4NlU1cW5vRWJkWVE0alpmR3liZXFwZnMtNTRLNTdPTUNaUFJrUDlmMnJoTnBqOW1CVzhDamdGWS1xZHdtRlhBNnQ5LXZ6a2ZvcmdnckRJT2NJZw?oc=5",
+"d": 1798802511,
+"to": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast",
+"so": "",
+"lang": "en",
+"seen": 1798803136,
+"ac": "societa"
+},
 "5ed14987e24a": {
 "id": "5ed14987e24a",
 "s": "simonw",
@@ -17306,6 +17328,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "policy"
+},
+"6939fbf933d1": {
+"id": "6939fbf933d1",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYWdFc0swSHItbEo4WEdVSGY4TFlPV2xtOTZ5emNGdGZpZWt5MFRFZVU0aTJXMUswNXExOWxoSGp5alJkNm9LLWtwQUlNZDQ2RGFrbDRYaWdlMWNjbHlsdllBX3ZhQVRqSnJIT0g2RmRpWUtxSndCZWlhRFEzVGxIN1VTc0JxeUR0MElTUk1kN2szZUVrOG1pemFOTmY3dmVJVEtGbnhtNW11MGF4VEpTRzd2TE5hYWdCd1huWmdDcmxWUWdWdFVMT28yN3p2NWJzbnVIb0lmelBGdDhTLW1Gb3BOTTlsc2t3dmR30gHwAUFVX3lxTFB6bmpJRzNtRUVWclZLMTdrNm1kSS1ncFl6M0NnZlFQUmthT2JFUE9hMGJzc1NsUlB5a3RxeHNNNHBWNlJaY0MwOFB5bUtPeHVRTU1Zc20xRnFxZU9rWnBvMUR4SDZxblNOYllUUjhJQW9aNll5X2UwVkdvbkRMUmlEeGgwRXlFTDdPMmtzaHVmLVFBajE3cFVBS2dsR0xuVUxjaE9TMDBOeEVzSFBhaGVJajhjWVlHanY3VGVUOE4zYnBUVTFQTlhqWHVQR3hfV3JLRjFBY1hUck9pZjZ4NEREU0RWa2cwbS1tdUhxcUxjSg?oc=5",
+"d": 1798627740,
+"to": "Lascia Firenze a 24 anni e apre una norcineria a Castelluccio di Norcia",
+"so": "",
+"lang": "it",
+"seen": 1798803136
 },
 "693eec977b19": {
 "id": "693eec977b19",
@@ -30791,6 +30823,16 @@
 "lang": "en",
 "seen": 1798081354
 },
+"bb29bdc2f1e9": {
+"id": "bb29bdc2f1e9",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjFCN3E4NThrQURoZnBoMFlyMDNsRTRndDhyQnlmZU1wbDg4SEh6dnU0c0RNOWtJNThGamxOd0JjTXVpRHM2emNEcFZsS2dxT2E2NkJQQUZYU2V2VEx1dDROSlMzMVVEOEVzckpaWU0yRVpmQ1o1azBTNXBkYkNfdWFZTjU?oc=5",
+"d": 1798792497,
+"to": "Le soluzioni del quiz di Portici",
+"so": "",
+"lang": "it",
+"seen": 1798803136
+},
 "bb32aec20a7e": {
 "id": "bb32aec20a7e",
 "s": "mitnews",
@@ -35832,6 +35874,16 @@
 "lang": "en",
 "seen": 1798455753,
 "ac": "societa"
+},
+"d891baa71e2b": {
+"id": "d891baa71e2b",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdm1QdDZSMVZlbGh5bFljOWt0cjF2Y1RubU0yUDYwSElSOUpzNEVyUEpuYWpUdTlLQ1lTemJoNmZaVlJXV0xNS2xsQXk2ZXFoMTFrYTdXN1g3OWxCcXRlS0d2X05DTW9PMS1ucGlWWnUtbUc1b0JxOTJOdTVrLTVCYjVVVko3MXVScU5RMWQzTTZwRW50SURHREwzN2wyeVBRM0lKeUo1Y2pvMDBHMGhRdVdhMVRheGYtYmwtamlRYUpSMm55cVlkSEUzb0EtSlBLMk1GVXF6VUZyeF92aEFudVpUU0U3NHZhR3M4Tkp2T1Jvbk5GNnRyOUYwa2MyajVFbW9icmFncHdZOC0zNDJBb25HZDdib0ZM0gGeAkFVX3lxTFBmTVh1MXh4bFVuU3hJck5MdllNQnEzUzZPSE44N082NHVZdDlpU0NaRWJwNUh1elNDTGdnUE5OM09reldDREVhcDZfU3NQYjNtYmlnNUpGNDdQdUQ2aDBFX0VaZVRlaHkxcDZJOENjTkxNTE5OY1NJQS1QRXBvVHZ5OHdsOHRlTnRpbkN3QWxTRTExQXMxX0NBQWRSdjFBaGZiT3ZkRDZJRW9xQXc0M0ZmYWpnQTFzY2Y4M3JJR2FCcTNnLXZtV2Z3Y2NPakFqY1ZSMjl4dElibzhlTDRseDgydDNsbXRXZE9CajJmWFF1SGhUQTNLRk5xcDVOOHB2MDZQMTdfTGhIOUFOWHloS0RvOE9TYXp5ck1LR1poVVE?oc=5",
+"d": 1798801680,
+"to": "Proietti, si facciano scelte per contrastare le cause dei conflitti e della violenza",
+"so": "",
+"lang": "it",
+"seen": 1798803136
 },
 "d89370542539": {
 "id": "d89370542539",
@@ -41215,6 +41267,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798704142
+},
+"f9d5b5307254": {
+"id": "f9d5b5307254",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWDVHRnJqd05sS3A4NDg3RVE3ZjFTV3BrMnJNOXFjaDUyVGxzUEpNeERKQXFncHk2ZDliel85OXhVenE4N2kyOHFtTGlVRUdPOGtMSU93bzZWSGJHdHoxQ2dVY3JYWkpCYzBOOG5jcENNQVFtYi1Qdmp1R1BjRFdvalFKWGZPTHlGa1hlcV9SWnZHT0ozVTRWZHIxMS1DY2FwWktTaVpNWHJzZ0FhLVlzT3BPZ0tSMUdKNjFmamQ3QnhTbzgtVDZKSFVxaS12Y2E3MW9YNkJ5Slh4TDJiSmdQel85VVc5SkRrUExCNS1qUdIB9AFBVV95cUxOLTFySTZsd1FmQWtZTHRsMGgtRmVjQkJrMGtZUUlMT3dDdzZsUTJMUE1oLWRjck1wRGgyNVVYb0ZmaU4yUV9ZNWJlZjNyN3k4eklSVk9JMGpRU0RUX05RZlJFXzNWdk5vZTQtLTloUzdPdlFRZ2dRZ2tLcm5TenRDdzN1bmRrSGN6cDQ2VUdxVHhXWHJJVmJYWko1T1lUMVByZFVPU09LLTlzdmRzcXV4NXgyeU1tU0U4X2xXeHZQYXdkVXpUOHllem1XZlJzZkI1ZEhzeUotRDNzYTJXM0lXblZ1VnlGcWZKLWZrd0d2bF96SlBD?oc=5",
+"d": 1798801680,
+"to": "Todde, 'i giovani devono poter vivere e lavorare nella nostra Sardegna'",
+"so": "",
+"lang": "it",
+"seen": 1798803136
 },
 "f9efcf9581ab": {
 "id": "f9efcf9581ab",
