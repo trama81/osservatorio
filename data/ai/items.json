@@ -4127,6 +4127,16 @@
 "seen": 1798702367,
 "ac": "strumenti"
 },
+"194a1846cd6a": {
+"id": "194a1846cd6a",
+"s": "hackernews",
+"u": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+"d": 1798760718,
+"to": "What do people do all day?",
+"so": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 298 Comments: 264",
+"lang": "en",
+"seen": 1798783354
+},
 "197efc3dafff": {
 "id": "197efc3dafff",
 "s": "politico",
@@ -8759,6 +8769,16 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"34d0cf16c75c": {
+"id": "34d0cf16c75c",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oLVhzQlRETGJJemVuVmh0ajkxUmpFV0E4eWktTE5UX0czcGdLekNRc1luZGNETllPb19xZmNaWXljWEF6bHNZaWEtc0ZabmozV3daYlFKZ3NpTFotdUp4Z2pBZw?oc=5",
+"d": 1798444800,
+"to": "All’ex prima ministra Sheikh Hasina è stato impedito di rientrare in Bangladesh",
+"so": "",
+"lang": "it",
+"seen": 1798783354
 },
 "34dbdc397bf8": {
 "id": "34dbdc397bf8",
@@ -17783,6 +17803,16 @@
 "lang": "it",
 "seen": 1798740143
 },
+"6cf04879ebea": {
+"id": "6cf04879ebea",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hdUZsakJyNU5FLTdPU0IyN3otX0VNLUw4X2ZfRENhMGhRMWZFYnFaTll3RDF1Q3dpTXF6WEJjWHd6dXBSSWxHRXl4a1l6QjI1QXdTb3BWYkNUX2EyNEVYXzZQUWFtWTMxUHozbXU1bDhuaXlYMzdlejZydw?oc=5",
+"d": 1798363828,
+"to": "Alle presidenziali in Serbia gli studenti possono vincere di nuovo",
+"so": "",
+"lang": "it",
+"seen": 1798783354
+},
 "6cf66d6a4ae6": {
 "id": "6cf66d6a4ae6",
 "s": "epoch",
@@ -22687,6 +22717,17 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"8c7d81125f5f": {
+"id": "8c7d81125f5f",
+"s": "guardian",
+"u": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+"d": 1798783211,
+"to": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+"so": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said.",
+"lang": "en",
+"seen": 1798783354,
+"ac": "business"
+},
 "8c7e53a88b51": {
 "id": "8c7e53a88b51",
 "s": "hackernews",
@@ -25535,6 +25576,16 @@
 "lang": "en",
 "seen": 1798570941,
 "ac": "societa"
+},
+"9e7b74f254d4": {
+"id": "9e7b74f254d4",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10eGhHTWZyVlEtcG1VMm00WEkwVzdqaS0tZkFONzFTRXQzMzhEeWt0RWpGd1hWcE0wWkRCaFV5MjJoem9CSU9mSHU4d19DVnhtWXhwRWhGVUpqVjBTZFFrQWd3dw?oc=5",
+"d": 1798776309,
+"to": "Un’altra memorabile vittoria di Luciano Darderi agli Internazionali di tennis",
+"so": "",
+"lang": "it",
+"seen": 1798783354
 },
 "9ec296e2a85b": {
 "id": "9ec296e2a85b",
@@ -29793,6 +29844,16 @@
 "seen": 1797598342,
 "ac": "robotica"
 },
+"b876b98806da": {
+"id": "b876b98806da",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XZTlBNW4zUnNtN0ZTRm9OVkJTVUE0WGJnWUZIWkRzVllocWUyNi1uVHZOZTdJUU5sNktneUlOakFXQ1BpVnVpdlRxRDFJYUNDeUkzSFBteUdqTk1WV2J3U0dOOTlHM1Jmd2lpVVppV25PVllDZHlj?oc=5",
+"d": 1798408128,
+"to": "Il cibo tipico coreano va forte ovunque, non in Corea",
+"so": "",
+"lang": "it",
+"seen": 1798783354
+},
 "b885ecc8253a": {
 "id": "b885ecc8253a",
 "s": "ansa_tech",
@@ -29970,6 +30031,16 @@
 "lang": "en",
 "seen": 1798642940,
 "ac": "sicurezza"
+},
+"b97175806c26": {
+"id": "b97175806c26",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcklMZEVkQUU1RDFhbTROU1cxT21fdlU4RktNLVJteFVZa0xrTk9wdFRKSDBUSmhBUzhVMVlJVXlSRkl1bF8wT0dQajVXT1ZVSVJWV1JMTkNsWV8taXFvR1ktWkp3cUUwNDd3M0VxQURrMmp4ckJ3UlAteVMxY21ZRw?oc=5",
+"d": 1798363827,
+"to": "Palermo e Modena, poi tutte le altre",
+"so": "",
+"lang": "it",
+"seen": 1798783354
 },
 "b99298139085": {
 "id": "b99298139085",
@@ -32428,6 +32499,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797975146
+},
+"c7e91fd949fa": {
+"id": "c7e91fd949fa",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlX09iU096a0YtVzlpUGVFdnA2SWpXOG1hS1V1UndiTEJHMGNtMDZvQWFHa3NKMHdSOFZLR3NmNllxUkFPMTdiN01mcVpZeDN0Y25vT3JXbDU4b0xXQzlsSGh2aG5RNmwxR2k4WmlfRWU?oc=5",
+"d": 1798572735,
+"to": "Come si vive a Cuba",
+"so": "",
+"lang": "it",
+"seen": 1798783354
 },
 "c7eee5e78d16": {
 "id": "c7eee5e78d16",
@@ -35168,6 +35249,16 @@
 "lang": "it",
 "seen": 1798531354
 },
+"d88eddc21cb3": {
+"id": "d88eddc21cb3",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1FkQU15bFpOc3BMMF82NFQzR0tDTzRKRmhjenhIZHVMTEJJME41d3U1Qi1FYVpmNE9TY0V6R21sOFJqQ19acjNrZUQ5elNSS0tFNFZvSW1KcFJGTDdWVmlhd2RRLUZKeWVweE5tOTYwMlVnUnM3blptZlc0WTBLd2c2Qldvc3c4T3M5dUdYVFZ3NFU?oc=5",
+"d": 1798732841,
+"to": "I soldati nelle città italiane diventeranno 10mila",
+"so": "",
+"lang": "it",
+"seen": 1798783354
+},
 "d88f6e65151f": {
 "id": "d88f6e65151f",
 "s": "axios",
@@ -35658,6 +35749,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "ricerca"
+},
+"db9262a231c5": {
+"id": "db9262a231c5",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmY4WjZkcE4tNGg2NUdwemtkc0dHa0dRWDJiR1BRTzBpWDFuNnJZQnpiSW1qTWNxcXVjdGFvTzVWREhEbnl5UF9lLWJEOEdCWnhWcTZpZUhGQ0NTRE1MSm5INGcyRWU5anlsVTB5Mkg5eVJmNXk1U0Jyd0Q0LUVEX245bw?oc=5",
+"d": 1798272000,
+"to": "Insource Services",
+"so": "",
+"lang": "en",
+"seen": 1798783354,
+"ac": "prodotti"
 },
 "db9575a74398": {
 "id": "db9575a74398",

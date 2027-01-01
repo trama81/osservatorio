@@ -4475,6 +4475,16 @@
 "lang": "it",
 "seen": 1797951739
 },
+"588329e3f4b6": {
+"id": "588329e3f4b6",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/cedolare-secca-negozi-citta-10-percento/1029753/",
+"d": 1798783225,
+"to": "Cedolare secca al 10% sugli affitti dei negozi, le 15 città dove si paga meno",
+"so": "Cedolare secca sugli affitti dei negozi nel 2027, le 15 città in cui si paga il 10% anziché il 21%, i requisiti e i calcoli per sei canoni mensili",
+"lang": "it",
+"seen": 1798783354
+},
 "5892037591b6": {
 "id": "5892037591b6",
 "s": "inps",
@@ -5491,6 +5501,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798297343
+},
+"6ea90d15c3a8": {
+"id": "6ea90d15c3a8",
+"s": "quifinanza",
+"u": "https://quifinanza.it/fisco-tasse/fringe-benefit-2027-2000-euro-under-31/1029428/",
+"d": 1798783237,
+"to": "Fringe benefit 2027, fino a 2.000 euro esentasse anche per chi ha 30 anni",
+"so": "Fringe benefit 2027, sale a 2.000 euro la soglia esentasse per gli under 31. Le spese ammesse, i requisiti e cosa succede se si supera il limite",
+"lang": "it",
+"seen": 1798783354
 },
 "6eb8bacaf61c": {
 "id": "6eb8bacaf61c",
@@ -10803,6 +10823,22 @@
 "so": "Proseguono gli acquisti su Saipem, Technoprobe, Eni e Stellantis",
 "lang": "it",
 "seen": 1798543942
+},
+"cf3b4dd32b87": {
+"id": "cf3b4dd32b87",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/url-banche-blocco-bancomat-bonifici-carte-gennaio/1029821/",
+"d": 1798783249,
+"to": "Banche ferme per 85 ore, cosa succede a bancomat, bonifici e pagamenti con carta",
+"so": "Home banking sospeso fino al 4 gennaio 2027. Cosa succede a bonifici, prelievi, pagamenti con carta, acquisti online e addebiti automatici",
+"lang": "it",
+"seen": 1798783354,
+"ac": "banche",
+"ev": {
+"d": "2027-01-04",
+"t": "Ripresa servizi home banking e pagamenti",
+"k": "scadenza"
+}
 },
 "cf3c1a79e9a0": {
 "id": "cf3c1a79e9a0",
