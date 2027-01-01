@@ -6089,6 +6089,17 @@
 "seen": 1797933740,
 "ac": "etf"
 },
+"5652ba81e233": {
+"id": "5652ba81e233",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171",
+"d": 1798763593,
+"to": "Silent Payments v1: surviving a secp256k1 break",
+"so": "Silent payment addresses publish the receiver’s public keys. If secp256k1 ever breaks, anyone holding a v0 address can find every payment made to it and spend the coins. Moving to P2MR alone does not help, because the keys are in the address, not just on chain. I have drafted a version 1 that survives this.",
+"lang": "en",
+"seen": 1798765350,
+"ac": "protocollo"
+},
 "56a8f2972969": {
 "id": "56a8f2972969",
 "s": "consob",
@@ -9434,6 +9445,17 @@
 "so": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device.",
 "lang": "en",
 "seen": 1797595023
+},
+"85fde070c19e": {
+"id": "85fde070c19e",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+"d": 1798764620,
+"to": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+"so": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798765350,
+"ac": "macro"
 },
 "860235fad811": {
 "id": "860235fad811",
