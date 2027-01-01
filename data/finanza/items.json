@@ -3844,6 +3844,16 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"4c1cfb0c6b4d": {
+"id": "4c1cfb0c6b4d",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html",
+"d": 1798792306,
+"to": "Confcom, 16 milioni di famiglie a caccia di saldi, budget 137 euro",
+"so": "'Attenzione al prezzo e al capo'. Felloni, spesa stabile",
+"lang": "it",
+"seen": 1798794135
+},
 "4c4a2f8b56d2": {
 "id": "4c4a2f8b56d2",
 "s": "ilpost_economia",
@@ -10286,17 +10296,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798561943
-},
-"c4b83845f5f4": {
-"id": "c4b83845f5f4",
-"s": "ecb",
-"u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-"d": 1796202000,
-"to": "ECB publishes new digital euro progress report",
-"so": "",
-"lang": "en",
-"seen": 1797681748,
-"ac": "banche"
 },
 "c4c792783379": {
 "id": "c4c792783379",
