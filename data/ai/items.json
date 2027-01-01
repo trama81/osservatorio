@@ -7759,6 +7759,16 @@
 "lang": "en",
 "seen": 1798664540
 },
+"2eeaa0002e75": {
+"id": "2eeaa0002e75",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmp0OXMwVFRWb3RITE44LXdLcDZndEtYeHItUUU2NjFYdm1OS2I4SzA0T3VzeU1NRFJHX2piSlM0R2I1MU9ROVhZT0xWQmx4dHMzaEMwTVIwZWJjUncxUnpKSDczcnRyZkJCRE40cjhTdUZ3WDZyQUlFTFB3R3Bvd2Z4cnM5bmNhWE1FTkVxb1Z1V2o0?oc=5",
+"d": 1798772400,
+"to": "20 years on, what has the EU done for Bulgaria and Romania?",
+"so": "",
+"lang": "en",
+"seen": 1798772541
+},
 "2eed8e71808d": {
 "id": "2eed8e71808d",
 "s": "politico",
@@ -8698,6 +8708,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798477368
+},
+"3516160c2801": {
+"id": "3516160c2801",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44a2l6OGJYSWNfRExDcXpRRXFzU0RPdjVjcGhSYnduNFNIX3VDZWlESzBfb0tSOHVsOUVIQTFoSFFIU040b25DRmVlVWZUYUFKYTlBLW82RUFjMW1Md1FuTzJIcw?oc=5",
+"d": 1798761099,
+"to": "Infantino ha chiesto scusa per il contestato piano di privatizzare la FIFA",
+"so": "",
+"lang": "it",
+"seen": 1798772541
 },
 "3517f505ad97": {
 "id": "3517f505ad97",
@@ -12557,6 +12577,16 @@
 "seen": 1797598342,
 "ac": "strumenti"
 },
+"4c6ab9431c9c": {
+"id": "4c6ab9431c9c",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51139671",
+"d": 1798756382,
+"to": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+"so": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.",
+"lang": "en",
+"seen": 1798772541
+},
 "4c7c0047c8ef": {
 "id": "4c7c0047c8ef",
 "s": "ansa_tech",
@@ -13494,6 +13524,16 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"5203f56431dc": {
+"id": "5203f56431dc",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56TTZvLVdWOVdRN1AzQ2lfd1RjRWRjbHpBUUp4R0txNno2V0VTamo1aGdqWFpLN0JxdjF2S01HQWsxVGRMT256YTVxUWRENTlmX3ZpbWE2SDJnMDNSUDBLY1ZTUQ?oc=5",
+"d": 1798751670,
+"to": "E quindi cosa faranno i 500 soldati in più a Milano?",
+"so": "",
+"lang": "it",
+"seen": 1798772541
+},
 "522784e822cb": {
 "id": "522784e822cb",
 "s": "hackernews",
@@ -14321,6 +14361,16 @@
 "lang": "en",
 "seen": 1798551145,
 "ac": "ricerca"
+},
+"57decbd44692": {
+"id": "57decbd44692",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT3VTSW12c2wzS0N2cXkzN2VaRDNXS053WWZGa1ZSckVoSWxjMGRJVDB1VUJhS2J4SjBZb3lmUnItVUhSVlVWVEExd0RPal9QY1lIUWNXX0tzcHhvRzBKQlIxN001WUxpS2UtTEV3WFVtalVUQ3M5MXpKWFFDQWZyTjVSaFIzT2RWYWpwNkk5V3B5UktHUGlNdDNYdFk2d2tMVmU3Qm9nTHRuck5lWkgw?oc=5",
+"d": 1798535395,
+"to": "Che anno, per lo sport italiano",
+"so": "",
+"lang": "it",
+"seen": 1798772541
 },
 "57e54e8d24de": {
 "id": "57e54e8d24de",
@@ -16337,6 +16387,16 @@
 "seen": 1798587140,
 "ac": "altro"
 },
+"64f37fa49a68": {
+"id": "64f37fa49a68",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ0w5THQwQ2hmMWpOTFJKclFZTXJyVWFHNTlPMk9zdGJtaDZhU0t0eXNkcmxTMkFpRENEc2Jma1ZGVjhLZVM0d25fWC10clpnLVBLUEpYbnVIRTRjenlzbHp5Z01jMXNjelRidmc5RlloTmU2RFMtMDNMNWFyNDJnNGVJcG14SVUtTGZ5UE5xck5VNS0wczJqb3dGQUwxdVJTQVF0Zm8yZElqekN2NzFXaHFnQlZBTHdkbmVPR0hpckZrNElUMGVUWDMwdm1hVjI5cW1na2JYWHdmLTdHYWwyeFViTGJRTGV3RnpIbWpZNDF4TUlpM241RzlwQdIBgAJBVV95cUxPcXlnWVN6VVJUd0daOVNSOWg1Qk02RnViSWY0VGlyWFd4VnhfVHdxZHJrVnJER0pqZ0RJRi0zV2djQlVnVDdheEE2TXBEVEdhTVduNTFsTHNmZlI2Z0NONS1uTWR2QkNfQ1VsNHQtS0puR2k3Y2hhd3lXUDB2X1BhUmhlWi1VMVk0WTdQeWxacmxBRzFXdFFxUGRud2M4UW9XS2taX2N3d3dSWHMyZWdTcm84Q3I5ckdBUzF6RXBxZm5GOHdadThqV3hHY05OWmxfbVJsYS1lZm52bmJWTVNEZGQyRGVldjlKZHhOdmlTbDd3X0YxMzQyeUl4T09fbXZm?oc=5",
+"d": 1798615200,
+"to": "A Saipem contratto offshore in Africa subsahariana da 3 miliardi dollari",
+"so": "",
+"lang": "it",
+"seen": 1798772541
+},
 "64fc86aa0b3c": {
 "id": "64fc86aa0b3c",
 "s": "ansa_tech",
@@ -17019,6 +17079,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797845561
+},
+"6a0358670889": {
+"id": "6a0358670889",
+"s": "guardian",
+"u": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
+"d": 1798772407,
+"to": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+"so": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Today in Focus episodes will resume on Monday 4 January",
+"lang": "en",
+"seen": 1798772541,
+"ac": "societa"
 },
 "6a141d8e89b5": {
 "id": "6a141d8e89b5",
@@ -25469,6 +25540,16 @@
 "lang": "en",
 "seen": 1797605239,
 "ac": "business"
+},
+"9fac4e509c96": {
+"id": "9fac4e509c96",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ25KcWpnd0ZUS3BxelI0WmZpemVKQXJMOUJibXNFbTB0SU5oMmh1dWloWGNvLVlpb0tRbmRTQzdEVC00SG43TkxOckxiMVhWUk1SNTF6eURBd3BWQTcwcGI3VUx2bUtmMEFFQlFfaWhMaWIybk5mM2E0WVA2NHYtSVBxbGstREFic0ItdjNsVW1GcTJPSmlkY1VrMEtFMVlVQUNv?oc=5",
+"d": 1798206956,
+"to": "L’Emilia-Romagna vuole rendere più facile fare i genitori",
+"so": "",
+"lang": "it",
+"seen": 1798772541
 },
 "9fcadfbba58d": {
 "id": "9fcadfbba58d",
@@ -40150,6 +40231,16 @@
 "t": "Rilascio Keepace.ai 1.5",
 "k": "rilascio"
 }
+},
+"fa34efd82c27": {
+"id": "fa34efd82c27",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEpORTlfcENfdVR2X0lJQVd5YlY5dnNWcGlsZUZETnNsaUJSQy1Cc0VyTE1NR2JwMXp5OEhLT29tV3NjOEFYY095Z2xoUGZRWFZQS0lGTHdDRldzanpIMmd0TV9qd2hEbXZtRlhTcnVtZFVQYlpEdXg1MVpQNmdXb3JDbEc3SklkV3k0dmtYWFZpZw?oc=5",
+"d": 1798304340,
+"to": "La Sicilia sulle piccole “mance” a comuni e parrocchie fa le cose in grande",
+"so": "",
+"lang": "it",
+"seen": 1798772541
 },
 "fa502ca499fe": {
 "id": "fa502ca499fe",
