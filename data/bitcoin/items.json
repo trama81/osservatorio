@@ -9872,6 +9872,16 @@
 "seen": 1797598342,
 "ac": "mercato"
 },
+"8b38d9f6c310": {
+"id": "8b38d9f6c310",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+"d": 1798782433,
+"to": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+"so": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.",
+"lang": "en",
+"seen": 1798785139
+},
 "8b3f396cd332": {
 "id": "8b3f396cd332",
 "s": "criptovaluta",
@@ -14809,6 +14819,17 @@
 "so": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
 "lang": "en",
 "seen": 1798117341
+},
+"cfd95e943e14": {
+"id": "cfd95e943e14",
+"s": "unchained",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZlhIaTJYdl9GVVVVUEJCWG5IZkJHSExKbmY1SlZmR3h0ZlFxeXEzZGtKVHhjNDlITFR1LTN3LTB5cW9rWHYzZjFpVEZCUUhaUkl2VktyWkVpVDR0eTZ3ZzdaU3dOVTJDbEtLczh6OWozeHRiTHc?oc=5",
+"d": 1797462802,
+"to": "Is bitcoin threatened by the age of AI?",
+"so": "",
+"lang": "en",
+"seen": 1798785139,
+"ac": "sicurezza"
 },
 "d0580c09bed8": {
 "id": "d0580c09bed8",
