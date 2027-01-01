@@ -6326,6 +6326,16 @@
 "lang": "it",
 "seen": 1797780746
 },
+"256ed2e030fd": {
+"id": "256ed2e030fd",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRlVWdzZBcjNmbXgydjFINFhxOEhjeERNWC1oSWRLUU1MMzN5aV9OTnR6Q2lYN0NhMlE3WlAxamVTT1J5ZERHV2NkNFZURDJ3V2lGcXRwajBUd3MzLTJLdFhnWnFPNk1OSVFzU2pfOWtJakRqR1NHUjRFQUh0ZWdiSU1scmJiTlBSSk9WQ18zTDRwek5WX19UZVBuYnoyM1VrV1lSZlE4TG1BQnE0UWZRU2p0Vkt1MzM3SmFqaF9Jb0FwUnB6TktWZXd6V0Qyb05tU2drNXFjWWJnazUzNjlTcmRiM0hjRVQyOWNnTtIB8gFBVV95cUxONXB2VC1BRWdKcHR1UUtrQ0FnRjJESDlGR3RmNWVyVzljZnpXSmhtNVVpLW9IcWIxM0tPbURmcUVJczdHcGZ1cGxwN3JzTXItWGdxZ0RTbm8tN2FxRnN4bFd0SVRIcV9CN3BjWGRNXzJZVU5VOEJDZGYycVNEdy1taTR5OGpHSlJwTkZLRWxMaXNaOFZua2ExUFFXY0xfTWthaDd5aERReWtyMzV2Mkxhd3BfRjUyeFZXcF9CZzBkYTQ2SjlUek8ySG9qRDJDR1VmbUQ0Rnota3ByY1Iza3NxZ0NISk1TVG9RN19EVkZyR1dmQQ?oc=5",
+"d": 1798640880,
+"to": "De Meo, affermazioni su clienti e team fuori luogo, me ne scuso",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "25955f319181": {
 "id": "25955f319181",
 "s": "techcrunch",
@@ -7081,16 +7091,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798479143
-},
-"29a31f46dd26": {
-"id": "29a31f46dd26",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEQ0VwSjBFcnRzOXJRa3VjOHNzQ2hNcHlNV3lpWEtQTll4ZHRxcnFHNHNTM2drSmJBQjBIVFRwOGstbnRYX1U5LU4zQW55VFJwRE04R3M4REdHYmdNZkY4YkptVWh6ajlrS0l0SmFDQVdNa2xDWHc?oc=5",
-"d": 1796198400,
-"to": "China Unicom Hohhot",
-"so": "",
-"lang": "en",
-"seen": 1797836558
 },
 "29a6b13e2c00": {
 "id": "29a6b13e2c00",
@@ -9071,17 +9071,6 @@
 "lang": "it",
 "seen": 1798090343
 },
-"36b92f5bd8c6": {
-"id": "36b92f5bd8c6",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vQ090N3NTV0t6MlhBMFh6WTU1c25TcWhJUGU1Y09zeUIweElTSFkxMjlrYzRBT2VHWW5CMENkbnRNUjdsZzZBT1hPTG4yV09SWU9XX2dyODNlR1k?oc=5",
-"d": 1796198400,
-"to": "RoboDojo-Sim (LLM + harness) – Benchmark review",
-"so": "",
-"lang": "en",
-"seen": 1797676337,
-"ac": "evaluation"
-},
 "36e5ab0a4b2b": {
 "id": "36e5ab0a4b2b",
 "s": "anthropic",
@@ -10088,6 +10077,16 @@
 "seen": 1798113738,
 "ac": "societa"
 },
+"3d190c39fd77": {
+"id": "3d190c39fd77",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0R2o4MkljYmo0N1lBQmdWb3BGek45bHlRVTdJV0tUS2R1N1pHSXFpTkhVOUsxNTAyeExuQ3hDUVY5bEphb3JSWmthVFItRU04cUJucmZMS0VDZ29tbGhra1lsMA?oc=5",
+"d": 1798358400,
+"to": "Senza di te",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "3d2199d80106": {
 "id": "3d2199d80106",
 "s": "hackernews",
@@ -10598,16 +10597,6 @@
 "so": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 564 Comments: 298",
 "lang": "en",
 "seen": 1797978740
-},
-"40279227bc71": {
-"id": "40279227bc71",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54R2R0Y185T1Y5cEJtXzdBUmlHMU5oMTNvdjBoemhnZmVydkVkR1o1V2E1YzRVclNxZVJpOURYb3pmUDczUHdDdmNheHNrSFlvNjEyZWZWencwTjJNaUJwQmNqd1JVMkhaVEhrN3o1NDBEWTV3Znc?oc=5",
-"d": 1796198400,
-"to": "Google Cedar Rapids | AI data centers",
-"so": "",
-"lang": "en",
-"seen": 1797605239
 },
 "40449e30a4d7": {
 "id": "40449e30a4d7",
@@ -13248,6 +13237,16 @@
 "seen": 1798551145,
 "ac": "robotica"
 },
+"4f6a868688a9": {
+"id": "4f6a868688a9",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeG5aU0t4MHYyRDh0Wk9rR3hoOEk2LURaMVJFR3hGc05NRU5mMlVzTVhFSy1mWWdQVUR0NVNqeHJXaXNpbzczNVN2VjJtZ3NyVk0wMVBNRlFYdTcydHdaWjNPU0pCZUoxalVkcmREZGlSdW9mWW40cWlpTkNfemhtNW5WQm1SSzFfWUF6TE5HemlIdWVseEFFOFpWcFRHSjBPOWdvT2Y2Zm05emxieE1LRjBEbk1lQlYtZ2JhVUpNeW1HX1Jkblp3WHZaUzZuUzI0dFpXWDEwOEEzd0RwMjliYVo2bURJbElCNGtCVnVaVTAwaXdyWU5zZVhOQmtWdw?oc=5",
+"d": 1798628940,
+"to": "Filca Cisl Puglia, 'verso la proroga della cigs per i lavoratori Natuzzi'",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "4f7e52462092": {
 "id": "4f7e52462092",
 "s": "anthropic",
@@ -14636,6 +14635,16 @@
 "lang": "it",
 "seen": 1798144342
 },
+"58a09f0c66ad": {
+"id": "58a09f0c66ad",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnhaWHlYX0VwdzJJQ1F3b1pCd19VWFkwQ2VjZXYyM25SejhBQjMyeE56LXhEeUE5V3lPZzJMbHRiUWxJZUduM1RYckgzUUV0b3BJeE5tWUF4RV9fMk4tYW9aR2tGMF8wMFNEX2N1X0c2UnZuRDhKMmVtSVNYVUxCYXYxZms5T1BnN3ZGeTRLUDk2OTY4bDVxNVNUa1Z5V3VDT2l3MjN3YmVoTUZUejFuSG9Ncw?oc=5",
+"d": 1798428708,
+"to": "가시성: 측정할 수 있는 것 · 확신을 가지고 Claude Enterprise 배포하기: 롤아웃을 형성하는 다섯 가지 결정",
+"so": "",
+"lang": "en",
+"seen": 1798790538
+},
 "58b934a41ffd": {
 "id": "58b934a41ffd",
 "s": "hfblog",
@@ -15316,16 +15325,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798381941
-},
-"5c60026ed889": {
-"id": "5c60026ed889",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEtfeWRXV0tlOWlVY1J5WXI3WTQ4RHctTzB5ckRMc0FiMndSOVJkay1Lc3JnT2lvNlY0WEQ0WnR2bER5UGh0RVpFY284SldvT3k1cUZoODNwaTFrcy1henRGemtRa3Bna3d2ZXp1T1ZQd0FTSVpJTGV5Z3RBd29haA?oc=5",
-"d": 1796198400,
-"to": "Cyber Essentials Compatible Managed Service scheme",
-"so": "",
-"lang": "en",
-"seen": 1798704142
 },
 "5c70d284ece9": {
 "id": "5c70d284ece9",
@@ -16369,16 +16368,6 @@
 "lang": "en",
 "seen": 1798632140,
 "ac": "bio"
-},
-"63a906fef5aa": {
-"id": "63a906fef5aa",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZ2RzVQdUlIX200TzRUdGxOY2xDT3d5TTZab2FtNkZGdHVRRXdCc3ZKV19kdVd0YWVKX1lFa2VIZ2tGRjVkZUhHNlphVE5YZ2d0c3JtOGdManN0OU9mcnBGUXBOTy1ReGp2c2thRlBWZjVIaG9WQV9qYkJfSjFPVVFOeTlMVzctTjVDQzhJcnFJSTZOVV9aZGZyOXVaQQ?oc=5",
-"d": 1796198400,
-"to": "NCSC advises urgent action on migration to post-quantum cryptography",
-"so": "",
-"lang": "en",
-"seen": 1798646545
 },
 "63cf05c9cb3f": {
 "id": "63cf05c9cb3f",
@@ -20493,16 +20482,6 @@
 "lang": "it",
 "seen": 1797843738
 },
-"7c6bbded61f7": {
-"id": "7c6bbded61f7",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2djb3BkVEZIeXhrR3Q0cVpBeDlDcGVYS3FtVmJ2SkpzUjRJOUl0aWFJWG1yNnNDREpXR0ZaYnFiQ1YtbThvaE5VTlY3d0tZUWRyME1GVXdWaDFjSFJRMG93T2hycm9zbm9ldDlkVlczY3dHZ2JtMEdKdFhySmRCeU4wWUl1ZHc?oc=5",
-"d": 1796198400,
-"to": "Il nuovo libro di Vannacci è pieno di inesattezze e teorie del complotto",
-"so": "",
-"lang": "it",
-"seen": 1797598342
-},
 "7c7783d6a8a1": {
 "id": "7c7783d6a8a1",
 "s": "ansa_tech",
@@ -21370,17 +21349,6 @@
 "so": "",
 "lang": "it",
 "seen": 1798779738
-},
-"817e8a3aa3b1": {
-"id": "817e8a3aa3b1",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zSWp1TF92ZzFuOTZrY25ESGI2TjlxS1gwUndiTnRGR2o2bUhFUld3b3ZiX1N1OV9yNXBldUlSaGJSMHdLZFR5OTlpaXpyYmI5dVFLektlNnBqRWR6UWwtZy1qSTctaFU?oc=5",
-"d": 1796198400,
-"to": "AI chip market share by designer",
-"so": "",
-"lang": "en",
-"seen": 1797605239,
-"ac": "business"
 },
 "817f3317d116": {
 "id": "817f3317d116",
@@ -22381,6 +22349,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"89121f33ffdf": {
+"id": "89121f33ffdf",
+"s": "hackernews",
+"u": "https://thelastshelf.org/",
+"d": 1798744742,
+"to": "The Last Shelf – A Project to Decentralize Anna's Archive",
+"so": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 310 Comments: 62",
+"lang": "en",
+"seen": 1798790538
 },
 "894065648a5a": {
 "id": "894065648a5a",
@@ -23534,6 +23512,16 @@
 "lang": "en",
 "seen": 1798183938
 },
+"914fc1229c9b": {
+"id": "914fc1229c9b",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuU01wTmRyd2lKM0ZCcjBTMEQxNG9UT2dLdnc4Y0poRFpkSmJrT0VkYjlfSlZJMkVveTZURVNneXl1Yjc4cW15UWhCaTdVamFlbG9xd3NBSWJRQUhyU3VIZ3NKOA?oc=5",
+"d": 1798786854,
+"to": "L’arresto dell’ex capo dei servizi segreti esteri tedeschi per spionaggio",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "91877b021866": {
 "id": "91877b021866",
 "s": "ansa_tech",
@@ -24675,17 +24663,6 @@
 "seen": 1797854540,
 "ac": "scienza"
 },
-"97eeb16efc6f": {
-"id": "97eeb16efc6f",
-"s": "openai",
-"u": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-"d": 1796198400,
-"to": "Joint statement on transition to post-quantum cryptography",
-"so": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
-},
 "97f7758c7ba3": {
 "id": "97f7758c7ba3",
 "s": "hackernews",
@@ -25740,6 +25717,17 @@
 "so": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 195 Comments: 31",
 "lang": "en",
 "seen": 1798295556
+},
+"9eed16db6525": {
+"id": "9eed16db6525",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEM2ZLOGNpUGxhajZ3MFlOV3pTZG5tZ0lIXzdQZEdXWC1GbkdndXREeVpYZmwwX2xwRWZlaXk2Ty1mdjBXVGFYVk82aTRLbHc1RjQ1TlYxZzNHa2ltYXQxVEFKT2UzWkVacXRRd2tiTWtUakZ2?oc=5",
+"d": 1798480970,
+"to": "Authorize Application",
+"so": "",
+"lang": "en",
+"seen": 1798790538,
+"ac": "strumenti"
 },
 "9ef4f0161e72": {
 "id": "9ef4f0161e72",
@@ -29932,6 +29920,16 @@
 "seen": 1797681748,
 "ac": "ricerca"
 },
+"b83e7a57b1cd": {
+"id": "b83e7a57b1cd",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmFJU2FBQUphNlphQ3VaZktrRUZ6MnRjMkcxVEpSaUl3VFJnTkNZM1RlZVNOM1l3RDUyZkFZN3ZzaVYtRXNlZS04bU1PNVNnZm5Od0JHdnotdHZnQXFxR1FEODlfc3lrMWNzNHpodmFVanZkNTZlV1liVEZ6RENCbnFGNy0?oc=5",
+"d": 1798405815,
+"to": "La Croazia si prepara a estrarre molto gas nell’Adriatico",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "b8569b9d97a1": {
 "id": "b8569b9d97a1",
 "s": "anthropic",
@@ -31633,16 +31631,6 @@
 "seen": 1798668164,
 "ac": "modelli"
 },
-"c1797d1ceb43": {
-"id": "c1797d1ceb43",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CR09QbVZvSG8yNm9hMW82dUE3UzFwNlhTNGdobmFXdEM3Y0pHZXdxRWFENWpBY3F5ZXZOVjBSV3M2SnJkMkhHSU54U3lmaUtYbHhVbGVfQWtuVURwVTNSMWpVVTdxdjJZNVJILWVzdThWRm5fQThKV0RyU0M?oc=5",
-"d": 1796198400,
-"to": "Outsourced IT? Make Cyber Essentials easier",
-"so": "",
-"lang": "en",
-"seen": 1798650142
-},
 "c17a49148f65": {
 "id": "c17a49148f65",
 "s": "hackernews",
@@ -32461,6 +32449,16 @@
 "so": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 327 Comments: 29",
 "lang": "en",
 "seen": 1798165943
+},
+"c6c606c6e922": {
+"id": "c6c606c6e922",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZU9wODE3ZFVFQWFZQklkNVlYM1V5djZNcE1EU3RUZU5yekFfM25DVnRkQS1pUDhoRjFheGp0ZDcyM2ZYS3ZCTUpIcmYtZVZqYzlzbFlIVS1kM0lScElmTGdyUnZGUERHbnVhNVN1dnAxYmlQdzc5VnFhcVhPd2dxRF9Baw?oc=5",
+"d": 1798447697,
+"to": "El Niño sta facendo tanti danni in Sudamerica",
+"so": "",
+"lang": "it",
+"seen": 1798790538
 },
 "c6dacd8825f0": {
 "id": "c6dacd8825f0",
@@ -35286,6 +35284,16 @@
 "seen": 1798551145,
 "ac": "bio"
 },
+"d807813ac317": {
+"id": "d807813ac317",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW1wamxtYU9nSHZZNW91TGRLUkVrSHJQSnZPOG1fd1VVcWlZRE04ZVpYN0w5QW5sYlk5bUt4d0Mtak5VWW5CbHFUZk1UZF9xeEdrLWJlWkRUWGxsaFpwMUFzUDJ3YWVPbEhpTDg1LW9WTjh1SmM0d2Q3Y01wUHJPV1RYNUpqRGpQcUE?oc=5",
+"d": 1798638286,
+"to": "Ho finito “L’uomo senza qualità”",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "d808f8bf1d68": {
 "id": "d808f8bf1d68",
 "s": "politico",
@@ -35921,6 +35929,16 @@
 "lang": "en",
 "seen": 1797922940,
 "ac": "modelli"
+},
+"db9fc3c1a383": {
+"id": "db9fc3c1a383",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR2NnVnVTazB2SFBRUFZ2VkZrSUp6Zy1QcU5PdHV3dlFjZXJuZ3Q2VUFyVS1sNktrVDFRckNmcFBla2EwdW1BTUlqYUhDQ1pmZUQ5WV9mZ0NjTUxTQzBwS1R4am9FcEg5UFo3TXhQTUpYVlYzVE9NdG50cUN0a0hfT0oxWk1ET3o4c0ZTLWpZbmlSVVk4SldETjI0Mlc1RmZpUHJuTHY1UWdRUkxfZnppQ21NZ2p5RGlyMDVjdDIxaWxDZ0d0LWRibkVUcjg0Tjg3VDhfR2RodVBWSm80YW0wcTRwNElXTmxsTURmVDg1NGkyRl90aGtXLWJ4WE3SAYICQVVfeXFMT0N5ckVOWHFLaFFNNDhCeGhhQ3ZDN1R3cG5SOUlFM19BVkU4ckR0bjNld3E1eHRKVTlHQTJrVm5GaUdYa2tQM2lEazNVaG5qUVZhWDRrN3VfZllldkZsVFo3d2E4S2twU2hJVmIxMDl6OEpvekVMLUhZLWRNWUlDaWRpM2hJUzY0Q2ZQZVVXZEo1cE82cnJnUlhoelZJaUt6U0l2N3hWMWgyQmtjZEQtS20xMzhHSnU1LUVYa2VOM2pBX01faHhRbW0wT1JTdkdxSmxMS2VUd3JsZmdTR3FoYkdVRGJ5U1dRM3VkZUtrdFlEVGdMRVR5WENiT296c3d2Skhn?oc=5",
+"d": 1798622340,
+"to": "Stellantis cede a Samsung Sdi la sua quota nella fabbrica Usa di batterie",
+"so": "",
+"lang": "it",
+"seen": 1798790538
 },
 "dbac23fc743d": {
 "id": "dbac23fc743d",
@@ -37250,6 +37268,16 @@
 "seen": 1797706945,
 "ac": "bio"
 },
+"e51eb74a38ed": {
+"id": "e51eb74a38ed",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTW9fRnlxaWwtODRlY1Mzc1pab3NaZXB1S3BaV1ZRNm0wbi1xSmdlWm94eFZvc2piTUVBZmhYTU9YWENnUHVlYmhWdkhkYTVpQkVfVVJRaWdxVzNaZjliS1JiR2V6ZktKODhFRU04WmpRLTMxVFZDWHEwVVNVMFpUOTA4dV93VVdaMWc?oc=5",
+"d": 1798789357,
+"to": "Le commemorazioni per le vittime dell’incendio di Crans-Montana",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "e523eadd49fe": {
 "id": "e523eadd49fe",
 "s": "hfpapers",
@@ -37821,17 +37849,6 @@
 "seen": 1798551145,
 "ac": "sicurezza"
 },
-"e8bf12e25216": {
-"id": "e8bf12e25216",
-"s": "aisi",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Sjl1cFRCSV9Hc2M2ZGtSSGw4VmtVYmdPX2tiM2hRUnhIX0sxWGVqajRoMU9xRDJQSmVTMzEtZzhyX2lOYm1pakVBTUFJTDRhbThJNWN5b0ZZNmZ4MF9TeTRDcGVXT2t4UEluc01fc3JWYk5xakhOUHdRYUExY1k?oc=5",
-"d": 1796198400,
-"to": "How AI systems are becoming harder to monitor",
-"so": "",
-"lang": "en",
-"seen": 1797814943,
-"ac": "sicurezza"
-},
 "e8d6b9f27aba": {
 "id": "e8d6b9f27aba",
 "s": "hfpapers",
@@ -37853,16 +37870,6 @@
 "lang": "en",
 "seen": 1798542145,
 "ac": "strumenti"
-},
-"e8feab080203": {
-"id": "e8feab080203",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoS2NCcVlGdDFhRktJcENER25uczExUlhPa25BbWV6bzIycDFLY0FvUVdNM1BLaHlHV21RQjRvM0JkUGc1NDB4bjFJNFBmQ2NoMXN4QXF0YTluYjZua2dtNVBOZXNValhfanRzekhXNjViLVg0SEdaMnlqdm14Zw?oc=5",
-"d": 1796198400,
-"to": "L’unico settore cresciuto davvero in questi anni è l’edilizia",
-"so": "",
-"lang": "it",
-"seen": 1797598342
 },
 "e90b31c5e150": {
 "id": "e90b31c5e150",
@@ -38842,6 +38849,16 @@
 "seen": 1797598342,
 "ac": "modelli"
 },
+"ee9684a1be64": {
+"id": "ee9684a1be64",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXlFT28xTzlIaVQ1T2pJOU9kUkdJODBGWktWbU1XTGJrLXE1d1pYS2JFT2tEdjI0M01fbXVRaWtrd1RqR3lrLWJtWXQzMERaVkJtTnN1SHhwbFloTjJJR0JOY2RwbTZ6MEFXWE1IcnNSNnRtc2c0MWRzVmMtQmE2QXBPbVpRWldlSjNoSkRuYktiTGtXOWN0ZHE4TG1WajA?oc=5",
+"d": 1798458157,
+"to": "Cosa aspettarsi da questo calciomercato",
+"so": "",
+"lang": "it",
+"seen": 1798790538
+},
 "eeb975707028": {
 "id": "eeb975707028",
 "s": "ansa_tech",
@@ -38967,6 +38984,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797636740
+},
+"efa6194668b6": {
+"id": "efa6194668b6",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UbXVodkpDblNwQXpGREZQc0tPZzVaZGM5T2lXWS11SmZuamdyVmJOT2Y1eVVQMmotUTNWUTBjU013bkRFeU14U1hpQzF1RXQtSVZ4TUt6aWdmOXF4M2RzRk0xZw?oc=5",
+"d": 1798773152,
+"to": "I funerali di Glen Hansard",
+"so": "",
+"lang": "it",
+"seen": 1798790538
 },
 "efab475aeda0": {
 "id": "efab475aeda0",
@@ -40748,6 +40775,16 @@
 "t": "Rilascio Keepace.ai 1.5",
 "k": "rilascio"
 }
+},
+"fa2af3cdbc19": {
+"id": "fa2af3cdbc19",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVFZPa2dBQzRhaXNId18zSlZfZlhLNTV4cmxYRUZIU1NaVE1ENGxNTDA4a2VZLWZLR2Fkd1Nqa051eFZWdmdXY3V0NHMzbG8wbVJoU2FJbGZvMURzRGJJbS01UHgwQQ?oc=5",
+"d": 1798458158,
+"to": "Che anno è stato, con le fotografie",
+"so": "",
+"lang": "it",
+"seen": 1798790538
 },
 "fa34efd82c27": {
 "id": "fa34efd82c27",
