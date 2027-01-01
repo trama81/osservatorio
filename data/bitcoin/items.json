@@ -13092,21 +13092,6 @@
 "seen": 1798549344,
 "ac": "etf"
 },
-"b3be4a76b0b1": {
-"id": "b3be4a76b0b1",
-"s": "cln_rel",
-"u": "https://github.com/ElementsProject/lightning/releases/tag/v26.12rc3",
-"d": 1796250898,
-"to": "Core Lightning: v26.12rc3 Unjammable Taproot Channels",
-"so": "This release has been named by @nGoline . Release Candidate 3 for Core Lightning v26.12 This RC builds upon RC2 , with these changes: Highlights for Users Experimental simple close ( ) got a round of fixes: closes between two Core Lightning nodes with sub-satoshi balances now complete, we check the peer's signature and closing script…",
-"lang": "en",
-"seen": 1797593707,
-"ev": {
-"d": "2026-12",
-"t": "Rilascio Core Lightning v26.12",
-"k": "rilascio"
-}
-},
 "b3cd975ef5c9": {
 "id": "b3cd975ef5c9",
 "s": "coindesk",
@@ -14438,6 +14423,17 @@
 "so": "Hi all, Sorry, my mail client collapsed the spaces in the results table and wrapped the links in redirects. Here they are again. Differences against the Core wallet port (least-waste choice), negative is cheaper.",
 "lang": "en",
 "seen": 1797595112,
+"ac": "protocollo"
+},
+"c68ff4c28a85": {
+"id": "c68ff4c28a85",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/epoque-efficient-witness-encryption-for-np-from-generalized-affine-determinant-programs-towards-post-quantum-we/4207",
+"d": 1798844140,
+"to": "EPOQUE - Efficient Witness Encryption for NP from Generalized Affine Determinant Programs. Towards Post-Quantum WE",
+"so": "TL;DR We recently published EPOQUE (“epoch”) – Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era – advancing practical witness encryption on three fronts: Efficiency: EPOQUE reduces the estimated ciphertext size by over 420× compared to February 2026 AADP paper , from…",
+"lang": "en",
+"seen": 1798844536,
 "ac": "protocollo"
 },
 "c6a31606b7aa": {
@@ -16706,6 +16702,16 @@
 "so": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.",
 "lang": "en",
 "seen": 1798014739
+},
+"e547823d81fd": {
+"id": "e547823d81fd",
+"s": "theblock",
+"u": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+"d": 1798844462,
+"to": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+"so": "",
+"lang": "en",
+"seen": 1798844536
 },
 "e5a3b6ba1ec4": {
 "id": "e5a3b6ba1ec4",

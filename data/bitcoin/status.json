@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 3,
+  "n": 2,
   "ok": true
  },
  "bdk_rel": {
@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 77,
+  "n": 78,
   "ok": true
  },
  "btcmag": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 37,
+  "n": 38,
   "ok": true
  },
  "fidelity": {
@@ -182,7 +182,7 @@
  "unchained": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 2,
   "ok": true
  }
 }
