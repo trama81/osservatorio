@@ -2491,6 +2491,16 @@
 "seen": 1797854540,
 "ac": "strumenti"
 },
+"0f8be7e11aa0": {
+"id": "0f8be7e11aa0",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdmF2Y1lMMnVwd2s5d3JtRDlHVC1XRmhHb3R0Z3NhZEp4Sk4xQU1qMWFfM1N0cWUtamJlWnJfUGhpRXhsekl1NDcwNDJXNllSLTREN29sZ2taLW5MVm02WVhERzFxUGVDcWZHYUJHazFsaXpWVkEwTk12aHRoZ28wNFhGbGdydmVN?oc=5",
+"d": 1798444530,
+"to": "A Torino è cambiata la viabilità della strada in cui era stato investito un bambino in bici",
+"so": "",
+"lang": "it",
+"seen": 1798804935
+},
 "0fa3fd3921ed": {
 "id": "0fa3fd3921ed",
 "s": "axios",
@@ -2687,16 +2697,6 @@
 "so": "",
 "lang": "en",
 "seen": 1798039943
-},
-"10ea48ad0406": {
-"id": "10ea48ad0406",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVS02dTBOMHZOUGZSRlZYQWdUM2lBSmk2TVJMTXNGTWhpcFIxVUFSdDhrZUlCekVpbllJTUVYQTZXbFloNUJLQjBRV2NEeG1ydVloSXdSSmg3eGdyVU1XNFNuekpNQUlITjdjZ0dFNzdBeXBlVzhrLWZuZWw3V29xaTgzcjJtcE5tXzRnc1hUMFNMR1JPTnRn?oc=5",
-"d": 1796211657,
-"to": "Cyber Essentials Compatible Managed Service scheme documents",
-"so": "",
-"lang": "en",
-"seen": 1798786957
 },
 "1107c535c7fa": {
 "id": "1107c535c7fa",
@@ -12224,16 +12224,6 @@
 "seen": 1797942744,
 "ac": "scienza"
 },
-"48c8a197f611": {
-"id": "48c8a197f611",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmVlRU9wQ0hESzg1QWJNcWp4UElwa0tkUTJKenp0RnBPRmh0U3I4UVFHQnNMZW9yU3NDTDBPTjE5QWZ0cDhVNWRBRVloMW5wb2xWZGt6Ulo4OUFJTE0tdlNXQmtWeDU1MU1lNUg4bk15Q3pPTTU1ZlNFMXdKeGp1N2xoV3RINW9TSTNDZHpLTllmWkVXbXpMbHdEbktqaUU?oc=5",
-"d": 1796211658,
-"to": "Information for managed service buyers",
-"so": "",
-"lang": "en",
-"seen": 1798648349
-},
 "48c9e625d576": {
 "id": "48c9e625d576",
 "s": "ansa_tech",
@@ -17138,6 +17128,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797876146
+},
+"68180fcfef0f": {
+"id": "68180fcfef0f",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95OGZfUE9lQ3hlUnNXcWhteGVnZXJPREtXQzNhRE43N1pRcUtzTEI1QVZ6TGZSRmtmbUhxS0tDMjV4Tkp6VFZrVFZMRnNGeTkwNTQ5OWE5ZEhsOFlWbFdrczNiMWc?oc=5",
+"d": 1798804467,
+"to": "Le date dei saldi invernali del 2027",
+"so": "",
+"lang": "it",
+"seen": 1798804935
 },
 "682a3d25eb86": {
 "id": "682a3d25eb86",
@@ -32448,6 +32448,17 @@
 "seen": 1798288338,
 "ac": "sicurezza"
 },
+"c425ecf7cb62": {
+"id": "c425ecf7cb62",
+"s": "guardian",
+"u": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+"d": 1798804819,
+"to": "US school group that educates children using AI prepares to open London branch",
+"so": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.",
+"lang": "en",
+"seen": 1798804935,
+"ac": "prodotti"
+},
 "c42ad53669c7": {
 "id": "c42ad53669c7",
 "s": "nvidia",
@@ -35328,6 +35339,17 @@
 "lang": "en",
 "seen": 1797598342
 },
+"d5de38582334": {
+"id": "d5de38582334",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
+"d": 1798804820,
+"to": "Anthropic's data scandal grows as more tracking tools surface",
+"so": "",
+"lang": "en",
+"seen": 1798804935,
+"ac": "sicurezza"
+},
 "d5f1aead8bb4": {
 "id": "d5f1aead8bb4",
 "s": "ansa_tech",
@@ -36449,6 +36471,17 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "ricerca"
+},
+"dbca0d2dbeb0": {
+"id": "dbca0d2dbeb0",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+"d": 1798804819,
+"to": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+"so": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers.",
+"lang": "en",
+"seen": 1798804935,
+"ac": "policy"
 },
 "dc237036092a": {
 "id": "dc237036092a",
@@ -38314,6 +38347,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798162341
+},
+"e8af4f45a278": {
+"id": "e8af4f45a278",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ob1licUVqM3haN0dqX2d4Q0s1N2NiQ1k0WlhsRXUtMXRwS3hhUmtuMnhvZEI0SzZNQkNENXZnZE5KMXZPcHpGZGZOZGUxcDdQaXh2S3FZbV9yektveDBSV0ljU1Z0VWM?oc=5",
+"d": 1798803631,
+"to": "2027's AI outlook is the outlook for the whole economy",
+"so": "",
+"lang": "en",
+"seen": 1798804935,
+"ac": "business"
 },
 "e8b0334579fb": {
 "id": "e8b0334579fb",
