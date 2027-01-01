@@ -53,6 +53,17 @@
 "seen": 1798117341,
 "ac": "bio"
 },
+"00640200e5e8": {
+"id": "00640200e5e8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49973",
+"d": 1798701984,
+"to": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+"so": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "0072a5bf7357": {
 "id": "0072a5bf7357",
 "s": "hackernews",
@@ -924,6 +935,17 @@
 "lang": "en",
 "seen": 1798272143,
 "ac": "societa"
+},
+"052bb30675af": {
+"id": "052bb30675af",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50713",
+"d": 1798731306,
+"to": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+"so": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "scienza"
 },
 "054c10a33803": {
 "id": "054c10a33803",
@@ -2584,6 +2606,17 @@
 "lang": "it",
 "seen": 1798345940
 },
+"102355c61fb8": {
+"id": "102355c61fb8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50015",
+"d": 1798703584,
+"to": "Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?",
+"so": "Large language models store the keys and values of past tokens in a KV cache, which can be compressed to 2 bits per stored number. Mixed-precision methods keep a few key channels at 4 bits, and an offline method chooses these channels once, from a calibration text.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "10421a879d6e": {
 "id": "10421a879d6e",
 "s": "politico",
@@ -2708,6 +2741,27 @@
 "lang": "en",
 "seen": 1798486341,
 "ac": "strumenti"
+},
+"110b78f2609c": {
+"id": "110b78f2609c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50297",
+"d": 1798717450,
+"to": "Rounding Errors and Bit Allocation in Mamba Language Models",
+"so": "We investigate how to allocate a fixed number of bits to the weights of a language model. Two rounding errors can cancel even when each has a large effect on a prediction. We compare three ways of grouping rounding errors in an empirical Fisher score, holding the candidate weights and file size fixed.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
+"11227795d300": {
+"id": "11227795d300",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49799",
+"d": 1798693524,
+"to": "Reconciling Comparability and Locality: Towards Accountable Fine-Grained Image Quality Comparison",
+"so": "Recent advancements in Large Multimodal Models (LMMs)-based Image Quality Assessment (IQA) have shown promising results in benchmarking image restoration models by providing visual quality description.",
+"lang": "en",
+"seen": 1798806732
 },
 "112281aa07ed": {
 "id": "112281aa07ed",
@@ -2961,6 +3015,17 @@
 "lang": "en",
 "seen": 1797638541,
 "ac": "societa"
+},
+"12465605150a": {
+"id": "12465605150a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49975",
+"d": 1798702132,
+"to": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+"so": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "sicurezza"
 },
 "124cba06f6d4": {
 "id": "124cba06f6d4",
@@ -3540,6 +3605,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798801334
+},
+"16011ff183bb": {
+"id": "16011ff183bb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49814",
+"d": 1798694308,
+"to": "SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy",
+"so": "Accurate identification and localization of individual blastomeres and robotic micromanipulation end-effectors are essential for robotic cleavage-stage embryo biopsy in preimplantation genetic testing (PGT). However, dense blastomere overlap, indistinct boundaries, and redundant instance predictions challenge reliable visual perception.",
+"lang": "en",
+"seen": 1798806732
 },
 "161319e6b534": {
 "id": "161319e6b534",
@@ -4352,6 +4427,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798722144
+},
+"1a53d83c9ea4": {
+"id": "1a53d83c9ea4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49831",
+"d": 1798695485,
+"to": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
+"so": "Causality-enforced evolutional networks (CEENs) improve physics-informed learning of time-dependent partial differential equations (PDEs) by enforcing temporal causality through sequential minimization of local losses constructed from classical temporal discretizations.",
+"lang": "en",
+"seen": 1798806732
 },
 "1a5be9077a24": {
 "id": "1a5be9077a24",
@@ -6680,6 +6765,16 @@
 "seen": 1797877939,
 "ac": "sicurezza"
 },
+"26fec999d646": {
+"id": "26fec999d646",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49813",
+"d": 1798694085,
+"to": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+"so": "Backpropagation makes language model adaptation far costlier than inference in memory and data. Yet many tasks admit self-distillation, where two forward passes of a frozen model yield hidden-state supervision. We propose Tikhonov adapters, lightweight layer-wise residual branches solved in closed form from forward passes alone.",
+"lang": "en",
+"seen": 1798806732
+},
 "26ffa5fc38c9": {
 "id": "26ffa5fc38c9",
 "s": "anthropic",
@@ -7489,6 +7584,17 @@
 "seen": 1797603434,
 "ac": "ricerca"
 },
+"2bdb4bd6dabb": {
+"id": "2bdb4bd6dabb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50197",
+"d": 1798712744,
+"to": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+"so": "Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "2bdc65038e3f": {
 "id": "2bdc65038e3f",
 "s": "hfpapers",
@@ -8167,6 +8273,17 @@
 "seen": 1797706945,
 "ac": "scienza"
 },
+"30621fcb8905": {
+"id": "30621fcb8905",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50978",
+"d": 1798738878,
+"to": "Allowable Heating Ratio: A Measurable Criterion for the Reentry Corridor of Reusable Spacecraft",
+"so": "A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary. The corridor is usually drawn for new tiles. A tile that has flown has spent part of its life, and its surface may have changed so that the same flow heats it more.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "scienza"
+},
 "307f3061c953": {
 "id": "307f3061c953",
 "s": "axios",
@@ -8470,6 +8587,17 @@
 "so": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 333 Comments: 64",
 "lang": "en",
 "seen": 1798563741
+},
+"322efc863d26": {
+"id": "322efc863d26",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50307",
+"d": 1798717854,
+"to": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+"so": "Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
 },
 "3231da4afaf5": {
 "id": "3231da4afaf5",
@@ -9005,6 +9133,17 @@
 "lang": "it",
 "seen": 1798599742
 },
+"35b64d05f7e0": {
+"id": "35b64d05f7e0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51199",
+"d": 1798743595,
+"to": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+"so": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "35bbc6829038": {
 "id": "35bbc6829038",
 "s": "anthropic",
@@ -9534,6 +9673,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797940961
+},
+"39856b1f93f1": {
+"id": "39856b1f93f1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51005",
+"d": 1798739654,
+"to": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+"so": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs).",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
 },
 "39993740fe20": {
 "id": "39993740fe20",
@@ -12089,6 +12239,17 @@
 "lang": "en",
 "seen": 1798646545
 },
+"48362da54b31": {
+"id": "48362da54b31",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50030",
+"d": 1798704463,
+"to": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+"so": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "business"
+},
 "483bd3d7255d": {
 "id": "483bd3d7255d",
 "s": "simonw",
@@ -12889,6 +13050,16 @@
 "so": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 355 Comments: 219",
 "lang": "en",
 "seen": 1797697954
+},
+"4cca3d3bcdec": {
+"id": "4cca3d3bcdec",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49804",
+"d": 1798693658,
+"to": "The Preview Gate: Holding Previews of AI-Generated Images Until They Are Approved",
+"so": "Image generators often show previews while an image is still being made. A check that looks only at the finished image comes too late for a preview that was already shown. We ask which preview an application may show while approval decisions are still arriving. The answer depends on what an approval covers.",
+"lang": "en",
+"seen": 1798806732
 },
 "4ce0629640d8": {
 "id": "4ce0629640d8",
@@ -14727,6 +14898,17 @@
 "seen": 1798432347,
 "ac": "sicurezza"
 },
+"5856ddc7eec7": {
+"id": "5856ddc7eec7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49864",
+"d": 1798697305,
+"to": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+"so": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
+},
 "586aed4e1bdb": {
 "id": "586aed4e1bdb",
 "s": "ansa_tech",
@@ -15531,6 +15713,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797951739
+},
+"5cf30cd38895": {
+"id": "5cf30cd38895",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50431",
+"d": 1798722320,
+"to": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+"so": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "5cfc569d352c": {
 "id": "5cfc569d352c",
@@ -18788,6 +18981,16 @@
 "seen": 1797827541,
 "ac": "strumenti"
 },
+"709c1a1ae13d": {
+"id": "709c1a1ae13d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49832",
+"d": 1798695519,
+"to": "Evaluation of Cooking Utensil Reasoning in Large Language Models",
+"so": "Large language models (LLMs) are increasingly being applied to cooking robots; however, cooking recipes contain information that is necessary for cooking but not stated explicitly, such as the utensils to be used and the intermediate states of ingredients produced in preceding steps.",
+"lang": "en",
+"seen": 1798806732
+},
 "709e4d9194d0": {
 "id": "709e4d9194d0",
 "s": "hfpapers",
@@ -18809,6 +19012,16 @@
 "lang": "en",
 "seen": 1798491747,
 "ac": "prodotti"
+},
+"70bf5a82ec15": {
+"id": "70bf5a82ec15",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49664",
+"d": 1798686840,
+"to": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+"so": "Before a small language model learns a job, does it help to teach it the job's skills first? We test this on one real job: reading the summary of a clinical trial and deciding whether, compared with treatment B, treatment A made a result go up, go down, or make no clear difference.",
+"lang": "en",
+"seen": 1798806732
 },
 "70c0234392ed": {
 "id": "70c0234392ed",
@@ -19766,6 +19979,16 @@
 "t": "Rilascio nuovi modelli Mistral",
 "k": "rilascio"
 }
+},
+"76d9a3ba2cdf": {
+"id": "76d9a3ba2cdf",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49730",
+"d": 1798689802,
+"to": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
+"so": "In real-world recommendation systems, link prediction often takes the form of retrieval: identifying relevant items or entities from massive candidate populations.",
+"lang": "en",
+"seen": 1798806732
 },
 "76e90f24b025": {
 "id": "76e90f24b025",
@@ -20908,6 +21131,17 @@
 "lang": "it",
 "seen": 1798358541
 },
+"7d98828ae3d7": {
+"id": "7d98828ae3d7",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50992",
+"d": 1798739367,
+"to": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+"so": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "7daf5ec480a3": {
 "id": "7daf5ec480a3",
 "s": "ansa_tech",
@@ -21428,6 +21662,17 @@
 "k": "lancio"
 }
 },
+"810455b0f8a4": {
+"id": "810455b0f8a4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50670",
+"d": 1798729982,
+"to": "Smaller Classifiers, Same Decisions: When Does Compression Save Work?",
+"so": "Small classifiers often make yes-or-no decisions inside software, for example whether a comment should be reviewed. Storing their weights with fewer bits saves memory but can change some decisions. One remedy is to decide with the compressed weights and to use the exact weights only when the answer is uncertain.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "810c7bcafdd9": {
 "id": "810c7bcafdd9",
 "s": "axios",
@@ -21437,6 +21682,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798563741
+},
+"81133f91a4dd": {
+"id": "81133f91a4dd",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49647",
+"d": 1798685868,
+"to": "The Geometry of Tail Coverage in Multi-Step Forecasting",
+"so": "A prediction region can meet its overall coverage target yet miss every trajectory with a large forecast error. On Argoverse, only 0.56% of test trajectories cross the large-error boundary, but our shared-shape baseline (TAG-Fixed) allocates over 99.99% of its prediction volume beyond that boundary.",
+"lang": "en",
+"seen": 1798806732
 },
 "8116b653a2e2": {
 "id": "8116b653a2e2",
@@ -22150,6 +22405,17 @@
 "k": "conferenza"
 }
 },
+"85cad5ca30c3": {
+"id": "85cad5ca30c3",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50885",
+"d": 1798736065,
+"to": "Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant",
+"so": "A user tells a computer, \"Lock the screen, wait, no don't\", and it locks anyway. Another asks, \"How do I turn on Bluetooth?\", and instead of explaining, the assistant switches Bluetooth on. In both cases the assistant understood which feature was being talked about. What it missed is that nobody was asking for it.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "prodotti"
+},
 "85e753c3f33d": {
 "id": "85e753c3f33d",
 "s": "ansa_tech",
@@ -22763,6 +23029,17 @@
 "lang": "en",
 "seen": 1798408944
 },
+"8a73c608d7b2": {
+"id": "8a73c608d7b2",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50230",
+"d": 1798714275,
+"to": "Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems",
+"so": "Machine learning (ML) is widely used in research on building energy systems, but little is known about reproducibility and model evaluation practices in this field.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
+},
 "8a768e66c076": {
 "id": "8a768e66c076",
 "s": "politico",
@@ -22824,6 +23101,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797832941
+},
+"8ac0f4096665": {
+"id": "8ac0f4096665",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49875",
+"d": 1798697917,
+"to": "Stored or Computed? Separating Compositional from Holistic Representations of Binomials in Language Models",
+"so": "Language models generalize beyond their training data, yet also retain much of it verbatim. We examine how these two kinds of knowledge, abstract and item-specific, trade off in binomial ordering preferences (e.g., *salt and pepper* vs. *pepper and salt*).",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "8ac527012f03": {
 "id": "8ac527012f03",
@@ -23270,6 +23558,28 @@
 "seen": 1797681748,
 "ac": "bio"
 },
+"8e7cd8c386ec": {
+"id": "8e7cd8c386ec",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50215",
+"d": 1798713858,
+"to": "Information Required to Preserve Past Learning",
+"so": "In continual learning and post-training, a learner must preserve performance on old tasks while learning new ones, yet the future task is often unknown when history is compressed.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
+"8e8e22f1e3ff": {
+"id": "8e8e22f1e3ff",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51081",
+"d": 1798741638,
+"to": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+"so": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retraining. The geometry is coded first.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "8e96444fd223": {
 "id": "8e96444fd223",
 "s": "anthropic",
@@ -23683,6 +23993,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797861738
+},
+"90ec8744d3f9": {
+"id": "90ec8744d3f9",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50115",
+"d": 1798708857,
+"to": "Rather Than Enforcing Gaussianity, Optimize Noise with Muon",
+"so": "We show that pretrained generators do not need Gaussian noise, and that what does break them leads noise optimization to Muon. Optimizing the initial latent of a diffusion or flow model can raise a reward while degrading the sample, and existing methods counter this by enforcing Gaussianity.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
 },
 "90f724a692a3": {
 "id": "90f724a692a3",
@@ -24530,6 +24851,16 @@
 "lang": "it",
 "seen": 1798335154
 },
+"95c19f91a7ba": {
+"id": "95c19f91a7ba",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49549",
+"d": 1798680985,
+"to": "Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation",
+"so": "Cross-image visual place recognition (VPR) models let the images of a test batch attend to each other. On benchmarks with order-paired query and database lists, the released evaluation code sorts both lists by file name, so corresponding query and database batches hold the same places.",
+"lang": "en",
+"seen": 1798806732
+},
 "95cddb909450": {
 "id": "95cddb909450",
 "s": "ansa_tech",
@@ -24887,6 +25218,17 @@
 "lang": "it",
 "seen": 1798795935
 },
+"97b2f7a94624": {
+"id": "97b2f7a94624",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51173",
+"d": 1798743333,
+"to": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+"so": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "bio"
+},
 "97ba8ca4feab": {
 "id": "97ba8ca4feab",
 "s": "anthropic",
@@ -25193,6 +25535,17 @@
 "lang": "it",
 "seen": 1798093939
 },
+"9a5b8087650b": {
+"id": "9a5b8087650b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50691",
+"d": 1798730632,
+"to": "Verifiable autonomous experimentation across virtual and physical laboratories",
+"so": "Scientific agents can design experiments in simulation, but their decisions must also be tested against measurements from physical instruments. We present Agent-Driven Lab (ADL), a platform that gives agents a common interface to simulated and physical instruments.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "scienza"
+},
 "9a619f02bc9d": {
 "id": "9a619f02bc9d",
 "s": "hfpapers",
@@ -25379,6 +25732,17 @@
 "lang": "en",
 "seen": 1797872540,
 "ac": "sicurezza"
+},
+"9bb4f7c2416f": {
+"id": "9bb4f7c2416f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50778",
+"d": 1798732891,
+"to": "Adaptive Experimental Design for Efficient Treatment Effect Estimation with Automatic Neyman Error Minimization and Covariate Balancing via Riesz Regression",
+"so": "This study investigates efficient average treatment effect (ATE) estimation via adaptive experiments, where we can update the treatment assignment probability using the past observations in an experiment and estimate the ATE at the end of the experiment.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "matematica"
 },
 "9bc1f847957d": {
 "id": "9bc1f847957d",
@@ -27949,6 +28313,17 @@
 "lang": "it",
 "seen": 1797870742
 },
+"aa72bacae70e": {
+"id": "aa72bacae70e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50984",
+"d": 1798738973,
+"to": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+"so": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
+},
 "aa936c3c419d": {
 "id": "aa936c3c419d",
 "s": "ilpost",
@@ -28339,6 +28714,17 @@
 "seen": 1797598342,
 "ac": "ricerca"
 },
+"ad2a65203cae": {
+"id": "ad2a65203cae",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49991",
+"d": 1798702794,
+"to": "Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook",
+"so": "Loop closure detection (LCD) is a key component in simultaneous localization and mapping (SLAM) systems, as it mitigates drift accumulation and ensures global map consistency. In this paper, we propose an adaptive scene change-based LCD algorithm via a pyramid- and heap-based (PH-based) dual codebook.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "robotica"
+},
 "ad39ac938401": {
 "id": "ad39ac938401",
 "s": "ansa_tech",
@@ -28378,6 +28764,17 @@
 "so": "",
 "lang": "it",
 "seen": 1797843738
+},
+"ad9146b8aa3b": {
+"id": "ad9146b8aa3b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50250",
+"d": 1798715358,
+"to": "ReCarve: Exact Unlearning When Shards Are Carved from the Data",
+"so": "Machine unlearning removes the influence of specific training records from a model. Exact unlearning requires the result to equal a model retrained from scratch without them. To avoid full retraining, sharded methods such as SISA split the data into shards, train one model per shard, and retrain only the affected shard.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "sicurezza"
 },
 "ada407c85728": {
 "id": "ada407c85728",
@@ -29191,6 +29588,17 @@
 "lang": "it",
 "seen": 1798104744
 },
+"b1ffa6176893": {
+"id": "b1ffa6176893",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50213",
+"d": 1798713730,
+"to": "E-CONAN Framework for Evaluating Textual Generative Models",
+"so": "Evaluating large language models (LLMs) remains a significant challenge, as conventional lexical evaluation metrics often fail to capture semantic equivalence and linguistic variations in generated text, while human evaluation remains costly, subjective, and difficult to scale.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
+},
 "b2038f33b676": {
 "id": "b2038f33b676",
 "s": "hackernews",
@@ -29221,6 +29629,28 @@
 "lang": "en",
 "seen": 1798570941,
 "ac": "strumenti"
+},
+"b21bde57efaa": {
+"id": "b21bde57efaa",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49909",
+"d": 1798699305,
+"to": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+"so": "Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "evaluation"
+},
+"b22c538b2aac": {
+"id": "b22c538b2aac",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49838",
+"d": 1798695902,
+"to": "Learning Shared Continuous Dynamics from Unpaired Population Snapshots",
+"so": "Evolving systems are often observed only as ordered, unpaired groups across stages, without tracking individuals or knowing the spacing between stages. Comparing samples across stages mixes evolution with individual differences, yet the same transition acts repeatedly across groups.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "scienza"
 },
 "b22cc3389b24": {
 "id": "b22cc3389b24",
@@ -30159,6 +30589,16 @@
 "seen": 1798630349,
 "ac": "prodotti"
 },
+"b79b9068e86b": {
+"id": "b79b9068e86b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49642",
+"d": 1798685673,
+"to": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
+"so": "A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors.",
+"lang": "en",
+"seen": 1798806732
+},
 "b79f84f19de8": {
 "id": "b79f84f19de8",
 "s": "politico",
@@ -30560,6 +31000,17 @@
 "lang": "it",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"b9e991443f39": {
+"id": "b9e991443f39",
+"s": "arstechnica",
+"u": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+"d": 1798804859,
+"to": "Physical AI’s big year came with warning signs of a possible slowdown",
+"so": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "robotica"
 },
 "b9f025166d5c": {
 "id": "b9f025166d5c",
@@ -32365,6 +32816,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797940961
+},
+"c3b833f86e79": {
+"id": "c3b833f86e79",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49667",
+"d": 1798687060,
+"to": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
+"so": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images.",
+"lang": "en",
+"seen": 1798806732
 },
 "c3cba2bb18c6": {
 "id": "c3cba2bb18c6",
@@ -34966,6 +35427,17 @@
 "lang": "it",
 "seen": 1798443143
 },
+"d313ba32ab7e": {
+"id": "d313ba32ab7e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50057",
+"d": 1798706256,
+"to": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+"so": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "robotica"
+},
 "d31e9c473cb5": {
 "id": "d31e9c473cb5",
 "s": "guardian",
@@ -36450,6 +36922,16 @@
 "seen": 1797714141,
 "ac": "bio"
 },
+"dbae7f0a4216": {
+"id": "dbae7f0a4216",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49801",
+"d": 1798693549,
+"to": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+"so": "Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work.",
+"lang": "en",
+"seen": 1798806732
+},
 "dbb2285f26a4": {
 "id": "dbb2285f26a4",
 "s": "hfblog",
@@ -37166,6 +37648,17 @@
 "lang": "en",
 "seen": 1797764560
 },
+"e09725afc909": {
+"id": "e09725afc909",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51113",
+"d": 1798742374,
+"to": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+"so": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "e09f7ecbf92c": {
 "id": "e09f7ecbf92c",
 "s": "ansa_tech",
@@ -37681,6 +38174,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"e4a25d9b1a2c": {
+"id": "e4a25d9b1a2c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50875",
+"d": 1798735870,
+"to": "Centerline-Based Discriminative Band Sequence Encoding for Chromosome Classification and Polarity Prediction",
+"so": "Chromosome classification and polarity prediction are critical to automated karyotyping, yet morphological diversity and interclass banding similarity complicate both tasks.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "bio"
 },
 "e4b627f92bb4": {
 "id": "e4b627f92bb4",
@@ -38676,6 +39180,17 @@
 "lang": "en",
 "seen": 1797808215
 },
+"eab5601461d6": {
+"id": "eab5601461d6",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49941",
+"d": 1798700853,
+"to": "Size Matters in Anomaly Detection, Especially for Small Defects",
+"so": "Trained and training-free anomaly detectors alike almost always use a $28 \\times 28$ patch grid inherited from default backbone inputs. Is that grid really optimal for defects only a few pixels wide?",
+"lang": "en",
+"seen": 1798806732,
+"ac": "ricerca"
+},
 "eab66da2db74": {
 "id": "eab66da2db74",
 "s": "anthropic",
@@ -38932,6 +39447,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"ebdb8f984c52": {
+"id": "ebdb8f984c52",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50970",
+"d": 1798738608,
+"to": "Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing",
+"so": "Text-guided image editing requires modifying an input image according to complex textual instructions while faithfully preserving unedited regions and subject identity.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "media"
 },
 "ebdd660ad148": {
 "id": "ebdd660ad148",
@@ -39939,6 +40465,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342,
+"ac": "strumenti"
+},
+"f25f81d7f545": {
+"id": "f25f81d7f545",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49994",
+"d": 1798702961,
+"to": "PassFlow: Serving Looped LMs One Pass at a Time",
+"so": "Looped Transformers can rival much larger models on selected benchmarks by applying a shared block of layers multiple times per token. Translating this parameter efficiency into efficient inference serving remains challenging. Although recurrent passes share weights, each pass may require a separate attention history.",
+"lang": "en",
+"seen": 1798806732,
 "ac": "strumenti"
 },
 "f26ba77aff5c": {
@@ -41898,6 +42435,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "modelli"
+},
+"fdc428973aa3": {
+"id": "fdc428973aa3",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50364",
+"d": 1798719926,
+"to": "The Price of Recovery in Linear Bandits under Predictable Drift",
+"so": "A bandit learner that has identified the best arm must keep sampling other arms if the best arm may change. We determine the regret cost of this sampling in linear bandits with $K$ arms in $\\mathbb R^d$, where an adversary sees the sampling distribution before choosing each loss.",
+"lang": "en",
+"seen": 1798806732,
+"ac": "matematica"
 },
 "fdcd13cde6af": {
 "id": "fdcd13cde6af",

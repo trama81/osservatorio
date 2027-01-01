@@ -10327,6 +10327,17 @@
 "lang": "en",
 "seen": 1798804935
 },
+"915bce565824": {
+"id": "915bce565824",
+"s": "optech",
+"u": "https://bitcoinops.org/en/newsletters/2027/01/01/",
+"d": 1798761600,
+"to": "Bitcoin Optech Newsletter #437",
+"so": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a…",
+"lang": "en",
+"seen": 1798806732,
+"ac": "protocollo"
+},
 "917a705a1808": {
 "id": "917a705a1808",
 "s": "coindesk",
@@ -11561,6 +11572,17 @@
 "so": "Il confine tra analisi finanziaria e sentiment di mercato è più sottile di quanto si pensi. L'articolo “Vendete Nvidia, aspettate i 100$”: l’allarme degli analisti assomiglia a certo FUD su Bitcoin proviene da Criptovaluta.it® .",
 "lang": "it",
 "seen": 1797593707,
+"ac": "mercato"
+},
+"a1edc1b99254": {
+"id": "a1edc1b99254",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
+"d": 1798806623,
+"to": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
+"so": "Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year. Needless to say, Bitcoin moved the other way, and prices fell to their lowest levels in almost three years.",
+"lang": "en",
+"seen": 1798806732,
 "ac": "mercato"
 },
 "a1f96d9581ca": {
