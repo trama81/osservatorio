@@ -3232,6 +3232,16 @@
 "lang": "en",
 "seen": 1798065173
 },
+"2d88ff376e3e": {
+"id": "2d88ff376e3e",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+"d": 1798786478,
+"to": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+"so": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.",
+"lang": "en",
+"seen": 1798788742
+},
 "2d9f00f5f5d7": {
 "id": "2d9f00f5f5d7",
 "s": "bleeping",
@@ -12603,6 +12613,16 @@
 "k": "lancio"
 }
 },
+"b1673764d9fd": {
+"id": "b1673764d9fd",
+"s": "esma",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON29uakZWWVZWLVhrQ3ZvOVh0RHNKOE9DamJmOWV3S0VmLUp5MlR5azhkRFNSQ2VVMXI1VEhoZXVtZFVpU2dabjk4Z283ZENjVktzWDJjN2VWSXhfWHR0WkRtVTJ6QmtSOHpPT1dPaU9YRHRLVGpHX0xXWlpXVG1hcllJZG83YnhMb3ZZWklLYkI5LWRpb0tVelFkbkl0dmZQOGZPVF9JMWY0UFZyMXphWWhXb04?oc=5",
+"d": 1797863122,
+"to": "Consultation paper on the resolution college functioning and content of resolution plans -",
+"so": "",
+"lang": "en",
+"seen": 1798788742
+},
 "b174e8c3c1a7": {
 "id": "b174e8c3c1a7",
 "s": "delving",
@@ -15193,6 +15213,17 @@
 "lang": "it",
 "seen": 1797928358
 },
+"d4ffcfe68c77": {
+"id": "d4ffcfe68c77",
+"s": "delving",
+"u": "https://delvingbitcoin.org/t/disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0/4177",
+"d": 1798787017,
+"to": "Disclosure: Gossip stall vulnerability fixed in LND v0.20.6 and v0.21.0",
+"so": "A vulnerability in LND that lets an attacker stall gossip processing was fixed in LND v0.20.6 and v0.21.0 . Users should upgrade to the latest release to protect their nodes. LNF-2026-0005 : Malformed channel announcement gossip stall LND v0.19.0 through v0.20.5 leak a gossip validation slot for each malformed with equal node IDs.",
+"lang": "en",
+"seen": 1798788742,
+"ac": "protocollo"
+},
 "d54fb34bad31": {
 "id": "d54fb34bad31",
 "s": "coindesk",
@@ -16035,6 +16066,16 @@
 "so": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.",
 "lang": "en",
 "seen": 1798435945
+},
+"e11e4fb4ad53": {
+"id": "e11e4fb4ad53",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"d": 1798786949,
+"to": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+"so": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.",
+"lang": "en",
+"seen": 1798788742
 },
 "e12329769ba5": {
 "id": "e12329769ba5",
