@@ -9263,17 +9263,6 @@
 "seen": 1798615957,
 "ac": "business"
 },
-"36687f5b2511": {
-"id": "36687f5b2511",
-"s": "googlecloud",
-"u": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-"d": 1796220000,
-"to": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-"so": "At Google Cloud, we are committed to upholding the highest standards of security, compliance, and digital sovereignty to foster trust across regulated customers including defense ministries, public sector institutions, and allied commands.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "policy"
-},
 "367326a5d6fc": {
 "id": "367326a5d6fc",
 "s": "anthropic",
@@ -25689,6 +25678,17 @@
 "lang": "it",
 "seen": 1798711338
 },
+"9b29e9cfd2be": {
+"id": "9b29e9cfd2be",
+"s": "guardian",
+"u": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+"d": 1798812022,
+"to": "Black Box: The Chatbots | The Line | Episode 5",
+"so": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line?",
+"lang": "en",
+"seen": 1798812141,
+"ac": "societa"
+},
 "9b36c446e927": {
 "id": "9b36c446e927",
 "s": "ansa_tech",
@@ -27005,6 +27005,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798068749
+},
+"a241c0cb97b2": {
+"id": "a241c0cb97b2",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSnhENldTNlVKdFNydzBERzI2S3B3c3d3Y0wway1zOUF3M3dPZmlYOGdZYWxmTFJQVVZiT20zVVI2WnhxNnlOYm5NSFJaQndvQWR5RldYSUZWT1RtdlpzY3NhZng4Zkk2OWZFR3pQd05xMzkwUXBaSndEeHk2aGlZbmQ1aG02UEF6eXlnRUkxM095NUhEY0xlYTJjYmZUY1dMWVI3X0gxWFNyb29SbVhZQVpoSGRMbW5MVktibU55aGxaZnJfSXlTT1FtV2U1QXdUUDJiMC1GTlZxWk1RRkN5QUhvamVuOElHbmFkY0RqWnlrQzNpR1NCd0RtVzM4bktTOFVPbEFLank1c2V0ODQwT1lzc9IBmAJBVV95cUxQRkNfQmNnMDU1d1dSaHRtdHQ2VzBVUmc3amFJcVh2eVNfSWdvMGo2WWF4WjdXZ2c4cjNEUkJoOTN0OTBVQ2lzc2FLM3NxOHMxcW9sZzN2Z2ppRDJTWjFaVF9Hb2xveFVXejJYUFN4VVRNaTBiTnBPSXctNDRlUEFPV0dwR3BYd3ZUZEY3UVpxRnVST2w5QktEUkpZUUYyLTc0MjhhZWptYW4tZnFWME05aGl5bFBmR3R4UXd6VjJBYjdHX2JwTWxmeDNEc01aNHZLTndYRkF1c01CdlF4SUlBZkJRTFJ5eXY1VmJsZUd0T1FFY1BKZzBDamZFLUJQS1dfY3EzZE9DVnhJdzZNTkthYjJvelIzNXN4?oc=5",
+"d": 1798809960,
+"to": "Agenti IA, il 2027 banco di prova, tra temi aperti il conflitto di interessi",
+"so": "",
+"lang": "it",
+"seen": 1798812141,
+"ac": "strumenti"
 },
 "a276a987e5ab": {
 "id": "a276a987e5ab",

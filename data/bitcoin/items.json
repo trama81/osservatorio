@@ -10938,6 +10938,16 @@
 "lang": "en",
 "seen": 1798385542
 },
+"9927600cba2c": {
+"id": "9927600cba2c",
+"s": "bleeping",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUpndzZSMXpWSWM0WDNTUEEzY3d6UjgtX0FMU0NIeXl0OTBvc1BPZjVZM01lUnR3Y1UwTXFETEdBRTJwdWs3VXY1SG9PdkRvV0gwb0FQZi1zQURlNHA2eDVBeHVxYVZqSFZneVJsYThSUVExRjYwUl8wZGxzSzlaNzlESVp2LU9jNnpfZ0VJSThwd05DV0R4YTlKdEVDWXc0OXJQU2g0SHdRMHBNWVBzbU4wTTNOMUN4?oc=5",
+"d": 1798810299,
+"to": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+"so": "",
+"lang": "en",
+"seen": 1798812141
+},
 "993e626fc65e": {
 "id": "993e626fc65e",
 "s": "thn",
@@ -15881,6 +15891,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797593707
+},
+"dcc83c306fed": {
+"id": "dcc83c306fed",
+"s": "cointelegraph",
+"u": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"d": 1798810383,
+"to": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+"so": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+"lang": "en",
+"seen": 1798812141,
+"ac": "etf"
 },
 "dcdc7c2cb3d3": {
 "id": "dcdc7c2cb3d3",
