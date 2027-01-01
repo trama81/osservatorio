@@ -3865,6 +3865,17 @@
 "seen": 1797598342,
 "ac": "bio"
 },
+"1834b09e4cf4": {
+"id": "1834b09e4cf4",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQREl1N2VPY191YVRYU1lnV1lpaXhPMVpRYnJkUU5FZnJ0TzczQTUxUDQ2RV9kUXhONDZlaUtwYUlJaVdiSjJMRU4wV1VQaXd5eXVZQkp0UHRxM1RvU3NNMU45YTdicm1aaklZNWRCNE1NUUV3bGt4czBuZDFiUEFqQVcwRmJBVTdtMTRUTFk5SnhVVWZfeWtJUjFOa2E5d1UyeUZPcGJYYVczc2R4dFpBSTBadFJIOHBJM2RaOVVUcUZidkNyWkZybEpCMA?oc=5",
+"d": 1798769056,
+"to": "Chat titles and location data erroneously shared with our fraud prevention provider",
+"so": "",
+"lang": "en",
+"seen": 1798770751,
+"ac": "sicurezza"
+},
 "183776293346": {
 "id": "183776293346",
 "s": "anthropic",
@@ -6885,6 +6896,16 @@
 "lang": "en",
 "seen": 1797951739,
 "ac": "business"
+},
+"28dd262f284a": {
+"id": "28dd262f284a",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yUndVTjBpZ3dvdExaZWJ1cEpaMUUwOHB2NW45ZnFWUFo1V2NVckZhUEVpVUZIQlFoQ2V0dGRFMllVQ1E3cENieTcyOHlnRm5WR1R2SjRKTzVWLUkyQ1FYeGRYMA?oc=5",
+"d": 1798751622,
+"to": "Non chiedete alla vostra edicola se ha Elle con il “blush”",
+"so": "",
+"lang": "it",
+"seen": 1798770751
 },
 "28e8020381b2": {
 "id": "28e8020381b2",
@@ -11550,6 +11571,17 @@
 "so": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 329 Comments: 28",
 "lang": "en",
 "seen": 1798644760
+},
+"46ef7cd5c133": {
+"id": "46ef7cd5c133",
+"s": "latentspace",
+"u": "https://latent.space/p/ainews-grok-5/",
+"d": 1798769002,
+"to": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+"so": "December 31, 2026 — Grok 5 takes 1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+"lang": "en",
+"seen": 1798770751,
+"ac": "evaluation"
 },
 "46fe3ce28ee8": {
 "id": "46fe3ce28ee8",
@@ -34588,6 +34620,16 @@
 "so": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back.",
 "lang": "en",
 "seen": 1797598342
+},
+"d71483a8ffb6": {
+"id": "d71483a8ffb6",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3hMVXBpQlhYejA5NXM0LU5Fay0wdHU2eFNfR0k4V3g1S3M1aUs4UUJGUGZ4czZpNm9XRnI3eTJJN3pyZUwtNlNqNzM0RFUzeFhDWnU1bFR5OEszQVdnUFozNktNTWV5YWZ3S1AxdHJlakRtdVVwTTQ2eUhjX3hoUQ?oc=5",
+"d": 1798489936,
+"to": "Come siamo arrivati fin qui, tra Stati Uniti e Cuba",
+"so": "",
+"lang": "it",
+"seen": 1798770751
 },
 "d7185ea5b9e1": {
 "id": "d7185ea5b9e1",

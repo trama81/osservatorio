@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 36,
+  "n": 38,
   "ok": true
  },
  "fidelity": {
@@ -110,7 +110,7 @@
  "galaxy": {
   "down": null,
   "err": null,
-  "n": 21,
+  "n": 22,
   "ok": true
  },
  "glassnode": {
