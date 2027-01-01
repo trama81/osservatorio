@@ -2850,6 +2850,17 @@
 "seen": 1798642940,
 "ac": "business"
 },
+"118004880f16": {
+"id": "118004880f16",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrMkhoSWlPazVjOFRXTXc2TDJmYXRua3VZSkUzREVfaVhKcGJLOXZieDQtVVFsUGJCbXVNQmVoUUpuek9UbGM5bVpHVlVWZjc1WTBaSVdVRF9icEl6?oc=5",
+"d": 1798247398,
+"to": "Tinyphone",
+"so": "",
+"lang": "en",
+"seen": 1798817538,
+"ac": "ricerca"
+},
 "1186b306659f": {
 "id": "1186b306659f",
 "s": "axios",
@@ -4138,17 +4149,6 @@
 "lang": "en",
 "seen": 1798027342,
 "ac": "media"
-},
-"1892b127ca8e": {
-"id": "1892b127ca8e",
-"s": "hfblog",
-"u": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-"d": 1796224007,
-"to": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "evaluation"
 },
 "189e3baa7483": {
 "id": "189e3baa7483",
@@ -21529,6 +21529,16 @@
 "lang": "en",
 "seen": 1798515139
 },
+"7f856eaa3582": {
+"id": "7f856eaa3582",
+"s": "hackernews",
+"u": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+"d": 1798782862,
+"to": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+"so": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 361 Comments: 108",
+"lang": "en",
+"seen": 1798817538
+},
 "7ff9d49ca7cd": {
 "id": "7ff9d49ca7cd",
 "s": "ansa_tech",
@@ -22427,6 +22437,22 @@
 "so": "",
 "lang": "it",
 "seen": 1798750936
+},
+"858672306af0": {
+"id": "858672306af0",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTU5oOUs1bDhYNi02V0pqSThEamJmNU1vMFFPT3V1LTE4QkdYVEJJQW50czJidHVEZGtFLWpTRVp6cVhjUWZ3MlUta1k2cm51MFhsNGxWTmhxVGM0WTctaDhzWUViWHVBVklkWTFSMHZPLXBUN2tDeHJjbllJUmhjMkZaMUlyRnNyT2JuMFNaTUY2aXh1NFNHV1kwTFhLYWFPUEotZEFLQlRSQW1CcWQ5bmRVSzJ3cFdmWGY5aVZ4LW4wek5BOEVpR2lBd1JVSUJURDZXamNUZ3J4Yk9yazNVQ0VQbHJuWE5fb1ZERnU3VFdLbzBleF9zcWswSWlUUdIBgwJBVV95cUxPaEh1blp3enpJVE5nRjF4dThRUW1CUEpqV09LaGlnd1huMVBmQVA1ODY4WWkyX21Bb051c1JjUDZJb3pLRGpRX1dEU3ZqWlFXakVaR244MVRMY2RjZ1VIajFDdmNMNUhibkVia1RqUkdDeF9PUnRkT0J6M0tyVDZVZjhtbG1CMUVLVHR0dDYzdjhNYzBOSlZtZWlsLW9WMEtsZ29pTUxLTzg1dzRhR1l4Mmd5dGpxT2pxNUFnbjVBaThsdXdzMWM2VU9heXZuZTdqT3hFYTA4NzFxamhTenFOWDlEaml2cG1UcEVYNnFaamxvSlJibElJYy1QUlUyRWdnNERN?oc=5",
+"d": 1798814220,
+"to": "Entra in vigore la legge di New York sulla sicurezza dell'IA",
+"so": "",
+"lang": "it",
+"seen": 1798817538,
+"ac": "policy",
+"ev": {
+"d": "2027-01-01",
+"t": "Entra in vigore la legge di New York sulla sicurezza dell'IA",
+"k": "legge"
+}
 },
 "858f24eb9bae": {
 "id": "858f24eb9bae",
