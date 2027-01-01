@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 20,
-  "ok": true
+  "down": 1798840937,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hashrateindex": {
   "down": null,
@@ -182,7 +182,7 @@
  "unchained": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 1,
   "ok": true
  }
 }

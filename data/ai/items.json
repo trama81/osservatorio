@@ -1643,6 +1643,16 @@
 "lang": "it",
 "seen": 1798191147
 },
+"09e6e4c93d57": {
+"id": "09e6e4c93d57",
+"s": "hackernews",
+"u": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+"d": 1798818182,
+"to": "What if the bottleneck is software demand, not supply?",
+"so": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 326 Comments: 347",
+"lang": "en",
+"seen": 1798840937
+},
 "09f4fe2bb52b": {
 "id": "09f4fe2bb52b",
 "s": "hfpapers",
@@ -14156,17 +14166,6 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
-},
-"4f4cd8230eaa": {
-"id": "4f4cd8230eaa",
-"s": "nvidia",
-"u": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-"d": 1796248698,
-"to": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-"so": "",
-"lang": "en",
-"seen": 1797598342,
-"ac": "scienza"
 },
 "4f4d8ee24af6": {
 "id": "4f4d8ee24af6",
@@ -35658,6 +35657,17 @@
 "seen": 1797784339,
 "ac": "sicurezza"
 },
+"c9f125960e19": {
+"id": "c9f125960e19",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BSXlBWEdLdnRUZ2FnQVExWXBlQVNSS1ZnYy1yN3BCamM5Y3VPMFVoZW1pSjNOeGg2RjQwVE90cW16VjltX21pTnVGOHBPVzE0TkUzLVRjYk8?oc=5",
+"d": 1798531200,
+"to": "Omitly",
+"so": "",
+"lang": "en",
+"seen": 1798840937,
+"ac": "altro"
+},
 "ca0abbd654a8": {
 "id": "ca0abbd654a8",
 "s": "politico",
@@ -42172,6 +42182,16 @@
 "lang": "en",
 "seen": 1797885148,
 "ac": "sicurezza"
+},
+"efd0d41662f8": {
+"id": "efd0d41662f8",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTWdOZWdTcVl0cTRjYldnX0UzX0tSeXJLblhsbTlyZ0M1eXlLZThMWVVBeWhPdEtzYTdLa0RzY1JENEtoel9wT29wVEtOWkgzdVM3UkxXa0lQc1d2SWhhLXl2b1lORjRLdzdjd3Y3ZF9FdEZwYkJ5MHAwY01EVWNiRm5ScGJuUF9ZOHFCbnVpb2wtSVFlcEN3b1BSUG9kaHJmd1drSC1mZ1FRek1fcjA1VWNxZlFNQ0RnSmI2RVdOMVdQQVgwdlBhM0pXTE1fUjhETGNRUjJGMWd5b05kaUJnejVaT3F5OHV4bk5wemsyWFFFX1NLVDJ2M0dPZTlBZ9IB_gFBVV95cUxNTWdOZWdTcVl0cTRjYldnX0UzX0tSeXJLblhsbTlyZ0M1eXlLZThMWVVBeWhPdEtzYTdLa0RzY1JENEtoel9wT29wVEtOWkgzdVM3UkxXa0lQc1d2SWhhLXl2b1lORjRLdzdjd3Y3ZF9FdEZwYkJ5MHAwY01EVWNiRm5ScGJuUF9ZOHFCbnVpb2wtSVFlcEN3b1BSUG9kaHJmd1drSC1mZ1FRek1fcjA1VWNxZlFNQ0RnSmI2RVdOMVdQQVgwdlBhM0pXTE1fUjhETGNRUjJGMWd5b05kaUJnejVaT3F5OHV4bk5wemsyWFFFX1NLVDJ2M0dPZTlBZw?oc=5",
+"d": 1798831276,
+"to": "In duemila alla messa per la pace celebrata nel Duomo di Orvieto",
+"so": "",
+"lang": "it",
+"seen": 1798840937
 },
 "efec39b7b541": {
 "id": "efec39b7b541",
