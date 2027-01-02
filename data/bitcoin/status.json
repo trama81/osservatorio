@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 3,
   "ok": true
  },
  "bdk_rel": {
@@ -20,7 +20,7 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 78,
+  "n": 79,
   "ok": true
  },
  "btcmag": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 37,
+  "n": 36,
   "ok": true
  },
  "fidelity": {
@@ -120,10 +120,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": 1798846334,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 20,
+  "ok": true
  },
  "hashrateindex": {
   "down": null,

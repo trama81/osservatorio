@@ -2226,6 +2226,16 @@
 "lang": "it",
 "seen": 1798443143
 },
+"0d534247231b": {
+"id": "0d534247231b",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1QwcVgxTGotaUVub0FFRG9qY2JqYVpmNkNJRFlSbEpEcmxWUWdnQmNxNV9fQ1lMWkFEb0VJeHNwRzAzRHVHOHI3U1liUktCTkpHZjRCXzlERFVCamxZSWU5OVpVOGJYb3BQeXdfSFRrTG8yUVZ5a0lvZlpqSVlQVEw5RExwc2Fj?oc=5",
+"d": 1798716553,
+"to": "I migliori refusi del Post nel 2026",
+"so": "",
+"lang": "it",
+"seen": 1798853544
+},
 "0d5aa8628c62": {
 "id": "0d5aa8628c62",
 "s": "ansa_tech",
@@ -7179,6 +7189,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798291936
+},
+"2769c2f630f8": {
+"id": "2769c2f630f8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HTm9PcXJJUU1MS2JnQU5UbEtFR2gyRFRKTzJELXQ3TnBqV2RfRmVJVjBfNEZCNlNzQno2SUV0MWxlLVBBMXdvSG5DNzR2TlFiT1dMc1c4a2V5N1FCR1BiR21LMm9ubHBERE9qTjRNTHhsandyeVp2MGc1N0Q?oc=5",
+"d": 1798285614,
+"to": "Invoices & Payments for GoHighLevel",
+"so": "",
+"lang": "en",
+"seen": 1798853544,
+"ac": "prodotti"
 },
 "276c53908526": {
 "id": "276c53908526",
@@ -41100,6 +41121,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798725738,
+"ac": "strumenti"
+},
+"e95e6495008e": {
+"id": "e95e6495008e",
+"s": "simonw",
+"u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+"d": 1798847898,
+"to": "2026 in LLMs: The year of tools in a loop",
+"so": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising.",
+"lang": "en",
+"seen": 1798853544,
 "ac": "strumenti"
 },
 "e960ad6ff2a0": {
