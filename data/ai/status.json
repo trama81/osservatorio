@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 56,
+  "n": 55,
   "ok": true
  },
  "filippo": {
@@ -104,7 +104,7 @@
  "importai": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  },
  "interconnects": {
@@ -192,10 +192,10 @@
   "ok": true
  },
  "yt_aiexplained": {
-  "down": null,
-  "err": null,
-  "n": 15,
-  "ok": true
+  "down": 1798871540,
+  "err": "HTTPError: HTTP Error 503: Service Unavailable",
+  "n": 0,
+  "ok": false
  },
  "yt_karpathy": {
   "down": 1798866139,
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 20,
+  "n": 10,
   "ok": true
  }
 }
