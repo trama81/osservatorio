@@ -2,7 +2,7 @@
  "bancaditalia": {
   "down": null,
   "err": null,
-  "n": 3,
+  "n": 2,
   "ok": true
  },
  "bdk_rel": {
@@ -20,13 +20,13 @@
  "bleeping": {
   "down": null,
   "err": null,
-  "n": 79,
+  "n": 78,
   "ok": true
  },
  "btcmag": {
   "down": null,
   "err": null,
-  "n": 26,
+  "n": 27,
   "ok": true
  },
  "cftc": {
@@ -44,7 +44,7 @@
  "coindesk": {
   "down": null,
   "err": null,
-  "n": 86,
+  "n": 85,
   "ok": true
  },
  "cointelegraph": {
@@ -98,7 +98,7 @@
  "esma": {
   "down": null,
   "err": null,
-  "n": 36,
+  "n": 38,
   "ok": true
  },
  "fidelity": {
@@ -182,7 +182,7 @@
  "unchained": {
   "down": null,
   "err": null,
-  "n": 2,
+  "n": 1,
   "ok": true
  }
 }

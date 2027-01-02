@@ -1643,6 +1643,16 @@
 "lang": "it",
 "seen": 1798191147
 },
+"09d2d1391f18": {
+"id": "09d2d1391f18",
+"s": "ilpost",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmJ1am1mUjB6M3p5VVd6c1dTbHcydWRwSGJkSHdwRHdwdEpmSTZ0QnVBMnk0MzR5ZkJzbW9zS2R3WVc1SzFoWk5NY1cwTENaMkRqQ2ZnTlBfY0txVXlLbzVWYUNHVThza1BVZGUycDlhMF9kTUJZM240N3RlVWt0bUh1RQ?oc=5",
+"d": 1798672597,
+"to": "Lorenzo Musetti ha battuto Novak Djokovic al Six Kings Slam",
+"so": "",
+"lang": "it",
+"seen": 1798855338
+},
 "09e6e4c93d57": {
 "id": "09e6e4c93d57",
 "s": "hackernews",
@@ -17163,6 +17173,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798786957
+},
+"61777742953c": {
+"id": "61777742953c",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oRVhxZl9ZbWtjSW0tcGRveUlrNkNyUjJYdm91TzBtSW93WFpyVVBVUVpjUUJBcXFTRjJleG1tdXpYWDVMSm1XSDZaaEJGa2NQZ0lvTDk0TDRWQWczdjUxdURVUFVDbng3bEtxckxyV0o?oc=5",
+"d": 1798264127,
+"to": "Product Pricing for Etsy",
+"so": "",
+"lang": "en",
+"seen": 1798855338,
+"ac": "business"
 },
 "617c2dcd7c9c": {
 "id": "617c2dcd7c9c",
@@ -36677,6 +36698,16 @@
 "so": "",
 "lang": "en",
 "seen": 1797865347
+},
+"cf0de158900a": {
+"id": "cf0de158900a",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51150413",
+"d": 1798829315,
+"to": "Tell HN: Travis CI shutting down by July 2027",
+"so": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.",
+"lang": "en",
+"seen": 1798855338
 },
 "cf11c2e7a22b": {
 "id": "cf11c2e7a22b",
