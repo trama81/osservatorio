@@ -4723,16 +4723,6 @@
 "lang": "it",
 "seen": 1798455753
 },
-"5a46b6c49430": {
-"id": "5a46b6c49430",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.lavoratori-agricoli-rilevazione-retribuzioni-medie-2026.html",
-"d": 1796299200,
-"to": "Lavoratori agricoli: rilevazione retribuzioni medie 2026",
-"so": "",
-"lang": "it",
-"seen": 1797681748
-},
 "5a5832a2d073": {
 "id": "5a5832a2d073",
 "s": "fiscooggi",
@@ -9158,6 +9148,17 @@
 "lang": "it",
 "seen": 1798561943
 },
+"a8068712a75c": {
+"id": "a8068712a75c",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/poste-italiane-attacco-hacker-rivendicazione/1029870/",
+"d": 1798890596,
+"to": "Poste Italiane, gruppo rivendica attacco hacker: cosa sappiamo e come tutelarsi",
+"so": "Gli hacker di LockBit5 rivendicano un furto di dati senza fornire prove pubbliche. Il precedente dell'Agenzia delle Entrate e il rischio di truffe",
+"lang": "it",
+"seen": 1798891338,
+"ac": "tutela"
+},
 "a819dcd76169": {
 "id": "a819dcd76169",
 "s": "ansa_economia",
@@ -9835,16 +9836,6 @@
 "seen": 1797949942,
 "ac": "reddito"
 },
-"b3aeaebb7bac": {
-"id": "b3aeaebb7bac",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
-"d": 1796299200,
-"to": "Date e scadenze per ADI, AUU e Carta \"Dedicata a te\" a dicembre 2026",
-"so": "",
-"lang": "it",
-"seen": 1797681748
-},
 "b3ce7fc67128": {
 "id": "b3ce7fc67128",
 "s": "quifinanza",
@@ -10042,16 +10033,6 @@
 "lang": "it",
 "seen": 1798390942,
 "ac": "fisco"
-},
-"b8f67a6e159a": {
-"id": "b8f67a6e159a",
-"s": "inps",
-"u": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
-"d": 1796299200,
-"to": "Libretto famiglia e prestazioni occasionali: indicazioni operative",
-"so": "",
-"lang": "it",
-"seen": 1797681748
 },
 "b9067dcbe3f0": {
 "id": "b9067dcbe3f0",
@@ -12731,6 +12712,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "pensioni"
+},
+"e920bbf1f025": {
+"id": "e920bbf1f025",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_63c83282-02a7-4b20-b041-47e15b5bd47b.html",
+"d": 1798890166,
+"to": "Cancellati 17 voli da Fiumicino verso il medio oriente",
+"so": "Otto i voli in partenza e nove in arrivo. Nessun disagio in aeroporto",
+"lang": "it",
+"seen": 1798891338
 },
 "e9349c5ea777": {
 "id": "e9349c5ea777",

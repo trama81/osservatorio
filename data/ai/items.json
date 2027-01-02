@@ -347,6 +347,16 @@
 "seen": 1798529543,
 "ac": "sicurezza"
 },
+"020ae5a193fc": {
+"id": "020ae5a193fc",
+"s": "hackernews",
+"u": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+"d": 1798868961,
+"to": "Blood language: More sweat and tears than proper benchmarking",
+"so": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 321 Comments: 129",
+"lang": "en",
+"seen": 1798891338
+},
 "02112c2c6776": {
 "id": "02112c2c6776",
 "s": "ansa_tech",
@@ -1031,6 +1041,17 @@
 "seen": 1797942744,
 "ac": "ricerca"
 },
+"0595ed3cc7eb": {
+"id": "0595ed3cc7eb",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49870",
+"d": 1798697595,
+"to": "Externalization: spectral encoding of morphosyntax, parameter setting, and vocabulary insertion",
+"so": "This paper develops some aspects of Externalization within the mathematical model of Minimalism in generative linguistics, where Externalization is broadly understood as the bridge between the universal core mechanism of structure formation (Merge action on workspaces) to language specific parametric filtering, planarization, and…",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "059629ad3e1e": {
 "id": "059629ad3e1e",
 "s": "anthropic",
@@ -1495,6 +1516,17 @@
 "lang": "it",
 "seen": 1797598342
 },
+"085dfd5ec7dc": {
+"id": "085dfd5ec7dc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48093",
+"d": 1798623292,
+"to": "Loop Connections: Improving In-Context Learning with Layer-Wise Memory",
+"so": "Looped Transformers (LTs) have proven effective for both in-context linear regression and language modelling. Standard LTs repeatedly apply the same layers and accumulate their updates in a shared hidden state. This design presents two challenges.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "088e59041bb4": {
 "id": "088e59041bb4",
 "s": "axios",
@@ -1587,6 +1619,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798342340
+},
+"09699d97d33f": {
+"id": "09699d97d33f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44499",
+"d": 1798447500,
+"to": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
+"so": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "096b746555a2": {
 "id": "096b746555a2",
@@ -1908,6 +1951,17 @@
 "seen": 1798642940,
 "ac": "ricerca"
 },
+"0b44accd9ca4": {
+"id": "0b44accd9ca4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51103",
+"d": 1798742210,
+"to": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+"so": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "0b68b6b70e0a": {
 "id": "0b68b6b70e0a",
 "s": "ilpost",
@@ -2213,6 +2267,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "sicurezza"
+},
+"0cf76a8969ee": {
+"id": "0cf76a8969ee",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47747",
+"d": 1798605826,
+"to": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+"so": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "0cf794cba30e": {
 "id": "0cf794cba30e",
@@ -3283,6 +3348,17 @@
 "lang": "it",
 "seen": 1797843738
 },
+"127b615b860d": {
+"id": "127b615b860d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49550",
+"d": 1798681015,
+"to": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+"so": "As AI interfaces shift from text to spoken conversation, they often give both parties the same single channel of alternating voices. We argue that this underuses machines' strengths. We propose asymmetric multimodal grounding: humans speak and point, while the AI combines speech with a persistent, shared discussion map.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "127c637e4e0e": {
 "id": "127c637e4e0e",
 "s": "axios",
@@ -3896,6 +3972,17 @@
 "lang": "en",
 "seen": 1797978740,
 "ac": "sicurezza"
+},
+"161a54097ad3": {
+"id": "161a54097ad3",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46772",
+"d": 1798557077,
+"to": "A Deep Dive into Privileged Critics for Agentic RL",
+"so": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "163bfc1cfda1": {
 "id": "163bfc1cfda1",
@@ -4623,6 +4710,17 @@
 "seen": 1798725738,
 "ac": "strumenti"
 },
+"19cd41230984": {
+"id": "19cd41230984",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50226",
+"d": 1798714203,
+"to": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+"so": "Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "19cfa6fc8449": {
 "id": "19cfa6fc8449",
 "s": "hfpapers",
@@ -4961,6 +5059,17 @@
 "seen": 1798047143,
 "ac": "business"
 },
+"1bd9a4ad3a81": {
+"id": "1bd9a4ad3a81",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49593",
+"d": 1798683544,
+"to": "Spatio-Temporal Long-range Attention Neural Network",
+"so": "Spatio-temporal neural networks (ST-Nets) are adopted to learn spatial and temporal patterns from structured sequential data for downstream tasks, such as skeleton-based action recognition. Recent ST-Nets have obtained remarkable success based on graph convolutional networks and recurrent neural networks.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "1bdf422fa5b5": {
 "id": "1bdf422fa5b5",
 "s": "epoch",
@@ -5177,6 +5286,17 @@
 "lang": "en",
 "seen": 1797681748,
 "ac": "media"
+},
+"1cc497b4fda6": {
+"id": "1cc497b4fda6",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50087",
+"d": 1798707533,
+"to": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+"so": "A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "1cc7c4257793": {
 "id": "1cc7c4257793",
@@ -6684,6 +6804,17 @@
 "lang": "en",
 "seen": 1798203764
 },
+"24edfe276a37": {
+"id": "24edfe276a37",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47402",
+"d": 1798581531,
+"to": "Attention Residuals Work Better with Whole Transformer Blocks",
+"so": "Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum. Full AttnRes gives every output its own weight, while Block AttnRes groups several outputs under one weight to save memory and computation.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "24ef65fa53ee": {
 "id": "24ef65fa53ee",
 "s": "guardian",
@@ -7181,6 +7312,16 @@
 "lang": "en",
 "seen": 1798792336
 },
+"271aac0b65a4": {
+"id": "271aac0b65a4",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFN6eUlRWE1NZFcwUkZKN0ozbWlKSTg3VnVBRDE0OEJxcWpzcW13SHh1QmdRTTFUeWlGMjNyOXlVZUU2NUkyN1NjbGM2bU1BU1Zta0RlbU9lX2FJRnYxWFRxc19MLTVuZWhRQzdGOEdkM1M0cXdpc1NibUVUVXY3bnd3Q3c5NXZmOEUzY1VMQWkyZmItX1FhRWhNMTdpdlBrTU9YbWFnU042bWNYeFE1WmppSHlVYndYMTJObkY5U2dRTVJ4RUdzeGg0ODJ0X03SAdQBQVVfeXFMT3VKanJFNVZ5a3VxWnJyRUdzM3lqWlpZOEVDdW4yeWM1V21QUUk2VlR4Zm84WGxaY21lMzNlNW5QNkhqcm1IWXI2MVVoelpfeDdCck5CeGpGY3ZWcnNMQnJPR1RuTVNDODdrcnJVV2NYQU9EMlR5WFhTdG5fMV9oTXk2MTdFX2JJNlFwTWxWUTBhcklYRU0wMjhUWVd1RjNHbjBrWVJ3cnJhTDV3ak04M29TTnpSVHVyR0N5Z1VvbU5OQ1dwUHZhV08wcXRPX0dIOTFlLTg?oc=5",
+"d": 1798821060,
+"to": "Ospedale oculistico di Rotterdam",
+"so": "",
+"lang": "it",
+"seen": 1798891338
+},
 "272a03920b3f": {
 "id": "272a03920b3f",
 "s": "politico",
@@ -7632,6 +7773,17 @@
 "seen": 1797598342,
 "ac": "scienza"
 },
+"28fba6e11f77": {
+"id": "28fba6e11f77",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45975",
+"d": 1798523082,
+"to": "Train on the Detour: Forward-Efficient Data Selection from Label-Anchored Flows",
+"so": "In online data selection, estimating training utility from per-example gradients requires costly backward passes through large language models. We therefore examine representations already available from the forward pass. Examples with similar prediction losses can exhibit markedly different representation trajectories across layers.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "293a93e68933": {
 "id": "293a93e68933",
 "s": "hackernews",
@@ -7850,6 +8002,17 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "strumenti"
+},
+"2aa29d1518a8": {
+"id": "2aa29d1518a8",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44726",
+"d": 1798459736,
+"to": "Physical Gym: Co-designing computation and control for physical systems",
+"so": "Where should a controller spend its time? We developed Physical Gym, a JAX framework that separates a scoring simulator from the digital twin available to the controller. In five systems we paired operating conditions and varied observations, solver budgets and command timing.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "robotica"
 },
 "2accba81f39f": {
 "id": "2accba81f39f",
@@ -8287,6 +8450,17 @@
 "lang": "it",
 "seen": 1798203764
 },
+"2d6087584768": {
+"id": "2d6087584768",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47352",
+"d": 1798577468,
+"to": "Finishing Is Not Learning: Massive Personalized Learning as a Loop Between Learner, Teacher, and AI",
+"so": "Online courses, recommendation feeds, and AI chatbots can each reach millions of learners. Each also has its own sign of success: a lesson watched, another video played, a homework problem answered. None of these shows that anyone has learned.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "2d6c79949b34": {
 "id": "2d6c79949b34",
 "s": "hackernews",
@@ -8720,6 +8894,17 @@
 "seen": 1797859943,
 "ac": "policy"
 },
+"30213de20e56": {
+"id": "30213de20e56",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45807",
+"d": 1798512272,
+"to": "Physics of interacting agents: fluctuation and phase transition",
+"so": "We analyze the collective behavior of $N$ interacting agents evolving under a fluctuation-extended mean-field equation with quenched symmetric Sherrington--Kirkpatrick (SK) couplings and random intrinsic fields, extending the baseline framework of arXiv: 2608.16578.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "3021e1fe8a10": {
 "id": "3021e1fe8a10",
 "s": "ansa_tech",
@@ -8986,6 +9171,17 @@
 "lang": "en",
 "seen": 1797935540,
 "ac": "societa"
+},
+"31b30ec47cef": {
+"id": "31b30ec47cef",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45468",
+"d": 1798485633,
+"to": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+"so": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "31beb717668d": {
 "id": "31beb717668d",
@@ -10265,6 +10461,17 @@
 "lang": "it",
 "seen": 1797940961
 },
+"3953cd857abc": {
+"id": "3953cd857abc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47113",
+"d": 1798568706,
+"to": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+"so": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "39856b1f93f1": {
 "id": "39856b1f93f1",
 "s": "hfpapers",
@@ -10374,6 +10581,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797623247
+},
+"3a1fde87f0d4": {
+"id": "3a1fde87f0d4",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47670",
+"d": 1798601586,
+"to": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+"so": "Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "3a2098687615": {
 "id": "3a2098687615",
@@ -10802,6 +11020,16 @@
 "lang": "en",
 "seen": 1798729342
 },
+"3c8bfcb49696": {
+"id": "3c8bfcb49696",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdzVDTVowLWFjQzRwQjhNUm1qRkR1TlRXb0xtc0FMZTJkdlFQZndRUmxyRTdzVUVrVkN0R202NVAyVlpPbUNnemdpQ0VsR0JvWkswWHo2LVNvYzJTYUV0cHhZUjNVSThKQ3VrdzNRMWxVRldWeXFnd1JUSG1BZnpQTEZoYTQxOWhaT3h6Vy1YSU9namcxSTRfU00zaldDSWNsaTlRNTNfTkRqRmJIVENsaGU1cVRuTnRQUFNlbGI5cDZEaHFPamhwRUhMOVh2YTE3UjlUM28zOUlwTkFkWDFfbjhmRFVOcG1kUmw3dXNXZ1plbGdy0gH6AUFVX3lxTE9rdkxhZjk4S0JVWldvZzg5d1pnTkJKbFVnbktaaWlNZ2ZqeTBIMmxSX3ZudFdGOUR1aENyaDFZdXNVTnFRQ29OUEZ2aWFnWGFnRVEzY25NV05XNG4xU3AwT05ydXJfeXBTa0taellWa1FxZGRYXzdmcU5lRjZQZndIS1NUbG5sRlZqajBrVEhCTTJmSzdJOTVQNFloTjFCZnBmQXVXck5Yc1dUbjBQZTRJRUJwWWxvT1lIWHhhU243dDFha3Iwekw0d2RuLUh1WXItNUFKT2ZXeHhONTc1aUJnMWFGZUlVdE5zaEwxeTV0TUVXRXVCdXY1UHc?oc=5",
+"d": 1798636980,
+"to": "Più visitatori ai Musei civici di Venezia, attesa per i 300 anni di Tiepolo al Correr",
+"so": "",
+"lang": "it",
+"seen": 1798891338
+},
 "3c8ccb2cc6b4": {
 "id": "3c8ccb2cc6b4",
 "s": "hfpapers",
@@ -11063,6 +11291,17 @@
 "lang": "en",
 "seen": 1797890539,
 "ac": "modelli"
+},
+"3ddcc889b6ce": {
+"id": "3ddcc889b6ce",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47866",
+"d": 1798612560,
+"to": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+"so": "Coding agents can incur substantial inference costs (i.e., token budgets) as they investigate, edit, and test code. In this paper, we study whether two agents can decide when to transfer control, what to communicate, and how to divide the remaining work.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "3e039dd0df0c": {
 "id": "3e039dd0df0c",
@@ -12812,6 +13051,16 @@
 "lang": "it",
 "seen": 1798822962
 },
+"470e38412456": {
+"id": "470e38412456",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQLVhtWVY4TjItcDBLeFViSzEzcE9IbnFFSXJwdzQ5MTY1VW1SaU8yTHg0akdndzdmcjNNSjFwTmZpaUdJX3ZraFJaUEtPMHhCN0tGTGJNck5zWjhOZ25Kc2V0dXZ4bzk0Ti02Rnp0dXZscXpZWmJsWjNPR2RGcHM5QlktTmNKNnRsQW51bGNzZ3RVRy1vMkUxQ1VydGZYUTIzbWJPcHRueVBvNURaVUpJV3V3TExXdjVod0VBRzVWYTNTXzN1UThmbExEWkdyQ3UzZy1DdnlBSjhBVUgzNHRyR3JueG8yd2k0VC01MElzSGZKM2lWT3A2N3FRN2Z0cnVJdTZUMHZWN2xkS3pDR3hoddIBlgJBVV95cUxOVjdfUm9sajl3SG02eThCNGlxRGF5VElTaHRTZ0xCeXQyVS1Bel9qcEhqOURNVVpyZDVnVGplUWpHNnlXX2RLX3RIbEo5c2puVTJCOFBlLTJZUEdyS3BUay0xVC00REJpS1JGRXhuTklEMVV1am93dTVGTXZNT0lPVzVSUmRMbGpabjZSc3RkZkF2cnhCNThoS0ZFOXZMOTMwcHdBandwdmhlUmNkRUNPLXZZSm9NVTFwaW1pSXJBVkRqQ0JoLUtYZVVHQjlaT1h0QmZwWVh0NVZicW9wZlcySkFpTE13S25jWTUwZEJLZDdZbXpyUk5LZmdSMU03ZnZPbTdXY254Ri1XMXdURl9PeF84Sy1MZw?oc=5",
+"d": 1798804620,
+"to": "Il Papa durante la celebrazione della Messa nella solennità di Maria, Madre di Dio",
+"so": "",
+"lang": "it",
+"seen": 1798891338
+},
 "47133f177696": {
 "id": "47133f177696",
 "s": "latentspace",
@@ -13752,6 +14001,17 @@
 "lang": "it",
 "seen": 1798822962
 },
+"4ba3aff9790f": {
+"id": "4ba3aff9790f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49995",
+"d": 1798702963,
+"to": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+"so": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "4ba4341f94e6": {
 "id": "4ba4341f94e6",
 "s": "hfpapers",
@@ -14605,6 +14865,17 @@
 "lang": "en",
 "seen": 1798821148,
 "ac": "media"
+},
+"505f0bdf25d0": {
+"id": "505f0bdf25d0",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45789",
+"d": 1798511060,
+"to": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+"so": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility).",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "506816c9e7c4": {
 "id": "506816c9e7c4",
@@ -16852,6 +17123,17 @@
 "lang": "it",
 "seen": 1798637543
 },
+"5dd0047c322c": {
+"id": "5dd0047c322c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47898",
+"d": 1798614837,
+"to": "NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?",
+"so": "Generating culturally faithful social-norm dialogues and agents that adapt across changing contexts remains difficult. We study EN-US (American English, United States), ZH-CN (Simplified Chinese, Mainland China), and KO-KR (Korean, South Korea).",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "5de6b74ee8ce": {
 "id": "5de6b74ee8ce",
 "s": "axios",
@@ -17394,6 +17676,17 @@
 "seen": 1797858146,
 "ac": "business"
 },
+"61e3ea2d1a43": {
+"id": "61e3ea2d1a43",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49303",
+"d": 1798661448,
+"to": "Compact Bilinear Pooling and Saliency-based Patch Selection for Blind Utility and Quality Assessment",
+"so": "Many Image Quality Metrics (IQMs) have been proposed in the literature. These metrics are helpful especially for applications that focus on the perceived quality of the multimedia content. Utility (or usefulness) is another important concept that is linked more to the content of the image.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "61ec1f8f7e2a": {
 "id": "61ec1f8f7e2a",
 "s": "politico",
@@ -17540,6 +17833,17 @@
 "lang": "en",
 "seen": 1798657341,
 "ac": "prodotti"
+},
+"629e6dc95945": {
+"id": "629e6dc95945",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49614",
+"d": 1798684337,
+"to": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+"so": "Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "62ab66599272": {
 "id": "62ab66599272",
@@ -18081,6 +18385,17 @@
 "lang": "en",
 "seen": 1798376544,
 "ac": "bio"
+},
+"65a1809e097f": {
+"id": "65a1809e097f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45068",
+"d": 1798473629,
+"to": "Fast Joint Graph Laplacian Learning with Nonconvex Sparsity Control",
+"so": "Graph Laplacian learning for high-dimensional matrix-variate data is fundamental for discovering complex dependency structures. To capture both row-wise and column-wise dependency structures, the Kronecker-sum (KS) model provides a natural and interpretable framework.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "65becd4a92aa": {
 "id": "65becd4a92aa",
@@ -19230,6 +19545,16 @@
 "seen": 1797863540,
 "ac": "strumenti"
 },
+"6c6c7d791b9f": {
+"id": "6c6c7d791b9f",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1o0cEJLUS1yMEd3cnBkVVZMcTh1TWh6M2ozWlR6OHh1MVNGR3I4bXIzbENhQW1WR25NX0NuMXltQVB2UlBUS1ZyUHFsbFFkYU1TZmRZb1BveVAzX3lnTVl6d3pRaEdVQWJZYUd0NnNxRUx0X2liM0t3SzlQZ0U2QlJMU3ZMdl9kYzZzRG5RZklXX2VaSnJpa1ZpZWx0Wl9pSzBvZXNVSnEyYllrMFUwRGRYd2JObWNxeEhQOGFkZ3BZMHBpMkhFcXlFZmZZNWhyUnlZX3V4V1pMM25VaXdUVWpzQlJtUdIB6wFBVV95cUxOV25zZUNJOHZLV2sxRUpjbHBZdDVmazNXckkxSWZ3a0pPSlpuLVpQeEN6Rk5rd0IzX3VFQ0RudV9uenN1c1l0THF5SXg4TTg0UVVZdzZ6cHJoc0ZfX2ZQSmdQWkxxMEhNLXpWNDh5QmpOZThJdUVGWVhwTVd0X3pocUtkTXpmclN4TjBDOFJpSy1NZzhIVm1EdjBYclRxOGFVTGJLMmpwUk9Dd09DanVrRmFaRmE0UFZLNS04X29ReUFKaDhDQ0JyYVkxYU9TdnlrNjU2ZlhPMklOT2YwMzlCNi0yUzNveUhURGlN?oc=5",
+"d": 1798637880,
+"to": "Mario Schifano e le immagini, una mostra da Guastalla a Livorno",
+"so": "",
+"lang": "it",
+"seen": 1798891338
+},
 "6c7d117aaa8b": {
 "id": "6c7d117aaa8b",
 "s": "openai",
@@ -19604,6 +19929,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798821148
+},
+"6e28ef215c0f": {
+"id": "6e28ef215c0f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50074",
+"d": 1798707138,
+"to": "Radar2Cam: 4D-Radar-to-Camera Image Generation with Detector Consistency and Camera-Plane Radar Tokens",
+"so": "Cameras lose vehicles at night and in bad weather, whereas 4D imaging radar keeps measuring, but its sparse point cloud is not intuitive to a human.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "6e30fdad958f": {
 "id": "6e30fdad958f",
@@ -20720,6 +21056,17 @@
 "lang": "en",
 "seen": 1798738340
 },
+"741375b28797": {
+"id": "741375b28797",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45878",
+"d": 1798516410,
+"to": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+"so": "Embodied agents in changing environments need to learn motor skills from scratch, reuse earlier skills when conditions return, and redesign broken gaits without losing prior ones. Existing robot-use agents (RUAs) often rely on pre-built actions or edit one script in place, overwriting earlier skills and struggling with structural faults.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "741422d7e9fd": {
 "id": "741422d7e9fd",
 "s": "ansa_tech",
@@ -20936,6 +21283,17 @@
 "so": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables.",
 "lang": "en",
 "seen": 1798722144,
+"ac": "ricerca"
+},
+"75a07164ba0c": {
+"id": "75a07164ba0c",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47569",
+"d": 1798595194,
+"to": "A Mathematical Theory of AI Flow for Communication",
+"so": "In the 1940s, Shannon and Weaver classified communication problems into three levels, i.e., the Symbol Level (Level A), the Semantic Level (Level B), and the Effectiveness Level (Level C). However, these levels still lack a unified theoretical framework.",
+"lang": "en",
+"seen": 1798891338,
 "ac": "ricerca"
 },
 "75ae72d324aa": {
@@ -23050,6 +23408,17 @@
 "seen": 1798027342,
 "ac": "ricerca"
 },
+"8134d68b2de1": {
+"id": "8134d68b2de1",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44629",
+"d": 1798454799,
+"to": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+"so": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "81355cd57bc3": {
 "id": "81355cd57bc3",
 "s": "ansa_tech",
@@ -24016,6 +24385,17 @@
 "lang": "en",
 "seen": 1798889534
 },
+"86d6d4d9fbcc": {
+"id": "86d6d4d9fbcc",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45701",
+"d": 1798503810,
+"to": "Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents",
+"so": "Personal AI trading agents act on text, and in one reported incident a public post on X became a token transfer. In the architecture we propose and study, an owner's casual intent is drafted into a mandate the owner ratifies. An LLM proposer agent that reads the Web writes plans of trades.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "86dd156690cc": {
 "id": "86dd156690cc",
 "s": "hfpapers",
@@ -24843,6 +25223,17 @@
 "seen": 1797598342,
 "ac": "prodotti"
 },
+"8cfab3fa2c3f": {
+"id": "8cfab3fa2c3f",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47467",
+"d": 1798586346,
+"to": "LiSTAR: Comprehensive Liver Lesion Analysis from Multiphase CT through Clinical Synthesis and Report-Guided Adaptation",
+"so": "Cirrhosis surveillance and hepatocellular carcinoma (HCC) care require a complete multiphase CT inventory of liver observations, where lesion count, size, enhancement, and treatment status jointly guide surveillance, staging, and therapy.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "8d3bb957cc7e": {
 "id": "8d3bb957cc7e",
 "s": "epoch",
@@ -24909,6 +25300,16 @@
 "so": "",
 "lang": "it",
 "seen": 1797598342
+},
+"8e03fe2dc7da": {
+"id": "8e03fe2dc7da",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSWozTm0ya2VPZ3VfMVVMel9XYkduMktjQXhWVzc3V1lkRGg4SGdJcU1XbVFiWTdJWHltS2oyNUJmSEJ1aVBaSWpSTVVRel9WSE5LcHZMVm1TbnNfeEZBcFI5RE53cVBWOWxHSzM0dkhEZjBUY204VGx4Qm9tbmthdDdKVU12MWR1bk56QW9aalRIblYzdjZGaG9HN09RS0RfR0EyU2ZhcWR1eUJUZmtSRHBLbTBUSjBiMlh1emVLQTNqR0dzcHAyTVNXUnZKVTV2RzVjcVpRNTVkMm9MeGNYOW8ycWo3cVdyTzg40gHwAUFVX3lxTE15MUF2R3pCdXotcjEzYUhTbDhQanp6TzNZY0lnWEh2ak5vUVFkQ0hBQ1NuQjV4VzR6TGRVd2dkaGtMZU80cE10ZVhsT0h3YjdwSmhPRzQ1UndENDllOXp5N0xzTEpWNWQ2bERVQno4TVgyaG9fSTluRFBtNnZkZHhyNEtvbjkzVFhKLWZ0U2ZQWEd0Qzk3M3F3cHdFYUt3VU91ZjZ5WUJIaFpYOXRxWlJYSjhlZjFyUFhQTjdJN21fTzJpN3ZIbWJCZU1taE50TUN6MkhOSlZvZmdWV01xSVVNQzhBQWRNTlRFcTRTRjZUVA?oc=5",
+"d": 1798652940,
+"to": "Morta dopo la caduta dall'auto, terminata l'autopsia su donna 37enne",
+"so": "",
+"lang": "it",
+"seen": 1798891338
 },
 "8e170930ce66": {
 "id": "8e170930ce66",
@@ -25455,6 +25856,17 @@
 "seen": 1798376544,
 "ac": "evaluation"
 },
+"907fd7cab6f3": {
+"id": "907fd7cab6f3",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50342",
+"d": 1798719062,
+"to": "MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs",
+"so": "Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-precision wall. On Kimi-K3.1-Pro (2.78T total / 104B active parameters, 1.35 TiB native MXFP4 experts), over half of routed experts reside in coherent host memory and stream over NVLink-C2C.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "909aedfe9127": {
 "id": "909aedfe9127",
 "s": "ansa_tech",
@@ -25631,6 +26043,17 @@
 "lang": "en",
 "seen": 1798462940,
 "ac": "modelli"
+},
+"91eb82b948ac": {
+"id": "91eb82b948ac",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.51004",
+"d": 1798739629,
+"to": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+"so": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "91f384355bef": {
 "id": "91f384355bef",
@@ -28421,6 +28844,17 @@
 "seen": 1797841939,
 "ac": "sicurezza"
 },
+"a12c7c41b64d": {
+"id": "a12c7c41b64d",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.50038",
+"d": 1798705202,
+"to": "Overcoming Stiffness Barriers in Neural ODE Training",
+"so": "It was recently established that vanishing sensitivities to fast decay rates can hinder shooting based training of stiff neural ODEs. Does addressing this difficulty require fundamentally new training methods?",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "a12e0bcf53d4": {
 "id": "a12e0bcf53d4",
 "s": "politico",
@@ -28451,6 +28885,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798218163
+},
+"a189460bba8b": {
+"id": "a189460bba8b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47820",
+"d": 1798610229,
+"to": "DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models",
+"so": "Continuous diffusion language models must simultaneously evolve a continuous latent state and predict discrete tokens from bidirectional context. We introduce DecoDLM, a continuous diffusion language model that decouples the representations for these two roles and coordinates joint supervision across noise levels.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "a1a229d1a96d": {
 "id": "a1a229d1a96d",
@@ -28565,6 +29010,17 @@
 "so": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 355 Comments: 176",
 "lang": "en",
 "seen": 1798097547
+},
+"a218d10d2501": {
+"id": "a218d10d2501",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47561",
+"d": 1798594568,
+"to": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+"so": "In long-horizon tasks, an overarching goal can remain stable while the path toward it is revised during execution. An action with limited immediate progress may prepare a later step, yet replanning can replace the continuation on which its value depends.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "a21a21119bfe": {
 "id": "a21a21119bfe",
@@ -29950,6 +30406,17 @@
 "lang": "it",
 "seen": 1798821148
 },
+"a988b9460ff8": {
+"id": "a988b9460ff8",
+"s": "anthropic",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRldBbGlITjNfMTMtb2RvMmJ4QUgtaEZPUktUZEdrSzM4aFJaMUFQXzYzbDdEYklmeHcxS3FxNDJDREp3QmlBNTF1aTZEM09kUjgzS1FqcWhZVW9XV0Qwcnh4NnRrN0hGaUZfeEtOWnNQendzTENxMzNBWGk0S1doRg?oc=5",
+"d": 1798480102,
+"to": "What If the Stress-Tester Built This",
+"so": "",
+"lang": "en",
+"seen": 1798891338,
+"ac": "sicurezza"
+},
 "a98f0b290c93": {
 "id": "a98f0b290c93",
 "s": "guardian",
@@ -30078,6 +30545,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798378361
+},
+"aa383071b174": {
+"id": "aa383071b174",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48175",
+"d": 1798626444,
+"to": "Does the Validation Protocol Change the Verdict? Spatial and Temporal Transferability of Machine-Learning Air-Quality Models Across Beijing's Monitoring Network",
+"so": "How much does the choice of validation protocol change estimated performance in urban air-quality modelling? We compared LightGBM and ridge regression on four years of hourly data from 12 Beijing stations.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "aa4363c40b54": {
 "id": "aa4363c40b54",
@@ -30497,6 +30975,17 @@
 "so": "A controller trained entirely inside a learned world model (a \"dream\") can exploit the model's errors and then fail in the real environment.",
 "lang": "en",
 "seen": 1797769943,
+"ac": "ricerca"
+},
+"ad1038485c9e": {
+"id": "ad1038485c9e",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.49673",
+"d": 1798687212,
+"to": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+"so": "Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians.",
+"lang": "en",
+"seen": 1798891338,
 "ac": "ricerca"
 },
 "ad1b06850586": {
@@ -31130,6 +31619,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
+},
+"b05c88b2aeba": {
+"id": "b05c88b2aeba",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzX2t2cnYzT1FER2FuWU5JYXZrQVVlRHZoM3REbDdKckRWdkdRTnRKU3lmc1FDYXdONGJYa0dJaWhfSEkyOVZnaVU4ZkdPa2RLRVhGVV81c0x5dTBMTVpyYTRqTVNlVmdEMlJ6anFJamxmb1k0cHRlbEV3?oc=5",
+"d": 1798890026,
+"to": "A survival guide for the coming era of daily AI cyberattacks",
+"so": "",
+"lang": "en",
+"seen": 1798891338,
+"ac": "sicurezza"
 },
 "b0815afd7ce3": {
 "id": "b0815afd7ce3",
@@ -33060,6 +33560,17 @@
 "seen": 1798632140,
 "ac": "strumenti"
 },
+"ba5e8717b049": {
+"id": "ba5e8717b049",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48856",
+"d": 1798649795,
+"to": "FidOpt: A frictionless research exchange for biomedical imaging",
+"so": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "ba6c1ebe2a92": {
 "id": "ba6c1ebe2a92",
 "s": "politico",
@@ -34323,6 +34834,17 @@
 "lang": "it",
 "seen": 1798750936
 },
+"c110445020ec": {
+"id": "c110445020ec",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.43945",
+"d": 1798403451,
+"to": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+"so": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "sicurezza"
+},
 "c11449e2e922": {
 "id": "c11449e2e922",
 "s": "ansa_tech",
@@ -35167,6 +35689,17 @@
 "seen": 1798045357,
 "ac": "sicurezza"
 },
+"c5dfdf89350b": {
+"id": "c5dfdf89350b",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44956",
+"d": 1798469445,
+"to": "Correct, but All the Same: Reward-Tuned Image Models Lose Variety They Don't Have to Lose",
+"so": "Text-to-image users ask for grids of options that are both correct and different. Reward tuning raises accuracy, yet correct images collapse: eight boats from a tuned model are all correct, only two distinct. Accuracy and pass@$k$ miss this loss.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "media"
+},
 "c5e2a5808b2a": {
 "id": "c5e2a5808b2a",
 "s": "axios",
@@ -35819,6 +36352,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798533141,
+"ac": "ricerca"
+},
+"c927c4f6b34a": {
+"id": "c927c4f6b34a",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44445",
+"d": 1798445668,
+"to": "Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding",
+"so": "Video Large Language Models (Video LLMs) pair visual frames with symbolic timestamps or temporal embeddings to ground reasoning in physical time.",
+"lang": "en",
+"seen": 1798891338,
 "ac": "ricerca"
 },
 "c92d92b610f7": {
@@ -36864,6 +37408,17 @@
 "seen": 1798585342,
 "ac": "prodotti"
 },
+"cee9e67e5561": {
+"id": "cee9e67e5561",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.45209",
+"d": 1798479366,
+"to": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+"so": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "ceef66514b78": {
 "id": "ceef66514b78",
 "s": "politico",
@@ -37891,6 +38446,17 @@
 "seen": 1798752736,
 "ac": "policy"
 },
+"d4e3e1f80007": {
+"id": "d4e3e1f80007",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.48813",
+"d": 1798648726,
+"to": "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data",
+"so": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this the Indian-Tamil default.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "d4f34f9bde92": {
 "id": "d4f34f9bde92",
 "s": "ilpost",
@@ -37951,6 +38517,17 @@
 "so": "",
 "lang": "it",
 "seen": 1798200139
+},
+"d586cc226405": {
+"id": "d586cc226405",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.44447",
+"d": 1798445831,
+"to": "The First One Cycle: Language-Based Battery Cycle Life Prediction",
+"so": "We introduce domain chain-of-thought (domain-CoT)-as-Prefix for predicting battery cycle life with LLMs. It uses chain-of-thought reasoning and incorporates battery domain knowledge. Accurately predicting cycle life using the first few cycles is a challenging task and more so using only the first one cycle.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "scienza"
 },
 "d5871a9f55a0": {
 "id": "d5871a9f55a0",
@@ -38956,6 +39533,17 @@
 "so": "",
 "lang": "en",
 "seen": 1797753762
+},
+"da8995ead2ac": {
+"id": "da8995ead2ac",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.46395",
+"d": 1798542744,
+"to": "Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning",
+"so": "Byzantine-robust aggregation rules such as Krum, the geometric median, the coordinatewise trimmed mean, Bulyan and centered clipping are the standard defense against faulty or malicious clients in federated learning. Only some of their guarantees have been machine-checked.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
 },
 "daafa26ab8a3": {
 "id": "daafa26ab8a3",
@@ -41628,6 +42216,17 @@
 "seen": 1797978740,
 "ac": "business"
 },
+"eac1bc524f52": {
+"id": "eac1bc524f52",
+"s": "hfpapers",
+"u": "https://tldr.takara.ai/p/2612.47825",
+"d": 1798610475,
+"to": "Raster-Free View Synthesis with Point-Anchored Geometric Embeddings",
+"so": "Geometry foundation models (GFMs) such as VGGT estimate camera poses and depth from multi-view images in a single forward pass, and recent feed-forward novel-view synthesis (NVS) methods build on this geometry by rasterizing it into the target view.",
+"lang": "en",
+"seen": 1798891338,
+"ac": "ricerca"
+},
 "eac6358bcb59": {
 "id": "eac6358bcb59",
 "s": "hackernews",
@@ -41925,17 +42524,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797598342
-},
-"ec02305e0a9f": {
-"id": "ec02305e0a9f",
-"s": "openai",
-"u": "https://openai.com/index/how-we-measure-alignment",
-"d": 1796299200,
-"to": "How we measure alignment",
-"so": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "sicurezza"
 },
 "ec05159d1b27": {
 "id": "ec05159d1b27",
@@ -43331,6 +43919,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798736546
+},
+"f448a7970c66": {
+"id": "f448a7970c66",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEtXc2ZfRklVdDkyemNxeUZXUmIwMmR6VjQ4TDNhT3hhTjd5SjRRZ1hablpmbDBZY01ScFRCempDT1ZtaVVPVXBlVFdjbENDR0JCYzNUY1VqR3lvNlQyel9ST3JHdG1VeHJpNWQ4bnhUTlRUc29XNjlVdjdYbUJjWjJSMW14LVBnOVp5UElqOVkwM1hFX2VYWm0ycHJQOThEMWhkSjI2WUxVeE9RRGZ0c0VacGN3YXM?oc=5",
+"d": 1798889580,
+"to": "US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi officials say",
+"so": "",
+"lang": "en",
+"seen": 1798891338
 },
 "f44bd06c1ab1": {
 "id": "f44bd06c1ab1",
