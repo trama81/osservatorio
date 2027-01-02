@@ -2051,6 +2051,16 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"1d541140d970": {
+"id": "1d541140d970",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/relay-is-back-on-most-chains-but-users-still-need-new-deposit-addresses/",
+"d": 1798897438,
+"to": "Relay is back on most chains, but users still need new deposit addresses",
+"so": "Relay said it had restored service on some chains. Its Jan. 1 update did not confirm whether users could get new addresses yet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"lang": "en",
+"seen": 1798898538
+},
 "1d642c62ba49": {
 "id": "1d642c62ba49",
 "s": "delving",
@@ -4487,16 +4497,6 @@
 "so": "",
 "lang": "en",
 "seen": 1798729342
-},
-"3e8b9ceb2c45": {
-"id": "3e8b9ceb2c45",
-"s": "cftc",
-"u": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-"d": 1796306238,
-"to": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
-"so": "",
-"lang": "en",
-"seen": 1797593707
 },
 "3e97b58f2d32": {
 "id": "3e97b58f2d32",
@@ -11094,6 +11094,16 @@
 "so": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.",
 "lang": "en",
 "seen": 1797595023
+},
+"97647ac9d8d3": {
+"id": "97647ac9d8d3",
+"s": "coindesk",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmhsNHoyM3VkdHhRR0RvMDBIem5RWjJQU01tc3c3cGdhUzA3QkhUekxfMnpqM1lfTnlialkwYTNmRGZwWFNlLWh6X3lpSEtYWGtCQ0xKaXU4a1BmTFlvemhmLWE0Rks2aWRYSGJoSnJIZFFMVlQ3eUprOUR0dEVpeGZsanB6a1JTZHVJbnpFSTdYRWN0QlA3QVZKSm1LUzgxVkpaVTg1X1puV0lCVTcwVEZLZklXMzRC?oc=5",
+"d": 1798897663,
+"to": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+"so": "",
+"lang": "en",
+"seen": 1798898538
 },
 "976a88d922b4": {
 "id": "976a88d922b4",
