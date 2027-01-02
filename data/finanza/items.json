@@ -1331,6 +1331,22 @@
 "lang": "it",
 "seen": 1797841939
 },
+"1a6dc0480c40": {
+"id": "1a6dc0480c40",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/pagamenti-inps-gennaio-2027-calendario-date/1029865/",
+"d": 1798887995,
+"to": "Pagamenti Inps gennaio 2027: il calendario completo di pensioni, NASpI e assegni",
+"so": "A gennaio 2027 arrivano pensioni, Assegno unico, NASpI, DIS-COLL e sostegni al reddito. Ecco tutte le date dei pagamenti Inps, gli aumenti previsti e come controllare gli accrediti.",
+"lang": "it",
+"seen": 1798889534,
+"ac": "reddito",
+"ev": {
+"d": "2027-01",
+"t": "Pagamenti Inps gennaio 2027",
+"k": "scadenza"
+}
+},
 "1aa2bd7a1b4b": {
 "id": "1aa2bd7a1b4b",
 "s": "quifinanza",
@@ -3699,6 +3715,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798448543
+},
+"4842db509e73": {
+"id": "4842db509e73",
+"s": "quifinanza",
+"u": "https://quifinanza.it/info-utili/lotto-superenalotto-quinta-estrazione-mercoledi-2027/1029872/",
+"d": 1798887899,
+"to": "Lotto e SuperEnalotto, nel 2027 arriva la quinta estrazione: date e novità della Manovra",
+"so": "La Manovra 2027 introduce una quinta estrazione settimanale per Lotto e SuperEnalotto. Il concorso del mercoledì si aggiunge agli appuntamenti tradizionali.",
+"lang": "it",
+"seen": 1798889534
 },
 "48750b801605": {
 "id": "48750b801605",
@@ -7086,6 +7112,22 @@
 "lang": "it",
 "seen": 1797931939
 },
+"8426d1b3c7cf": {
+"id": "8426d1b3c7cf",
+"s": "ansa_economia",
+"u": "https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html",
+"d": 1798888667,
+"to": "Dal 9 gennaio le nuove regole sui bonifici istantanei, occhio alle truffe",
+"so": "Adusbef: 'L'incidenza delle frodi è 14 volte superiore ai sistemi ordinari'",
+"lang": "it",
+"seen": 1798889534,
+"ac": "banche",
+"ev": {
+"d": "2027-01-09",
+"t": "Nuove regole sui bonifici istantanei",
+"k": "legge"
+}
+},
 "84305041b3d9": {
 "id": "84305041b3d9",
 "s": "ansa_economia",
@@ -7867,6 +7909,16 @@
 "lang": "it",
 "seen": 1797681748,
 "ac": "investimenti"
+},
+"90c09ff95c8f": {
+"id": "90c09ff95c8f",
+"s": "quifinanza",
+"u": "https://quifinanza.it/lavoro/cambio-lavoro-patto-concorrenza-risarcimento-cassazione-sentenza/1029691/",
+"d": 1798888102,
+"to": "Cambi lavoro e porti via i clienti? L’ex capo non può chiederti i danni",
+"so": "Scopriamo quando un trasferimento giustifica le dimissioni per giusta causa e quali prove servono per violare il patto di non concorrenza",
+"lang": "it",
+"seen": 1798889534
 },
 "90ccd09b0fc8": {
 "id": "90ccd09b0fc8",
