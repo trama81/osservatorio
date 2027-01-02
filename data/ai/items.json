@@ -26680,6 +26680,16 @@
 "lang": "en",
 "seen": 1797598643
 },
+"97bb9a1ea9a4": {
+"id": "97bb9a1ea9a4",
+"s": "politico",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUFVQmV4ZTlDZTIwN3RWdzFRMG5ENS1zZkJiYjR2d3E5YVdqbkxMSW1JRC1fUmpGWGhscGNMRi05WUVvT0owWS1rREI5S0ttNE1qUUgtSkhWU1M4SjZpSXU5elhEOEFDVUhuMVJZVkdvR0VZNjRUVUU2bmswYk9TWXJDMFk0ZGlvd2RtYTNGTHB0UU5qVmtEU1ZB?oc=5",
+"d": 1798881300,
+"to": "Iranian missiles trigger alert in Cyprus as Greece sends warship",
+"so": "",
+"lang": "en",
+"seen": 1798882341
+},
 "97d471be260d": {
 "id": "97d471be260d",
 "s": "ilpost",
@@ -42513,6 +42523,16 @@
 "lang": "en",
 "seen": 1797598342,
 "ac": "prodotti"
+},
+"f0a85c1f0d09": {
+"id": "f0a85c1f0d09",
+"s": "simonw",
+"u": "https://simonwillison.net/2027/Jan/2/trivial/",
+"d": 1798880512,
+"to": "No more trivial problems",
+"so": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+"lang": "en",
+"seen": 1798882341
 },
 "f0aaffb88c1b": {
 "id": "f0aaffb88c1b",
