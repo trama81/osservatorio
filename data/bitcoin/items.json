@@ -1325,6 +1325,17 @@
 "seen": 1797593707,
 "ac": "sicurezza"
 },
+"13b462a73952": {
+"id": "13b462a73952",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+"d": 1798893052,
+"to": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+"so": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.",
+"lang": "en",
+"seen": 1798894938,
+"ac": "sicurezza"
+},
 "13cb8a387c28": {
 "id": "13cb8a387c28",
 "s": "thn",
@@ -3938,6 +3949,17 @@
 "so": "",
 "lang": "en",
 "seen": 1798651961
+},
+"3612e60ddce9": {
+"id": "3612e60ddce9",
+"s": "cryptoslate",
+"u": "https://cryptoslate.com/bitcoin-mining-efficiency-electricity-consumption/",
+"d": 1798893793,
+"to": "A Bitcoin mine could cut its power draw and still run for 41 extra days a year",
+"so": "When Luxor's hardware desk told CryptoSlate it had sold 10,000 used Bitcoin mining machines in the US for about $38 apiece, we wanted to know how cheap electricity had to be for the buyer to make money on them.",
+"lang": "en",
+"seen": 1798894938,
+"ac": "mining"
 },
 "3616250b6df3": {
 "id": "3616250b6df3",
@@ -10072,6 +10094,16 @@
 "seen": 1798043544,
 "ac": "protocollo"
 },
+"8a7c0776a5c4": {
+"id": "8a7c0776a5c4",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+"d": 1798892716,
+"to": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+"so": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today.",
+"lang": "en",
+"seen": 1798894938
+},
 "8ab8610f9099": {
 "id": "8ab8610f9099",
 "s": "coindesk",
@@ -12851,6 +12883,16 @@
 "so": "",
 "lang": "en",
 "seen": 1798318944
+},
+"aff5ac26cafc": {
+"id": "aff5ac26cafc",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+"d": 1798891238,
+"to": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+"so": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.",
+"lang": "en",
+"seen": 1798894938
 },
 "b0131a4859cc": {
 "id": "b0131a4859cc",
