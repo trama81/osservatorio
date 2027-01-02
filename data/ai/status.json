@@ -44,7 +44,7 @@
  "epoch": {
   "down": null,
   "err": null,
-  "n": 53,
+  "n": 54,
   "ok": true
  },
  "filippo": {
@@ -78,10 +78,10 @@
   "ok": true
  },
  "hackernews": {
-  "down": null,
-  "err": null,
-  "n": 30,
-  "ok": true
+  "down": 1798880539,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "n": 0,
+  "ok": false
  },
  "hfblog": {
   "down": null,
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 57,
+  "n": 55,
   "ok": true
  },
  "importai": {
