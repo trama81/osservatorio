@@ -2519,16 +2519,6 @@
 "lang": "it",
 "seen": 1798471946
 },
-"0ea097af664a": {
-"id": "0ea097af664a",
-"s": "ncsc",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkRmNWwyWTdBTkF1S2l5aW55cHR4TXZpc1RqcS1BY2h3MGc4OXJLdmNPWnZ5WllGY1BYNkU4WDdZQ3ozYzlVV0k3X0JYaFh2UnFBdmI0MTI2ZWFGS3ZrTUVmT2xhdF9wYWkzYUJkQUdrTno5TmZ1VVZlQklvUDlqcEw4bjA?oc=5",
-"d": 1796284800,
-"to": "Cryptographic agility: part of your PQC migration",
-"so": "",
-"lang": "en",
-"seen": 1798646545
-},
 "0ea4c7ed54a2": {
 "id": "0ea4c7ed54a2",
 "s": "anthropic",
@@ -6813,16 +6803,6 @@
 "so": "",
 "lang": "en",
 "seen": 1797617842
-},
-"2569cae7bf5a": {
-"id": "2569cae7bf5a",
-"s": "pagellapolitica",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEthSmhxSlJMU3dNanZEaG9LWGRpVjVuR2cyYzlEYmcxNU0wWUR5RjdFcVVVaWlfV1JNX2I4MnVVcGVVZTVabjZrZ3BuLXViSDNQSUtmZVJzSC1GaU1JQXZlN1NDUWlGQlZXOXVBUHhQcjVyUzg3ODNoZjEzTGRYQmhIZVYzWFpNc3JZZA?oc=5",
-"d": 1796284800,
-"to": "Il “miracolo economico” spagnolo continuerà anche con il nuovo governo?",
-"so": "",
-"lang": "it",
-"seen": 1797780746
 },
 "256dde0b8d1b": {
 "id": "256dde0b8d1b",
@@ -18135,17 +18115,6 @@
 "lang": "it",
 "seen": 1797881544
 },
-"66a22631f353": {
-"id": "66a22631f353",
-"s": "openai",
-"u": "https://openai.com/business/customer-stories/pillsbury",
-"d": 1796284800,
-"to": "Pillsbury is rethinking access to its collective legal knowledge",
-"so": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-"lang": "en",
-"seen": 1797598342,
-"ac": "business"
-},
 "66eabc78d0dc": {
 "id": "66eabc78d0dc",
 "s": "anthropic",
@@ -22077,17 +22046,6 @@
 "lang": "en",
 "seen": 1798551145,
 "ac": "robotica"
-},
-"7c36cd12bcd2": {
-"id": "7c36cd12bcd2",
-"s": "epoch",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VmVkMm9PelBtcVhGUXZ4ZHMyMUJMbWIyMUJOSmhoZkhvX0xycmhEZHMySFZWbnhxaFFsMHVSV0FRUzRGd0pPZkw5VlQteDhzX3V0NUJLenFVbHdROElFdC1mX2x3djBuWFE?oc=5",
-"d": 1796284800,
-"to": "People spot AI-generated images from recent models 54% of the time, close to chance",
-"so": "",
-"lang": "en",
-"seen": 1797605239,
-"ac": "evaluation"
 },
 "7c58817fc09f": {
 "id": "7c58817fc09f",

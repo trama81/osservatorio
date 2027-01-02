@@ -4623,16 +4623,6 @@
 "lang": "en",
 "seen": 1798551145
 },
-"41e95e3584a3": {
-"id": "41e95e3584a3",
-"s": "consob",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFFST20xLTVVeHBoN1lXOS1fUEJNdHJZZ3Z4OHNYWXhocmlPM2JOamRZQ1VUWXVWZjM4NXBMakhwREJzV0xPMGU0Yzl5QlVvdEdEd2V3WnliVXVibDk1dlhKbkZwdnU5emFVTF9wdzJIcXdrZjVIbGRmTTBMTnlMYTJMZms5RGc2RTRrWWVfX0xIWVVHRTJubTNYZDlWVTJlbm96THpsWUxsQ0x5bmxQdFNqc1pmMG1wME9CMERTMXRpTTlYbTRHdEFJLXZOMHJ5c3dSQWYzb0U?oc=5",
-"d": 1796284800,
-"to": "COMUNICATO STAMPA",
-"so": "",
-"lang": "it",
-"seen": 1797701541
-},
 "41fa0ab1d976": {
 "id": "41fa0ab1d976",
 "s": "coindesk",
@@ -7486,6 +7476,17 @@
 "seen": 1798461141,
 "ac": "protocollo"
 },
+"69d4ab8a4eec": {
+"id": "69d4ab8a4eec",
+"s": "criptovaluta",
+"u": "https://www.criptovaluta.it/198335/bitcoin-dollaro-forte-perdita-2026-euro/",
+"d": 1798876484,
+"to": "Bitcoin: il dollaro forte riduce al -37% le perdite nel 2026 per chi investe in euro",
+"so": "Bitcoin perde oltre il -43% in dollari nel 2026, ma il cambio attenua il calo in euro e rivaluta le stablecoin come USDC. L'articolo Bitcoin: il dollaro forte riduce al -37% le perdite nel 2026 per chi investe in euro proviene da Criptovaluta.it® .",
+"lang": "it",
+"seen": 1798876959,
+"ac": "mercato"
+},
 "69e8dc48cb3a": {
 "id": "69e8dc48cb3a",
 "s": "theblock",
@@ -7703,16 +7704,6 @@
 "lang": "en",
 "seen": 1798043544,
 "ac": "sicurezza"
-},
-"6d947a2d87e2": {
-"id": "6d947a2d87e2",
-"s": "galaxy",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzI1Sl9pbkx3RjVza2dYQUE5VXNQYUVvMGExb1g4WjJIa3FyaXdvblNCWHNpVDR3SWZBTnRmOGw2SHRUQVFJSHE1YjBhWExKb0w2bkp2NzhTa185MWR5dU8td3F6LURIbzNCZXpfaVJ5TTNRMDBwWnNLbHFsVnhacWx5dUVoTjZUSUkzVjhOUlZyQ2tqM2xUNW5aMU1vQ3B4RXRSaW5R?oc=5",
-"d": 1796284800,
-"to": "Galaxy Acquires $103m of SKY Tokens w/ Max Bareiss",
-"so": "",
-"lang": "en",
-"seen": 1798853544
 },
 "6d989c6d01fb": {
 "id": "6d989c6d01fb",
