@@ -7828,6 +7828,16 @@
 "lang": "en",
 "seen": 1798477368
 },
+"6f107b622ae4": {
+"id": "6f107b622ae4",
+"s": "thn",
+"u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"d": 1798854778,
+"to": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+"so": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.",
+"lang": "en",
+"seen": 1798858938
+},
 "6f1fc8bb9715": {
 "id": "6f1fc8bb9715",
 "s": "coindesk",
