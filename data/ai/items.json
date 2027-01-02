@@ -1113,6 +1113,16 @@
 "lang": "it",
 "seen": 1798808534
 },
+"064c146d85dc": {
+"id": "064c146d85dc",
+"s": "hackernews",
+"u": "https://www.petervijeh.com/projects/iran-strike",
+"d": 1798855166,
+"to": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+"so": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 315 Comments: 171",
+"lang": "en",
+"seen": 1798887739
+},
 "065ea7e3623c": {
 "id": "065ea7e3623c",
 "s": "anthropic",
@@ -4500,6 +4510,16 @@
 "seen": 1798702367,
 "ac": "strumenti"
 },
+"193bc023317e": {
+"id": "193bc023317e",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTDY5TVFXMVFDbEtWeGZyTlp3S0ZiTlhfZk83T2N1aW91d0F3Z0pCNDh2YUNoNzlrSlBhU3p0UWUwVk41U20wa0xiR0RSdU5jOU9felNwZ3BzMFdEaU1fbkROMENOc3RSS005OEJBWlp4aGx3UzNBakY2SkpRZzNmVjRjQ2JxWDlnd0MtendFc2ViWXlTTEJxZzdnaXhlUThIY1lNaFNfVmJDejhGTXBtUzZmOW9ORzd0cTh1ajlCcDAwdFJ5S1FxM0hVQUh5eTloT0NybTVHNnZPTWFCS3RfNnNBcDBza2M2b0d4dlln0gHzAUFVX3lxTFBIOTdWdS1BSnlUNmZKYUNmOWxPLVVCSDdGTVRIWFl6R1dVOEJiNDgwcl9SdURRa1N2T2xQMG5YNWd5QUlQalRnVFhfYVFCVVhNOW1XX3pYTjZGazhaUzFsd1VDSUUza2p4djhSWHRFa0JtRERrdkJwM3R5dXJUdEhkdFNaOW5sY2dfRDZsX2VHRDE1OXF4NDREc0VFT1VMZlhjZzZOaklDNTJaZTRoQTJvdm82WUJvNmd3WHl3U2JtVGEtTjBGMXEwR0pta0FpakRiSGxmZkNFVnVwSU5jWGlRX1djM19MaUVMX2FCdFNxOVpDOA?oc=5",
+"d": 1798647720,
+"to": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
+"so": "",
+"lang": "it",
+"seen": 1798887739
+},
 "19444dcc5cd5": {
 "id": "19444dcc5cd5",
 "s": "ilpost",
@@ -7243,6 +7263,16 @@
 "so": "",
 "lang": "it",
 "seen": 1798365741
+},
+"27749f547542": {
+"id": "27749f547542",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVUQ5azBtMFNYLW43QXBoYzJodWc1TzhOcnM1Ujl4U0diYnZHRHd3MklvRHNpenpJMXN3UW9vcERIMHVuY3ZaaENNRVpfOERLbE5xelNpbENubFBfNUpkYlJxTVV6c2dPWkwwWXItVzhDbnlFaHJ4NnhBSEhEZHQtdnZwQTZyNjMySlNpeW0yel9RemVDc1hxekRsRHZlRkJyQjhqeDFxN2pwck1MbEVNUXItZm5yaG53QVBmdHN3NTN5d184b0NPSW5qN1c4dTFLNGFsX0JUbVBvRWtnWmY0eVR5aUFRcGRZOVMxcDNHb9IB9AFBVV95cUxPblhDY0FwR0FjbHFjeFRyYndJX09adGktMzdSZWpCQ1NuSDdEOXJyQlF2eFJWdVF1QWhhUHRvOXlweE5IU1hqMnQtcHFzNnJ4TndmV0FoR3k0bkwyMzc0S3NqU0hBYXFBbWU5MHdNS3dSblJncHc5clM5djlUT2I4enVRNExibTRFTFVlbDZIWWtpUUo0RWJTWU1DRmFTZWdHQ3c3eE5jOVRwOG4tZUROQ0R4N1ZpTlMtZ3FVMEo5RndMX1dKOXhmR0VkVThqbTFuVjl1S0R4Nktydk11TTRUSUxFbDNzR3FRT0UtWUMzOXdZa2Zi?oc=5",
+"d": 1798641660,
+"to": "Il prefetto Canaparo, positiva l'attività della questura di Perugia 2026",
+"so": "",
+"lang": "it",
+"seen": 1798887739
 },
 "2776825a4fa9": {
 "id": "2776825a4fa9",
@@ -21708,6 +21738,16 @@
 "t": "Esame della nuova legge nazionale sull'IA in Cina",
 "k": "udienza"
 }
+},
+"7a3b209efb17": {
+"id": "7a3b209efb17",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRkpya3lQMG5JT0ZsNnZpaURmWW15S2VvOElQNndIZDRVUHNHNXlNMk9kZzVtSkpVQURVV1paZVZoMjZmOUVXN3ZiaUZoa3RDVjZiMjRRclhZWWljTmI0MVpBUldCT0FaZFg0RUloWG15aWswaVVuYTVLSUFvQlNpVVR2SVFzcVMtUlFfT25KTVFFSjVLdV8zeU5jMVA4V1JrbzVOTWRXdlZxSlR3bHhWeTdSbi0weEVVSUNPRWdFQ0NYbnVRWFpNZzZpUUIzbWVfdTNhR2ZxdHhOeTZNcDJFaVBON2pQT1hkTVpmbEJRdmNnUdIB9wFBVV95cUxPc3p6NU9Va3Zva09DOXNOZUlTMDdxbnQzenZzNHNoSG4zb2hHa210NzM3a0tOVWhqa1h1WnNoSF9uWHdZTDRjRjcxejBqY1RKRVhLRnAzc3h0OGNsLWVlejhuYnNFY0J0U2pqZHlkSEh1YUdRVXpyRnVIQUp1Y2YyTFMyWFROd3NiMmhYR0VfOTU3dzNMdmc5Ml84cUljcUxKOEZrWUhGNUpKZ1Qwc3loY3VzQWpqQ2pwQUYwQXpuYzMzNnJWUjg5cXh2TGVxNU44Y1haekhJb1R4MlU2dHVvQzVQUURuY1VlMU9GZXI1MXUzWC0wSDdN?oc=5",
+"d": 1798712700,
+"to": "Completamento dei lavori al Palaveneto di Ancona, via libera della giunta",
+"so": "",
+"lang": "it",
+"seen": 1798887739
 },
 "7a5e56fbbc21": {
 "id": "7a5e56fbbc21",
@@ -36875,6 +36915,16 @@
 "seen": 1798558347,
 "ac": "modelli"
 },
+"cf42bdb67269": {
+"id": "cf42bdb67269",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPLS16NXo4UGJxaVdzM05MT0hwOXpnaF8xaUhWOWh0WGl1M0RoT3EwYTk0Mkg4ckxfbkl6bThYSWQ1dmhJWkVWSVBZYUhoM2tKSnhFZVBVUGd3ODg2Zkt0LUdKRWFiVVZzTXBXUDNXWFZFT0YxR3pHZGZiMVNBenRXb2htdkhpbXFabjBCaWdDTWllb091enRzZzV2bGM1N21UNFQ1a3A0SldWODVOTVhIXzJsdklOQTVueVhtbnVLa1pBR2kwd3NTQzhPN3dyeG5WY2FGVUxiZDNFczl4SUxuTXRpWGxvU0hNTEJLZHJVZXF2VVdQV3Vhb2xtVnFRb0JPZ1ppWWg4YVjSAY4CQVVfeXFMTW42LTV1ZEFIbHFIbHdrYkJOTWJQYzBvWkhDZE5NdWNLVXNUV2dOLWFsQ3V6T0JkVEJ2N0gzVndwcVJ4WkFnX3RpTWpmNm0td1NrQWVENmhpMDlXdzZtWTRETnlSdmprNHlZdzM2YWlWUEpUV1dsMnE4RV9zU05jbkY5dGhWYWpwVFBJR2dHUktDT3VNTTNYRGtDWF9qTVRBdTFVb2NYTDVSTnBJN0ZPdWxvYkZrLUd4NU5feWhPU2xCNlRHVWFrSVZiWUExY2x0WGtka3JJeWlGRjlHNnpGM0ZaMTlaUVVIam9yZFd1M0QyZGcxaWpfVTEzaXZJV1J5SXRoOU92akdPREtmRmxB?oc=5",
+"d": 1798720740,
+"to": "Proietti, la casa come primo luogo di cura è un pilastro del piano socio-sanitario",
+"so": "",
+"lang": "it",
+"seen": 1798887739
+},
 "cf4c73d79350": {
 "id": "cf4c73d79350",
 "s": "openai",
@@ -42156,6 +42206,16 @@
 "lang": "en",
 "seen": 1798689764,
 "ac": "strumenti"
+},
+"ed97fb9c9547": {
+"id": "ed97fb9c9547",
+"s": "ansa_tech",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ3lZNHFlU3lxZVItLUZNZ0dHNzZCd19rNW5RTy03OHZLWEFpQW8tejltdkRtLUJlNGc2dWN3aVF6TGQ0UlVSRldtWkhwbzUxUldGRUM2TzNSUmU1aTI3Ylk5NUdlOTdvYTU2ZEtTdENid0htcGliQU1ibVFJa0tXVWR6dGtJZERhLXNxRXNOc0QyZTJBeHVTLTFSYjdFWnViUi12cWgwNmZKTFRQVmNEUjBpVFBaNmlmaWxTSnRaODV2RlVBbVZxRWdib3pndWN4b2w3bDNYSnFIejY1TVJDQmQzUUpaRWdNTXFn0gHwAUFVX3lxTE00WDhlMkhGYmhKU2dmZXNuc2tlWHl2TUNKT2RYU2dLTXZScDRGdDJ0TEM0ZEVoOGNnbERDUlNnN3h5b0V5OFBkaHdfS1ZEeWh6bTZUNXppbnRsYXZ6UENTa01MMm9oRXloVlFRSGxyTTdud1p0YUZVNUtLQ1djREctTkpYZGNtUGpvejBwblJCYUNpUjBXbmhQcDFqdVVWQjg1dE1vN25fM3hpMjBlckhGOTFDelFjSW9oSVRnM0lzX3ZqcEd6VHBFSDFJQkE2NmVzSFFNNi1nUTFaT3hjbFF4ZVdDd2g5bzFka0hCcjcyZQ?oc=5",
+"d": 1798705800,
+"to": "Donna investita da un treno nel Milanese, si sospetta un suicidio",
+"so": "",
+"lang": "it",
+"seen": 1798887739
 },
 "ede7fc8631d5": {
 "id": "ede7fc8631d5",
