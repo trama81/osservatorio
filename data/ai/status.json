@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 95,
+  "n": 96,
   "ok": true
  },
  "arstechnica": {
@@ -98,13 +98,13 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 54,
+  "n": 55,
   "ok": true
  },
  "importai": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  },
  "interconnects": {
@@ -206,7 +206,7 @@
  "zvi": {
   "down": null,
   "err": null,
-  "n": 10,
+  "n": 20,
   "ok": true
  }
 }
