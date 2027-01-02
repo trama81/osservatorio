@@ -14,7 +14,7 @@
  "anthropic": {
   "down": null,
   "err": null,
-  "n": 95,
+  "n": 96,
   "ok": true
  },
  "arstechnica": {
@@ -26,7 +26,7 @@
  "axios": {
   "down": null,
   "err": null,
-  "n": 26,
+  "n": 27,
   "ok": true
  },
  "darioamodei": {
@@ -38,7 +38,7 @@
  "deepmind": {
   "down": null,
   "err": null,
-  "n": 1,
+  "n": 100,
   "ok": true
  },
  "epoch": {
@@ -98,7 +98,7 @@
  "ilpost": {
   "down": null,
   "err": null,
-  "n": 69,
+  "n": 63,
   "ok": true
  },
  "importai": {
@@ -198,10 +198,10 @@
   "ok": false
  },
  "yt_karpathy": {
-  "down": 1798858938,
-  "err": "HTTPError: HTTP Error 503: Service Unavailable",
-  "n": 0,
-  "ok": false
+  "down": null,
+  "err": null,
+  "n": 15,
+  "ok": true
  },
  "zvi": {
   "down": null,

@@ -305,6 +305,17 @@
 "lang": "it",
 "seen": 1797777646
 },
+"05523eb24f0d": {
+"id": "05523eb24f0d",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data198922c9-46ec-433e-89c0-b0c14d956f5a/fileAsset/byInode/cs_TEGM_dicembre_2026.pdf",
+"d": 1798477200,
+"to": "Tassi effettivi globali medi (TEGM) e valori medi dei compensi di mediazione riferiti al terzo trimestre 2026 [pdf, 181.3 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739,
+"ac": "credito"
+},
 "056bd101c536": {
 "id": "056bd101c536",
 "s": "ecb",
@@ -400,6 +411,17 @@
 "lang": "it",
 "seen": 1797777646,
 "ac": "fisco"
+},
+"087326f1b47c": {
+"id": "087326f1b47c",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data959b395f-20c3-40f3-909a-861d3a0f615a/fileAsset/byInode/lista_ISIN_XS.csv",
+"d": 1798552800,
+"to": "Titoli \"XS\" [csv, 4.0 KB]",
+"so": "Attività di prestito titoli (securities lending) - Codici ISIN disponibili per il lending",
+"lang": "it",
+"seen": 1798860739,
+"ac": "investimenti"
 },
 "0893a63f2671": {
 "id": "0893a63f2671",
@@ -745,6 +767,17 @@
 "lang": "it",
 "seen": 1797859943,
 "ac": "tutela"
+},
+"0efd78695cea": {
+"id": "0efd78695cea",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data2e918316-d902-42b6-9812-48e6e66ba657/fileAsset/byInode/lista_ISIN_IT.csv",
+"d": 1798552800,
+"to": "Titoli \"IT\" [csv, 5.7 KB]",
+"so": "Attività di prestito titoli (securities lending) - Codici ISIN disponibili per il lending",
+"lang": "it",
+"seen": 1798860739,
+"ac": "investimenti"
 },
 "0f244d15b8fb": {
 "id": "0f244d15b8fb",
@@ -2471,6 +2504,16 @@
 "seen": 1797681748,
 "ac": "reddito"
 },
+"328a365ce32e": {
+"id": "328a365ce32e",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-datae04a410b-78c0-41e7-bb64-dbbfe7fb265d/fileAsset/byInode/cash-it-2026-S2.pdf",
+"d": 1798467360,
+"to": "Comunicazione sull'avvio delle segnalazioni semestrali in materia di ricircolo - II sem. 2026 [pdf, 128.6 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "32c5b4c5ab09": {
 "id": "32c5b4c5ab09",
 "s": "covip",
@@ -3946,6 +3989,16 @@
 "seen": 1798241563,
 "ac": "macro"
 },
+"4d4e55ef42e6": {
+"id": "4d4e55ef42e6",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/media/notizia/banconote-e-monete-in-euro-25-anni-nella-vita-degli-europei?com.dotmarketing.htmlpage.language=102",
+"d": 1798714800,
+"to": "Banconote e monete in euro: 25 anni nella vita degli europei",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "4dba5403cbb6": {
 "id": "4dba5403cbb6",
 "s": "ansa_economia",
@@ -4944,6 +4997,16 @@
 "lang": "it",
 "seen": 1798808534
 },
+"61475e506efd": {
+"id": "61475e506efd",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261231?com.dotmarketing.htmlpage.language=102",
+"d": 1798729161,
+"to": "Cambi di riferimento del 31 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "614cfa7c2e8b": {
 "id": "614cfa7c2e8b",
 "s": "ansa_economia",
@@ -5661,6 +5724,16 @@
 "seen": 1797890539,
 "ac": "pensioni"
 },
+"6ef9911230c5": {
+"id": "6ef9911230c5",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data8f5230ec-eeb8-4237-8e59-47bebe6ef7d5/fileAsset/byInode/enti_esonerati.pdf",
+"d": 1798614000,
+"to": "Elenco degli enti che hanno chiesto di essere esonerati dal piano di collaudo [pdf, 273.7 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "6f01335ae08c": {
 "id": "6f01335ae08c",
 "s": "ecb",
@@ -5966,6 +6039,17 @@
 "so": "L'euro è debole sul dollaro, sale il prezzo del gas",
 "lang": "it",
 "seen": 1798470168
+},
+"7391249edc75": {
+"id": "7391249edc75",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-dataca524b4e-638d-4b0b-8564-9ff81627004d/fileAsset/byInode/Delibera-n-426-Elenco-atti-e-provvedimenti-delegati-dal-Direttorio-in-materia-di-vigilanza-bancaria-e-finanziaria.pdf",
+"d": 1798628400,
+"to": "Delibera n. 426 - Elenco degli atti e dei provvedimenti delegati dal Direttorio in materia di vigilanza bancaria e finanziaria [pdf, 968.9 KB]",
+"so": "\"Nella sezione Chi siamo/procedimenti-amministrativi\", è disponibile l'aggiornamento della “Delibera n. 426 - Elenco degli atti e dei provvedimenti delegati dal Direttorio in materia di vigilanza bancaria e finanziaria\"",
+"lang": "it",
+"seen": 1798860739,
+"ac": "banche"
 },
 "73c06e7548f6": {
 "id": "73c06e7548f6",
@@ -7131,6 +7215,16 @@
 "so": "'Un atto di inaudita gravità e di totale irresponsabilità sociale'",
 "lang": "it",
 "seen": 1798723940
+},
+"86cb96fae86d": {
+"id": "86cb96fae86d",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261229?com.dotmarketing.htmlpage.language=102",
+"d": 1798556537,
+"to": "Cambi di riferimento del 29 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798860739
 },
 "86cdb4d42eb5": {
 "id": "86cdb4d42eb5",
@@ -8497,6 +8591,16 @@
 "lang": "it",
 "seen": 1798021967
 },
+"a01427878fc5": {
+"id": "a01427878fc5",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-datacef77d26-f689-424b-b967-338fddbd96fc/fileAsset/byInode/enti_collaudo_superato.pdf",
+"d": 1798614000,
+"to": "Elenco degli enti che hanno completato il piano di collaudo [pdf, 383.9 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "a01878ef5e6e": {
 "id": "a01878ef5e6e",
 "s": "fiscooggi",
@@ -8920,6 +9024,16 @@
 "so": "Ft, mandato a Jp Morgan per arrivare in Borsa entro il 2028",
 "lang": "it",
 "seen": 1797953540
+},
+"a75e4fa603f8": {
+"id": "a75e4fa603f8",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data94dcef38-b3fe-4783-a6ec-753d1fb33a07/fileAsset/byInode/Istruzioni-operative-Data-Point-Model-EBA.pdf",
+"d": 1798720800,
+"to": "Istruzioni operative per l'applicazione delle versioni 4.3 e 4.4 del Data Point Model dell'EBA [pdf, 186.5 KB]",
+"so": "Segnalazioni armonizzate di Vigilanza e di Risoluzione (DPM/XBRL) - Comunicazioni sulla produzione delle segnalazioni",
+"lang": "it",
+"seen": 1798860739
 },
 "a77292603703": {
 "id": "a77292603703",
@@ -9395,6 +9509,16 @@
 "lang": "it",
 "seen": 1798731138
 },
+"af761c5d99b8": {
+"id": "af761c5d99b8",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-datacbad8c18-7538-4870-93c4-2f895371abaa/fileAsset/byInode/Weekly_Financial_Statement_29122026.pdf",
+"d": 1798552800,
+"to": "Consolidated financial statement of the Eurosystem as at 25 December 2026 [pdf, 251.8 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "afae2357f663": {
 "id": "afae2357f663",
 "s": "ansa_economia",
@@ -9481,6 +9605,16 @@
 "t": "Scadenza invio Modello RED",
 "k": "scadenza"
 }
+},
+"b192f4ed03fa": {
+"id": "b192f4ed03fa",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261230?com.dotmarketing.htmlpage.language=102",
+"d": 1798642736,
+"to": "Cambi di riferimento del 30 dicembre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798860739
 },
 "b1caee436e17": {
 "id": "b1caee436e17",
@@ -11893,6 +12027,16 @@
 "lang": "it",
 "seen": 1798452144
 },
+"dcf81972da8b": {
+"id": "dcf81972da8b",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data7536a3fa-70b6-48d4-b8f0-42637464f2e3/fileAsset/byInode/cash-it-AML-2026-Q4.pdf",
+"d": 1798637220,
+"to": "Comunicazione dell'avvio delle segnalazioni trimestrali antiriciclaggio relative al IV trimestre 2026 [pdf, 215.8 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "dd7a6031bf2c": {
 "id": "dd7a6031bf2c",
 "s": "ansa_economia",
@@ -12198,6 +12342,17 @@
 "so": "Dellachà, 'cresciamo nella chimica circolare e acceleriamo sul riciclo del litio'",
 "lang": "it",
 "seen": 1798011140
+},
+"e38b9cd12504": {
+"id": "e38b9cd12504",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/media/notizia/banche-e-istituzioni-finanziarie-iii-trimestre-2026?com.dotmarketing.htmlpage.language=102",
+"d": 1798707600,
+"to": "Banche e istituzioni finanziarie - III trimestre 2026",
+"so": "",
+"lang": "it",
+"seen": 1798860739,
+"ac": "banche"
 },
 "e3e5fb40b172": {
 "id": "e3e5fb40b172",
@@ -12538,6 +12693,16 @@
 "seen": 1797681748,
 "ac": "casa"
 },
+"eaf35357cb09": {
+"id": "eaf35357cb09",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data25bc40bb-e465-4068-be19-363807c4cb50/fileAsset/byInode/ecb.md2612.pdf",
+"d": 1798624200,
+"to": "Monetary developments in the euro area: November 2026 [pdf, 288.9 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739
+},
 "eafb5754333c": {
 "id": "eafb5754333c",
 "s": "fiscooggi",
@@ -12656,6 +12821,17 @@
 "lang": "it",
 "seen": 1798623169,
 "ac": "fisco"
+},
+"ec72fc2cd9ed": {
+"id": "ec72fc2cd9ed",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-datad3d34954-5e26-4a7d-a156-47273d3ec176/fileAsset/byInode/cs-operazioni-credito-agevolato-30122026.pdf",
+"d": 1798650000,
+"to": "Tassi di riferimento relativamente alle operazioni di credito agevolato da stipularsi nel mese di gennaio 2027 [pdf, 135.1 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739,
+"ac": "credito"
 },
 "ec79f4c33115": {
 "id": "ec79f4c33115",
@@ -13002,6 +13178,17 @@
 "lang": "it",
 "seen": 1797890539,
 "ac": "pensioni"
+},
+"f219405f1b06": {
+"id": "f219405f1b06",
+"s": "bancaditalia",
+"u": "https://www.bancaditalia.it/contentAsset/raw-data57bfb709-be51-4869-b540-afe708cfe9b3/fileAsset/byInode/BTP-Italia-2026.pdf",
+"d": 1798448400,
+"to": "BTP Italia 2026 [pdf, 303.9 KB]",
+"so": "",
+"lang": "it",
+"seen": 1798860739,
+"ac": "investimenti"
 },
 "f27af762025a": {
 "id": "f27af762025a",

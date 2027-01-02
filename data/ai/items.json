@@ -2152,6 +2152,17 @@
 "seen": 1797942744,
 "ac": "business"
 },
+"0cd76b46ab14": {
+"id": "0cd76b46ab14",
+"s": "hackernews",
+"u": "https://news.ycombinator.com/item?id=51147014",
+"d": 1798812739,
+"to": "Ask HN: What tools are you using to avoid AI lock in?",
+"so": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward.",
+"lang": "en",
+"seen": 1798860739,
+"ac": "strumenti"
+},
 "0cd9e78c502d": {
 "id": "0cd9e78c502d",
 "s": "ansa_tech",
@@ -39585,6 +39596,16 @@
 "lang": "en",
 "seen": 1798243344,
 "ac": "strumenti"
+},
+"dfe38b6e0fce": {
+"id": "dfe38b6e0fce",
+"s": "axios",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWV3NExBQlpvV2VUbWlOQXhSbGxkX2tWcGdqTnBfQU5jZWY1X0JwRWpIeTNQbWJ0dk1hamU0SzVITFNBV1Frd0FqaXk3eG9qVEk5UmgwMlNEOXh6QjFtR3E2XzZBMjNFQVI0cGNyY09BWF9sb3RlX285cTZVeEN1T1dCaw?oc=5",
+"d": 1798851875,
+"to": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
+"so": "",
+"lang": "en",
+"seen": 1798860739
 },
 "dfe9e44c70b8": {
 "id": "dfe9e44c70b8",
